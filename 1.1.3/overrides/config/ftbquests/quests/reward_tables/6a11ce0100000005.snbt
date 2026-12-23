@@ -1,0 +1,14 @@
+{
+	id: "6A11CE0100000005"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{ count: 2, item: "minecraft:gunpowder" }
+		{ count: 2, item: "immersiveengineering:dust_saltpeter" }
+		{ count: 2, item: "immersiveengineering:dust_sulfur" }
+		{ count: 3, item: "minecraft:charcoal" }
+		{ count: 2, item: "minecraft:glass_bottle" }
+		{ item: "create_tank_defenses:trinitrotoluene" }
+	]
+	title: "火药与化工耗材"
+}

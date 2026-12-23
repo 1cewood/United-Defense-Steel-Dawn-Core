@@ -1,0 +1,3 @@
+[server.entityBackpackAdditions]
+# Exclude these discs from random selection for mobs with jukebox backpacks.
+discBlockList = ["botania:record_gaia_1", "botania:record_gaia_2", "bydalc:bydj"]

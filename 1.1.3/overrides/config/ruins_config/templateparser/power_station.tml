@@ -1,0 +1,258 @@
+
+# Created by Ruins mod Ingame Parser
+# authoring Player: nick_1cewood
+
+# TEMPLATE PARAMETER SETTINGS:
+#
+# criterion expression specifying mod ids required to load template
+# may include plus (AND), minus (AND NOT), comma (OR), and parentheses
+# all required mods listed must be present; no prohibited mods can be
+requiredMods=
+#
+# likelihood this template will be chosen relative to all others
+# e.g., a weight=6 template is chosen 3X as often as one with weight=2
+weight=0.856
+#
+# list of dimensions in which this template may spawn, even if generic
+# one or more dimension names, separated by commas (blank = all)
+dimensionsToSpawnIn=overworld
+#
+# list of other biomes in which this template may spawn
+# biome corresponding to directory is always assumed, listed or not
+# generic templates should leave this list empty
+biomesToSpawnIn=
+#
+# criterion expression specifying types of biome where template spawns
+# this is in addition to those explicitly listed as biomesToSpawnIn
+# generic templates should leave this list empty
+biomeTypesToSpawnIn=
+#
+# list of biomes in which this template may not spawn
+# takes precedence over biomeTypesToSpawnIn, but NOT biomesToSpawnIn
+# should be empty if biomeTypesToSpawnIn is empty
+biomesToNotSpawnIn=deep_frozen_ocean,deep_ocean,ocean,warm_ocean,lukewarm_ocean,deep_lukewarm_ocean,cold_ocean,deep_cold_ocean,frozen_ocean,alexscaves:abyssal_chasm
+#
+# depth template is pushed down into the surface when built
+# offset is min/max range of random additional bury depth
+embed_into_distance=1
+random_height_offset=0,0
+#
+# whitelist/blacklist of block states on which template may be built
+# specify one, not both; leave the other empty (both empty = allow all)
+# CAUTION: THE DEFAULTS ONLY APPLY TO NON-FLOWING LAVA AND WATER VARIANTS)
+acceptable_target_blocks=
+unacceptable_target_blocks={Name:"minecraft:water",Properties:{level:"0"}},{Name:"minecraft:lava",Properties:{level:"0"}}
+#
+# size of template (#layers, #rows per layer, #blocks per row)
+dimensions=7,12,10
+#
+# max number of missing blocks allowed in surface beneath template
+allowable_overhang=9999
+#
+# depth/height limit affected by terrain leveling
+# also maximum bumpiness tolerated in surface beneath template
+max_leveling=32
+#
+# padding applied to all sides of template horizontal footprint
+# expands area affected by terrain leveling (-1 = no leveling)
+leveling_buffer=-1
+#
+# do not rotate template randomly when built (1 = no rotation)
+preventRotation=0
+#
+# treat water/lava blocks as air and protect them from rule0 (1 = yes)
+preserve_water=0
+preserve_lava=0
+#
+# minimum distance this template must have from instances of itself
+uniqueMinDistance=256
+#
+# min/max distances this template can be from world spawn (0 = no limit)
+# only applies to overworld--i.e., dimension 0
+spawnMinDistance=64
+spawnMaxDistance=0
+#
+# other template built nearby whenever this one is
+# syntax: <name>;<relativeX>;<maxYdifference>;<relativeZ>[;<chance>]
+# may be used more than once to specify multiple neighbors
+adjoining_template=
+
+rule1={Name:"alexscaves:cinder_block"}
+rule2={Name:"superbwarfare:barbed_wire",Properties:{facing:"west",waterlogged:"false"}}
+rule3={Name:"create_tank_defenses:sandbag",Properties:{facing:"south"}}
+rule4={Name:"superbwarfare:barbed_wire",Properties:{facing:"north",waterlogged:"false"}}
+rule5={Name:"alexscaves:hazmat_block",Properties:{axis:"y"}}
+rule6={Name:"create:framed_glass_trapdoor",Properties:{facing:"west",half:"bottom",open:"true",powered:"false",waterlogged:"false"}}
+rule7={Name:"minecraft:smooth_stone"}
+rule8={Name:"create:rotation_speed_controller",Properties:{axis:"x"},Ruins:{entity:{HasAttachedComputer:0b,ScrollValue:256,Speed:0.0f}}}
+rule9={Name:"create:gearbox",Properties:{axis:"y"},Ruins:{entity:{Speed:0.0f}}}
+rule10={Name:"create:gearbox",Properties:{axis:"x"},Ruins:{entity:{Speed:0.0f}}}
+rule11={Name:"create:framed_glass_trapdoor",Properties:{facing:"south",half:"bottom",open:"true",powered:"false",waterlogged:"false"}}
+rule12={Name:"create:gearbox",Properties:{axis:"z"},Ruins:{entity:{Speed:0.0f}}}
+rule13={Name:"create:belt",Properties:{casing:"true",facing:"north",part:"end",slope:"horizontal",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2062,Y:87,Z:2649},Covered:0b,Index:1,IsController:0b,Length:2,Speed:0.0f}}}
+rule14={Name:"create:belt",Properties:{casing:"true",facing:"north",part:"start",slope:"horizontal",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2062,Y:87,Z:2649},Covered:0b,Index:0,Inventory:{Items:[],PositiveOrder:0b},IsController:1b,Length:2,Speed:0.0f}}}
+rule15={Name:"create:depot",Properties:{waterlogged:"false"},Ruins:{entity:{OutputBuffer:{Items:[],Size:8}}}}
+rule16={Name:"create_tank_defenses:sandbag",Properties:{facing:"west"}}
+rule17={Name:"create:mechanical_saw",Properties:{axis_along_first:"true",facing:"up",flipped:"false"},Ruins:{entity:{Filter:{Count:31b,id:"createbigcannons:autocannon_cartridge_sheet"},FilterAmount:64,Inventory:{AppliedRecipe:0b,Items:[],ProcessingTime:0.0f,RecipeTime:0.0f,Size:32},NextTick:0,Progress:0,RecipeIndex:0,Speed:0.0f,UpTo:1b}}}
+rule18={Name:"create:mechanical_saw",Properties:{axis_along_first:"false",facing:"up",flipped:"true"},Ruins:{entity:{Filter:{Count:0b,id:"minecraft:air"},FilterAmount:64,Inventory:{AppliedRecipe:0b,Items:[],ProcessingTime:0.0f,RecipeTime:0.0f,Size:32},NextTick:0,Progress:0,RecipeIndex:0,Speed:0.0f,UpTo:1b}}}
+rule19={Name:"create:framed_glass_trapdoor",Properties:{facing:"east",half:"bottom",open:"true",powered:"false",waterlogged:"false"}}
+rule20={Name:"minecraft:barrel",Properties:{facing:"up",open:"false"},Ruins:{entity:{Items:[{Count:16b,Slot:1b,id:"createbigcannons:empty_machine_gun_round"},{Count:4b,Slot:6b,id:"create:brass_sheet"},{Count:1b,Slot:17b,id:"create:wrench"}]}}}
+rule21={Name:"create_tank_defenses:sandbag",Properties:{facing:"east"}}
+rule22={Name:"createaddition:modular_accumulator",Properties:{bottom:"true",top:"false"},Ruins:{entity:{EnergyCapacity:24000000,EnergyContent:{energy:0},Height:3,LastKnownPos:{X:-2059,Y:87,Z:2647},Size:2}}}
+rule23={Name:"createaddition:modular_accumulator",Properties:{bottom:"true",top:"false"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2059,Y:87,Z:2648}}}}
+rule24={Name:"create_tank_defenses:sandbag",Properties:{facing:"north"}}
+rule25={Name:"createaddition:modular_accumulator",Properties:{bottom:"true",top:"false"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2058,Y:87,Z:2647}}}}
+rule26={Name:"createaddition:modular_accumulator",Properties:{bottom:"true",top:"false"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2058,Y:87,Z:2648}}}}
+rule27={Name:"minecraft:lever",Properties:{face:"wall",facing:"west",powered:"false"}}
+rule28={Name:"createbigcannons:cannon_mount",Properties:{assembly_powered:"false",facing:"east",fire_powered:"false",vertical_direction:"down"},Ruins:{entity:{CannonPitch:0.0f,CannonYaw:270.0f,PitchInterface:{Speed:0.0f},Running:0b,Speed:0.0f,YawInterface:{Speed:0.0f}}}}
+rule29={Name:"minecraft:lever",Properties:{face:"wall",facing:"east",powered:"false"}}
+rule30={Name:"minecraft:barrel",Properties:{facing:"up",open:"false"},Ruins:{entity:{Items:[]}}}
+rule31={Name:"create:andesite_encased_large_cogwheel",Properties:{axis:"z",bottom_shaft:"false",top_shaft:"true"},Ruins:{entity:{Speed:0.0f}}}
+rule32={Name:"create:andesite_encased_shaft",Properties:{axis:"y"},Ruins:{entity:{Speed:0.0f}}}
+rule33={Name:"create:andesite_belt_funnel",Properties:{facing:"west",powered:"false",shape:"pulling",waterlogged:"false"},Ruins:{entity:{Filter:{Count:0b,id:"minecraft:air"},FilterAmount:64,TransferCooldown:0,UpTo:1b}}}
+rule34={Name:"create:framed_glass_trapdoor",Properties:{facing:"north",half:"bottom",open:"true",powered:"false",waterlogged:"false"}}
+rule35={Name:"create:depot",Properties:{waterlogged:"false"},Ruins:{entity:{HeldItem:{Angle:59,InDirection:3,InSegment:0,Item:{Count:1b,id:"spore:biomass"},Offset:-0.119444445f,Pos:0.49812075f,PrevOffset:-0.119444445f,PrevPos:0.49812075f},OutputBuffer:{Items:[],Size:8}}}}
+rule36={Name:"create:brass_belt_funnel",Properties:{facing:"south",powered:"false",shape:"pushing",waterlogged:"false"},Ruins:{entity:{Filter:{Count:1b,id:"create:filter",tag:{Blacklist:0b,Items:{Items:[{Count:1b,Slot:0,id:"create:brass_sheet"},{Count:1b,Slot:1,id:"create:iron_sheet"},{Count:1b,Slot:2,id:"create:golden_sheet"},{Count:1b,Slot:3,id:"create:copper_sheet"},{Count:1b,Slot:4,id:"createbigcannons:empty_machine_gun_round"},{Count:1b,Slot:5,id:"createbigcannons:machine_gun_round",tag:{}}],Size:18},RespectNBT:0b}},FilterAmount:64,TransferCooldown:64,UpTo:1b}}}
+rule37={Name:"minecraft:glass"}
+rule38={Name:"minecraft:barrel",Properties:{facing:"east",open:"false"},Ruins:{entity:{Items:[{Count:24b,Slot:0b,id:"createbigcannons:machine_gun_round",tag:{}}]}}}
+rule39={Name:"create:framed_glass_trapdoor",Properties:{facing:"east",half:"top",open:"true",powered:"false",waterlogged:"false"}}
+rule40={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"false"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2059,Y:88,Z:2647}}}}
+rule41={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"false"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2059,Y:88,Z:2648}}}}
+rule42={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"false"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2058,Y:88,Z:2647}}}}
+rule43={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"false"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2058,Y:88,Z:2648}}}}
+rule44={Name:"superbwarfare:barbed_wire",Properties:{facing:"south",waterlogged:"false"}}
+rule45={Name:"superbwarfare:barbed_wire",Properties:{facing:"east",waterlogged:"false"}}
+rule46={Name:"create:chain_conveyor",Ruins:{entity:{Connections:[],LoopingPackages:[],Speed:0.0f,TravellingPackages:[]}}}
+rule47={Name:"create:deployer",Properties:{axis_along_first:"false",facing:"down"},Ruins:{entity:{Filter:{Count:1b,id:"createbigcannons:gunpowder_pinch"},FilterAmount:64,HeldItem:{Count:1b,id:"minecraft:air",tag:{}},Inventory:[],Mode:"USE",Overflow:[],Powered:0b,Speed:0.0f,State:"WAITING",Timer:0,UpTo:1b}}}
+rule48={Name:"create:deployer",Properties:{axis_along_first:"false",facing:"down"},Ruins:{entity:{Filter:{Count:1b,id:"create:copper_nugget"},FilterAmount:64,HeldItem:{Count:64b,id:"create:copper_nugget"},Inventory:[{Count:64b,Slot:0b,id:"create:copper_nugget"}],Mode:"USE",Overflow:[],Powered:0b,Speed:0.0f,State:"WAITING",Timer:0,UpTo:1b}}}
+rule49={Name:"create:framed_glass_trapdoor",Properties:{facing:"north",half:"top",open:"true",powered:"false",waterlogged:"false"}}
+rule50={Name:"create:andesite_belt_funnel",Properties:{facing:"north",powered:"false",shape:"pushing",waterlogged:"false"},Ruins:{entity:{Filter:{Count:0b,id:"minecraft:air"},FilterAmount:64,TransferCooldown:0,UpTo:1b}}}
+rule51={Name:"minecraft:barrel",Properties:{facing:"east",open:"false"},Ruins:{entity:{Items:[{Count:8b,Slot:0b,id:"create:iron_sheet"},{Count:4b,Slot:4b,id:"create:brass_sheet"}]}}}
+rule52={Name:"minecraft:hopper",Properties:{enabled:"true",facing:"west"},Ruins:{entity:{Items:[],TransferCooldown:0}}}
+rule53={Name:"minecraft:hopper",Properties:{enabled:"true",facing:"west"},Ruins:{entity:{Items:[{Count:32b,Slot:0b,id:"create:copper_nugget"}],TransferCooldown:0}}}
+rule54={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"true"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2059,Y:89,Z:2647}}}}
+rule55={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"true"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2059,Y:89,Z:2648}}}}
+rule56={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"true"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2058,Y:89,Z:2647}}}}
+rule57={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"true"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2058,Y:89,Z:2648}}}}
+rule58={Name:"createbigcannons:bronze_autocannon_breech",Properties:{facing:"east",handle:"true",waterlogged:"false"},Ruins:{entity:{AnimateTicks:5,Connections:["east"],ContainedStack:{Count:1b,id:"minecraft:air",tag:{}},Cooldown:0,Facing:"east",FiringRate:7,Welds:[]}}}
+rule59={Name:"createbigcannons:bronze_autocannon_recoil_spring",Properties:{facing:"east",waterlogged:"false"},Ruins:{entity:{AnimateTicks:5,Connections:["west","east"],ContainedStack:{Count:1b,id:"minecraft:air",tag:{}},Facing:"east",RenderedBlocks:[],Welds:[]}}}
+rule60={Name:"createbigcannons:bronze_autocannon_barrel",Properties:{assembled:"false",end:"nothing",facing:"east",waterlogged:"false"},Ruins:{entity:{Connections:["west","east"],ContainedStack:{Count:1b,id:"minecraft:air",tag:{}},Facing:"east",Welds:[]}}}
+rule61={Name:"createbigcannons:bronze_autocannon_barrel",Properties:{assembled:"false",end:"flanged",facing:"east",waterlogged:"false"},Ruins:{entity:{Connections:["west"],ContainedStack:{Count:1b,id:"minecraft:air",tag:{}},Facing:"east",Welds:[]}}}
+rule62={Name:"create:mechanical_press",Properties:{facing:"west"},Ruins:{entity:{Finished:0b,Mode:0,NeedsUpdate:0b,Running:0b,Speed:0.0f,Ticks:0}}}
+rule63={Name:"minecraft:barrel",Properties:{facing:"east",open:"false"},Ruins:{entity:{Items:[{Count:32b,Slot:0b,id:"minecraft:gunpowder"}]}}}
+rule64={Name:"minecraft:barrel",Properties:{facing:"east",open:"false"},Ruins:{entity:{Items:[{Count:64b,Slot:0b,id:"create:copper_nugget"}]}}}
+rule65={Name:"createaddition:electric_motor",Properties:{facing:"west",powered:"false"},Ruins:{entity:{ScrollValue:32,Speed:0.0f,active:0b,energy:0}}}
+rule66={Name:"createaddition:connector",Properties:{facing:"west",mode:"push",rotation:"none",variant:"default"},Ruins:{entity:{nodes:[]}}}
+rule67={Name:"createaddition:connector",Properties:{facing:"down",mode:"pull",rotation:"none",variant:"default"},Ruins:{entity:{nodes:[]}}}
+rule68={Name:"alexscaves:hazmat_block",Properties:{axis:"z"}}
+rule69={Name:"alexscaves:hazmat_block",Properties:{axis:"x"}}
+rule70={Name:"alexscaves:hazmat_warning_block",Properties:{axis:"y"}}
+rule71={Name:"minecraft:spawner",Ruins:{entity:{Limit:2,Delay:90s,MaxNearbyEntities:4s,MaxSpawnDelay:1200s,MinSpawnDelay:600s,RequiredPlayerRange:48s,SpawnCount:3s,SpawnData:{entity:{id:"minecraft:vindicator"}},SpawnPotentials:[],SpawnRange:4s}}}
+rule72={Name:"minecraft:spawner",Ruins:{entity:{Limit:2,Delay:170s,MaxNearbyEntities:4s,MaxSpawnDelay:1200s,MinSpawnDelay:600s,RequiredPlayerRange:48s,SpawnCount:3s,SpawnData:{entity:{id:"minecraft:pillager"}},SpawnPotentials:[],SpawnRange:4s}}}
+rule73={Name:"minecraft:spawner",Ruins:{entity:{Limit:2,Delay:280s,MaxNearbyEntities:4s,MaxSpawnDelay:1200s,MinSpawnDelay:600s,RequiredPlayerRange:48s,SpawnCount:3s,SpawnData:{entity:{id:"minecraft:pillager"}},SpawnPotentials:[],SpawnRange:4s}}}
+
+layer
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,0
+1,1,1,1,1,1,1,1,0,0
+1,1,1,1,1,1,1,0,0,0
+1,1,1,1,1,1,0,0,0,0
+endlayer
+
+layer
+0,0,3,2,2,2,2,2,2,0
+0,3,5,0,6,6,5,0,5,4
+0,3,11,10,9,8,7,7,73,4
+0,16,11,15,14,13,12,7,0,4
+3,16,0,7,9,18,17,7,0,4
+3,20,5,0,19,19,19,0,5,4
+3,0,71,0,0,23,22,0,21,4
+16,0,0,27,0,26,25,16,24,0
+16,0,0,28,0,0,16,24,0,0
+3,30,0,29,0,16,24,0,0,0
+3,16,0,0,72,3,0,0,0,0
+0,3,16,16,3,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0
+0,0,5,0,0,0,5,0,5,0
+0,0,0,32,10,31,7,7,0,0
+0,3,11,33,0,0,32,7,0,0
+0,16,0,38,37,37,36,35,34,0
+3,0,5,0,0,0,39,19,5,0
+3,0,0,0,0,41,40,0,3,0
+44,0,0,0,0,43,42,0,3,0
+44,0,0,0,0,0,16,3,0,0
+3,0,0,0,0,0,16,0,0,0
+44,21,0,0,0,16,0,0,0,0
+0,44,21,45,45,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0
+0,0,5,6,0,0,5,0,5,0
+0,0,0,12,46,7,7,7,0,0
+0,0,11,9,48,47,10,10,34,0
+0,3,0,7,53,52,51,50,49,0
+3,0,5,0,0,0,0,39,5,0
+0,0,0,0,0,55,54,0,0,0
+0,0,0,58,0,57,56,0,0,0
+0,0,0,59,0,0,0,0,0,0
+0,0,0,60,0,0,0,0,0,0
+0,0,0,61,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0
+0,0,5,0,0,0,5,0,5,0
+0,0,0,7,7,7,7,7,0,0
+0,0,0,7,7,7,7,12,0,0
+0,0,0,7,64,63,7,62,0,0
+0,0,5,0,0,0,0,65,5,0
+0,0,0,0,0,0,67,66,0,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0
+0,0,5,68,68,68,5,68,5,0
+0,0,69,0,0,0,69,0,69,0
+0,0,69,0,0,0,69,0,69,0
+0,0,69,0,0,0,69,0,69,0
+0,0,5,68,68,68,68,68,5,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0
+0,0,70,2,2,2,70,0,70,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+0,0,70,0,0,0,0,0,70,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+endlayer
+

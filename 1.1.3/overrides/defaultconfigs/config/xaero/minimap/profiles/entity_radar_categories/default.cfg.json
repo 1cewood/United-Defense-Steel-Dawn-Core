@@ -1,0 +1,414 @@
+{
+  "hardInclude": "anything",
+  "includeList": [],
+  "includeListInSuperCategory": true,
+  "excludeMode": "ONLY",
+  "excludeList": [
+    "*arrow",
+    "minecraft:glow_item_frame",
+    "minecraft:item_frame"
+  ],
+  "name": "gui.xaero_entity_category_root",
+  "protection": true,
+  "settingOverrides": {
+    "displayHeight": 0.0,
+    "displayed": true,
+    "heightBasedFade": true,
+    "renderOrder": 1000.0,
+    "color": 10.0,
+    "displayNameWhenIconFails": true,
+    "entityNumber": 1000.0,
+    "alwaysDisplayNametags": false,
+    "dotSize": 2.0,
+    "startFadingAt": 0.0,
+    "renderOverMinimapFrame": 0.0,
+    "icons": 1.0,
+    "heightLimit": 20.0,
+    "names": 0.0,
+    "iconScale": 1.0
+  },
+  "subCategories": [
+    {
+      "hardInclude": "nothing",
+      "includeList": [
+        "dragonrise_reforge:*",
+        "superbwarfare:*"
+      ],
+      "includeListInSuperCategory": true,
+      "excludeMode": "ONLY",
+      "excludeList": [],
+      "name": "火炮载具",
+      "protection": false,
+      "settingOverrides": {
+        "names": 1.0,
+        "icons": 0.0
+      },
+      "subCategories": [
+        {
+          "hardInclude": "nothing",
+          "includeList": [
+            "superbwarfare:*bomb",
+            "superbwarfare:*missile",
+            "superbwarfare:*mortar_shell",
+            "superbwarfare:*rocker*",
+            "superbwarfare:blu_43",
+            "superbwarfare:c4",
+            "superbwarfare:claymore",
+            "superbwarfare:edd",
+            "superbwarfare:hand_grenade",
+            "superbwarfare:ptkm_1r",
+            "superbwarfare:ptkm_projectile",
+            "superbwarfare:rgo_grenade",
+            "superbwarfare:swarm_drone",
+            "superbwarfare:tm_62"
+          ],
+          "includeListInSuperCategory": true,
+          "excludeMode": "ONLY",
+          "excludeList": [],
+          "name": "爆炸物",
+          "protection": false,
+          "settingOverrides": {
+            "names": 1.0,
+            "color": 11.0,
+            "icons": 1.0
+          },
+          "subCategories": []
+        },
+        {
+          "hardInclude": "nothing",
+          "includeList": [
+            "dragonrise_reforge:9m133",
+            "dragonrise_reforge:dshk",
+            "dragonrise_reforge:hj8",
+            "dragonrise_reforge:m2",
+            "dragonrise_reforge:mk19",
+            "dragonrise_reforge:npds*",
+            "dragonrise_reforge:qjz89",
+            "dragonrise_reforge:zu23",
+            "silence_s_defense_tower:*",
+            "superbwarfare:bl_132",
+            "superbwarfare:dps_generator",
+            "superbwarfare:hpj_11",
+            "superbwarfare:laser_tower",
+            "superbwarfare:mk_42",
+            "superbwarfare:mle_1934",
+            "superbwarfare:mortar",
+            "superbwarfare:target",
+            "superbwarfare:tow",
+            "superbwarfare:type_63",
+            "superbwarfare:waveforce_tower"
+          ],
+          "includeListInSuperCategory": true,
+          "excludeMode": "ONLY",
+          "excludeList": [],
+          "name": "炮台",
+          "protection": false,
+          "settingOverrides": {
+            "displayed": false,
+            "names": 0.0,
+            "icons": 0.0
+          },
+          "subCategories": []
+        }
+      ]
+    },
+    {
+      "hardInclude": "living",
+      "includeList": [],
+      "includeListInSuperCategory": true,
+      "excludeMode": "ONLY",
+      "excludeList": [
+        "minecraft:armor_stand"
+      ],
+      "name": "gui.xaero_entity_category_living",
+      "protection": true,
+      "settingOverrides": {
+        "renderOrder": 2.0,
+        "color": 8.0
+      },
+      "subCategories": [
+        {
+          "hardInclude": "players",
+          "includeList": [],
+          "includeListInSuperCategory": true,
+          "excludeMode": "ONLY",
+          "excludeList": [],
+          "name": "gui.xaero_entity_category_players",
+          "protection": true,
+          "settingOverrides": {
+            "renderOrder": 6.0,
+            "heightLimit": 2050.0,
+            "color": -1.0,
+            "renderOverMinimapFrame": 2.0,
+            "icons": 2.0
+          },
+          "subCategories": [
+            {
+              "hardInclude": "nothing",
+              "includeList": [],
+              "includeListInSuperCategory": true,
+              "excludeMode": "ONLY",
+              "excludeList": [],
+              "name": "gui.xaero_entity_category_friend",
+              "protection": true,
+              "settingOverrides": {},
+              "subCategories": []
+            },
+            {
+              "hardInclude": "tracked",
+              "includeList": [],
+              "includeListInSuperCategory": true,
+              "excludeMode": "ONLY",
+              "excludeList": [],
+              "name": "gui.xaero_entity_category_tracked",
+              "protection": true,
+              "settingOverrides": {
+                "icons": 2.0
+              },
+              "subCategories": []
+            },
+            {
+              "hardInclude": "same-team",
+              "includeList": [],
+              "includeListInSuperCategory": true,
+              "excludeMode": "ONLY",
+              "excludeList": [],
+              "name": "gui.xaero_entity_category_same_team",
+              "protection": true,
+              "settingOverrides": {},
+              "subCategories": []
+            },
+            {
+              "hardInclude": "anything",
+              "includeList": [],
+              "includeListInSuperCategory": true,
+              "excludeMode": "ONLY",
+              "excludeList": [],
+              "name": "gui.xaero_entity_category_other_teams",
+              "protection": true,
+              "settingOverrides": {
+                "renderOrder": 7.0
+              },
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "hardInclude": "hostile",
+          "includeList": [
+            "touhou_little_maid:fairy"
+          ],
+          "includeListInSuperCategory": true,
+          "excludeMode": "ONLY",
+          "excludeList": [],
+          "name": "gui.xaero_entity_category_hostile",
+          "protection": true,
+          "settingOverrides": {
+            "renderOrder": 3.0,
+            "color": 4.0,
+            "icons": 2.0
+          },
+          "subCategories": [
+            {
+              "hardInclude": "nothing",
+              "includeList": [
+                "spore:*"
+              ],
+              "includeListInSuperCategory": true,
+              "excludeMode": "ONLY",
+              "excludeList": [
+                "spore:scent"
+              ],
+              "name": "真菌",
+              "protection": false,
+              "settingOverrides": {
+                "renderOrder": 50.0,
+                "heightLimit": 360.0,
+                "color": 13.0,
+                "renderOverMinimapFrame": 2.0
+              },
+              "subCategories": [
+                {
+                  "hardInclude": "nothing",
+                  "includeList": [
+                    "spore:braurei",
+                    "spore:hivetumor",
+                    "spore:proto",
+                    "spore:reconstructor",
+                    "spore:umarmed",
+                    "spore:usurper",
+                    "spore:verva",
+                    "spore:vigil"
+                  ],
+                  "includeListInSuperCategory": true,
+                  "excludeMode": "ONLY",
+                  "excludeList": [],
+                  "name": "器官",
+                  "protection": false,
+                  "settingOverrides": {
+                    "renderOrder": 40.0,
+                    "dotSize": 3.0
+                  },
+                  "subCategories": []
+                },
+                {
+                  "hardInclude": "nothing",
+                  "includeList": [
+                    "spore:gazenbreacher",
+                    "spore:hindenburg",
+                    "spore:hohlfresser",
+                    "spore:howitzer",
+                    "spore:kraken",
+                    "spore:leviathan",
+                    "spore:sieger",
+                    "spore:stahl",
+                    "spore:verfall"
+                  ],
+                  "includeListInSuperCategory": true,
+                  "excludeMode": "ONLY",
+                  "excludeList": [],
+                  "name": "灾厄级",
+                  "protection": true,
+                  "settingOverrides": {
+                    "heightBasedFade": true,
+                    "names": 2.0,
+                    "displayNameWhenIconFails": true,
+                    "dotSize": 4.0,
+                    "renderOverMinimapFrame": 1.0
+                  },
+                  "subCategories": []
+                },
+                {
+                  "hardInclude": "nothing",
+                  "includeList": [
+                    "spore:gargoyle",
+                    "spore:gastgaber",
+                    "spore:mound",
+                    "spore:scamper"
+                  ],
+                  "includeListInSuperCategory": true,
+                  "excludeMode": "ONLY",
+                  "excludeList": [],
+                  "name": "高威胁",
+                  "protection": false,
+                  "settingOverrides": {
+                    "displayHeight": 2.0,
+                    "renderOrder": 40.0,
+                    "names": 2.0,
+                    "dotSize": 3.0,
+                    "renderOverMinimapFrame": 2.0,
+                    "icons": 2.0
+                  },
+                  "subCategories": []
+                },
+                {
+                  "hardInclude": "nothing",
+                  "includeList": [
+                    "spore:hohlfresser_seg",
+                    "spore:leviathan_seg"
+                  ],
+                  "includeListInSuperCategory": true,
+                  "excludeMode": "ONLY",
+                  "excludeList": [],
+                  "name": "真菌体结",
+                  "protection": false,
+                  "settingOverrides": {
+                    "displayed": false
+                  },
+                  "subCategories": []
+                },
+                {
+                  "hardInclude": "nothing",
+                  "includeList": [
+                    "spore:claw",
+                    "spore:hevoker_arm",
+                    "spore:howit_arm",
+                    "spore:licker",
+                    "spore:sieger_tail",
+                    "spore:stahl_arm",
+                    "spore:verfall_head"
+                  ],
+                  "includeListInSuperCategory": true,
+                  "excludeMode": "ONLY",
+                  "excludeList": [],
+                  "name": "断裂部位",
+                  "protection": false,
+                  "settingOverrides": {
+                    "displayed": false
+                  },
+                  "subCategories": []
+                }
+              ]
+            },
+            {
+              "hardInclude": "tamed",
+              "includeList": [],
+              "includeListInSuperCategory": true,
+              "excludeMode": "ONLY",
+              "excludeList": [],
+              "name": "gui.xaero_entity_category_hostile_tamed",
+              "protection": true,
+              "settingOverrides": {
+                "renderOrder": 5.0,
+                "color": -1.0
+              },
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "hardInclude": "anything",
+          "includeList": [],
+          "includeListInSuperCategory": true,
+          "excludeMode": "ONLY",
+          "excludeList": [],
+          "name": "gui.xaero_entity_category_friendly",
+          "protection": true,
+          "settingOverrides": {
+            "icons": 1.0
+          },
+          "subCategories": [
+            {
+              "hardInclude": "tamed",
+              "includeList": [],
+              "includeListInSuperCategory": true,
+              "excludeMode": "ONLY",
+              "excludeList": [],
+              "name": "gui.xaero_entity_category_friendly_tamed",
+              "protection": true,
+              "settingOverrides": {
+                "renderOrder": 4.0
+              },
+              "subCategories": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "hardInclude": "items",
+      "includeList": [],
+      "includeListInSuperCategory": true,
+      "excludeMode": "ONLY",
+      "excludeList": [],
+      "name": "gui.xaero_entity_category_items",
+      "protection": true,
+      "settingOverrides": {
+        "renderOrder": 1.0,
+        "color": 14.0
+      },
+      "subCategories": []
+    },
+    {
+      "hardInclude": "anything",
+      "includeList": [],
+      "includeListInSuperCategory": true,
+      "excludeMode": "ONLY",
+      "excludeList": [],
+      "name": "gui.xaero_entity_category_other_entities",
+      "protection": true,
+      "settingOverrides": {},
+      "subCategories": []
+    }
+  ]
+}

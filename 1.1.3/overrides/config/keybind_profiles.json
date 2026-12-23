@@ -1,0 +1,2177 @@
+{
+  "version": 1,
+  "selectedProfile": 0,
+  "profiles": [
+    {
+      "name": "UDSD_Keymap_1.1.2-1",
+      "updatedAt": "2026-09-06T12:40:50.044927500",
+      "bindings": [
+        {
+          "name": "chloride.zoom",
+          "action": "缩放",
+          "category": "Chloride",
+          "categoryName": "Chloride",
+          "key": "key.keyboard.c",
+          "defaultKey": "key.keyboard.c",
+          "priority": 0
+        },
+        {
+          "name": "keyinfo.copycats.fill_copycat",
+          "action": "将材质填充到伪装方块",
+          "category": "Copycats",
+          "categoryName": "Copycats",
+          "key": "key.keyboard.left.alt",
+          "defaultKey": "key.keyboard.left.alt",
+          "priority": 0
+        },
+        {
+          "name": "create.keyinfo.rotate_menu",
+          "action": "打开方块旋转菜单",
+          "category": "Create",
+          "categoryName": "Create",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "create.keyinfo.toolmenu",
+          "action": "蓝图工具菜单",
+          "category": "Create",
+          "categoryName": "Create",
+          "key": "key.keyboard.left.alt",
+          "defaultKey": "key.keyboard.left.alt",
+          "priority": 0
+        },
+        {
+          "name": "create.keyinfo.toolbelt",
+          "action": "访问附近的工具箱",
+          "category": "Create",
+          "categoryName": "Create",
+          "key": "key.keyboard.left.alt",
+          "defaultKey": "key.keyboard.left.alt",
+          "priority": 0
+        },
+        {
+          "name": "key.modernui.openCenter",
+          "action": "打开操作中心",
+          "category": "Modern UI",
+          "categoryName": "Modern UI",
+          "key": "key.keyboard.k",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "key.modernui.zoom",
+          "action": "缩放",
+          "category": "Modern UI",
+          "categoryName": "Modern UI",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.c",
+          "priority": 0
+        },
+        {
+          "name": "key.refinedstorage.openPortableGrid",
+          "action": "打开便携终端",
+          "category": "Refined Storage",
+          "categoryName": "Refined Storage",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.refinedstorage.openWirelessCraftingMonitor",
+          "action": "打开无线合成监控终端",
+          "category": "Refined Storage",
+          "categoryName": "Refined Storage",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.refinedstorage.openWirelessFluidGrid",
+          "action": "打开无线流体终端",
+          "category": "Refined Storage",
+          "categoryName": "Refined Storage",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.refinedstorage.openWirelessGrid",
+          "action": "打开无线终端",
+          "category": "Refined Storage",
+          "categoryName": "Refined Storage",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.refinedstorage.clearGridCraftingMatrix",
+          "action": "清除终端合成格",
+          "category": "Refined Storage",
+          "categoryName": "Refined Storage",
+          "key": "key.keyboard.x",
+          "defaultKey": "key.keyboard.x",
+          "priority": 0
+        },
+        {
+          "name": "key.refinedstorage.focusSearchBar",
+          "action": "聚焦到终端搜索栏",
+          "category": "Refined Storage",
+          "categoryName": "Refined Storage",
+          "key": "key.keyboard.tab",
+          "defaultKey": "key.keyboard.tab",
+          "priority": 0
+        },
+        {
+          "name": "key.refinedstorageaddons.openWirelessCraftingGrid",
+          "action": "打开无线合成终端",
+          "category": "Refined Storage Addons",
+          "categoryName": "Refined Storage Addons",
+          "key": "key.keyboard.g",
+          "defaultKey": "key.keyboard.g",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_minimap_server_profiles",
+          "action": "Minimap Server Settings",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_alternative_list_players",
+          "action": "“玩家列表”第二键位",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_toggle_waypoints",
+          "action": "切换世界内路径点",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_toggle_light_overlay",
+          "action": "切换光照叠加层",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_toggle_grid",
+          "action": "切换区块网格",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_toggle_pac_chunk_claims",
+          "action": "切换区块领地",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_toggle_slime",
+          "action": "切换史莱姆区块",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_toggle_entity_radar",
+          "action": "切换实体雷达",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_toggle_map",
+          "action": "切换小地图",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_toggle_map_waypoints",
+          "action": "切换小地图路径点",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_display_all_sets",
+          "action": "切换所有路径点分组的渲染",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_toggle_manual_cave_mode",
+          "action": "切换手动洞穴模式",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_switch_waypoint_set",
+          "action": "切换路径点分组",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_toggle_tracked_players_in_world",
+          "action": "切换追踪玩家（世界中）",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_toggle_tracked_players_on_map",
+          "action": "切换追踪玩家（小地图）",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_reverse_entity_radar",
+          "action": "反转雷达渲染顺序",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_minimap_settings",
+          "action": "小地图设置",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.y",
+          "defaultKey": "key.keyboard.y",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_instant_waypoint",
+          "action": "快速路径点",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.keypad.add",
+          "defaultKey": "key.keyboard.keypad.add",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_waypoints_key",
+          "action": "打开路径点界面",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.u",
+          "defaultKey": "key.keyboard.u",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_enlarge_map",
+          "action": "扩大小地图",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.z",
+          "defaultKey": "key.keyboard.z",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_zoom_in",
+          "action": "放大小地图",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.equal",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_new_waypoint",
+          "action": "新建路径点",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.comma",
+          "defaultKey": "key.keyboard.b",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_zoom_out",
+          "action": "缩小小地图",
+          "category": "Xaero\u0027s Minimap",
+          "categoryName": "Xaero\u0027s Minimap",
+          "key": "key.keyboard.minus",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_world_map_server_settings",
+          "action": "Open Server Settings",
+          "category": "Xaero\u0027s World Map",
+          "categoryName": "Xaero\u0027s World Map",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_toggle_dimension",
+          "action": "切换维度",
+          "category": "Xaero\u0027s World Map",
+          "categoryName": "Xaero\u0027s World Map",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_quick_confirm",
+          "action": "快速手动确认",
+          "category": "Xaero\u0027s World Map",
+          "categoryName": "Xaero\u0027s World Map",
+          "key": "key.keyboard.right.shift",
+          "defaultKey": "key.keyboard.right.shift",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_open_map",
+          "action": "打开世界地图",
+          "category": "Xaero\u0027s World Map",
+          "categoryName": "Xaero\u0027s World Map",
+          "key": "key.keyboard.m",
+          "defaultKey": "key.keyboard.m",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_open_settings",
+          "action": "打开设置",
+          "category": "Xaero\u0027s World Map",
+          "categoryName": "Xaero\u0027s World Map",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.right.bracket",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_map_zoom_in",
+          "action": "放大（可选）",
+          "category": "Xaero\u0027s World Map",
+          "categoryName": "Xaero\u0027s World Map",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "gui.xaero_map_zoom_out",
+          "action": "缩小（可选）",
+          "category": "Xaero\u0027s World Map",
+          "categoryName": "Xaero\u0027s World Map",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.mekanism.key_boost",
+          "action": "加速",
+          "category": "constants.mekanism.mod_name",
+          "categoryName": "通用机械",
+          "key": "key.keyboard.left.control",
+          "defaultKey": "key.keyboard.left.control",
+          "priority": 0
+        },
+        {
+          "name": "key.mekanism.head_mode",
+          "action": "头部模式切换",
+          "category": "constants.mekanism.mod_name",
+          "categoryName": "通用机械",
+          "key": "key.keyboard.v",
+          "defaultKey": "key.keyboard.v",
+          "priority": 0
+        },
+        {
+          "name": "key.mekanism.key_hud",
+          "action": "显示HUD",
+          "category": "constants.mekanism.mod_name",
+          "categoryName": "通用机械",
+          "key": "key.keyboard.h",
+          "defaultKey": "key.keyboard.h",
+          "priority": 0
+        },
+        {
+          "name": "key.mekanism.description",
+          "action": "显示描述",
+          "category": "constants.mekanism.mod_name",
+          "categoryName": "通用机械",
+          "key": "key.keyboard.n",
+          "defaultKey": "key.keyboard.n",
+          "priority": 0
+        },
+        {
+          "name": "key.mekanism.details",
+          "action": "显示详细信息",
+          "category": "constants.mekanism.mod_name",
+          "categoryName": "通用机械",
+          "key": "key.keyboard.left.shift",
+          "defaultKey": "key.keyboard.left.shift",
+          "priority": 0
+        },
+        {
+          "name": "key.mekanism.module_tweaker",
+          "action": "模块调节器",
+          "category": "constants.mekanism.mod_name",
+          "categoryName": "通用机械",
+          "key": "key.keyboard.backslash",
+          "defaultKey": "key.keyboard.backslash",
+          "priority": 0
+        },
+        {
+          "name": "key.mekanism.mode",
+          "action": "物品模式切换",
+          "category": "constants.mekanism.mod_name",
+          "categoryName": "通用机械",
+          "key": "key.keyboard.n",
+          "defaultKey": "key.keyboard.n",
+          "priority": 0
+        },
+        {
+          "name": "key.mekanism.chest_mode",
+          "action": "胸甲模式切换",
+          "category": "constants.mekanism.mod_name",
+          "categoryName": "通用机械",
+          "key": "key.keyboard.g",
+          "defaultKey": "key.keyboard.g",
+          "priority": 0
+        },
+        {
+          "name": "key.mekanism.legs_mode",
+          "action": "腿部模式切换",
+          "category": "constants.mekanism.mod_name",
+          "categoryName": "通用机械",
+          "key": "key.keyboard.j",
+          "defaultKey": "key.keyboard.j",
+          "priority": 0
+        },
+        {
+          "name": "key.mekanism.feet_mode",
+          "action": "足部模式切换",
+          "category": "constants.mekanism.mod_name",
+          "categoryName": "通用机械",
+          "key": "key.keyboard.b",
+          "defaultKey": "key.keyboard.b",
+          "priority": 0
+        },
+        {
+          "name": "dragonrise_reforge.keyinfo.enginechangekey",
+          "action": "切换垂直起降",
+          "category": "dragonrise_reforge",
+          "categoryName": "龍之崛起",
+          "key": "key.keyboard.v",
+          "defaultKey": "key.keyboard.v",
+          "priority": 0
+        },
+        {
+          "name": "iris.keybind.shaderPackSelection",
+          "action": "光影包选择界面",
+          "category": "iris.keybinds",
+          "categoryName": "Oculus",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.o",
+          "priority": 0
+        },
+        {
+          "name": "iris.keybind.toggleShaders",
+          "action": "启用/禁用光影",
+          "category": "iris.keybinds",
+          "categoryName": "Oculus",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "iris.keybind.reload",
+          "action": "重新加载光影包",
+          "category": "iris.keybinds",
+          "categoryName": "Oculus",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.r",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatOneItem",
+          "action": "作弊获得1个物品",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI（作弊模式）",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatOneItem2",
+          "action": "作弊获得1个物品",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI（作弊模式）",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatItemStack2",
+          "action": "作弊获得1组物品",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI（作弊模式）",
+          "key": "key.mouse.middle",
+          "defaultKey": "key.mouse.middle",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatItemStack",
+          "action": "作弊获得1组物品",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI（作弊模式）",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleCheatMode",
+          "action": "切换作弊模式",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI（作弊模式）",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.copy.recipe.id",
+          "action": "复制配方ID到剪贴板",
+          "category": "jei.key.category.dev.tools",
+          "categoryName": "JEI（开发者工具）",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleEditMode",
+          "action": "切换隐藏原料模式",
+          "category": "jei.key.category.edit.mode",
+          "categoryName": "JEI（编辑模式）",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleHideIngredient",
+          "action": "隐藏原料",
+          "category": "jei.key.category.edit.mode",
+          "categoryName": "JEI（编辑模式）",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleWildcardHideIngredient",
+          "action": "隐藏原料（通配符）",
+          "category": "jei.key.category.edit.mode",
+          "categoryName": "JEI（编辑模式）",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleCheatModeConfigButton",
+          "action": "切换作弊模式",
+          "category": "jei.key.category.hover.config.button",
+          "categoryName": "JEI（将鼠标悬停在配置按钮上）",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.quickMove",
+          "action": "Quick Move Ghost Item",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI（鼠标悬停）",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.shareToChat",
+          "action": "Share Item to Chat",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI（鼠标悬停）",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.showBookmarkTooltipFeatures",
+          "action": "Show Bookmark Details",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI（鼠标悬停）",
+          "key": "key.keyboard.left.control",
+          "defaultKey": "key.keyboard.left.control",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.transferRecipeBookmark",
+          "action": "合成书签配方 (一次)",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI（鼠标悬停）",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.maxTransferRecipeBookmark",
+          "action": "合成书签配方 (最大数量)",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI（鼠标悬停）",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.showUses2",
+          "action": "显示用途",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI（鼠标悬停）",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.showUses",
+          "action": "显示用途",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI（鼠标悬停）",
+          "key": "key.keyboard.u",
+          "defaultKey": "key.keyboard.u",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.showRecipe",
+          "action": "显示配方",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI（鼠标悬停）",
+          "key": "key.keyboard.r",
+          "defaultKey": "key.keyboard.r",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.showRecipe2",
+          "action": "显示配方",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI（鼠标悬停）",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.bookmark",
+          "action": "添加/移除书签",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI（鼠标悬停）",
+          "key": "key.keyboard.a",
+          "defaultKey": "key.keyboard.a",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.previousPage",
+          "action": "上一页",
+          "category": "jei.key.category.overlays",
+          "categoryName": "JEI（叠加层）",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.nextPage",
+          "action": "下一页",
+          "category": "jei.key.category.overlays",
+          "categoryName": "JEI（叠加层）",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleOverlay",
+          "action": "显示/隐藏JEI叠加层",
+          "category": "jei.key.category.overlays",
+          "categoryName": "JEI（叠加层）",
+          "key": "key.keyboard.o",
+          "defaultKey": "key.keyboard.o",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleBookmarkOverlay",
+          "action": "显示/隐藏加入书签的原料",
+          "category": "jei.key.category.overlays",
+          "categoryName": "JEI（叠加层）",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.focusSearch",
+          "action": "选中搜索框",
+          "category": "jei.key.category.overlays",
+          "categoryName": "JEI（叠加层）",
+          "key": "key.keyboard.f",
+          "defaultKey": "key.keyboard.f",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.pauseRecipeCycling",
+          "action": "Pause Recipe Ingredient Cycling",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI（配方）",
+          "key": "key.keyboard.left.shift",
+          "defaultKey": "key.keyboard.left.shift",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.recipeBack",
+          "action": "上一配方",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI（配方）",
+          "key": "key.keyboard.backspace",
+          "defaultKey": "key.keyboard.backspace",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.previousCategory",
+          "action": "上一配方类别",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI（配方）",
+          "key": "key.keyboard.page.up",
+          "defaultKey": "key.keyboard.page.up",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.previousRecipePage",
+          "action": "上一配方页",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI（配方）",
+          "key": "key.keyboard.page.up",
+          "defaultKey": "key.keyboard.page.up",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.nextCategory",
+          "action": "下一配方类别",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI（配方）",
+          "key": "key.keyboard.page.down",
+          "defaultKey": "key.keyboard.page.down",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.nextRecipePage",
+          "action": "下一配方页",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI（配方）",
+          "key": "key.keyboard.page.down",
+          "defaultKey": "key.keyboard.page.down",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.closeRecipeGui",
+          "action": "关闭配方界面",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI（配方）",
+          "key": "key.keyboard.escape",
+          "defaultKey": "key.keyboard.escape",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.previousSearch",
+          "action": "上一搜索",
+          "category": "jei.key.category.search",
+          "categoryName": "JEI（搜索过滤器）",
+          "key": "key.keyboard.up",
+          "defaultKey": "key.keyboard.up",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.nextSearch",
+          "action": "下一搜索",
+          "category": "jei.key.category.search",
+          "categoryName": "JEI（搜索过滤器）",
+          "key": "key.keyboard.down",
+          "defaultKey": "key.keyboard.down",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.clearSearchBar",
+          "action": "清除搜索过滤器",
+          "category": "jei.key.category.search",
+          "categoryName": "JEI（搜索过滤器）",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.ae2wtlib_restock",
+          "action": "切换快捷栏补货",
+          "category": "key.ae2.category",
+          "categoryName": "应用能源2",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.ae2wtlib_magnet",
+          "action": "切换磁力卡模式",
+          "category": "key.ae2.category",
+          "categoryName": "应用能源2",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.ae2wtlib_stow",
+          "action": "将手中物品堆叠存入ME系统",
+          "category": "key.ae2.category",
+          "categoryName": "应用能源2",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.portable_fluid_cell",
+          "action": "打开便携流体元件",
+          "category": "key.ae2.category",
+          "categoryName": "应用能源2",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.portable_item_cell",
+          "action": "打开便携物品元件",
+          "category": "key.ae2.category",
+          "categoryName": "应用能源2",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.wireless_pattern_access_terminal",
+          "action": "打开无线样板管理终端",
+          "category": "key.ae2.category",
+          "categoryName": "应用能源2",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.wireless_pattern_encoding_terminal",
+          "action": "打开无线样板编码终端",
+          "category": "key.ae2.category",
+          "categoryName": "应用能源2",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ae2.wireless_terminal",
+          "action": "打开无线终端",
+          "category": "key.ae2.category",
+          "categoryName": "应用能源2",
+          "key": "key.keyboard.t",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.saveToolbarActivator",
+          "action": "保存快捷栏",
+          "category": "key.categories.creative",
+          "categoryName": "创造模式",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.c",
+          "priority": 0
+        },
+        {
+          "name": "key.loadToolbarActivator",
+          "action": "加载快捷栏",
+          "category": "key.categories.creative",
+          "categoryName": "创造模式",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.x",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbchunks.minimap.zoomIn",
+          "action": "FTB区块放大",
+          "category": "key.categories.ftbchunks",
+          "categoryName": "FTB 区块",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.equal",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbchunks.minimap.zoomOut",
+          "action": "FTB区块缩小",
+          "category": "key.categories.ftbchunks",
+          "categoryName": "FTB 区块",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.minus",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbchunks.toggle_minimap",
+          "action": "切换小地图",
+          "category": "key.categories.ftbchunks",
+          "categoryName": "FTB 区块",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbchunks.add_waypoint",
+          "action": "快速添加路径点",
+          "category": "key.categories.ftbchunks",
+          "categoryName": "FTB 区块",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbchunks.map",
+          "action": "打开FTB区块地图",
+          "category": "key.categories.ftbchunks",
+          "categoryName": "FTB 区块",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.m",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbchunks.claim_manager",
+          "action": "打开领地管理",
+          "category": "key.categories.ftbchunks",
+          "categoryName": "FTB 区块",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbchunks.waypoint_manager",
+          "action": "路径点管理",
+          "category": "key.categories.ftbchunks",
+          "categoryName": "FTB 区块",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbquests.quests",
+          "action": "打开任务",
+          "category": "key.categories.ftbquests",
+          "categoryName": "FTB任务",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbteams.open_gui",
+          "action": "打开队伍GUI",
+          "category": "key.categories.ftbteams",
+          "categoryName": "FTB队伍",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.ftbultimine",
+          "action": "FTB Ultimine",
+          "category": "key.categories.ftbultimine",
+          "categoryName": "FTB Ultimine",
+          "key": "key.keyboard.grave.accent",
+          "defaultKey": "key.keyboard.grave.accent",
+          "priority": 0
+        },
+        {
+          "name": "key.use",
+          "action": "使用物品/放置方块",
+          "category": "key.categories.gameplay",
+          "categoryName": "游戏内容",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.attack",
+          "action": "攻击/摧毁",
+          "category": "key.categories.gameplay",
+          "categoryName": "游戏内容",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.pickItem",
+          "action": "选取方块",
+          "category": "key.categories.gameplay",
+          "categoryName": "游戏内容",
+          "key": "key.mouse.middle",
+          "defaultKey": "key.mouse.middle",
+          "priority": 0
+        },
+        {
+          "name": "key.unlockIME",
+          "action": "解锁输入法",
+          "category": "key.categories.imblocker",
+          "categoryName": "IMBlocker",
+          "key": "key.keyboard.right.shift",
+          "defaultKey": "key.keyboard.right.shift",
+          "priority": 0
+        },
+        {
+          "name": "key.immersiveengineering.chemthrowerSwitch",
+          "action": "切换化学流体罐",
+          "category": "key.categories.immersiveengineering",
+          "categoryName": "沉浸工程",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.immersiveengineering.magnetEquip",
+          "action": "磁力护盾手套（双击）",
+          "category": "key.categories.immersiveengineering",
+          "categoryName": "沉浸工程",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.s",
+          "priority": 0
+        },
+        {
+          "name": "key.immersiveengineering.railgunZoom",
+          "action": "磁轨炮缩放",
+          "category": "key.categories.immersiveengineering",
+          "categoryName": "沉浸工程",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.middle",
+          "priority": 0
+        },
+        {
+          "name": "key.immersivepetroleum.projector.flip",
+          "action": "镜像投影",
+          "category": "key.categories.immersivepetroleum",
+          "categoryName": "沉浸原油",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.m",
+          "priority": 0
+        },
+        {
+          "name": "key.swapOffhand",
+          "action": "与副手交换物品",
+          "category": "key.categories.inventory",
+          "categoryName": "物品栏",
+          "key": "key.keyboard.f",
+          "defaultKey": "key.keyboard.f",
+          "priority": 0
+        },
+        {
+          "name": "key.drop",
+          "action": "丢弃所选物品",
+          "category": "key.categories.inventory",
+          "categoryName": "物品栏",
+          "key": "key.keyboard.q",
+          "defaultKey": "key.keyboard.q",
+          "priority": 0
+        },
+        {
+          "name": "key.inventory",
+          "action": "开启/关闭物品栏",
+          "category": "key.categories.inventory",
+          "categoryName": "物品栏",
+          "key": "key.keyboard.e",
+          "defaultKey": "key.keyboard.e",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.1",
+          "action": "快捷栏1",
+          "category": "key.categories.inventory",
+          "categoryName": "物品栏",
+          "key": "key.keyboard.1",
+          "defaultKey": "key.keyboard.1",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.2",
+          "action": "快捷栏2",
+          "category": "key.categories.inventory",
+          "categoryName": "物品栏",
+          "key": "key.keyboard.2",
+          "defaultKey": "key.keyboard.2",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.3",
+          "action": "快捷栏3",
+          "category": "key.categories.inventory",
+          "categoryName": "物品栏",
+          "key": "key.keyboard.3",
+          "defaultKey": "key.keyboard.3",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.4",
+          "action": "快捷栏4",
+          "category": "key.categories.inventory",
+          "categoryName": "物品栏",
+          "key": "key.keyboard.4",
+          "defaultKey": "key.keyboard.4",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.5",
+          "action": "快捷栏5",
+          "category": "key.categories.inventory",
+          "categoryName": "物品栏",
+          "key": "key.keyboard.5",
+          "defaultKey": "key.keyboard.5",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.6",
+          "action": "快捷栏6",
+          "category": "key.categories.inventory",
+          "categoryName": "物品栏",
+          "key": "key.keyboard.6",
+          "defaultKey": "key.keyboard.6",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.7",
+          "action": "快捷栏7",
+          "category": "key.categories.inventory",
+          "categoryName": "物品栏",
+          "key": "key.keyboard.7",
+          "defaultKey": "key.keyboard.7",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.8",
+          "action": "快捷栏8",
+          "category": "key.categories.inventory",
+          "categoryName": "物品栏",
+          "key": "key.keyboard.8",
+          "defaultKey": "key.keyboard.8",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.9",
+          "action": "快捷栏9",
+          "category": "key.categories.inventory",
+          "categoryName": "物品栏",
+          "key": "key.keyboard.9",
+          "defaultKey": "key.keyboard.9",
+          "priority": 0
+        },
+        {
+          "name": "key.special_ability",
+          "action": "Alex的洞穴 - 特殊能力",
+          "category": "key.categories.misc",
+          "categoryName": "杂项",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.g",
+          "priority": 0
+        },
+        {
+          "name": "gnetum.config.keyMapping",
+          "action": "Open Gnetum Config",
+          "category": "key.categories.misc",
+          "categoryName": "杂项",
+          "key": "key.keyboard.end",
+          "defaultKey": "key.keyboard.end",
+          "priority": 0
+        },
+        {
+          "name": "key.silence_s_defense_tower.qts",
+          "action": "QTs",
+          "category": "key.categories.misc",
+          "categoryName": "杂项",
+          "key": "key.keyboard.s",
+          "defaultKey": "key.keyboard.s",
+          "priority": 0
+        },
+        {
+          "name": "key.silence_s_defense_tower.qtw",
+          "action": "QTw",
+          "category": "key.categories.misc",
+          "categoryName": "杂项",
+          "key": "key.keyboard.w",
+          "defaultKey": "key.keyboard.w",
+          "priority": 0
+        },
+        {
+          "name": "key.fullscreen",
+          "action": "切换全屏显示",
+          "category": "key.categories.misc",
+          "categoryName": "杂项",
+          "key": "key.keyboard.f11",
+          "defaultKey": "key.keyboard.f11",
+          "priority": 0
+        },
+        {
+          "name": "key.smoothCamera",
+          "action": "切换电影视角",
+          "category": "key.categories.misc",
+          "categoryName": "杂项",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.togglePerspective",
+          "action": "切换视角",
+          "category": "key.categories.misc",
+          "categoryName": "杂项",
+          "key": "key.keyboard.f5",
+          "defaultKey": "key.keyboard.f5",
+          "priority": 0
+        },
+        {
+          "name": "key.screenshot",
+          "action": "截图",
+          "category": "key.categories.misc",
+          "categoryName": "杂项",
+          "key": "key.keyboard.f2",
+          "defaultKey": "key.keyboard.f2",
+          "priority": 0
+        },
+        {
+          "name": "key.corpse.death_history",
+          "action": "打开死亡记录",
+          "category": "key.categories.misc",
+          "categoryName": "杂项",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.u",
+          "priority": 0
+        },
+        {
+          "name": "key.advancements",
+          "action": "进度",
+          "category": "key.categories.misc",
+          "categoryName": "杂项",
+          "key": "key.keyboard.l",
+          "defaultKey": "key.keyboard.l",
+          "priority": 0
+        },
+        {
+          "name": "key.spectatorOutlines",
+          "action": "高亮玩家",
+          "category": "key.categories.misc",
+          "categoryName": "杂项",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.forward",
+          "action": "向前移动",
+          "category": "key.categories.movement",
+          "categoryName": "移动",
+          "key": "key.keyboard.w",
+          "defaultKey": "key.keyboard.w",
+          "priority": 0
+        },
+        {
+          "name": "key.right",
+          "action": "向右移动",
+          "category": "key.categories.movement",
+          "categoryName": "移动",
+          "key": "key.keyboard.d",
+          "defaultKey": "key.keyboard.d",
+          "priority": 0
+        },
+        {
+          "name": "key.back",
+          "action": "向后移动",
+          "category": "key.categories.movement",
+          "categoryName": "移动",
+          "key": "key.keyboard.s",
+          "defaultKey": "key.keyboard.s",
+          "priority": 0
+        },
+        {
+          "name": "key.left",
+          "action": "向左移动",
+          "category": "key.categories.movement",
+          "categoryName": "移动",
+          "key": "key.keyboard.a",
+          "defaultKey": "key.keyboard.a",
+          "priority": 0
+        },
+        {
+          "name": "key.sneak",
+          "action": "潜行",
+          "category": "key.categories.movement",
+          "categoryName": "移动",
+          "key": "key.keyboard.left.shift",
+          "defaultKey": "key.keyboard.left.shift",
+          "priority": 0
+        },
+        {
+          "name": "key.sprint",
+          "action": "疾跑",
+          "category": "key.categories.movement",
+          "categoryName": "移动",
+          "key": "key.keyboard.left.control",
+          "defaultKey": "key.keyboard.left.control",
+          "priority": 0
+        },
+        {
+          "name": "key.jump",
+          "action": "跳跃",
+          "category": "key.categories.movement",
+          "categoryName": "移动",
+          "key": "key.keyboard.space",
+          "defaultKey": "key.keyboard.space",
+          "priority": 0
+        },
+        {
+          "name": "key.chat",
+          "action": "打开聊天栏",
+          "category": "key.categories.multiplayer",
+          "categoryName": "多人游戏",
+          "key": "key.keyboard.enter",
+          "defaultKey": "key.keyboard.t",
+          "priority": 0
+        },
+        {
+          "name": "key.playerlist",
+          "action": "显示玩家列表",
+          "category": "key.categories.multiplayer",
+          "categoryName": "多人游戏",
+          "key": "key.keyboard.tab",
+          "defaultKey": "key.keyboard.tab",
+          "priority": 0
+        },
+        {
+          "name": "key.socialInteractions",
+          "action": "社交屏幕",
+          "category": "key.categories.multiplayer",
+          "categoryName": "多人游戏",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.p",
+          "priority": 0
+        },
+        {
+          "name": "key.command",
+          "action": "输入命令",
+          "category": "key.categories.multiplayer",
+          "categoryName": "多人游戏",
+          "key": "key.keyboard.slash",
+          "defaultKey": "key.keyboard.slash",
+          "priority": 0
+        },
+        {
+          "name": "key.newvisualkeybing.open_viewer",
+          "action": "打开按键查看器",
+          "category": "key.categories.newvisualkeybing",
+          "categoryName": "key.categories.newvisualkeybing",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.k",
+          "priority": 1
+        },
+        {
+          "name": "placebo.toggleWings",
+          "action": "切换Patreon翅膀",
+          "category": "key.categories.placebo",
+          "categoryName": "Placebo",
+          "key": "key.keyboard.keypad.8",
+          "defaultKey": "key.keyboard.keypad.8",
+          "priority": 0
+        },
+        {
+          "name": "placebo.toggleTrails",
+          "action": "切换Patreon足迹",
+          "category": "key.categories.placebo",
+          "categoryName": "Placebo",
+          "key": "key.keyboard.keypad.9",
+          "defaultKey": "key.keyboard.keypad.9",
+          "priority": 0
+        },
+        {
+          "name": "key.ponder.ponder",
+          "action": "思索",
+          "category": "key.categories.ponder",
+          "categoryName": "Ponder",
+          "key": "key.keyboard.w",
+          "defaultKey": "key.keyboard.w",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.dismount",
+          "action": "离开载具",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.left.alt",
+          "defaultKey": "key.keyboard.left.alt",
+          "priority": 3
+        },
+        {
+          "name": "key.superbwarfare.interact",
+          "action": "交互",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.x",
+          "defaultKey": "key.keyboard.x",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.sensitivity_reduce",
+          "action": "减少灵敏度",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.page.down",
+          "defaultKey": "key.keyboard.page.down",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.move_shift",
+          "action": "减速",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.left.shift",
+          "defaultKey": "key.keyboard.left.shift",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.move_space",
+          "action": "刹车/悬停/起落架",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.space",
+          "defaultKey": "key.keyboard.space",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.move_forward",
+          "action": "前进/提升油门",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.w",
+          "defaultKey": "key.keyboard.w",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.move_ctrl",
+          "action": "加力",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.left.control",
+          "defaultKey": "key.keyboard.left.control",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.unload",
+          "action": "卸载子弹",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.u",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.move_right",
+          "action": "右转/向右翻滚",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.d",
+          "defaultKey": "key.keyboard.d",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.move_backward",
+          "action": "后退/降低油门",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.s",
+          "defaultKey": "key.keyboard.s",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.change_fire_mode_forward",
+          "action": "向前切换开火模式",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.up",
+          "defaultKey": "key.keyboard.up",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.change_ammo_forward",
+          "action": "向前切换弹种",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.left",
+          "defaultKey": "key.keyboard.left",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.change_fire_mode_backward",
+          "action": "向后切换开火模式",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.down",
+          "defaultKey": "key.keyboard.down",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.change_ammo_backward",
+          "action": "向后切换弹种",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.right",
+          "defaultKey": "key.keyboard.right",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.sensitivity_increase",
+          "action": "增加灵敏度",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.page.up",
+          "defaultKey": "key.keyboard.page.up",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.breath",
+          "action": "屏息",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.left.control",
+          "defaultKey": "key.keyboard.left.control",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.move_left",
+          "action": "左转/向左翻滚",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.a",
+          "defaultKey": "key.keyboard.a",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.active_thermal_imaging",
+          "action": "开启热成像",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.k",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.fire",
+          "action": "开火",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.fire_mode",
+          "action": "开火模式",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.n",
+          "defaultKey": "key.keyboard.n",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.config",
+          "action": "打开配置界面",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.o",
+          "defaultKey": "key.keyboard.o",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.edit_mode",
+          "action": "改装",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.h",
+          "defaultKey": "key.keyboard.h",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.melee",
+          "action": "枪械近战",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.v",
+          "defaultKey": "key.keyboard.v",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.mark",
+          "action": "标记",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.mouse.middle",
+          "defaultKey": "key.mouse.middle",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.switch_zoom",
+          "action": "瞄准(切换)",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.hold_zoom",
+          "action": "瞄准(按住)",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.reload",
+          "action": "装填子弹",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.r",
+          "defaultKey": "key.keyboard.r",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.free_camera",
+          "action": "载具自由视角",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.c",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.vehicle_seek",
+          "action": "载具锁定目标",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.x",
+          "defaultKey": "key.keyboard.x",
+          "priority": 0
+        },
+        {
+          "name": "key.superbwarfare.release_decoy",
+          "action": "释放诱饵",
+          "category": "key.categories.superbwarfare",
+          "categoryName": "卓越前线",
+          "key": "key.keyboard.v",
+          "defaultKey": "key.keyboard.v",
+          "priority": 0
+        },
+        {
+          "name": "key.cbc_ballistics.radio",
+          "action": "Use radio",
+          "category": "key.category.cbc_ballistics.cbc_ballistics",
+          "categoryName": "CBC Ballistics",
+          "key": "key.keyboard.r",
+          "defaultKey": "key.keyboard.r",
+          "priority": 0
+        },
+        {
+          "name": "key.sophisticatedbackpacks.tool_swap",
+          "action": "基于所指方块/实体替换工具",
+          "category": "key.category.sophisticatedbackpacks.main",
+          "categoryName": "精妙背包",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.sophisticatedbackpacks.toggle_upgrade_1",
+          "action": "打开/关闭第一个插槽中的升级卡",
+          "category": "key.category.sophisticatedbackpacks.main",
+          "categoryName": "精妙背包",
+          "key": "key.keyboard.z",
+          "defaultKey": "key.keyboard.z",
+          "priority": 0
+        },
+        {
+          "name": "key.sophisticatedbackpacks.toggle_upgrade_3",
+          "action": "打开/关闭第三个插槽中的升级卡",
+          "category": "key.category.sophisticatedbackpacks.main",
+          "categoryName": "精妙背包",
+          "key": "key.keyboard.c",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.sophisticatedbackpacks.toggle_upgrade_2",
+          "action": "打开/关闭第二个插槽中的升级卡",
+          "category": "key.category.sophisticatedbackpacks.main",
+          "categoryName": "精妙背包",
+          "key": "key.keyboard.x",
+          "defaultKey": "key.keyboard.x",
+          "priority": 0
+        },
+        {
+          "name": "key.sophisticatedbackpacks.toggle_upgrade_5",
+          "action": "打开/关闭第五个插槽中的升级卡",
+          "category": "key.category.sophisticatedbackpacks.main",
+          "categoryName": "精妙背包",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.sophisticatedbackpacks.toggle_upgrade_4",
+          "action": "打开/关闭第四个插槽中的升级卡",
+          "category": "key.category.sophisticatedbackpacks.main",
+          "categoryName": "精妙背包",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.sophisticatedbackpacks.open_backpack",
+          "action": "打开背包",
+          "category": "key.category.sophisticatedbackpacks.main",
+          "categoryName": "精妙背包",
+          "key": "key.keyboard.b",
+          "defaultKey": "key.keyboard.b",
+          "priority": 0
+        },
+        {
+          "name": "key.sophisticatedbackpacks.inventory_interaction",
+          "action": "运行物品交互升级（如取货/卸货升级）",
+          "category": "key.category.sophisticatedbackpacks.main",
+          "categoryName": "精妙背包",
+          "key": "key.keyboard.c",
+          "defaultKey": "key.keyboard.c",
+          "priority": 0
+        },
+        {
+          "name": "key.sophisticatedcore.sort",
+          "action": "整理容器/背包",
+          "category": "key.category.sophisticatedcore.main",
+          "categoryName": "精妙模组",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.mouse.middle",
+          "priority": 0
+        },
+        {
+          "name": "key.sophisticatedcore.transfer_to_storage",
+          "action": "转移至容器",
+          "category": "key.category.sophisticatedcore.main",
+          "categoryName": "精妙模组",
+          "key": "key.keyboard.left.bracket",
+          "defaultKey": "key.keyboard.left.bracket",
+          "priority": 0
+        },
+        {
+          "name": "key.sophisticatedcore.transfer_to_inventory",
+          "action": "转移至物品栏",
+          "category": "key.category.sophisticatedcore.main",
+          "categoryName": "精妙模组",
+          "key": "key.keyboard.right.bracket",
+          "defaultKey": "key.keyboard.right.bracket",
+          "priority": 0
+        },
+        {
+          "name": "key.touhou_little_maid.stt_chat.desc",
+          "action": "女仆AI语言对话",
+          "category": "key.category.touhou_little_maid",
+          "categoryName": "Touhou Little Maid",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.x",
+          "priority": 0
+        },
+        {
+          "name": "key.touhou_little_maid.dismount.desc",
+          "action": "脱离扫帚",
+          "category": "key.category.touhou_little_maid",
+          "categoryName": "Touhou Little Maid",
+          "key": "key.keyboard.left.alt",
+          "defaultKey": "key.keyboard.c",
+          "priority": 0
+        },
+        {
+          "name": "key.createbigcannons.pitch_mode",
+          "action": "切换炮架俯仰模式",
+          "category": "key.createbigcannons.category",
+          "categoryName": "机械动力：火炮",
+          "key": "key.keyboard.c",
+          "defaultKey": "key.keyboard.c",
+          "priority": 0
+        },
+        {
+          "name": "key.createbigcannons.fire_controlled_cannon",
+          "action": "开火所控制的火炮",
+          "category": "key.createbigcannons.category",
+          "categoryName": "机械动力：火炮",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.curios.open.desc",
+          "action": "打开/关闭饰品栏",
+          "category": "key.curios.category",
+          "categoryName": "饰品",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.g",
+          "priority": 0
+        },
+        {
+          "name": "key.epp.viewpattern",
+          "action": "查看样板配置",
+          "category": "key.epp.category",
+          "categoryName": "AE2扩展",
+          "key": "key.keyboard.p",
+          "defaultKey": "key.keyboard.p",
+          "priority": 0
+        },
+        {
+          "name": "key.guideme.guide",
+          "action": "Open Guide for Items",
+          "category": "key.guideme.category",
+          "categoryName": "GuideME",
+          "key": "key.keyboard.g",
+          "defaultKey": "key.keyboard.g",
+          "priority": 1
+        },
+        {
+          "name": "key.inventoryhud.toggleall",
+          "action": "开关所有HUD",
+          "category": "key.inventoryhud.category",
+          "categoryName": "物品栏HUD+",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.inventoryhud.toggle",
+          "action": "开关物品栏HUD",
+          "category": "key.inventoryhud.category",
+          "categoryName": "物品栏HUD+",
+          "key": "key.keyboard.i",
+          "defaultKey": "key.keyboard.i",
+          "priority": 0
+        },
+        {
+          "name": "key.inventoryhud.togglearm",
+          "action": "开关盔甲HUD",
+          "category": "key.inventoryhud.category",
+          "categoryName": "物品栏HUD+",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.inventoryhud.togglepot",
+          "action": "开关药水效果HUD",
+          "category": "key.inventoryhud.category",
+          "categoryName": "物品栏HUD+",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.inventoryhud.openconfig",
+          "action": "打开配置",
+          "category": "key.inventoryhud.category",
+          "categoryName": "物品栏HUD+",
+          "key": "key.keyboard.o",
+          "defaultKey": "key.keyboard.o",
+          "priority": 0
+        },
+        {
+          "name": "key.maid_useful_tasks.switch_vehicle_control",
+          "action": "切换载具控制模式",
+          "category": "key.maid_useful_tasks.categories.main",
+          "categoryName": "女仆实用任务",
+          "key": "key.keyboard.v",
+          "defaultKey": "key.keyboard.v",
+          "priority": 0
+        },
+        {
+          "name": "key.modernfix.config",
+          "action": "打开配置屏幕",
+          "category": "key.modernfix",
+          "categoryName": "现代化修复",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.inventorysorter.sort",
+          "action": "整理物品栏",
+          "category": "keygroup.inventorysorter",
+          "categoryName": "物品栏整理器",
+          "key": "key.mouse.middle",
+          "defaultKey": "key.mouse.middle",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.toggle_liquid",
+          "action": "切换流体",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.keypad.2",
+          "defaultKey": "key.keyboard.keypad.2",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.config",
+          "action": "打开配置",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.keypad.0",
+          "defaultKey": "key.keyboard.keypad.0",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.show_overlay",
+          "action": "显示叠加层",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.keypad.1",
+          "defaultKey": "key.keyboard.keypad.1",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.show_uses",
+          "action": "显示用途",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.keypad.4",
+          "defaultKey": "key.keyboard.keypad.4",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.show_details",
+          "action": "显示细节",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.left.shift",
+          "defaultKey": "key.keyboard.left.shift",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.show_recipes",
+          "action": "显示配方",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.keypad.3",
+          "defaultKey": "key.keyboard.keypad.3",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.narrate",
+          "action": "语音复述",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.keypad.5",
+          "priority": 0
+        },
+        {
+          "name": "supplementaries.keybind.quiver",
+          "action": "箭袋",
+          "category": "supplementaries.gui.controls",
+          "categoryName": "锦致装饰（Supplementaries）",
+          "key": "key.keyboard.caps.lock",
+          "defaultKey": "key.keyboard.v",
+          "priority": 0
+        },
+        {
+          "name": "key.entityculling.toggle",
+          "action": "调试切换剔除",
+          "category": "text.entityculling.title",
+          "categoryName": "实体渲染机制优化",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "create_radar.key.binocular.fire",
+          "action": "create_radar.key.binocular.fire",
+          "category": "translation{key\u003d\u0027create_radar.key.categories.create_radar \u0027, args\u003d[]}",
+          "categoryName": "translation{key\u003d\u0027create_radar.key.categories.create_radar \u0027, args\u003d[]}",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "create_radar.key.binocular.use",
+          "action": "create_radar.key.binocular.use",
+          "category": "translation{key\u003d\u0027create_radar.key.categories.create_radar \u0027, args\u003d[]}",
+          "categoryName": "translation{key\u003d\u0027create_radar.key.categories.create_radar \u0027, args\u003d[]}",
+          "key": "key.keyboard.v",
+          "defaultKey": "key.keyboard.v",
+          "priority": 0
+        }
+      ],
+      "combos": [
+        {
+          "mappingName": "key.mekanism.chest_mode",
+          "action": "胸甲模式切换",
+          "category": "constants.mekanism.mod_name",
+          "firstKey": "key.keyboard.left.shift",
+          "secondKey": "key.keyboard.g",
+          "updatedAt": "2026-09-06T12:07:19.984670500"
+        },
+        {
+          "mappingName": "key.mekanism.feet_mode",
+          "action": "足部模式切换",
+          "category": "constants.mekanism.mod_name",
+          "firstKey": "key.keyboard.left.shift",
+          "secondKey": "key.keyboard.b",
+          "updatedAt": "2026-09-06T12:07:17.512452100"
+        },
+        {
+          "mappingName": "key.mekanism.head_mode",
+          "action": "头部模式切换",
+          "category": "constants.mekanism.mod_name",
+          "firstKey": "key.keyboard.left.shift",
+          "secondKey": "key.keyboard.v",
+          "updatedAt": "2026-09-06T12:07:09.553375500"
+        },
+        {
+          "mappingName": "key.mekanism.key_hud",
+          "action": "显示HUD",
+          "category": "constants.mekanism.mod_name",
+          "firstKey": "key.keyboard.left.shift",
+          "secondKey": "key.keyboard.h",
+          "updatedAt": "2026-09-06T12:07:12.959752700"
+        },
+        {
+          "mappingName": "key.ae2.wireless_terminal",
+          "action": "打开无线终端",
+          "category": "key.ae2.category",
+          "firstKey": "key.keyboard.left.control",
+          "secondKey": "key.keyboard.t",
+          "updatedAt": "2026-09-06T12:01:41.498334500"
+        },
+        {
+          "mappingName": "key.refinedstorageaddons.openWirelessCraftingGrid",
+          "action": "打开无线合成终端",
+          "category": "Refined Storage Addons",
+          "firstKey": "key.keyboard.left.control",
+          "secondKey": "key.keyboard.g",
+          "updatedAt": "2026-09-06T12:03:12.664354"
+        },
+        {
+          "mappingName": "key.mekanism.legs_mode",
+          "action": "腿部模式切换",
+          "category": "constants.mekanism.mod_name",
+          "firstKey": "key.keyboard.left.shift",
+          "secondKey": "key.keyboard.j",
+          "updatedAt": "2026-09-06T12:27:52.184598"
+        },
+        {
+          "mappingName": "key.sophisticatedbackpacks.toggle_upgrade_3",
+          "action": "打开/关闭第三个插槽中的升级卡",
+          "category": "key.category.sophisticatedbackpacks.main",
+          "firstKey": "key.keyboard.left.alt",
+          "secondKey": "key.keyboard.c",
+          "updatedAt": "2026-09-06T12:32:04.169457800"
+        },
+        {
+          "mappingName": "key.superbwarfare.unload",
+          "action": "卸载子弹",
+          "category": "key.categories.superbwarfare",
+          "firstKey": "key.keyboard.left.control",
+          "secondKey": "key.keyboard.u",
+          "updatedAt": "2026-09-06T12:34:18.295547700"
+        }
+      ]
+    }
+  ],
+  "priorities": {
+    "create_radar.key.binocular.use": 0,
+    "create.keyinfo.toolbelt": 0,
+    "key.guideme.guide": 1,
+    "create.keyinfo.toolmenu": 0,
+    "key.superbwarfare.dismount": 3,
+    "key.newvisualkeybing.open_viewer": 1
+  },
+  "conflictIgnored": [
+    "key.unlockIME",
+    "key.mekanism.description",
+    "key.mekanism.mode",
+    "key.superbwarfare.fire_mode",
+    "key.jump",
+    "key.jei.showUses",
+    "gui.xaero_waypoints_key",
+    "key.jei.showRecipe",
+    "key.superbwarfare.reload",
+    "key.cbc_ballistics.radio",
+    "key.ponder.ponder",
+    "key.guideme.guide",
+    "key.mekanism.key_boost",
+    "key.sprint",
+    "key.superbwarfare.move_ctrl",
+    "key.jei.showBookmarkTooltipFeatures",
+    "key.superbwarfare.interact",
+    "key.superbwarfare.vehicle_seek",
+    "create.keyinfo.toolmenu",
+    "create.keyinfo.toolbelt",
+    "keyinfo.copycats.fill_copycat",
+    "key.superbwarfare.dismount",
+    "key.touhou_little_maid.dismount.desc",
+    "key.sophisticatedbackpacks.inventory_interaction",
+    "key.superbwarfare.melee",
+    "key.superbwarfare.release_decoy",
+    "key.jade.show_details",
+    "key.sneak",
+    "key.superbwarfare.move_shift",
+    "key.mekanism.details",
+    "key.jei.bookmark",
+    "key.superbwarfare.move_left",
+    "key.superbwarfare.move_forward",
+    "key.silence_s_defense_tower.qtw",
+    "key.superbwarfare.move_backward",
+    "key.immersiveengineering.magnetEquip",
+    "key.superbwarfare.move_right",
+    "key.silence_s_defense_tower.qts"
+  ]
+}

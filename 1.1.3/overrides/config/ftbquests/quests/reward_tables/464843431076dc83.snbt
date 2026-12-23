@@ -1,0 +1,14 @@
+{
+	id: "464843431076DC83"
+	loot_size: 1
+	order_index: 8
+	rewards: [
+		{ count: 4, item: "minecraft:wheat_seeds" }
+		{ count: 2, item: "minecraft:pumpkin_seeds" }
+		{ count: 2, item: "minecraft:melon_seeds" }
+		{ count: 4, item: "minecraft:beetroot_seeds" }
+		{ count: 2, item: "minecraft:carrot" }
+		{ count: 2, item: "minecraft:potato" }
+	]
+	title: "田间种子"
+}

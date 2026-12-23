@@ -1,0 +1,757 @@
+{
+	autofocus_id: "3BECC0F72B570AC4"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "industry_index"
+	group: "2C1B69DFBD56CDDD"
+	icon: "minecraft:blaze_rod"
+	id: "7702A2F2D68FCE64"
+	order_index: 20
+	progression_mode: "flexible"
+	quest_links: [
+		{
+			id: "7E095C8D5CB2E03A"
+			linked_quest: "08EBFE28A29892A2"
+			x: -3.5999999999999996d
+			y: -7.0d
+		}
+		{
+			id: "1C5D19C86A37CDCD"
+			linked_quest: "785595F711491A3A"
+			x: 3.5999999999999996d
+			y: -7.0d
+		}
+		{
+			id: "62F1E081132669D0"
+			linked_quest: "5D08756EF8508E21"
+			x: -2.4d
+			y: -9.4d
+		}
+		{
+			id: "68B019F9850CF4CA"
+			linked_quest: "3592981FDD252AF3"
+			x: 0.0d
+			y: -9.4d
+		}
+		{
+			id: "405ED3D1C032E4A8"
+			linked_quest: "4813DC3C5A9711E1"
+			x: 2.4d
+			y: -9.4d
+		}
+	]
+	quests: [
+		{
+			description: [
+				"点开本章的配方入口，按已有设备选择一条。工作台适合首次试制，机械动力可连续加工，通用机械可接化学产线，沉浸工业可批量生产。不同工厂可共用产物。"
+				"下方链接可打开对应教程。用 JEI 核对耗材、产量、电力以及许可。"
+			]
+			icon: "minecraft:crafting_table"
+			id: "3BECC0F72B570AC4"
+			shape: "square"
+			tasks: [{
+				id: "43B36BCF47640618"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "先选产物，再选设备"
+			x: 8.8d
+			y: -10.8d
+		}
+		{
+			description: ["选择工作台、注液器、结合器、电弧炉或工程师工作台。下方四个维修胶囊入口分别给出材料和设备。"]
+			icon: "kubejs:vehicle_repair_foam_capsule"
+			id: "7935A4809717FE0F"
+			shape: "square"
+			tasks: [{
+				id: "7854C480DFF31659"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "我要修复泡沫胶囊"
+			x: 11.2d
+			y: -10.8d
+		}
+		{
+			description: ["机械动力可加热搅拌钢杆与硫粉；通用机械可用结合器；专家防区可用沉浸工业电弧炉批量生产。下方烈焰棒入口对应三条已有配方。"]
+			icon: "minecraft:blaze_rod"
+			id: "334DEECF5CB8CE83"
+			shape: "square"
+			tasks: [{
+				id: "775AE387A507DA5D"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "我要烈焰棒"
+			x: 13.6d
+			y: -10.8d
+		}
+		{
+			description: ["机械动力的价值不在某一台机器，而在连续工序。压片、粉碎、搅拌、注液和序列装配可以沿同一套传动网串联，把人力从重复劳动中释放出来。"]
+			hide_dependency_lines: false
+			icon: "create:brass_hand"
+			id: "4EE9D55DD3D7D755"
+			rewards: [{
+				id: "75266B51636077D1"
+				type: "xp"
+				xp: 8
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "6ED5D09E9B078666"
+				title: "确认工艺记录"
+				type: "checkmark"
+			}]
+			title: "齿轮与传送带"
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			description: ["冶金灌注重新定义了“合金”的含义：材料不再只靠熔化结合，而是通过灌注、富集、压缩和化学处理逐级改变性质。"]
+			hide_dependency_lines: false
+			icon: "mekanism:metallurgic_infuser"
+			id: "32B21F948941BC6B"
+			rewards: [
+				{
+					count: 16
+					id: "430B2C474D1346DC"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "0412752AABE3165B"
+					type: "xp"
+					xp: 8
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				consume_items: false
+				id: "3187045B7480E9FD"
+				item: "mekanism:metallurgic_infuser"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "红石与铁的交融"
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			description: [
+				"【冶金部】焦炉与高炉是稳定的前期基础。后续电弧炉提供煤炭块焦化、铁块炼钢与块级合金批次，副产物和还原剂需求各不相同。"
+				"Mekanism 的钢线增加高碳工序，Create 有应急替代。按能源、煤源和副产物需求选择路线，别把一种机器的产率写进另一台机器的供料器。"
+			]
+			hide_dependency_lines: false
+			icon: "immersiveengineering:component_steel"
+			id: "16E57F408F974A0A"
+			rewards: [{
+				id: "5D353B1560BEE3E2"
+				type: "xp"
+				xp: 8
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				consume_items: false
+				id: "3EC207D5F54963E1"
+				item: "immersiveengineering:component_steel"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "焦炭与钢铁"
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4EE9D55DD3D7D755"]
+			description: ["压片与压实是大量工业中间件的共同起点。机械压力机适合早期连续生产，也会在后续材料标准化中反复出现。"]
+			hide_dependency_lines: false
+			icon: "create:mechanical_press"
+			id: "430B969FC2AE7366"
+			rewards: [{
+				id: "7FC602CE79D60BFD"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "6D7298B3BCEE601D"
+				item: "create:mechanical_press"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "压力之下"
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			description: ["先富集，再消耗。对需要大量灌注材料的工厂而言，富集舱是减少浪费的第一道纪律。"]
+			hide_dependency_lines: false
+			icon: "mekanism:enrichment_chamber"
+			id: "1A692056E73691BE"
+			rewards: [{
+				id: "786A992AAE52AE42"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "388038041B7442CE"
+				item: "mekanism:enrichment_chamber"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "物质致密化协议"
+			x: -1.52d
+			y: -5.4d
+		}
+		{
+			description: ["焦炉把煤转化为焦炭与木馏油。它是钢铁、处理木材和后续石油副产物循环的第一个接口。"]
+			hide_dependency_lines: false
+			icon: "immersiveengineering:cokebrick"
+			id: "0FEABD17E0D50873"
+			rewards: [{
+				id: "6D11C2A0229061B4"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				count: 27L
+				id: "25FC98BC36BDA227"
+				item: "immersiveengineering:cokebrick"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "黑烟之下"
+			x: 1.52d
+			y: -5.4d
+		}
+		{
+			description: ["粉碎轮承担矿石、工业废料和部分异常材料的粗加工。建立稳定进出料以后，它会成为许多跨模组产线的公共前端。"]
+			hide_dependency_lines: false
+			icon: "create:crushing_wheel"
+			id: "1C062E4E781A7C38"
+			rewards: [{
+				id: "543575DF2A9AE4BE"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "609A81E2A7096EAE"
+				item: "create:crushing_wheel"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钢齿吞石"
+			x: -3.6d
+			y: -3.6d
+		}
+		{
+			description: ["水、电与气体工业从电解开始。氧、氢以及后续盐水化学都依赖这套基础设施。"]
+			hide_dependency_lines: false
+			icon: "mekanism:electrolytic_separator"
+			id: "11B2F845750F3BD2"
+			rewards: [{
+				id: "5AC4FA171619D4FE"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "59C0DBC592101446"
+				item: "mekanism:electrolytic_separator"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "剥夺呼吸"
+			x: -1.2d
+			y: -2.4d
+		}
+		{
+			description: ["合金窑无需电网即可稳定处理基础合金。它慢，但在能源紧张时期仍具有不可替代的可靠性。"]
+			hide_dependency_lines: false
+			icon: "immersiveengineering:alloybrick"
+			id: "042466A54B9ED1EB"
+			rewards: [{
+				id: "023BACB4A9C59C66"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "39C8CCDCC88DFDAF"
+				item: "immersiveengineering:alloybrick"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "余烬中的慢火"
+			x: 1.2d
+			y: -2.4d
+		}
+		{
+			description: ["注液工序让燃料、酸液和化工中间体参与装配，而不必把所有工艺都塞进化工机器。"]
+			hide_dependency_lines: false
+			icon: "create:spout"
+			id: "32E1F3F12DCC7872"
+			rewards: [{
+				id: "52F7681B287CA7A3"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "7B4F086662446FCE"
+				item: "create:spout"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "液体进入装配线"
+			x: -3.6d
+			y: -0.6d
+		}
+		{
+			description: ["锇压缩机负责将高密度材料强行压入目标晶格，是精炼黑曜石和部分高阶结构材料的基础。"]
+			hide_dependency_lines: false
+			icon: "mekanism:osmium_compressor"
+			id: "73D008206DF91623"
+			rewards: [{
+				id: "4E055411A31A9952"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "519775F06EAE70C5"
+				item: "mekanism:osmium_compressor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "绝对密度"
+			x: -2.72d
+			y: -4.8d
+		}
+		{
+			description: ["金属冲压机把模具与动力结合，为板材、线材和标准零件提供统一规格。"]
+			hide_dependency_lines: false
+			icon: "immersiveengineering:mold_plate"
+			id: "2342E8DE25EA1535"
+			rewards: [{
+				id: "0078428C784D8A0B"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_metalpress"
+				criterion: ""
+				id: "04EFDDDDEEDBAC59"
+				type: "advancement"
+			}]
+			title: "塑形的代价"
+			x: 3.6d
+			y: -4.2d
+		}
+		{
+			dependencies: ["32E1F3F12DCC7872"]
+			description: ["序列装配适合制造需要多次加工的复杂零件。后续军工与高阶机械会大量使用这种结构。"]
+			hide_dependency_lines: false
+			icon: "create:precision_mechanism"
+			id: "51F34A47DCC1AA6D"
+			rewards: [{
+				id: "1DEDBDB32B1642DD"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					consume_items: false
+					id: "4C6FCCB0FD775EEB"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5A48753914C1092C"
+					item: "create:precision_mechanism"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "重复直到标准化"
+			x: -3.6d
+			y: 0.6d
+		}
+		{
+			description: ["加压反应室把气体、流体和固体放进同一个反应体系，生物燃料与废物处理都会依赖它。"]
+			hide_dependency_lines: false
+			icon: "mekanism:pressurized_reaction_chamber"
+			id: "58628287A1047E60"
+			rewards: [{
+				id: "5C6D828070C71838"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "4938DEECFD69B934"
+				item: "mekanism:pressurized_reaction_chamber"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "压力容器"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2342E8DE25EA1535"]
+			description: ["工业破碎机适合连续处理大批原料。许多批量工艺选择它，不是因为精致，而是因为它足够可靠，也足够能吞吐。"]
+			hide_dependency_lines: false
+			icon: "immersiveengineering:heavy_engineering"
+			id: "60E04311561575C2"
+			rewards: [{
+				id: "697D7BD2F1D7D6F0"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_crusher"
+				criterion: ""
+				id: "50D13DCF7BFAB37F"
+				type: "advancement"
+			}]
+			title: "钢铁之胃"
+			x: 3.6d
+			y: -2.7d
+		}
+		{
+			description: ["重工业最终会逼迫电网升级。大型机器不应与生活区共用脆弱的临时线路。"]
+			hide_dependency_lines: false
+			icon: "immersiveengineering:connector_hv"
+			id: "54FE0F35C5367423"
+			rewards: [{
+				id: "26A9FC75BBD68ACF"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "03254612516120F8"
+				item: "immersiveengineering:connector_hv"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "窃取天火"
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"“互不兼容”是和平年代才有资格坚持的奢侈。基地将不同科技体系的板材、电子件、燃料与基础资源重新登记为可互换的工业标准。"
+				"这些节点多数是旁路：它们的意义是让现有产线承担更多工作，而不是强迫你为每种材料重新建设一座工厂。"
+			]
+			hide_dependency_lines: false
+			icon: "immersiveengineering:component_electronic"
+			id: "137C4D4EB87AC8F4"
+			rewards: [{
+				id: "62604D5FD630C1E3"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "6CB099556CF44389"
+				title: "确认工艺记录"
+				type: "checkmark"
+			}]
+			title: "联合工业标准"
+			x: 8.8d
+			y: -9.2d
+		}
+		{
+			dependencies: ["137C4D4EB87AC8F4"]
+			description: [
+				"导热板、导电板、碳板、陶瓷板与石英板都有多套等价制造路线。工程部按现有机器选择工艺，不要求为同一种成品重复建设全部设备。"
+				"每个配方节点会同时检查对应机器（或多方块成就）与目标产物；这样拿到仓库库存不会被误判为已经掌握该工艺。"
+			]
+			hide_dependency_lines: false
+			icon: "create_tank_defenses:thermal_conductive_plate"
+			id: "149D82A080C32718"
+			rewards: [{
+				id: "10FBE8E624CAAFC4"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				consume_items: false
+				id: "04B93BAA5F6D1EA1"
+				item: "create:mechanical_press"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "标准板材协议"
+			x: 8.8d
+			y: -5.799999999999999d
+		}
+		{
+			dependencies: ["137C4D4EB87AC8F4"]
+			description: [
+				"这里登记的是基础资源与工业中间件的替代路线：旧世界供应链已经断裂，同一种材料必须允许由不同工厂接力生产。"
+				"这些路线大多是旁路，不会被强制串成一条长链。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:obsidian"
+			id: "55F92BE1241A2ECF"
+			rewards: [{
+				id: "3D23BB3E91EC72CB"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "7B67A56B5A3473F1"
+				item: "minecraft:obsidian"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "废土材料标准"
+			x: 8.8d
+			y: -7.199999999999999d
+		}
+		{
+			description: ["使用工作台处理该工艺登记的原料，生产机械动力：坦克防御的碳板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:carbon_plate"
+			id: "689D83725C2DC51B"
+			rewards: [{
+				id: "3550C5B629CBA143"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "51B4F8AD60DD672D"
+				item: "create_tank_defenses:carbon_plate"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "碳板：煤炭压制"
+			x: 10.0d
+			y: -5.3999999999999995d
+		}
+		{
+			description: ["使用工作台处理该工艺登记的原料，生产机械动力：坦克防御的碳板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:carbon_plate"
+			id: "283334EFA4DE1F71"
+			rewards: [{
+				id: "79CE2F23F0E9C977"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0D3FE1DC03B39F6E"
+				item: "create_tank_defenses:carbon_plate"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "碳板：木炭粉压制"
+			x: 11.5d
+			y: -5.3999999999999995d
+		}
+		{
+			description: ["使用工作台处理该工艺登记的原料，生产机械动力：坦克防御的陶瓷板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:ceramic_plate"
+			id: "51A148651660052A"
+			rewards: [{
+				id: "69306AD1A94BE5FA"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "6B8F7E5F321BF755"
+				item: "create_tank_defenses:ceramic_plate"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "陶瓷板：陶瓦路线"
+			x: 10.0d
+			y: -4.6d
+		}
+		{
+			description: ["使用工作台处理该工艺登记的原料，生产机械动力：坦克防御的陶瓷板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:ceramic_plate"
+			id: "4D64C07AB5DDA180"
+			rewards: [{
+				id: "56C6DA0A7A7BFCA0"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4AD4C6EF4B516DB0"
+				item: "create_tank_defenses:ceramic_plate"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "陶瓷板：砖块路线"
+			x: 11.5d
+			y: -4.6d
+		}
+		{
+			description: ["使用工作台处理该工艺登记的原料，生产机械动力：坦克防御的陶瓷板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:ceramic_plate"
+			id: "22C34BE23E79BCF3"
+			rewards: [{
+				id: "014FC1983FE78B0B"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4F08A48341367FC8"
+				item: "create_tank_defenses:ceramic_plate"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "陶瓷板：下界砖路线"
+			x: 13.0d
+			y: -4.6d
+		}
+		{
+			description: ["使用工作台处理该工艺登记的原料，生产机械动力：坦克防御的石英板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:quartz_plate"
+			id: "5E2DA58CBF861A87"
+			rewards: [{
+				id: "7F8D4544AF0C4798"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4E416BBAFDFF8050"
+				item: "create_tank_defenses:quartz_plate"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "石英板：石英与铁"
+			x: 10.0d
+			y: -3.799999999999999d
+		}
+		{
+			description: ["使用工作台处理该工艺登记的原料，生产机械动力：坦克防御的石英板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:quartz_plate"
+			id: "7DC1D1612DA425C9"
+			rewards: [{
+				id: "50BF462DCA03B754"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "63AFB241A0E48283"
+				item: "create_tank_defenses:quartz_plate"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "石英板：赛特斯与铁"
+			x: 11.5d
+			y: -3.799999999999999d
+		}
+		{
+			description: ["MEK 钢制机壳已经进入批量制造标准。建立备件库存，避免反应堆维护依赖临时手工生产。"]
+			hide_dependency_lines: false
+			icon: "mekanism:steel_casing"
+			id: "79423ABA3935D6CC"
+			rewards: [{
+				id: "0C8D5772924FB780"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "49CDD0D1E08D014C"
+				item: "mekanism:steel_casing"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钢制机壳"
+			x: 0.0d
+			y: -4.5d
+		}
+	]
+	title: "按产物找工艺"
+}

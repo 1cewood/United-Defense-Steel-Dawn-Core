@@ -1,0 +1,495 @@
+{
+	autofocus_id: "07F495230091BBC8"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "front_11"
+	group: "76C0695A2A955845"
+	hide_quest_until_deps_complete: true
+	icon: "kubejs:settlement_scanner"
+	id: "04B06D2F9882A58E"
+	order_index: 0
+	progression_mode: "linear"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"欢迎来到钢铁晨曦。联合基地还能向新抵达者投下一批初始配给，但运输网已经无法保证第二次。"
+				"在保护协议结束前离开暴露位置，找到能够建立长期据点的地形。你手里的第一批物资，是前线最后还能无条件拨付的配给。"
+			]
+			hide_text_until_complete: false
+			icon: "superbwarfare:grenade_40mm"
+			id: "07F495230091BBC8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "145B4F3A5B1818C9"
+					table_id: 1978813968202629533L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					command: "/effect give @p minecraft:resistance 180 6"
+					elevate_perms: true
+					id: "26EB1B71F002C126"
+					title: "三分钟无敌！快跑！"
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "653FF9A70A022261"
+				title: "开始接收记录"
+				type: "checkmark"
+			}]
+			title: "欢迎来到UDSD"
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["07F495230091BBC8"]
+			description: [
+				"“根据联合基地的……管他妈多少次命令，我被要求记录我所在定居点的一切现象。在防线已经失守的当下，这些记录大概是我最后还能交付的工程成果。安全起见，完成记录后我会将自己封存到核废料仓库中，以防止我的尸体为后续的回收带来麻烦。”"
+				"如果你能读到这里，说明至少有一台终端还活着。请你从事故记录中取走仍有价值的经验，然后走得比我们更远。"
+				"若手头没有定居点扫描仪，把一株树苗和一枚铁锭放进工作台即可补做。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:writable_book"
+			id: "138BA32CDA2B73A0"
+			rewards: [{
+				id: "62E9BF096FEB4CCA"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "octagon"
+			size: 1.0d
+			tasks: [{
+				id: "27476EB858F25FE0"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "我还活着，但只是暂时的"
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["138BA32CDA2B73A0"]
+			description: [
+				"“联合基地防线建设条令：永远不要把据点建在你无法掌控的地方。”"
+				"开阔地形虽然缺少天然掩护，却便于观察、运输与后续重型火力部署。带上扫描仪，留下一个明确的物资锚点；从这一刻开始，这里不再只是临时营火。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:barrel"
+			id: "470D0D1BFB937431"
+			rewards: [{
+				id: "006160EA2BED682C"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "3CAF70510439C072"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "火种与锚点"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["470D0D1BFB937431"]
+			description: [
+				"每人可在本页手动领取一张新手小屋凭证，RS（精致存储）与 AE2（应用能源 2）二选一。"
+				"无需完成每日任务。请在主世界找一片平坦空地，手持凭证左键选址，确认预览后右键部署。"
+				"围墙之后需要一个能维持生产、维修和指挥的核心区。最初的中枢并不复杂：工作台、锻造设施、照明和一套能继续扩建的低压供电。"
+				"定期的定居点扫描和手动道具都可以更新定居点的位置，持续防守同一位置会提高每日奖励的额度和袭击时核心的生命值。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:smithing_table"
+			id: "5D3E29399DBB4C8E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6A11CE020000000D"
+					table_id: 7643116546314731533L
+					type: "choice"
+				}
+				{
+					count: 8
+					id: "671B4262E47F6029"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					id: "2E3D3567B7CB2ED6"
+					item: "kubejs:settlement_scanner"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "055D6E37B0EB236F"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "战地中枢"
+			x: 0.0d
+			y: -0.675d
+		}
+		{
+			dependencies: ["5D3E29399DBB4C8E"]
+			description: [
+				"【工程部登记处】你随身携带的扫描仪，是联合基地确认营地位置的凭据。站在营地中心扫描；周围水平 ±16 格、垂直 ±8 格内，需要二十种不同的有效方块。"
+				"不必先造二十台机器。左上方的《二十种，不是二十台》和《一台切石机建立据点》提供切石建材清单；楼梯、台阶、墙和许多传动部件不计入。"
+				"收到登记成功提示后，后勤才会沿这个坐标寻找你。重复放置同一种机器不会增加种类。"
+				"系统每 30 分钟按你当时的位置进行一次自然扫描。扫描中心与旧登记点的 X、Z 偏移都小于 32 格时，合法扫描会保留旧坐标、累计一次防守时间并奖励 100 经验；设施不足也会累计，但不会奖励经验。"
+				"自然扫描或扫描仪真正迁移坐标时，累计防守时间归零，最近每日任务完成状态也会失效。扫描仪失败或没有改变坐标不会增加累计次数。"
+			]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: "kubejs:settlement_scanner"
+			id: "6159454DEBCF1ADB"
+			rewards: [
+				{
+					count: 3
+					id: "3C445BA6C328F19B"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "49D43AD8A0DE860B"
+					item: "minecraft:sugar_cane"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.35d
+			tasks: [{
+				id: "707D4133C06B7FE3"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "定居点扫描仪"
+			x: 0.0d
+			y: 0.825d
+		}
+		{
+			dependencies: ["6159454DEBCF1ADB"]
+			description: [
+				"定位网已经确认这里存在可持续运转的工业特征。今后联合基地可以把空投、任务与防区报告指向这片区域。"
+				"从这一刻开始，基地不只会得到支援，也会成为值得敌人记住的坐标。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:map"
+			id: "6F296AE1FB656A91"
+			rewards: [
+				{
+					id: "0EC8A5641A03ACAB"
+					table_id: 7643116546314731521L
+					type: "random"
+				}
+				{
+					count: 32
+					id: "77C8DB87436FBF21"
+					item: "alexscaves:depth_charge"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "060296DF4AEB4A02"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "联合基地找到你了"
+			x: 0.0d
+			y: 3.825d
+		}
+		{
+			dependencies: ["138BA32CDA2B73A0"]
+			description: [
+				"【工程部·紧急安置手册】联合基地需要一个能被辨认的落脚点，不要求你先建成二十条生产线。一台切石机和几种石料，就能为临时营地凑出第一批登记设施。"
+				"&e扫描以你当前位置为中心：X/Z 各 ±16 格，Y 各 ±8 格。需要 20 个不同的有效方块 ID。&r同一种方块放二十个仍只算一种；仅在背包里携带不会计入。"
+				"有效方块包括各个科技模组和存储模组的方块，机械动力的完整切制建材可以利用，但楼梯、台阶、墙、机壳、传动轴、线缆和管道等通常被排除。使用扫描仪后，以聊天中的登记结果为准。本页的勾选仅表示读过手册，不会替你登记定居点。"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "minecraft:stonecutter"
+			id: "09A0A594094E4CFB"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "14FDFA9E7A83E990"
+				item: "minecraft:stone"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2A1B00949194B560"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "二十种，不是二十台"
+			x: -4.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["09A0A594094E4CFB"]
+			description: [
+				"【工程部·施工清单】选五种石料，每种准备四块，再用切石机各做四种完整方块：切制块、磨制切制块、切制砖块、小砖块。五组各四种，合计二十种。"
+				"示例石料：方解石、滴水石块、皓蓝石、辉绿岩、赭金砂。对应四式分别如：切制方解石、磨制切制方解石、切制方解石砖块、方解石小砖块。其余四组同理。"
+				"每种原料四块，共二十块石料；这些切石配方为一进一出，不需要先给机械动力机器供能。切石机本身不算这二十种中的一种。"
+				"缺石料时可用熔炉、烟熏炉、制图台、制箭台、砂轮、锻造台等已确认有效的工作设施替换；不同颜色的机械动力座椅也可以补位。摆在自己附近后再使用扫描仪。"
+				"&c请选完整方块，不要做成楼梯、台阶或墙。&r安全选址建议 Y=0～130，登记与后续空投使用不同的高度限制；不要把空投和高空防守压力忽略掉。"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "create:cut_calcite"
+			id: "2E2AF23578F9F2B3"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "48719176AE1D5CFB"
+				item: "minecraft:stone_bricks"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "18218D0AFF340F7A"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "一台切石机建立据点"
+			x: -4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["138BA32CDA2B73A0"]
+			description: [
+				"【医疗部·救援条例】单人也可能进入倒地状态。倒地后行动与界面受到限制，敌人仍能伤害你；救援中断会重置进度。不要把倒地当作无敌时间。"
+				"倒地时主手切换至紧急撤离信标，或副手已经持有信标，可以自动尝试撤离；同一次倒地最多成功消耗一个。目的地与使用条件仍须满足。"
+				"跑尸复活通常提供 30 秒抗性保护、60 秒隐身；没有定居点或上次每日任务未完成时，抗性窗口只有 5 秒。先规划取回装备的路线。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:totem_of_undying"
+			id: "21577BE7AB6999FE"
+			rewards: [{
+				id: "19451BCED0D56BAE"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "4EBE7FFAFB597E95"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "死亡不是终局"
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["138BA32CDA2B73A0"]
+			description: [
+				"找开阔地观察空域，再给机房与补给点加顶。照明能照亮地面，高空投下的肉囊仍须有人处理。"
+				"听见警报先找感染源，墙后要留出巡查和检修的通道。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:chest"
+			id: "3543CE879BA61029"
+			rewards: [{
+				id: "7F5C8AF74017458F"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A9200D33E569AA5"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "天空与废墟"
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["470D0D1BFB937431"]
+			description: [
+				"联合基地并不建议在当前情况下投入大量物资治理污染。你可以将污染直接排入大气让其自行消失，也可以使用合适的道具吸收他们。若被烟雾挡住视野，把污染防护目镜放进 Curios 头部槽。常规污染用便携式气动洗刷器右键清理；感染体留下的孢子云方块用便携式液氮抑制器。"
+				"两种手持净化工具的配方、固定设施的选址见《环境污染与净化》。"
+				"{\"text\": \"查阅《环境污染与净化》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 29834F7E1EAE8D91\"}}"
+			]
+			hide_dependency_lines: false
+			icon: {
+				Count: 1
+				id: "kubejs:portable_gas_scrubber"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1427818A8B1A6A59"
+			rewards: [{
+				id: "304D5496836E9B6F"
+				item: "supplementaries:soap"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "21110F215829F285"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "环境污染"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			can_repeat: true
+			description: [
+				"当你进行多人模式游玩时，你的SBW炮塔会默认拦截所有不是来自你的投射物。所以你需要和你的队友加入同一个小队来避免类似事情发生。"
+				"该小队功能还可以用于PVP。"
+			]
+			id: "55F9E710F80080DA"
+			rewards: [{
+				command: "/team leave @p"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				id: "38E30A17624F6506"
+				type: "command"
+			}]
+			tasks: [{
+				id: "6DF6490C0FCA7871"
+				title: "退出队伍"
+				type: "checkmark"
+			}]
+			title: "小队"
+			x: 6.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			id: "7704E9A447D39324"
+			rewards: [{
+				command: "/team join udsd_a_black @p"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				id: "775E0A8F5277B905"
+				type: "command"
+			}]
+			tasks: [{
+				id: "4B939C4141B0B549"
+				title: "加入黑队"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			can_repeat: true
+			id: "796AB719F4F4BB64"
+			rewards: [{
+				command: "/team join udsd_a_red @p"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				id: "7B68D796C4ED78D3"
+				type: "command"
+			}]
+			tasks: [{
+				id: "13E14E28ADA3221C"
+				title: "加入红队"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			can_repeat: true
+			id: "184217B76ABE5EC5"
+			rewards: [{
+				command: "/team join udsd_a_yellow @p"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				id: "5B9E3C216BA2F2B7"
+				type: "command"
+			}]
+			tasks: [{
+				id: "4DC8B0AD637A2FD5"
+				title: "加入黄队"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			description: [""]
+			id: "45F958F9FA4E668D"
+			rewards: [
+				{
+					id: "63757C5B289EB2A8"
+					item: "animal_pen:aquarium_block"
+					type: "item"
+				}
+				{
+					id: "761F3BCD2EA283E9"
+					item: "animal_pen:animal_pen_oak"
+					type: "item"
+				}
+				{
+					id: "2F858C33355E1D69"
+					item: "animal_pen:aviary"
+					type: "item"
+				}
+			]
+			subtitle: "只需对应的抓捕工具，直接将他们带回家吧"
+			tasks: [
+				{
+					consume_items: false
+					id: "4DE4B6A2FF3904BB"
+					item: "animal_pen:bird_catcher"
+					type: "item"
+				}
+				{
+					id: "1E6E0C71A3922B10"
+					item: "animal_pen:animal_cage"
+					type: "item"
+				}
+				{
+					id: "721771A7CE550B51"
+					item: "animal_pen:water_animal_container"
+					type: "item"
+				}
+			]
+			title: "不必再吧动物圈起来了"
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			description: [""]
+			id: "03E88E9B9C28B6B9"
+			rewards: [{
+				count: 10
+				id: "6BE05928DF1DBE89"
+				item: "supplementaries:planter"
+				type: "item"
+			}]
+			subtitle: "关爱女仆，从小事做起"
+			tasks: [{
+				count: 10L
+				id: "17412F509CF5F518"
+				item: "minecraft:clay_ball"
+				type: "item"
+			}]
+			title: "谁说种田就一定要水了"
+			x: 4.5d
+			y: 1.0d
+		}
+	]
+	title: "1.1 火种与锚点"
+}

@@ -1,0 +1,11 @@
+{
+	id: "6E4A983A75A6F172"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{ count: 2, item: "minecraft:iron_ingot" }
+		{ count: 2, item: "minecraft:copper_ingot" }
+		{ count: 2, item: "immersiveengineering:raw_aluminum" }
+	]
+	title: "沉浸工程工坊余料"
+}

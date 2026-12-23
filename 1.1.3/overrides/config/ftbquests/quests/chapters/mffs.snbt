@@ -1,0 +1,169 @@
+{
+	autofocus_id: "1FC89745A1C40336"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "mffs"
+	group: "2C1B69DFBD56CDDD"
+	icon: "mffs:projector"
+	id: "6559B62E2003B917"
+	order_index: 16
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"先在机房旁摆下质能转换器、力场电容器和力场投影仪。给转换器接 FE，三台设备设成同一频率，为设备提供红石信号。确认电容器收到液态力场，再给投影仪装立方体模式。"
+				"本包替换了空白模块、电池和力场投影仪的原配方。先按下方工单备料；基础屏障能运作后，再配置人员通行和结界。"
+			]
+			icon: "mffs:projector"
+			id: "1FC89745A1C40336"
+			shape: "square"
+			tasks: [{
+				id: "230CBEBCE79AF483"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "启动第一座力场"
+			x: -3.0d
+			y: -7.8d
+		}
+		{
+			description: [
+				"力场投影仪的原工作台配方已移除。用 5×5 动力合成器投入 13 钢锭、4 空白模块、3 电池、4 钻石和 1 个能源管理核心。通用机械材料版分别用能量板、强化合金替换电池和钻石。"
+				"也可走 IE 电弧炉，或持防御科技袋中鉴定出的投影仪蓝图使用工程师工作台。装好模式、同频接入力场电容器并给红石信号，即可投影。"
+			]
+			id: "2E26A0E1A8AAFD57"
+			rewards: [{
+				id: "24BD4665C6C1C2ED"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "1A5C455109A9CA51"
+				item: "mffs:projector"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "力场投影仪 · 制造与启动"
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			description: [
+				"质能转换器接收 FE 并在红石信号激活后生成液态力场。把力场电容器放在附近并启动，设置相同频率，由电容器向同频设备分配能量。"
+				"首次试机先贴近摆放。在机器界面输入相同频率，或用频率卡配置；开关开启后再检查储量是否上升。"
+			]
+			id: "0F19560999C9E643"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "70410D6FFF2AC0C6"
+					table_id: 7643116546314731521L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1E2268694957B265"
+					table_id: 7643116546314731521L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0F6E506ABE8100C7"
+					table_id: 7643116546314731521L
+					type: "random"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "7E066424156B4055"
+				item: "mffs:coercion_deriver"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "质能转换器与力场电容器"
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2E26A0E1A8AAFD57"]
+			description: ["用身份卡登记需要通行的玩家，在生物识别器中为该身份配置权限。先用队友测试通行和设备交互，再围住整个机房。"]
+			id: "3183D0FA5C2CCC2D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "31317550BCDE635A"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "25BADF45C79BC934"
+				item: "mffs:biometric_identifier"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "生物识别器 · 给队友通行权"
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			description: [
+				"结界矩阵按装入的模块执行区域管制。用范围模块设定作用区，接入同频能量网络，为获准人员分配权限。"
+				"缴械模块、反生成模块和反友好生物模块均移除了制造配方。基础守家可以用投影仪隔开机房，再用炮塔处理外侧目标。"
+			]
+			id: "29FCB739B52221CD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "282E5CAEBBCAC3DA"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "47F71DAD0414EED3"
+				item: "mffs:interdiction_matrix"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "结界矩阵 · 可用的防护方式"
+			x: -3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1FC89745A1C40336"]
+			description: [
+				"MFFS 的钢复合物和本模组钢锭已撤去制造配方。需要通用钢材时用现有工业钢线。空白模块可在工作台用四个钢块、四个铅块和一个硬质合金块一次制得四个。"
+				"电池可用工作台的铅板、铜线圈、钢机械零件和高级电子元件制作，精密构件也能代替高级电子元件。融合机用 8 锂粉和 8 铅板一次做两个。电子工业袋可鉴定出电池蓝图。"
+			]
+			icon: "mffs:battery"
+			id: "5BEEE66DBA2B70AD"
+			shape: "square"
+			tasks: [{
+				id: "1AF93AEE0512C93B"
+				type: "checkmark"
+			}]
+			title: "电池与空白模块"
+			x: -6.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1FC89745A1C40336"]
+			description: [
+				"电击模块的旧配方已停用。用 8 个空白模块围住 1 个终局阶段完成凭证，制得 4 个电击模块。"
+				"挖掘模块在工作台由 4 个空白模块、1 把末影晶镐、2 把下界合金镐、1 个电池和 1 个终局阶段完成凭证组装。两者均属于终局工单。"
+			]
+			icon: "mffs:shock_module"
+			id: "7FA1847D9AA9F0CE"
+			shape: "square"
+			tasks: [{
+				id: "691D262C32F849E0"
+				type: "checkmark"
+			}]
+			title: "电击模块与挖掘模块"
+			x: -0.5d
+			y: -7.5d
+		}
+	]
+	title: "力场护盾"
+}

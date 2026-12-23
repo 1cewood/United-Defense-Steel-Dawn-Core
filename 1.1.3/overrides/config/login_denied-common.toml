@@ -1,0 +1,37 @@
+
+#Login Denied —— 服务器启动时自动启用的那条规则。
+#Login Denied - the rule enabled automatically at server start.
+#
+#本文件由本模组读取，但**只应由你手工编辑**：没有任何命令会改写它。
+#Read by the mod, but ONLY ever edited by hand: no command rewrites this file.
+#
+#运行期的限制（/logindenied 命令启用的）一律不落盘，重启后栈为空；
+#重启后唯一会回来的就是本文件里的这条规则。
+#Runtime restrictions (/logindenied commands) are never persisted; the only rule
+#that comes back after a restart is the one configured here.
+#
+#计时口径：从「服务器启动完成」那一刻起算，到 duration 结束为止。
+#Timing: counted from the moment the server became usable, for `duration`.
+#
+#enabled 置 true 后，本模组不会把它改回 false，即使这条限制已经到期或被解除；
+#因此每次启动都会重新生效一次（每次重启都是新的一次计时）。
+#Once `enabled` is true the mod never flips it back to false, not even after the
+#rule expires or is lifted, so it takes effect again on every start.
+[onStart]
+	#每次启动是否启用下面这条规则。false = 不启用。
+	#Enable the rule below on every server start. false = do not enable it.
+	enabled = false
+	#规则名：op | owner | denyall | whitelist | blacklist。
+	#Rule name: op | owner | denyall | whitelist | blacklist.
+	rule = "op"
+	#时长，写成 "<数字> <单位>"，单位 sec|min|hour|day（例："30 min"）。
+	#Duration, as "<number> <unit>" with unit sec|min|hour|day (e.g. "30 min").
+	duration = "30 min"
+	#这条规则的显示名（出现在 reasonlist 与拒绝原因里）；留空 = 用规则名。
+	#Display name for this rule (shown by reasonlist and in the refusal reason);
+	#empty = use the rule's own name.
+	#
+	#例：填「凌晨维护」，玩家被拒时会看到「登录被拒绝（Login Denied）——「凌晨维护」…」。
+	#Example: "maintenance" shows up as the rule name in the refusal message.
+	label = ""
+

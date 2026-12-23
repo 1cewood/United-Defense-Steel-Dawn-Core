@@ -1,0 +1,283 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "udsd_command_reference"
+	group: "2C1B69DFBD56CDDD"
+	icon: "minecraft:command_block"
+	id: "589D053BF326A9BD"
+	order_index: 12
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"/UDSD cleaner start 或 stop"
+				"开启或暂停例行清理和生成拦截。暂停后，高 MSPT 触发的紧急压制仍会运行。"
+				""
+				"/UDSD cleaner now"
+				"安排 10 秒后执行一次全服清理。"
+				""
+				"/UDSD cleaner delay <分钟>"
+				"更新例行清理周期，并从当前时刻重新计时；最短 1 分钟。"
+				""
+				"/UDSD cleaner bio <true|false>"
+				"开启或关闭例行清理对未命名生物的清理。独立的生成拦截照常运行。"
+				""
+				"/UDSD cleaner suppress_test"
+				"清除各维度已加载的名单内未命名游荡实体，跳过白名单。随后 5 分钟内拦截名单内实体以及原版敌对和中立生物的生成。"
+				""
+				"须由游戏内的创造模式玩家或 OP 4 级管理员执行。suppress_test 也允许 OP 2 级管理员使用。"
+			]
+			icon: "minecraft:chain_command_block"
+			id: "233C821A815EF8BA"
+			optional: true
+			rewards: [{
+				id: "27FBC281A1A39AED"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "4B33E87862D31875"
+				title: "扫地功能相关"
+				type: "checkmark"
+			}]
+			title: "扫地机器人"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"以下指令需要 OP 2 级。"
+				""
+				"/UDSD dailyjob"
+				"为主世界中的执行者立即派发一次每日任务。已有任务或待结算回收车时会拒绝派发。"
+				"/UDSD dailyjob force"
+				"尝试清理自己的当前任务，并在处理完成后派发新任务。回收车走原结算流程，仍待处理时不会派发新任务。"
+				"/UDSD dailyjob <在线玩家>"
+				"对指定主世界玩家执行相同的强制清理和派发流程，可从控制台指定玩家。"
+				""
+				"/UDSD settlement_debug scan"
+				"立即为执行者扫描并更新定居点，跳过常规轮询等待，仍检查扫描高度。"
+				"/UDSD settlement_debug trigger"
+				"跳过定居点事件冷却，为执行者的定居点运行一次随机事件流程，包括空投或高空生物投放。"
+				"/UDSD settlement_defense get <在线玩家>"
+				"查看指定玩家的定居点累计防守时间与长期防守奖励格数。"
+				"/UDSD settlement_defense set <在线玩家> <非负数>"
+				"直接设置指定玩家的累计防守时间。"
+				"/UDSD settlement_defense add <在线玩家> <增量>"
+				"增加或扣除累计防守时间，结果最低为 0。"
+				"/UDSD settlement_defense reset <在线玩家>"
+				"将指定玩家的累计防守时间重置为 0。普通管理员数据修复不会改动此值。"
+				""
+				"/UDSD news_debug pre_dawn"
+				"将世界日内时间推进至 23900 并重置新闻播报状态，约 100 tick 后进入黎明自动广播流程。"
+				"/UDSD news_debug run_now"
+				"立即触发全服新闻、空投和袭击判定，对在线玩家结算新闻威胁及镇压并清空镇压计数。"
+			]
+			icon: "minecraft:repeating_command_block"
+			id: "338AF2562273DD7B"
+			optional: true
+			rewards: [{
+				id: "2D45AC1CE331732F"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "4A2A67FBE843D3B7"
+				title: "每日任务相关指令"
+				type: "checkmark"
+			}]
+			title: "每日任务、定居点与新闻"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"以下指令需要 OP 2 级。"
+				""
+				"/UDSD testspore"
+				"将自己的威胁设为 99 并清除个人袭击冷却，需要通过附近肉囊死亡增加威胁并达到正常袭击条件。全服集结、交战锁及反刷记录仍然生效。"
+				"/UDSD raiddebug"
+				"查看自己的正式袭击诊断，包括绑定军团、波次和剩余单位、进度、空投以及冷却或反刷数据。"
+				"/UDSD raidtrace status"
+				"查询袭击跟踪开关。省略 status 也可查询。"
+				"/UDSD raidtrace on 或 off"
+				"控制关键袭击状态向在线 OP 2 级及以上管理员的广播。"
+				""
+				"/UDSD difficulty_lock <true|false>"
+				"全服开启或关闭 KJS 科技锁。"
+				""
+				"/UDSD admin_data_repair"
+				"结束在线玩家的正式袭击，将世界时间推进至 23900，重置新闻、正式袭击与终局威胁冷却、生成压制、扫地机计时和全部 11 个 KJS 环境事件的冷却。"
+				"重置在线玩家的威胁、镇压、相关反刷记录与常规每日任务；回收车按原流程结算。正式袭击无法结束时会停止后续重置。"
+			]
+			disable_toast: true
+			icon: "minecraft:command_block"
+			id: "7E26D0B8DCE1891D"
+			optional: true
+			rewards: [{
+				id: "511D6812E187EB4C"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "5FD6DDE8466C010C"
+				title: "其余测试指令"
+				type: "checkmark"
+			}]
+			title: "袭击诊断与数据修复"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"需要 OP 2 级。指令名拼写为 randemevent。"
+				""
+				"/UDSD randemevent <事件ID> status"
+				"查看冷却、上次触发的维度和坐标。玩家执行时显示自己的冷却，控制台执行时列出在线玩家的冷却。"
+				"/UDSD randemevent <事件ID> reset"
+				"重置所选事件的冷却及相关间隔状态。"
+				"/UDSD randemevent <事件ID> do [在线玩家]"
+				"按现有冷却、条件和概率判定一次。省略玩家时依次对在线玩家判定。掉落物事件可能先进入预警复查。"
+				"/UDSD randemevent <事件ID> force [在线玩家]"
+				"跳过冷却和触发条件，直接执行事件结果。省略玩家时目标为执行者。掉落物事件直接召唤肉囊；节点菌主在目标水平 16～24 格范围内找地表生成并开始猎杀倒计时。"
+				""
+				"do 和 force 均不写入自然冷却。自然触发关闭的事件仍可用 do 和 force。"
+				"掉落物肉囊的事件提示发送给水平 96 格内同维度玩家及范围内登记定居点的主人，每位收件人最多收到一次。"
+				""
+				"village_reinforcement · 村民聚落繁荣"
+				"village_trade_raid · 村民交易诱发真菌袭击"
+				"offworld_villager_infection · 异维度村民感染"
+				"villager_periodic_raid · 村民聚落周期袭击（自然触发关闭）"
+				"high_low_contamination · 高低空急性污染"
+				"high_altitude_squad · 高空小队突袭"
+				"mound_verva_timer · 肉囊周期增殖"
+				"fungal_rooting_cloud · 真菌扎根气化（自然触发关闭）"
+				"node_infection · 节点菌主"
+				"dropped_item_penalty · 掉落物堆积惩罚"
+				"spore_cloud_burst · 真菌孢子囊破裂"
+			]
+			disable_toast: true
+			icon: "minecraft:observer"
+			id: "3BD18F04FDA2C2F2"
+			optional: true
+			tasks: [{
+				id: "351B1A48F2D29D6C"
+				title: "已阅读"
+				type: "checkmark"
+			}]
+			title: "环境事件调试"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"需要 OP 2 级。"
+				""
+				"/UDSD trial status <在线玩家>"
+				"显示 KJS 难度、Maj 难度和威胁度。试炼进行中时，还会显示核心位置与已加载核心的血量、击杀进度、越界宽限和空中增援倒计时。"
+				""
+				"/UDSD trial start <expert|master> [在线玩家]"
+				"按正式晋升条件开启试炼，无需 Token。仍须登记定居点并位于合法战区。"
+				""
+				"/UDSD trial cancel [在线玩家]"
+				"以失败结果结束试炼，清理核心并保留原难度。"
+				""
+				"start 和 cancel 省略玩家时作用于执行者。控制台可以指定在线玩家。"
+			]
+			disable_toast: true
+			icon: "minecraft:nether_star"
+			id: "7DFCB909299F4358"
+			optional: true
+			tasks: [{
+				id: "304EA2368B9D4135"
+				title: "已阅读"
+				type: "checkmark"
+			}]
+			title: "晋升试炼"
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"需要创造模式和 OP 2 级。只调整执行者的个人难度与威胁度。"
+				""
+				"/UDSD op_difficultystage 1 · 普通（normal），威胁 0"
+				"/UDSD op_difficultystage 2 · 专家（expert），威胁 50"
+				"/UDSD op_difficultystage 3 · 大师（master），威胁 99"
+				""
+				"先执行 Maj 的 gamestage 个人难度指令，确认生效后再更新 KJS 难度和威胁度。"
+				"试炼、正式袭击集结或交战、终局锁定期间无法切换。"
+			]
+			disable_toast: true
+			icon: "minecraft:comparator"
+			id: "512B65FA419FFB87"
+			optional: true
+			tasks: [{
+				id: "40CAFEE6D88BFE4A"
+				title: "已阅读"
+				type: "checkmark"
+			}]
+			title: "快速切换难度"
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"需要 OP 2 级。"
+				""
+				"/UDSD arena_debug list"
+				"查询已登记的竞技场 ID、位置、阶段、参与者和 Boss 状态，测试场有单独标记。"
+				""
+				"/UDSD arena_debug test <Boss ID> [在线玩家]"
+				"为指定玩家开启测试场，直接召唤选定的二阶段 Boss，使用正式二阶段的技能和奖励。省略玩家时目标为执行者。"
+				"heavy_artillery · 重炮原型"
+				"assault · 强袭原型"
+				"flying_hunter · 飞龙原型"
+				"storm · 暴雨原型"
+				"siege · 破城原型"
+				""
+				"/UDSD arena_debug clear_all"
+				"一键注销所有竞技场，解除战斗锁，移除已加载的登记实体与带归属标记的实体，并停用旧的待执行攻击。已标记的旧实体会在重新载入时清除。没有归属记录的 Spore 原生波次和旧增援可能留在世界中。"
+			]
+			disable_toast: true
+			icon: "minecraft:spawner"
+			id: "575C7998A05C9553"
+			optional: true
+			tasks: [{
+				id: "5A8E898164695462"
+				title: "已阅读"
+				type: "checkmark"
+			}]
+			title: "竞技场调试"
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"需要 OP 2 级。"
+				""
+				"/UDSD_dropdebug status"
+				"显示日志开关和终局状态，战斗中附带终局阶段及位置。"
+				"/UDSD_dropdebug on 或 off"
+				"开启或关闭掉落物生命周期日志。日志每 10 秒最多记录 20 个实体。"
+				"/UDSD_dropdebug test"
+				"由游戏内玩家执行。在脚边上方生成测试圆石掉落物，并在第 1、20、220 tick 检查其状态。"
+			]
+			disable_toast: true
+			icon: "minecraft:cobblestone"
+			id: "3B724EC9D28F5F55"
+			optional: true
+			tasks: [{
+				id: "355EECDF603819B2"
+				title: "已阅读"
+				type: "checkmark"
+			}]
+			title: "掉落物日志诊断"
+			x: 3.0d
+			y: 2.0d
+		}
+	]
+	title: "UDSD 指令手册"
+}

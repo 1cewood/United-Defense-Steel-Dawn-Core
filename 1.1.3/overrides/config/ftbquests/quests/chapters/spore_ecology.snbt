@@ -1,0 +1,6233 @@
+{
+	autofocus_id: "308CB9D03F5AB18B"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "spore_ecology"
+	group: "2C1B69DFBD56CDDD"
+	icon: "spore:cdu"
+	id: "19B4FEB3973E84A9"
+	order_index: 18
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"本章收录生物诱饵、虫道、真菌组织加工和矿床工艺。需要哪种产物就读哪条支线，防区晋升条件见主线。"
+				"取得大脑后，可在工作盆加入 1,000 mB 营养糊搅拌。原件返还，另有 50% 概率多得一个、5% 概率得到脑组织残块。可留一枚用于制作蓝图研究台。"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "kubejs:transmutation_dust"
+			id: "308CB9D03F5AB18B"
+			rewards: [{
+				id: "4EEA67EAB039A6F9"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "79CD66473CCC6188"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "真菌样本与后方加工"
+			x: 17.2d
+			y: -5.6d
+		}
+		{
+			dependencies: ["308CB9D03F5AB18B"]
+			description: [
+				"生物孢子诱饵不会制造安全区。它会牵引所在区块及相邻八个区块内、所有深度的合法真菌生物，并使被牵引目标获得 5 秒抗性提升 III 与 10 秒发光。"
+				"机械动力、MEK 与沉浸工程都能够生产同一种诱饵。只需要选择与你现有工厂最匹配的一套方案，不必把所有食物变体逐一复现。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:biological_spore_bait"
+			id: "08E81B7BB7779A54"
+			rewards: [{
+				id: "14C4C3A8E4772694"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "封存技术档案"
+			tasks: [{
+				consume_items: false
+				id: "2C62E60DE9DADA76"
+				item: "kubejs:biological_spore_bait"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "把饥饿变成坐标"
+			x: 8.7d
+			y: -3.0999999999999996d
+		}
+		{
+			dependencies: ["08E81B7BB7779A54"]
+			description: [
+				"使用机械动力的机械搅拌机，处理恐龙排、胆汁肿瘤与营养糊，生产生物孢子诱饵。"
+				"机械动力还保留若干以高价值食品进行序列装配的替代方案；它们属于同一生产体系，本任务只保留一个代表工艺。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:mechanical_mixer"
+			id: "3E502EB3669F5212"
+			rewards: [{
+				id: "7782AC709A628F88"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4F07C139653BFDB3"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5E9267B55ADDB5C9"
+					item: "kubejs:biological_spore_bait"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "生物诱饵：机械动力"
+			x: 7.2d
+			y: -0.5999999999999996d
+		}
+		{
+			dependencies: ["08E81B7BB7779A54"]
+			description: ["使用 MEK 的结合机，处理胆汁肿瘤与高价值真菌食品，生产生物孢子诱饵。不同真菌食品拥有等价接入方案，选择基地能够稳定量产的原料即可。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:combiner"
+			id: "0E7255916C5619A9"
+			rewards: [{
+				id: "168D128F4688B740"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "0F4DC66DB2325DB0"
+					item: "mekanism:combiner"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "24A2986FB8412874"
+					item: "kubejs:biological_spore_bait"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "生物诱饵：MEK"
+			x: 8.7d
+			y: -0.5999999999999996d
+		}
+		{
+			dependencies: ["08E81B7BB7779A54"]
+			description: ["使用沉浸工程电弧炉，处理真菌培根、生物质与胆汁肿瘤，生产生物孢子诱饵，并留下可继续回收的生物副产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:biological_spore_bait"
+			id: "7F27D1AA6E15769B"
+			rewards: [{
+				id: "26A04AFD0A6FCE00"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "1A31FC4B5D6D2D09"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "721AF8B0EF2B5439"
+					item: "kubejs:biological_spore_bait"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "生物诱饵：沉浸工程"
+			x: 10.200000000000001d
+			y: -0.5999999999999996d
+		}
+		{
+			dependencies: ["308CB9D03F5AB18B"]
+			description: ["深槽虫道把真菌的空间结构转化为交通基础设施。建立虫道意味着主动维持一段受控感染组织，因此周边隔离与污染治理必须先于便利性。"]
+			hide_dependency_lines: false
+			icon: "kubejs:incomplete_deep_trench_wormway_summoner"
+			id: "78619E6003929647"
+			rewards: [{
+				id: "122ABD6DEADD76A7"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "封存技术档案"
+			tasks: [{
+				consume_items: false
+				id: "5E5ACD6751B7BF9A"
+				item: "spore:biomass"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "奴役真菌"
+			x: 13.2d
+			y: -3.0999999999999996d
+		}
+		{
+			dependencies: ["78619E6003929647"]
+			description: [
+				"使用机械动力的机械搅拌机处理真菌感染：孢子的聚合烤肉、MEK的营养糊剂，生产联合基地的未完成的深槽虫道召唤器，并获得真菌感染：孢子的重铸生物质、Minecraft的碗。"
+				"三条路线最终都得到未完成的深槽虫道召唤器；后续仍需要真菌培养过程使其成为可用虫道。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:incomplete_deep_trench_wormway_summoner"
+			id: "778DDAF68B0EA203"
+			rewards: [{
+				id: "50B84F4FE56A8400"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "0C0F3E37EB90394D"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "03C211D1D9739426"
+					item: "kubejs:incomplete_deep_trench_wormway_summoner"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "未完成虫道：营养搅拌"
+			x: 11.7d
+			y: -0.5999999999999996d
+		}
+		{
+			dependencies: ["78619E6003929647"]
+			description: [
+				"使用沉浸工程的电弧炉处理真菌感染：孢子的聚合烤肉、任意虫道培养肉类，生产联合基地的未完成的深槽虫道召唤器。"
+				"三条路线最终都得到未完成的深槽虫道召唤器；后续仍需要真菌培养过程使其成为可用虫道。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:incomplete_deep_trench_wormway_summoner"
+			id: "7634FF771686152B"
+			rewards: [{
+				id: "556147BD2FF7E354"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "22FB26ACE9F31863"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "7A12654984B9634A"
+					item: "kubejs:incomplete_deep_trench_wormway_summoner"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "未完成虫道：电弧培养"
+			x: 13.2d
+			y: -0.5999999999999996d
+		}
+		{
+			dependencies: ["78619E6003929647"]
+			description: [
+				"使用MEK的加压反应室处理该工艺登记的原料，生产联合基地的未完成的深槽虫道召唤器。"
+				"三条路线最终都得到未完成的深槽虫道召唤器；后续仍需要真菌培养过程使其成为可用虫道。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:incomplete_deep_trench_wormway_summoner"
+			id: "0CD276104CE2CB59"
+			rewards: [{
+				id: "5FAB6C7A83B66384"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "7FD64B67DB77DB0A"
+					item: "mekanism:pressurized_reaction_chamber"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1584F132DFB7CB61"
+					item: "kubejs:incomplete_deep_trench_wormway_summoner"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "未完成虫道：加压培养"
+			x: 14.7d
+			y: -0.5999999999999996d
+		}
+		{
+			description: ["完成培养后的深槽虫道可以作为真菌交通网络使用。它的便利性建立在持续感染风险之上，生活区与虫道出口之间必须保留隔离带。"]
+			hide_dependency_lines: false
+			icon: {
+				Count: 1
+				id: "kubejs:deep_trench_wormway_summoner"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1EE7CA8F96EB10A1"
+			rewards: [{
+				id: "5E0A323852E58612"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "封存技术档案"
+			tasks: [{
+				consume_items: false
+				id: "6456624AA46D19EA"
+				item: {
+					Count: 1
+					id: "kubejs:deep_trench_wormway_summoner"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "深槽虫道"
+			x: 13.2d
+			y: 0.9000000000000004d
+		}
+		{
+			dependencies: ["1EE7CA8F96EB10A1"]
+			description: [
+				"机械虫道以终局级机械控制结构替换生物核心。它仍归档在禁忌技术中，但设备本身属于 Master 级许可；Expert 阶段只能完成前置的深槽虫道研究。"
+				"完成 Master 晋升后，该档案才会开放。真正制造还需要对应的终局级材料。"
+			]
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "kubejs:mechanical_wormway_summoner"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "23CFA13145F7CB80"
+			rewards: [{
+				id: "77EF89D493DA8E08"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "封存技术档案"
+			tasks: [{
+				consume_items: false
+				id: "36E79D9E6A5142DE"
+				item: {
+					Count: 1
+					id: "kubejs:mechanical_wormway_summoner"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "把血肉换成机械"
+			x: 13.2d
+			y: 2.9000000000000004d
+		}
+		{
+			dependencies: ["308CB9D03F5AB18B"]
+			description: ["糖果龋洞材料与工业化工可以制造抗菌甜食。它们属于高成本恢复用品，不应替代污染治理或正规医疗。"]
+			hide_dependency_lines: false
+			icon: {
+				Count: 1
+				id: "kubejs:antibacterial_antidepressant_sweet_feast"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "22413C4F44E6B443"
+			rewards: [{
+				id: "72442C861F1AB494"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "封存技术档案"
+			tasks: [{
+				consume_items: false
+				id: "52EB62384717BECD"
+				item: "alexscaves:gelatin_red"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "让药物看起来像甜点"
+			x: 17.2d
+			y: -3.0999999999999996d
+		}
+		{
+			dependencies: ["22413C4F44E6B443"]
+			description: [
+				"使用机械动力的机械搅拌机处理Minecraft的红色染料、沉浸石油的石脑油，生产Alex洞穴的红色明胶。"
+				"同一种明胶拥有石油化工与电弧炉两条路线，便于不同工业体系接入。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:gelatin_red"
+			id: "1D4FE92737DF6519"
+			rewards: [{
+				id: "309575D2A24182F3"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "2BA4AB158E620F50"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "606AC52E46C97492"
+					item: "alexscaves:gelatin_red"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "红色明胶：石脑油搅拌"
+			x: 15.7d
+			y: -1.0999999999999996d
+		}
+		{
+			dependencies: ["22413C4F44E6B443"]
+			description: [
+				"使用沉浸工程的电弧炉处理沉浸石油的石蜡、Minecraft的糖、Minecraft的红色染料，生产Alex洞穴的红色明胶。"
+				"同一种明胶拥有石油化工与电弧炉两条路线，便于不同工业体系接入。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:gelatin_red"
+			id: "43BFC130D63A6E43"
+			rewards: [{
+				id: "0FCEB68C831007FA"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "073ED419BA4E3BC0"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "0BF3B71342ACF7DF"
+					item: "alexscaves:gelatin_red"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "红色明胶：石蜡电弧"
+			x: 15.7d
+			y: 0.40000000000000036d
+		}
+		{
+			dependencies: ["22413C4F44E6B443"]
+			description: [
+				"使用机械动力的机械搅拌机处理Minecraft的绿色染料、沉浸石油的石脑油，生产Alex洞穴的绿色明胶。"
+				"同一种明胶拥有石油化工与电弧炉两条路线，便于不同工业体系接入。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:gelatin_green"
+			id: "29A3E1C997F78255"
+			rewards: [{
+				id: "037B186313442EB2"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "50BC9E2125D0F575"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "17329979F4817B12"
+					item: "alexscaves:gelatin_green"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "绿色明胶：石脑油搅拌"
+			x: 17.2d
+			y: -1.0999999999999996d
+		}
+		{
+			dependencies: ["22413C4F44E6B443"]
+			description: [
+				"使用沉浸工程的电弧炉处理沉浸石油的石蜡、Minecraft的糖、Minecraft的绿色染料，生产Alex洞穴的绿色明胶。"
+				"同一种明胶拥有石油化工与电弧炉两条路线，便于不同工业体系接入。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:gelatin_green"
+			id: "0EA0A1A96A51034B"
+			rewards: [{
+				id: "67B0E3D14E688A6F"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "24D407E7ADE8359F"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "0E59DE20E4FF4AAF"
+					item: "alexscaves:gelatin_green"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "绿色明胶：石蜡电弧"
+			x: 17.2d
+			y: 0.40000000000000036d
+		}
+		{
+			dependencies: ["22413C4F44E6B443"]
+			description: [
+				"使用机械动力的机械搅拌机处理Minecraft的黄色染料、沉浸石油的石脑油，生产Alex洞穴的黄色明胶。"
+				"同一种明胶拥有石油化工与电弧炉两条路线，便于不同工业体系接入。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:gelatin_yellow"
+			id: "1CB3FB98DFA693FA"
+			rewards: [{
+				id: "0DCEC47D7A9DE720"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "583AFCF2B577ACFF"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "01B00EF8048F6C69"
+					item: "alexscaves:gelatin_yellow"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "黄色明胶：石脑油搅拌"
+			x: 18.7d
+			y: -1.0999999999999996d
+		}
+		{
+			dependencies: ["22413C4F44E6B443"]
+			description: [
+				"使用沉浸工程的电弧炉处理沉浸石油的石蜡、Minecraft的糖、Minecraft的黄色染料，生产Alex洞穴的黄色明胶。"
+				"同一种明胶拥有石油化工与电弧炉两条路线，便于不同工业体系接入。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:gelatin_yellow"
+			id: "01E4D9DF9A268A72"
+			rewards: [{
+				id: "0B54E0AAA3B8AA81"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "6828FFE5B653BD42"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "36C9F47AECC4F238"
+					item: "alexscaves:gelatin_yellow"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "黄色明胶：石蜡电弧"
+			x: 18.7d
+			y: 0.40000000000000036d
+		}
+		{
+			dependencies: ["22413C4F44E6B443"]
+			description: [
+				"使用机械动力的机械搅拌机处理Minecraft的蓝色染料、沉浸石油的石脑油，生产Alex洞穴的蓝色明胶。"
+				"同一种明胶拥有石油化工与电弧炉两条路线，便于不同工业体系接入。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:gelatin_blue"
+			id: "71B8BF7F5B081138"
+			rewards: [{
+				id: "00D033F2C9D8AB95"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3F6D145E6ADD3977"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3E8BACBA4473345F"
+					item: "alexscaves:gelatin_blue"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "蓝色明胶：石脑油搅拌"
+			x: 15.7d
+			y: 1.9000000000000004d
+		}
+		{
+			dependencies: ["22413C4F44E6B443"]
+			description: [
+				"使用沉浸工程的电弧炉处理沉浸石油的石蜡、Minecraft的糖、Minecraft的蓝色染料，生产Alex洞穴的蓝色明胶。"
+				"同一种明胶拥有石油化工与电弧炉两条路线，便于不同工业体系接入。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:gelatin_blue"
+			id: "50F11E6D53E8E77A"
+			rewards: [{
+				id: "1BC0F5603295D1FC"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "70BAA481820DEF47"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "71F04CB8258448DD"
+					item: "alexscaves:gelatin_blue"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "蓝色明胶：石蜡电弧"
+			x: 15.7d
+			y: 3.4000000000000004d
+		}
+		{
+			dependencies: ["22413C4F44E6B443"]
+			description: [
+				"使用机械动力的机械搅拌机处理Minecraft的粉红色染料、沉浸石油的石脑油，生产Alex洞穴的粉红色明胶。"
+				"同一种明胶拥有石油化工与电弧炉两条路线，便于不同工业体系接入。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:gelatin_pink"
+			id: "5544E7744799F82C"
+			rewards: [{
+				id: "6354A1BCCBAA2FD8"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "478D60E47E5FD593"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7BBA4859821479D0"
+					item: "alexscaves:gelatin_pink"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "粉色明胶：石脑油搅拌"
+			x: 17.2d
+			y: 1.9000000000000004d
+		}
+		{
+			dependencies: ["22413C4F44E6B443"]
+			description: [
+				"使用沉浸工程的电弧炉处理沉浸石油的石蜡、Minecraft的糖、Minecraft的粉红色染料，生产Alex洞穴的粉红色明胶。"
+				"同一种明胶拥有石油化工与电弧炉两条路线，便于不同工业体系接入。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:gelatin_pink"
+			id: "33D0683390548751"
+			rewards: [{
+				id: "115ACD510F9153FD"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "5BA5055B139B502A"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "0FC37536879572F4"
+					item: "alexscaves:gelatin_pink"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "粉色明胶：石蜡电弧"
+			x: 17.2d
+			y: 3.4000000000000004d
+		}
+		{
+			dependencies: ["22413C4F44E6B443"]
+			description: [
+				"使用联合工业设备处理该工艺登记的原料，生产联合基地的抗菌抗抑郁甜食全餐。"
+				"完整版强调复杂原料与高品质恢复，工业劣化版强调可批量生产；具体效果以当前物品说明为准。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "kubejs:antibacterial_antidepressant_sweet_feast"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3CE057E6080BA541"
+			rewards: [{
+				id: "608FC24C955CD449"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1251DF980DA16836"
+				item: {
+					Count: 1
+					id: "kubejs:antibacterial_antidepressant_sweet_feast"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "完整抗菌甜食：动力合成"
+			x: 15.7d
+			y: 4.4d
+		}
+		{
+			dependencies: ["22413C4F44E6B443"]
+			description: [
+				"使用联合工业设备处理该工艺登记的原料，生产联合基地的抗菌抗抑郁甜食全餐。"
+				"完整版强调复杂原料与高品质恢复，工业劣化版强调可批量生产；具体效果以当前物品说明为准。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "kubejs:antibacterial_antidepressant_sweet_feast"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "199725A68278DB28"
+			rewards: [{
+				id: "317EAA956E527037"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "51FC9F13B3C43B34"
+				item: {
+					Count: 1
+					id: "kubejs:antibacterial_antidepressant_sweet_feast"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "完整抗菌甜食：终局替代"
+			x: 17.2d
+			y: 4.4d
+		}
+		{
+			dependencies: ["22413C4F44E6B443"]
+			description: [
+				"使用沉浸工程的电弧炉处理联合基地的终局阶段完成凭证、机械动力的巧克力条，生产联合基地的抗菌抗抑郁甜食全餐。"
+				"完整版强调复杂原料与高品质恢复，工业劣化版强调可批量生产；具体效果以当前物品说明为准。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "kubejs:antibacterial_antidepressant_sweet_feast"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "21D50E9278D813A0"
+			rewards: [{
+				id: "09FF8591DD8C5D41"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "0EC3C124EE7054AB"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "663D57BA48FC9BA0"
+					item: {
+						Count: 1
+						id: "kubejs:antibacterial_antidepressant_sweet_feast"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "完整抗菌甜食：电弧路线"
+			x: 18.2d
+			y: 4.4d
+		}
+		{
+			dependencies: ["22413C4F44E6B443"]
+			description: [
+				"使用机械动力的机械搅拌机处理任意抗菌甜食基底、MEK的营养糊剂、沉浸石油的石脑油，生产联合基地的工业抗菌甜食餐。"
+				"完整版强调复杂原料与高品质恢复，工业劣化版强调可批量生产；具体效果以当前物品说明为准。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:industrial_antibacterial_sweet_meal"
+			id: "431217F615840FE7"
+			rewards: [{
+				id: "2C222D980E8D06EA"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "033B75AF5D546629"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "008D1CBCBCE586B7"
+					item: "kubejs:industrial_antibacterial_sweet_meal"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "工业劣化甜食：机械搅拌"
+			x: 19.7d
+			y: 4.4d
+		}
+		{
+			dependencies: ["22413C4F44E6B443"]
+			description: [
+				"使用沉浸工程的电弧炉处理任意工业抗菌甜食基底、Minecraft的蓝冰、机械动力的硬纸板、沉浸工程的工业肥料、任意铅粉，生产联合基地的工业抗菌甜食餐。"
+				"完整版强调复杂原料与高品质恢复，工业劣化版强调可批量生产；具体效果以当前物品说明为准。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:industrial_antibacterial_sweet_meal"
+			id: "2848FC6D9EBE5D13"
+			rewards: [{
+				id: "3233B795E0E35166"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "78B9F0127D627E83"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "318B185A158D1489"
+					item: "kubejs:industrial_antibacterial_sweet_meal"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "工业劣化甜食：电弧路线"
+			x: 20.7d
+			y: 4.4d
+		}
+		{
+			dependencies: ["308CB9D03F5AB18B"]
+			description: ["嬗变并不是“无中生有”。它把经验、异常色谱、纯粹黑暗和高阶能源压进一个极不经济的材料闭环，用成本换取资源路径的可塑性。"]
+			hide_dependency_lines: false
+			icon: "alexscaves:radiant_essence"
+			id: "03E0CE176D052D7E"
+			rewards: [{
+				id: "511A99B5778C14D5"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "封存技术档案"
+			tasks: [{
+				consume_items: false
+				id: "068F0B2114F37F21"
+				item: "alexscaves:radiant_essence"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "把物质写成可修改的参数"
+			x: 21.7d
+			y: -3.0999999999999996d
+		}
+		{
+			description: [
+				"【实验室未签字记录】右键合格目标注射，潜行右键可对自己使用。六成概率延迟释放诱饵信号，两成爆裂失效，两成感染转化。"
+				"倒计时内死亡会取消对应玩家的诱饵效果。请先理解失败分支，不要在交易大厅和队友身边做第一次试验。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:bait_bile_concoction"
+			id: "3C0F14701341AE3B"
+			optional: true
+			rewards: [{
+				id: "1C1F08C231537AFF"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "1A1B1EC7DF33D05E"
+				item: "kubejs:bait_bile_concoction"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "我需要一名志愿者"
+			x: 19.5d
+			y: -3.0d
+		}
+		{
+			description: [
+				"“我们最早把感染体登记为一类敌对生物。这个分类只维持了三天。第四天开始，尸体、炮兵、孵化结构、共生反应和战区行为迫使我们重新写了一本手册。”"
+				"本章只描述玩家需要据此改变战术的机制，不记录后台概率、数量和精确扫描范围。"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "spore:biomass"
+			id: "16B4B7CA6F0D6E3E"
+			rewards: [{
+				id: "1F1157FC2CEF7EFA"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "37FCEDB6A548B292"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "真菌不只是一种怪物"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: ["感染体会沿着自己的生态链演化。低阶个体只是开始，真正危险的是菌群拥有时间和空间以后形成的连续升级。"]
+			hide_dependency_lines: false
+			icon: "spore:biomass"
+			id: "77D04D61F705BFF8"
+			rewards: [{
+				id: "79CE0640C690CA24"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "真菌威胁研究档案"
+			tasks: [{
+				advancement: "spore:scamper"
+				criterion: ""
+				id: "07F1662FF021C76F"
+				type: "advancement"
+			}]
+			title: "菌囊的演化 I"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["77D04D61F705BFF8"]
+			description: ["菌群会建立更稳定的组织结构。看到增殖结构时，应把它视为战区基础设施，而不是普通装饰。"]
+			hide_dependency_lines: false
+			icon: "spore:tumor"
+			id: "0970535D35EA097D"
+			rewards: [{
+				id: "17DB2AA7E6BFD372"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "真菌威胁研究档案"
+			tasks: [{
+				advancement: "spore:mound"
+				criterion: ""
+				id: "55B4F4DD6614A681"
+				type: "advancement"
+			}]
+			title: "菌囊的演化 II"
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0970535D35EA097D"]
+			description: ["高阶感染组织开始表现出更完整的战术与环境控制能力。"]
+			hide_dependency_lines: false
+			icon: "spore:hive_spawn"
+			id: "1E37B5C6AAC70B1E"
+			rewards: [{
+				id: "242CAA641BA25E83"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "真菌威胁研究档案"
+			tasks: [{
+				advancement: "spore:proto"
+				criterion: ""
+				id: "23682B75D1CD2F68"
+				type: "advancement"
+			}]
+			title: "菌囊的演化 III"
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1E37B5C6AAC70B1E"]
+			description: ["某些感染体的存在意味着菌群已经形成局部指挥与繁育能力。不要把击杀单个单位误认为区域已经安全。"]
+			hide_dependency_lines: false
+			icon: "spore:cerebrum"
+			id: "1A3972C2C9269363"
+			rewards: [{
+				id: "34A2F6921BAB3419"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "真菌威胁研究档案"
+			tasks: [{
+				advancement: "spore:gastgaber"
+				criterion: ""
+				id: "03C86EF8E5ED9308"
+				type: "advancement"
+			}]
+			title: "虚假的王座"
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: ["高阶感染体死亡以后，战斗并不一定结束。部分组织可能继续释放污染、继生组织或其它战场威胁。不要在刚完成击杀时立刻解除警戒。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:stuffed_torso"
+			id: "24D0999801AE92AD"
+			rewards: [{
+				id: "74F9779CC7D719C0"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "真菌威胁研究档案"
+			tasks: [{
+				consume_items: false
+				id: "205D29BC8103E24F"
+				item: "spore:stuffed_torso"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "尸骸之后"
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: ["菌群会利用不同类型的感染体承担不同战术角色。遭遇方式会随着附近资产、载具和防御设施变化。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:armor_fragment"
+			id: "31F3D7C85D46431F"
+			rewards: [{
+				id: "6CBDC94E04175ACB"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "真菌威胁研究档案"
+			tasks: [{
+				consume_items: false
+				id: "0D5E4FDA184D5537"
+				item: "spore:armor_fragment"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "它们在学习"
+			x: 9.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"【战术部观察】部分感染体在生成时独立获得炮兵能力，稀有变种也会携带专属弹种。载具、固定炮塔与步兵在它们的目标清单上拥有不同优先级。"
+				"每个炮兵与灾厄各自计算冷却；一轮射击锁定目标，不要把旧版的全场共用节拍当作安全间隔。友军弹体不再通过碰撞与爆炸误伤普通真菌。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "spore:vigil_eye"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3A44AD45677F43E3"
+			rewards: [{
+				id: "043926420C9B095E"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "真菌威胁研究档案"
+			tasks: [{
+				consume_items: false
+				id: "381EC351C5C2CE3F"
+				item: {
+					Count: 1
+					id: "spore:vigil_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "真菌也有炮兵"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"【装甲部警告】灾厄十秒近身脉冲可以追加远程炮击，载具和炮塔不能仅凭装甲顶在巨兽面前。不同灾厄弹种与射击精度不同，拉开距离也不代表脱离火力。"
+				"冻伤能够压制普通反击、死亡裂解与污染追加，但固定核心死亡报复、竞技场和炮兵不因此停火。不要把低温当作关闭全部技能的保险。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:armor_fragment"
+			id: "14A3EA90F38095E1"
+			rewards: [{
+				id: "238C59326CDD71C1"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "真菌威胁研究档案"
+			tasks: [{
+				consume_items: false
+				id: "494167F60D6655B3"
+				item: "spore:armor_fragment"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "巨兽反装甲档案"
+			x: 6.5d
+			y: 5.0d
+		}
+		{
+			description: ["战场上的苦力怕可能被菌群当作对机械资产的自爆工兵。自动炮塔、载具和固定阵地都需要保留近距离警戒。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:creeper_head"
+			id: "7042AACB6349AB54"
+			rewards: [{
+				id: "536AF868938D92BA"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "真菌威胁研究档案"
+			tasks: [{
+				entity: "minecraft:creeper"
+				icon: "minecraft:creeper_head"
+				id: "0D96E322C2851DC4"
+				type: "kill"
+				value: 5L
+			}]
+			title: "工兵协议"
+			x: 9.5d
+			y: 5.0d
+		}
+		{
+			description: ["岩芯钻机真正启动时，地下扰动可能引发真菌暴动。工程队应在钻探前完成照明、防御和撤离路线准备。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:coresample"
+			id: "5133898B8ABE1EF9"
+			rewards: [{
+				id: "1089B573D3927DCB"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "真菌威胁研究档案"
+			tasks: [{
+				consume_items: false
+				id: "26B8C9E0FFC904B7"
+				item: "spore:biomass"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钻机下面醒了什么"
+			x: 6.5d
+			y: 7.0d
+		}
+		{
+			description: [
+				"数字采矿机试图远程拆除刷怪笼时，遗迹中的威胁不会被无成本抹除。笼子被破坏时，其中的实体会破笼而出。"
+				"【沦陷区拆除警告】感染工厂、研究中心、军用阵地与感染舰船的重点清剿坐标位于沦陷区。数字采矿机不能代替清场，抵达前先按《封锁线后的沦陷区》确认撤离航线；主世界外围遗迹遇到刷怪笼时也遵守同样的破笼纪律。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:digital_miner"
+			id: "03BE38925D001145"
+			rewards: [{
+				id: "582AA7DA47667A32"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "真菌威胁研究档案"
+			tasks: [{
+				consume_items: false
+				id: "65509B1FE75E87F7"
+				item: "mekanism:digital_miner"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "数字采矿机不是遗迹破解器"
+			x: 9.5d
+			y: 7.0d
+		}
+		{
+			description: ["共生状态并非永久无代价的强化。受到伤害时可能出现额外生理负担，携带共生技术的人员应准备恢复与撤离方案。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:symbiotic_reagent"
+			id: "1F24E4B9B1C9B2F8"
+			rewards: [{
+				id: "4E2AF4271532F57F"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "真菌威胁研究档案"
+			tasks: [{
+				consume_items: false
+				id: "3BDA883EED255005"
+				item: "spore:symbiotic_reagent"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "共生反噬"
+			x: 12.0d
+			y: 7.0d
+		}
+		{
+			description: ["感染区的水体、尸骸与空气可能形成二次污染。治理设备见《环境污染与净化》。菌群本身会把死亡和环境残留转化为新的传播媒介。"]
+			hide_dependency_lines: false
+			icon: "spore:decayed_torso"
+			id: "73ADB3561696A759"
+			rewards: [{
+				id: "0043AA0D8345145C"
+				type: "xp"
+				xp: 6
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "真菌威胁研究档案"
+			tasks: [
+				{
+					consume_items: false
+					id: "3B0000CD40866220"
+					item: "spore:decayed_torso"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1FB056D835B18628"
+					item: "spore:stuffed_torso"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "生化隐患"
+			x: 4.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"1E37B5C6AAC70B1E"
+				"31F3D7C85D46431F"
+				"7042AACB6349AB54"
+				"5133898B8ABE1EF9"
+				"1F24E4B9B1C9B2F8"
+			]
+			description: [
+				"一名士兵面对的是敌人；一座基地面对的是生态。炮兵、工兵、巨兽、孵化结构、污染与继生组织共同构成真菌战区。"
+				"只有接受这一点，才有资格讨论下一步——把感染组织送上生产线。"
+			]
+			hide_dependency_lines: false
+			icon: "spore:fungal_stem_sapling"
+			id: "12681B7FC5E05BB8"
+			rewards: [{
+				id: "528B73939373881D"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "真菌威胁研究档案"
+			tasks: [{
+				consume_items: false
+				id: "52A89DE951C6E8A9"
+				item: "spore:cerebrum"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "威胁模型：从个体到菌群"
+			x: 9.5d
+			y: 12.5d
+		}
+		{
+			description: [
+				"事实上，真菌也不完全意味着灾难。科学部证明真菌具有富集矿物的功能。通过点燃脑块可以吸引附近的真菌前来发起一次小规模进攻，若能击杀足够数量的单位，就可以采集他们留下的矿物和资源。"
+				"当然，这属于你自己发起的攻击，联合基地不会也没办法为你兜底。"
+			]
+			id: "17A7577D2B3D0784"
+			rewards: [{
+				id: "0C5DCA1C1565921D"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "0D47F3167BFAE4D9"
+				item: "spore:brain_remnants"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "大脑残 块"
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"近战型灾厄，以巨口与尾部压制近距离目标；灾厄共有孢子爆发、战斗气味、半血召唤哨戒体和适应性。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"会周期性重创附近载具；死亡后裂解出审判者、侵袭者、食人魔和金刚兽。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:sieger_spawnegg"
+			id: "7D5D000000000001"
+			rewards: [
+				{
+					id: "7D5D000000000002"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000003"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000004"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000005"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000006"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000007"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000008"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000009"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000000A"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 灾厄"
+			tasks: [{
+				entity: "spore:sieger"
+				id: "7D5D00000000000B"
+				type: "kill"
+				value: 2L
+			}]
+			title: "强袭魔"
+			x: -15.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"远程炮击型灾厄，会投放爆炸物并制造持续性危险区域；同样具有灾厄的孢子爆发、哨戒体召唤和适应性。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"会周期性压制附近载具；死亡后裂解出审判者、侵袭者、食人魔和金刚兽。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:howitzer_spawnegg"
+			id: "7D5D00000000000C"
+			rewards: [
+				{
+					id: "7D5D00000000000D"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000000E"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000000F"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000010"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000011"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000012"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000013"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000014"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000015"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 灾厄"
+			tasks: [{
+				entity: "spore:howitzer"
+				id: "7D5D000000000016"
+				type: "kill"
+				value: 2L
+			}]
+			title: "菌械重炮"
+			x: -15.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"重装突击型灾厄，拥有多种近战状态、跃击与极强的贴身破坏能力，并能获得灾厄适应性。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"对附近载具造成极高额外伤害；死亡后裂解出审判者、侵袭者、食人魔和金刚兽。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:stahl_spawnegg"
+			id: "7D5D000000000017"
+			rewards: [
+				{
+					id: "7D5D000000000018"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000019"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000001A"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000001B"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000001C"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000001D"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000001E"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000001F"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000020"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 灾厄"
+			tasks: [{
+				entity: "spore:stahl"
+				id: "7D5D000000000021"
+				type: "kill"
+				value: 2L
+			}]
+			title: "蚀刃魔"
+			x: -15.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"多节肢地下灾厄，能够掘地接近目标并发起冲锋；主体与分节共同构成威胁。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"会从地下重创载具；死亡后裂解出潜猎兽、食人魔和侵袭者。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:hohlfresser_spawnegg"
+			id: "7D5D000000000022"
+			rewards: [
+				{
+					id: "7D5D000000000023"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000024"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000025"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000026"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000027"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000028"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000029"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000002A"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000002B"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 灾厄"
+			tasks: [{
+				entity: "spore:hohlfresser"
+				id: "7D5D00000000002C"
+				type: "kill"
+				value: 2L
+			}]
+			title: "噬袭魔"
+			x: -15.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"两栖重型灾厄，会利用长舌、扑跃和水域机动控制目标，并拥有环境适应能力。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"会额外打击附近载具；死亡后裂解出深潜者、塞壬和审判者。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:gazen_spawnegg"
+			id: "7D5D00000000002D"
+			rewards: [
+				{
+					id: "7D5D00000000002E"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000002F"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000030"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000031"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000032"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000033"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000034"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000035"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000036"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 灾厄"
+			tasks: [{
+				entity: "spore:gazenbreacher"
+				id: "7D5D000000000037"
+				type: "kill"
+				value: 2L
+			}]
+			title: "凝袭魔"
+			x: -15.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"水域多肢灾厄，依靠巨大肢体和控制能力封锁水面及岸线；离开水域仍不可轻视。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"会额外压制附近载具；死亡后裂解出深潜者、塞壬和审判者。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:kraken_spawnegg"
+			id: "7D5D000000000038"
+			rewards: [
+				{
+					id: "7D5D000000000039"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000003A"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000003B"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000003C"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000003D"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000003E"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000003F"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000040"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000041"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 灾厄"
+			tasks: [{
+				entity: "spore:kraken"
+				id: "7D5D000000000042"
+				type: "kill"
+				value: 2L
+			}]
+			title: "沉渊魔"
+			x: -15.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"大型两栖攻城灾厄，具有多段肢体、强力近战和破舰级持续推进能力。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"会周期性重创载具；死亡后裂解出深潜者、塞壬和审判者。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:levi_spawnegg"
+			id: "7D5D000000000043"
+			rewards: [
+				{
+					id: "7D5D000000000044"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000045"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000046"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000047"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000048"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000049"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000004A"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000004B"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000004C"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 灾厄"
+			tasks: [{
+				entity: "spore:leviathan"
+				id: "7D5D00000000004D"
+				type: "kill"
+				value: 2L
+			}]
+			title: "破舰魔"
+			x: -15.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"空中轰炸型灾厄，会从高空投放危险生物炸弹；必须准备对空火力和掩体。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"会压制附近载具；死亡后裂解出邪灵和石像鬼。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:hinden_spawnegg"
+			id: "7D5D00000000004E"
+			rewards: [
+				{
+					id: "7D5D00000000004F"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000050"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000051"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000052"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000053"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000054"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000055"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000056"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000057"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 灾厄"
+			tasks: [{
+				entity: "spore:hindenburg"
+				id: "7D5D000000000058"
+				type: "kill"
+				value: 2L
+			}]
+			title: "菌械空堡"
+			x: -15.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"高速飞行灾厄，会盘旋、俯冲并从空中持续施压；灾厄适应与孢子爆发会强化周围菌群。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"会对载具造成巨额额外伤害；死亡后裂解出石像鬼、邪灵和食腐鹫。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:verfall_spawnegg"
+			id: "7D5D000000000059"
+			rewards: [
+				{
+					id: "7D5D00000000005A"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000005B"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000005C"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000005D"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000005E"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000005F"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000060"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000061"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000062"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 灾厄"
+			tasks: [{
+				entity: "spore:verfall"
+				id: "7D5D000000000063"
+				type: "kill"
+				value: 2L
+			}]
+			title: "朽翼魔"
+			x: -15.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"高阶近战指挥单位，能快速追击并以强力攻击突破防线。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得战术炮击；受伤有35%概率通过保育体呼叫菌骑士，同类共享15秒冷却；死亡还可能裂解出菌骑士。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:inquisitor_spawnegg"
+			id: "7D5D000000000064"
+			rewards: [
+				{
+					id: "7D5D000000000065"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000066"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000067"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000068"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 超进化体"
+			tasks: [{
+				entity: "spore:inquisitor"
+				id: "7D5D000000000069"
+				type: "kill"
+				value: 8L
+			}]
+			title: "审判者"
+			x: -13.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"擅长跃进和长舌攻击的超进化猎手，能够迅速缩短与目标的距离。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得战术炮击；受伤有35%概率通过保育体召来增援，同类共享15秒冷却；死亡裂解出1至3只畸尾婴。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:brotkatze_spawnegg"
+			id: "7D5D00000000006A"
+			rewards: [
+				{
+					id: "7D5D00000000006B"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000006C"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000006D"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000006E"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 超进化体"
+			tasks: [{
+				entity: "spore:brot"
+				id: "7D5D00000000006F"
+				type: "kill"
+				value: 8L
+			}]
+			title: "长舌魔"
+			x: -13.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"拥有范围近战、远程尖刺与高机动能力，会根据距离切换攻击方式。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得针对玩家、载具和固定防御的战术炮击能力。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:hollen_spawnegg"
+			id: "7D5D000000000070"
+			rewards: [
+				{
+					id: "7D5D000000000071"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000072"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000073"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000074"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 超进化体"
+			tasks: [{
+				entity: "spore:hollen"
+				id: "7D5D000000000075"
+				type: "kill"
+				value: 8L
+			}]
+			title: "坠狱兽"
+			x: -13.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"巨型地面超进化体，能够冲撞、践踏并以范围攻击破坏阵线。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得战术炮击；死亡后裂解出1至3只畸尾婴。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:groberfub_spawnegg"
+			id: "7D5D000000000076"
+			rewards: [
+				{
+					id: "7D5D000000000077"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000078"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000079"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000007A"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 超进化体"
+			tasks: [{
+				entity: "spore:grober"
+				id: "7D5D00000000007B"
+				type: "kill"
+				value: 8L
+			}]
+			title: "金刚兽"
+			x: -13.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"高速追猎型超进化体，擅长锁定、追逐和近距离爆发。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得战术炮击；受伤有35%概率通过保育体召唤追迹者，同类共享15秒冷却；死亡还可能裂解出追迹者。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:wendigo_spawnegg"
+			id: "7D5D00000000007C"
+			rewards: [
+				{
+					id: "7D5D00000000007D"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000007E"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000007F"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000080"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 超进化体"
+			tasks: [{
+				entity: "spore:wendigo"
+				id: "7D5D000000000081"
+				type: "kill"
+				value: 8L
+			}]
+			title: "林中鹿菌"
+			x: -13.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"重型近战超进化体，以高生命、强击退和正面冲阵能力著称。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得战术炮击；死亡后裂解出1只蛮兽和2只菌骑士。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:ogre_spawnegg"
+			id: "7D5D000000000082"
+			rewards: [
+				{
+					id: "7D5D000000000083"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000084"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000085"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000086"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 超进化体"
+			tasks: [{
+				entity: "spore:ogre"
+				id: "7D5D000000000087"
+				type: "kill"
+				value: 8L
+			}]
+			title: "食人魔"
+			x: -13.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"菌染施法者，可召唤利爪并使用远程法术控制战场。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得战术炮击；受伤有35%概率通过1至6个保育体召来灾厄村民系感染者，同类共享15秒冷却。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:hevoker_spawnegg"
+			id: "7D5D000000000088"
+			rewards: [
+				{
+					id: "7D5D000000000089"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000008A"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000008B"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000008C"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 超进化体"
+			tasks: [{
+				entity: "spore:hevoker"
+				id: "7D5D00000000008D"
+				type: "kill"
+				value: 8L
+			}]
+			title: "邪菌术士"
+			x: -13.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"由卫道士进一步突变的超进化远程单位，会利用重斧进行投掷和近战。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得针对玩家、载具和固定防御的战术炮击能力。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:hvindicator_spawnegg"
+			id: "7D5D00000000008E"
+			rewards: [
+				{
+					id: "7D5D00000000008F"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000090"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000091"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000092"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 超进化体"
+			tasks: [{
+				entity: "spore:hvindicator"
+				id: "7D5D000000000093"
+				type: "kill"
+				value: 8L
+			}]
+			title: "铁斧投手"
+			x: -13.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"实验室产生的疫病宿主，会通过接触和攻击扩大感染压力，适合优先远距离处理。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:plagued_spawnegg"
+			id: "7D5D000000000094"
+			rewards: [
+				{
+					id: "7D5D000000000095"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000096"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 实验体"
+			tasks: [{
+				entity: "spore:plagued"
+				id: "7D5D000000000097"
+				type: "kill"
+				value: 12L
+			}]
+			title: "疫病者"
+			x: -12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"高速近战实验体，以持续撕裂和追击攻击压制单一目标。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得针对玩家、载具和固定防御的战术炮击能力。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:lacerator_spawnegg"
+			id: "7D5D000000000098"
+			rewards: [
+				{
+					id: "7D5D000000000099"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000009A"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 实验体"
+			tasks: [{
+				entity: "spore:lacerator"
+				id: "7D5D00000000009B"
+				type: "kill"
+				value: 12L
+			}]
+			title: "撕裂者"
+			x: -12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"高耐久大型实验体，依靠庞大躯体与重击承受火力并突破防线。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得针对玩家、载具和固定防御的战术炮击能力。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:biobloob_spawnegg"
+			id: "7D5D00000000009C"
+			rewards: [
+				{
+					id: "7D5D00000000009D"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000009E"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 实验体"
+			tasks: [{
+				entity: "spore:biobloob"
+				id: "7D5D00000000009F"
+				type: "kill"
+				value: 12L
+			}]
+			title: "菌染憎恶"
+			x: -12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"小型伏击实验体，会寻找容器藏匿并在目标接近时突然出现。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:saugling_spawnegg"
+			id: "7D5D0000000000A0"
+			rewards: [
+				{
+					id: "7D5D0000000000A1"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000A2"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 实验体"
+			tasks: [{
+				entity: "spore:saugling"
+				id: "7D5D0000000000A3"
+				type: "kill"
+				value: 12L
+			}]
+			title: "畸尾婴"
+			x: -12.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"持盾近战进化体，能够用正面防御吸收攻击并保护后方菌群。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:knight_spawnegg"
+			id: "7D5D0000000000A4"
+			rewards: [
+				{
+					id: "7D5D0000000000A5"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000A6"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:knight"
+				id: "7D5D0000000000A7"
+				type: "kill"
+				value: 16L
+			}]
+			title: "菌骑士"
+			x: -10.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"防御型进化体，会主动接近并掩护其它感染单位，以坚固甲壳承担伤害。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:prot_spawnegg"
+			id: "7D5D0000000000A8"
+			rewards: [
+				{
+					id: "7D5D0000000000A9"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000AA"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:protector"
+				id: "7D5D0000000000AB"
+				type: "kill"
+				value: 16L
+			}]
+			title: "守护者"
+			x: -10.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"支援型进化体，会跟随受损菌群并使用自身携带的混合物提供战场支援。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:inebriater_spawnegg"
+			id: "7D5D0000000000AC"
+			rewards: [
+				{
+					id: "7D5D0000000000AD"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000AE"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:inebriater"
+				id: "7D5D0000000000AF"
+				type: "kill"
+				value: 16L
+			}]
+			title: "酗酒者"
+			x: -10.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"自爆型进化体，接近目标后膨胀并爆炸，必须在进入阵地前击杀。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:griefer_spawnegg"
+			id: "7D5D0000000000B0"
+			rewards: [
+				{
+					id: "7D5D0000000000B1"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000B2"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:griefer"
+				id: "7D5D0000000000B3"
+				type: "kill"
+				value: 16L
+			}]
+			title: "侵袭者"
+			x: -10.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"会膨胀并制造幻术体干扰判断的进化体，近距离仍具有直接攻击能力。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:braio_spawnegg"
+			id: "7D5D0000000000B4"
+			rewards: [
+				{
+					id: "7D5D0000000000B5"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000B6"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:braiomil"
+				id: "7D5D0000000000B7"
+				type: "kill"
+				value: 16L
+			}]
+			title: "舔舐者"
+			x: -10.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"高速跳跃进化体，会用飞扑迅速越过低矮防线并贴近目标。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:leaper_spawnegg"
+			id: "7D5D0000000000B8"
+			rewards: [
+				{
+					id: "7D5D0000000000B9"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000BA"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:leaper"
+				id: "7D5D0000000000BB"
+				type: "kill"
+				value: 16L
+			}]
+			title: "激跃者"
+			x: -10.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"高伤近战进化体，拥有撕裂与穿刺攻击，适合使用距离和控制手段应对。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:slasher_spawnegg"
+			id: "7D5D0000000000BC"
+			rewards: [
+				{
+					id: "7D5D0000000000BD"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000BE"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:slasher"
+				id: "7D5D0000000000BF"
+				type: "kill"
+				value: 16L
+			}]
+			title: "杀戮者"
+			x: -10.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"远程进化体，会向目标喷射感染性投射物并在安全距离持续输出。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得针对玩家、载具和固定防御的战术炮击能力。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:spitter_spawnegg"
+			id: "7D5D0000000000C0"
+			rewards: [
+				{
+					id: "7D5D0000000000C1"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000C2"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:spitter"
+				id: "7D5D0000000000C3"
+				type: "kill"
+				value: 16L
+			}]
+			title: "喷吐者"
+			x: -10.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"重型冲锋进化体，会蜷缩滚动并以尖刺冲撞目标。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:thorn_spawnegg"
+			id: "7D5D0000000000C4"
+			rewards: [
+				{
+					id: "7D5D0000000000C5"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000C6"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:thorn"
+				id: "7D5D0000000000C7"
+				type: "kill"
+				value: 16L
+			}]
+			title: "荆刺者"
+			x: -10.5d
+			y: 17.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"会饮用药剂强化自身并施加有害效果的进化体，战斗持续越久越危险。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:meph_spawnegg"
+			id: "7D5D0000000000C8"
+			rewards: [
+				{
+					id: "7D5D0000000000C9"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000CA"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:mephitic"
+				id: "7D5D0000000000CB"
+				type: "kill"
+				value: 16L
+			}]
+			title: "恶涎者"
+			x: -9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"高速猎犬型进化体，擅长追踪、包抄和持续贴身攻击。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:jagd_spawnegg"
+			id: "7D5D0000000000CC"
+			rewards: [
+				{
+					id: "7D5D0000000000CD"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000CE"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:jagd"
+				id: "7D5D0000000000CF"
+				type: "kill"
+				value: 16L
+			}]
+			title: "潜猎兽"
+			x: -9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"空中进化体，会盘旋寻找机会并从空中袭击地面目标。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得针对玩家、载具和固定防御的战术炮击能力。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:scavenger_spawnegg"
+			id: "7D5D0000000000D0"
+			rewards: [
+				{
+					id: "7D5D0000000000D1"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000D2"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:scavenger"
+				id: "7D5D0000000000D3"
+				type: "kill"
+				value: 16L
+			}]
+			title: "食腐鹫"
+			x: -9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"水生膨胀进化体，能在水域接近目标并以自身组织制造爆发性威胁。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:bloater_spawnegg"
+			id: "7D5D0000000000D4"
+			rewards: [
+				{
+					id: "7D5D0000000000D5"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000D6"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:bloater"
+				id: "7D5D0000000000D7"
+				type: "kill"
+				value: 16L
+			}]
+			title: "深潜者"
+			x: -9.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"大型复合进化体，兼具速度、耐久和强力近战，能够持续追击目标。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得战术炮击；受伤有35%概率通过保育体召来增援，同类共享15秒冷却。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:nuclea_spawnegg"
+			id: "7D5D0000000000D8"
+			rewards: [
+				{
+					id: "7D5D0000000000D9"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000DA"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:nuclea"
+				id: "7D5D0000000000DB"
+				type: "kill"
+				value: 16L
+			}]
+			title: "纳克拉维"
+			x: -9.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"保留卫道士近战习性的进化体，会以高伤斧击迅速突破薄弱目标。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:inf_vind_spawnegg"
+			id: "7D5D0000000000DC"
+			rewards: [
+				{
+					id: "7D5D0000000000DD"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000DE"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:inf_vindicator"
+				id: "7D5D0000000000DF"
+				type: "kill"
+				value: 16L
+			}]
+			title: "菌染卫道士"
+			x: -9.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"保留唤魔能力的进化体，会使用召唤攻击迫使目标移动。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:inf_evo_spawnegg"
+			id: "7D5D0000000000E0"
+			rewards: [
+				{
+					id: "7D5D0000000000E1"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000E2"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:inf_evoker"
+				id: "7D5D0000000000E3"
+				type: "kill"
+				value: 16L
+			}]
+			title: "菌染唤魔者"
+			x: -9.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"指挥型进化体，会发出咆哮呼叫或强化附近感染单位，应优先击杀。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得战术炮击；受伤有35%概率通过1至2个保育体召唤杀戮者或喷吐者，同类共享15秒冷却；死亡也会裂解出1至2只杀戮者或喷吐者。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:howler_spawnegg"
+			id: "7D5D0000000000E4"
+			rewards: [
+				{
+					id: "7D5D0000000000E5"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000E6"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:howler"
+				id: "7D5D0000000000E7"
+				type: "kill"
+				value: 16L
+			}]
+			title: "咆哮者"
+			x: -9.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"混合攻击型进化体，会在近战与特殊攻击间切换并施加强控制压力。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得针对玩家、载具和固定防御的战术炮击能力。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:gorgon_spawnegg"
+			id: "7D5D0000000000E8"
+			rewards: [
+				{
+					id: "7D5D0000000000E9"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000EA"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:gorgon"
+				id: "7D5D0000000000EB"
+				type: "kill"
+				value: 16L
+			}]
+			title: "戈耳工"
+			x: -9.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"伏击型进化体，擅长隐蔽接近、追踪和突然发动近战攻击。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:stalker_spawnegg"
+			id: "7D5D0000000000EC"
+			rewards: [
+				{
+					id: "7D5D0000000000ED"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000EE"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:stalker"
+				id: "7D5D0000000000EF"
+				type: "kill"
+				value: 16L
+			}]
+			title: "追迹者"
+			x: -7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"高耐久近战进化体，能以重击和强韧躯体承担正面作战任务。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:brute_spawnegg"
+			id: "7D5D0000000000F0"
+			rewards: [
+				{
+					id: "7D5D0000000000F1"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000F2"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:brute"
+				id: "7D5D0000000000F3"
+				type: "kill"
+				value: 16L
+			}]
+			title: "蛮兽"
+			x: -7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"飞行自爆进化体，会携带感染单位或俯冲投放威胁，必须保持对空警戒。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得针对玩家、载具和固定防御的战术炮击能力。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:busser_spawnegg"
+			id: "7D5D0000000000F4"
+			rewards: [
+				{
+					id: "7D5D0000000000F5"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000F6"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:busser"
+				id: "7D5D0000000000F7"
+				type: "kill"
+				value: 16L
+			}]
+			title: "邪灵"
+			x: -7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"不稳定爆炸型进化体，会接近目标后膨胀并释放危险效果。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得针对玩家、载具和固定防御的战术炮击能力。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:volatile_spawnegg"
+			id: "7D5D0000000000F8"
+			rewards: [
+				{
+					id: "7D5D0000000000F9"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000FA"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:volatile"
+				id: "7D5D0000000000FB"
+				type: "kill"
+				value: 16L
+			}]
+			title: "巫猎饕"
+			x: -7.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"化学支援进化体，会利用药剂与异常物质削弱敌人或改变战局。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:chemist_spawnegg"
+			id: "7D5D0000000000FC"
+			rewards: [
+				{
+					id: "7D5D0000000000FD"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D0000000000FE"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:chemist"
+				id: "7D5D0000000000FF"
+				type: "kill"
+				value: 16L
+			}]
+			title: "药剂师"
+			x: -7.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"电击与指挥型进化体，能利用导电攻击威胁聚集目标。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"受伤有35%概率通过1至2个保育体召来菌染研究员，同类共享15秒冷却。"
+				""
+				"&d【稀有战场档案】&r 导电者是唯一会自然掉落真菌档案（spore:documents）的感染生物：每次死亡仅有 &e0.1%&r 概率掉落 1 个。其他普通感染体与进化体均不会自然掉落该物品。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:conductor_spawnegg"
+			id: "7D5D000000000100"
+			rewards: [
+				{
+					id: "7D5D000000000101"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000102"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:conductor"
+				id: "7D5D000000000103"
+				type: "kill"
+				value: 16L
+			}]
+			title: "导电者"
+			x: -7.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"空中俯冲进化体，会从高处锁定目标并发动高速冲击。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得针对玩家、载具和固定防御的战术炮击能力。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:garg_spawnegg"
+			id: "7D5D000000000104"
+			rewards: [
+				{
+					id: "7D5D000000000105"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000106"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:gargoyle"
+				id: "7D5D000000000107"
+				type: "kill"
+				value: 16L
+			}]
+			title: "石像鬼"
+			x: -7.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"水陆两栖进化体，会建立水域活动范围、破坏船只并发起高速水中冲锋。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得针对玩家、载具和固定防御的战术炮击能力。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:naiad_spawnegg"
+			id: "7D5D000000000108"
+			rewards: [
+				{
+					id: "7D5D000000000109"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000010A"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 进化体"
+			tasks: [{
+				entity: "spore:naiad"
+				id: "7D5D00000000010B"
+				type: "kill"
+				value: 16L
+			}]
+			title: "塞壬"
+			x: -7.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"由感染生态产生的小型幼体，会四处搜索并在成长链中承担早期扩散角色。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:bairn_spawnegg"
+			id: "7D5D00000000010C"
+			rewards: [
+				{
+					id: "7D5D00000000010D"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000010E"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000010F"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000110"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 未知体"
+			tasks: [{
+				entity: "spore:bairn"
+				id: "7D5D000000000111"
+				type: "kill"
+				value: 12L
+			}]
+			title: "菌染幼体"
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"失败进化形成的不稳定个体，会在条件满足时转化为菌囊或菌主。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:scamper_spawnegg"
+			id: "7D5D000000000112"
+			rewards: [
+				{
+					id: "7D5D000000000113"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000114"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000115"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000116"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 未知体"
+			tasks: [{
+				entity: "spore:scamper"
+				id: "7D5D000000000117"
+				type: "kill"
+				value: 12L
+			}]
+			title: "窜扰者"
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"非传统战斗型菌群单位，会寻找合适位置扩散感染并参与生态建立。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得战术炮击；受伤有35%概率通过保育体召来基础感染者，同类共享15秒冷却。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:gastgaber_spawnegg"
+			id: "7D5D000000000118"
+			rewards: [
+				{
+					id: "7D5D000000000119"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000011A"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000011B"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000011C"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 未知体"
+			tasks: [{
+				entity: "spore:gastgaber"
+				id: "7D5D00000000011D"
+				type: "kill"
+				value: 12L
+			}]
+			title: "菌主"
+			x: -6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"隐匿伏击型未知体，会利用难以察觉的接近方式和突然攻击扰乱后方。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"联合基地尚未确认该个体存在额外变异。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:specter_spawnegg"
+			id: "7D5D00000000011E"
+			rewards: [
+				{
+					id: "7D5D00000000011F"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000120"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000121"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000122"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 未知体"
+			tasks: [{
+				entity: "spore:specter"
+				id: "7D5D000000000123"
+				type: "kill"
+				value: 12L
+			}]
+			title: "幽灵"
+			x: -6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"持镰战斗型未知体，兼具追击与范围压制能力，是高危险度游荡单位。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得战术炮击；受伤有35%概率通过1至5个保育体召唤杀戮者或喷吐者，同类共享15秒冷却；死亡也会裂解出1至5只杀戮者或喷吐者。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:reaper_spawnegg"
+			id: "7D5D000000000124"
+			rewards: [
+				{
+					id: "7D5D000000000125"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000126"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000127"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000128"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 未知体"
+			tasks: [{
+				entity: "spore:reaper"
+				id: "7D5D000000000129"
+				type: "kill"
+				value: 12L
+			}]
+			title: "收割者"
+			x: -6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"武装远程未知体，会使用弩和火力手段持续追击，并维持其活动区域。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得战术炮击；受伤有35%概率通过1至6个保育体召来灾厄村民系感染者，同类共享15秒冷却。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:vanguard_spawnegg"
+			id: "7D5D00000000012A"
+			rewards: [
+				{
+					id: "7D5D00000000012B"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000012C"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000012D"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D00000000012E"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 未知体"
+			tasks: [{
+				entity: "spore:vanguard"
+				id: "7D5D00000000012F"
+				type: "kill"
+				value: 12L
+			}]
+			title: "先兆者"
+			x: -6.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["16B4B7CA6F0D6E3E"]
+			description: [
+				"具有50点本体生命和300点机械装甲生命；会拆解配置表中的金属方块转化为装甲修复储备，休眠外壳可被附近普通感染者接管。"
+				""
+				"§6【联合基地已观测到的变异】§r"
+				"获得战术炮击；活化个体死亡后会在原地留下一个满状态、未激活的构造体外壳。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:construct_spawnegg"
+			id: "7D5D000000000130"
+			rewards: [
+				{
+					id: "7D5D000000000131"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000132"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000133"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+				{
+					id: "7D5D000000000134"
+					table_id: 7643116546314731526L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "联合基地敌情档案 · 未知体"
+			tasks: [{
+				entity: "spore:inf_contruct"
+				id: "7D5D000000000135"
+				type: "kill"
+				value: 12L
+			}]
+			title: "菌染构造体"
+			x: -6.0d
+			y: 13.0d
+		}
+		{
+			description: [
+				"“文件上的批准签名全部真实。这比伪造签名更糟。”"
+				"感染组织被正式纳入工业体系以后，生物质回收、肿瘤培养、孢子设备与手术技术形成了一条完整但危险的生产链。所有设备都应与生活区隔离。"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "spore:surgery_table"
+			id: "574AA4493E34F1D6"
+			rewards: [{
+				id: "0C849C63C2B71E04"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "327BBE2A0F83ECF5"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "科学部已经疯了"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["574AA4493E34F1D6"]
+			description: ["感染组织可以被拆解为营养、生物质、经验和矿物。回收不是净化；处理区仍应按生化危险区域管理。"]
+			hide_dependency_lines: false
+			icon: "kubejs:acid_etched_geode"
+			id: "26EE98AD7D4E6737"
+			rewards: [{
+				id: "72C318002C457D9F"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "79F4E5EE8229D473"
+				item: "kubejs:acid_etched_geode"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "尸骸炼金术"
+			x: -6.0d
+			y: -4.2d
+		}
+		{
+			dependencies: ["574AA4493E34F1D6"]
+			description: ["肿瘤体系把随机掉落改造成可控培养。不同培养基只改变工业路线，不改变其生物危险属性。"]
+			hide_dependency_lines: false
+			icon: "spore:tumor"
+			id: "38BE95C4F2162BC4"
+			rewards: [{
+				id: "63E3339CF7E2FECA"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "2DBD0BD024BEB45F"
+				item: "spore:tumor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "培养不是繁殖"
+			x: -3.0d
+			y: -4.2d
+		}
+		{
+			dependencies: ["574AA4493E34F1D6"]
+			description: ["CDU、容器、孵化器和低温罐把真菌样本从战利品变成可维护的工业对象。"]
+			hide_dependency_lines: false
+			icon: "spore:container"
+			id: "23655DCDEF8629DE"
+			rewards: [{
+				id: "68FFBDEA2AD84A7C"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "72D1849C2103A699"
+				item: "spore:container"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "给血肉装上机架"
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["574AA4493E34F1D6"]
+			description: ["手术台和注射体系跨过了研究样本与人体实验之间的最后一道线。"]
+			hide_dependency_lines: false
+			icon: "spore:surgery_table"
+			id: "5F0620BC9D0F5EAB"
+			rewards: [{
+				id: "29E338C80C102C53"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "3721F1928D8C9857"
+				item: "spore:surgery_table"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "我们合而为一"
+			x: 0.0d
+			y: -1.2d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理真菌感染：孢子的大脑组织、MEK的营养糊剂，生产真菌感染：孢子的脑组织残骸。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:brain_remnants"
+			id: "0C908C8D45C4499E"
+			rewards: [{
+				id: "1E406240041C5C57"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "689AFAA79F167C88"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "711DDD902419DD56"
+					item: "spore:brain_remnants"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "脑组织：营养糊回收"
+			x: -6.4d
+			y: -2.4d
+		}
+		{
+			description: [
+				"使用机械动力的机械搅拌机，将 1 个 Alex洞穴的卷曲蕨与 250 mB MEK营养糊剂常温搅拌。"
+				"卷曲蕨会完整返还，同时产生 50 mB 污染水，并有 10% 概率培育出 1 个蕨菜嫩芽。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:fiddlehead"
+			id: "55DC3CED333A4A44"
+			rewards: [{
+				id: "28EF03BB9F584896"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "597BE5E455AAC4AE"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5C793E09D760A938"
+					item: "alexscaves:fiddlehead"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "卷曲蕨：营养培养"
+			x: -4.8d
+			y: -2.4d
+		}
+		{
+			dependencies: ["55DC3CED333A4A44"]
+			description: [
+				"为机械搅拌机工作盆加热，将 4 个真菌感染：孢子的腐生质、1 个 Alex洞穴的卷曲蕨与 125 mB MEK营养糊剂混合。"
+				"完成加热培养后，可稳定获得 1 个腐烂蕨与 1 个蕨菜嫩芽。"
+			]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: "spore:rotten_fern"
+			id: "6722270015DBB21D"
+			rewards: [{
+				id: "10CD78E795063CCF"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 加热培养"
+			tasks: [
+				{
+					consume_items: false
+					id: "3ECE68B9E7570B5F"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0068D28891EB4242"
+					item: "spore:rotten_fern"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "卷曲蕨：腐化培养"
+			x: -4.8d
+			y: -1.6d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理任意腐蚀性真菌组织，生产机械动力：火炮的硝化火药。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "createbigcannons:nitropowder"
+			id: "3DF1E932DD7CDDA9"
+			rewards: [{
+				id: "1A6D991DD9569418"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "599A265D0C79D2D7"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "03C493EAF846FE7E"
+					item: "createbigcannons:nitropowder"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "聚合生物质：凝硝灌注"
+			x: -6.4d
+			y: -3.2d
+		}
+		{
+			description: ["使用机械动力的粉碎轮处理任意聚合生物质，生产机械动力：坦克防御的α钛粉，并获得机械动力：坦克防御的钛粉、机械动力：坦克防御的塑钢粉、MEK的下界合金粉。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:alpha_titanium_dust"
+			id: "41B13DA6A2313BEC"
+			rewards: [{
+				id: "0D1732961FE7D99C"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "407B737E368D1B87"
+					item: "create:crushing_wheel"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5E3ED6141F16A557"
+					item: "create_tank_defenses:alpha_titanium_dust"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "聚合生物质：稀有粉末回收"
+			x: -5.6d
+			y: -3.2d
+		}
+		{
+			description: ["使用机械动力的粉碎轮处理任意真菌躯体组织，生产MEK的污浊铁粉，并获得MEK的污浊金粉、MEK的污浊铜粉、MEK的污浊铅粉、MEK的污浊锇粉、MEK的污浊铀粉、MEK的污浊下界合金碎片。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:dirty_dust_iron"
+			id: "7A54E2DC47E5964A"
+			rewards: [{
+				id: "632A488DACC8368F"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "401651CC5314422F"
+					item: "create:crushing_wheel"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3E7400F888C45838"
+					item: "mekanism:dirty_dust_iron"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "感染残片：脏粉回收"
+			x: -6.4d
+			y: -1.6d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理任意感染组织、水，生产机械动力：附魔工业的液态经验。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:surgery_table"
+			id: "1E022A19F002C072"
+			rewards: [{
+				id: "03EEB57EEE04D8B4"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 阅读后确认"
+			tasks: [{
+				id: "2D2AAE6B50D99C2D"
+				title: "查阅工艺档案"
+				type: "checkmark"
+			}]
+			title: "感染残片：经验萃取"
+			x: -5.6d
+			y: -0.8d
+		}
+		{
+			description: ["使用MEK的化学注入室处理任意真菌躯体组织，生产联合基地的酸蚀晶簇。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:acid_etched_geode"
+			id: "548E27A6826B7E7F"
+			rewards: [{
+				id: "470E4993194ACBBE"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "1ECF774AC07DCE7E"
+					item: "mekanism:chemical_injection_chamber"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1F9E91F0458A42B0"
+					item: "kubejs:acid_etched_geode"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "躯体残片：酸蚀晶簇"
+			x: -5.6d
+			y: -2.4d
+		}
+		{
+			description: ["使用机械动力的粉碎轮处理联合基地的酸蚀晶簇，生产MEK的萤石矿晶体，并获得MEK的铁晶体、MEK的铜晶体、MEK的金晶体、MEK的锇晶体、MEK的铅晶体、MEK的铀晶体。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:fluorite_gem"
+			id: "5970B0989CA39727"
+			rewards: [{
+				id: "025822A9A98381B5"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "06A77F026CC133E0"
+					item: "create:crushing_wheel"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "67AE51B71A6400B0"
+					item: "mekanism:fluorite_gem"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "酸蚀晶簇：矿物回收"
+			x: -6.4d
+			y: -0.8d
+		}
+		{
+			description: ["使用机械动力的缠魂风扇处理任意腐败组织，生产海雪，并获得Alex洞穴的蛾鳞粉、Alex洞穴的富铁黏液球、南洋杉树脂、Alex洞穴的生物荧光质、Alex洞穴的浮空囊、Alex洞穴的粗赤钕、Alex洞穴的粗青钕。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:marine_snow"
+			id: "7C5A8272A1720369"
+			rewards: [{
+				id: "55769380C7A9D0B7"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "2BFB2EAE3FDB1413"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0021DF8FF6C72EE6"
+					item: "alexscaves:marine_snow"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "腐败生物质：缠魂异变"
+			x: -5.6d
+			y: 0.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理聚合物板、真菌感染：孢子的紫水晶粉，生产真菌感染：孢子的真菌化合物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:compound"
+			id: "1AE92B7D75391A6D"
+			rewards: [{
+				id: "75FBE8A308C0EA00"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "019621490AC6F5BB"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "425DE6D5FCD7FE1A"
+					item: "spore:compound"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "聚合物板：真菌化合物"
+			x: -6.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["23655DCDEF8629DE"]
+			description: ["使用机械动力的序列装配处理精致存储的机器外壳，生产真菌感染：孢子的CDU处理设备。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:cdu"
+			id: "564900545E648246"
+			rewards: [{
+				id: "4ED26175E7BF5C01"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "443061777BF1C41E"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5E7B04D8AF2D36E9"
+					item: "spore:cdu"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "CDU：序列装配"
+			x: 2.4d
+			y: -2.88d
+		}
+		{
+			dependencies: ["23655DCDEF8629DE"]
+			description: ["使用机械动力的序列装配处理真菌感染：孢子的真菌复合板，生产真菌感染：孢子的低温罐。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:ice_canister"
+			id: "7BEC04457ECBE991"
+			rewards: [{
+				id: "506E1EC5EFF52280"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "098FEBFCB6376249"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "791151F63697BE85"
+					item: "spore:ice_canister"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "低温罐：序列装配"
+			x: 2.4d
+			y: -2.08d
+		}
+		{
+			description: ["使用MEK的加压反应室处理该工艺登记的原料，生产MEK的生物燃料。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:bio_fuel"
+			id: "5434984BC0366339"
+			rewards: [{
+				id: "6A82B105CA013B86"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3D7426E60886E1FB"
+					item: "mekanism:pressurized_reaction_chamber"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3B7E0829C04FB7C3"
+					item: "mekanism:bio_fuel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "熟制躯干：加压回收"
+			x: 4.8d
+			y: 0.0d
+		}
+		{
+			description: ["使用MEK的加压反应室处理该工艺登记的原料，生产MEK的生物燃料。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:bio_fuel"
+			id: "2771D038EE1B79DF"
+			rewards: [{
+				id: "59FD1364AEF532E5"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "2A85D4350827C439"
+					item: "mekanism:pressurized_reaction_chamber"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1F3F0C99591E5515"
+					item: "mekanism:bio_fuel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "填充躯干：加压回收"
+			x: 4.8d
+			y: 0.8d
+		}
+		{
+			description: ["使用MEK的加压反应室处理该工艺登记的原料，生产MEK的生物燃料。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:bio_fuel"
+			id: "2D8A90B148037C92"
+			rewards: [{
+				id: "13AA85D77A898CB0"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "5DA39A42729E8C98"
+					item: "mekanism:pressurized_reaction_chamber"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1EB4E1FE5B5EF677"
+					item: "mekanism:bio_fuel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "腐败躯干：加压回收"
+			x: 4.8d
+			y: 1.6d
+		}
+		{
+			description: ["使用工作台 / 锻造台处理该工艺登记的原料，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:sicken_tumor"
+			id: "5185703C62AE3C31"
+			rewards: [{
+				id: "29C98A77708EB5A9"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "2B9E5518AFAAB7F5"
+				item: "spore:sicken_tumor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "病化肿瘤：基础培养"
+			x: -4.0d
+			y: -3.2d
+		}
+		{
+			description: ["使用工作台 / 锻造台处理该工艺登记的原料，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:calcified_tumor"
+			id: "1BFC3CDD68290E93"
+			rewards: [{
+				id: "211D7AE55CB6609F"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1E5701DCA37E3355"
+				item: "spore:calcified_tumor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钙化肿瘤：基础培养"
+			x: -3.2d
+			y: -3.2d
+		}
+		{
+			description: ["使用工作台 / 锻造台处理该工艺登记的原料，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:bile_tumor"
+			id: "3519B73ECC637115"
+			rewards: [{
+				id: "378EE369BE70D1FB"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1B962FDAB503EA23"
+				item: "spore:bile_tumor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "胆汁肿瘤：基础培养"
+			x: -2.4d
+			y: -3.2d
+		}
+		{
+			description: ["使用工作台 / 锻造台处理该工艺登记的原料，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:frozen_tumor"
+			id: "3706182F0F5B4AE3"
+			rewards: [{
+				id: "292FE6F0C75B9FBD"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1A81CAB95E1A00B6"
+				item: "spore:frozen_tumor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "冻结肿瘤：基础培养"
+			x: -4.0d
+			y: -1.7d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理真菌感染：孢子的腐蚀囊、MEK的营养糊剂，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:sicken_tumor"
+			id: "6A537F176D712488"
+			rewards: [{
+				id: "3650AAC938D75B6C"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "7B7EE4186F2D4C02"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "45C8097D50F08FDA"
+					item: "spore:sicken_tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "病化肿瘤：营养批量"
+			x: -3.2d
+			y: -1.7d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理真菌感染：孢子的脊柱碎片、MEK的营养糊剂，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:calcified_tumor"
+			id: "467C4247E9451C9E"
+			rewards: [{
+				id: "365172975B3C91C2"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "131839111574AB7E"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "05CB7525ED655E55"
+					item: "spore:calcified_tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "钙化肿瘤：营养批量"
+			x: -2.4d
+			y: -1.7d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理真菌感染：孢子的胆汁桶、MEK的营养糊剂，生产Minecraft的桶。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:bile_tumor"
+			id: "5144460C041F4FB5"
+			rewards: [{
+				id: "2D16BC03092CC845"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4F358F32399D9539"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4E199B9CF1A64141"
+					item: "spore:bile_tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "胆汁肿瘤：营养批量"
+			x: -4.0d
+			y: -0.2d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理真菌感染：孢子的低温罐、MEK的营养糊剂，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:frozen_tumor"
+			id: "3591C7BA6C591D16"
+			rewards: [{
+				id: "6C5C5BF3508087EE"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "5930AA9956196AAC"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "59B59BF27124076F"
+					item: "spore:frozen_tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "冻结肿瘤：营养批量"
+			x: -3.2d
+			y: -0.2d
+		}
+		{
+			description: ["使用工作台 / 锻造台处理该工艺登记的原料，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:tumor"
+			id: "56E669D8E83488DA"
+			rewards: [{
+				id: "454E867BDC96D5F1"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "25DD0C2D82A66EDD"
+				item: "spore:tumor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "普通肿瘤：分裂培养"
+			x: -2.4d
+			y: -0.2d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理真菌感染：孢子的肿瘤、MEK的营养糊剂，生产环境污染的污染水。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:tumor"
+			id: "01E7E7C9F65BADCB"
+			rewards: [{
+				id: "19C2836F48EE40D5"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "07A9E32B8BFAE785"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "156E984292C0F40C"
+					item: "spore:tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "普通肿瘤：污染水培养"
+			x: -4.0d
+			y: 1.3d
+		}
+		{
+			description: ["使用MEK的加压反应室处理该工艺登记的原料，生产真菌感染：孢子的肿瘤。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:tumor"
+			id: "29BD4B25799E8728"
+			rewards: [{
+				id: "22CD9EA959928328"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "50A9C09F8CE08AEB"
+					item: "mekanism:pressurized_reaction_chamber"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4CB0E0B84D2B5903"
+					item: "spore:tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "普通肿瘤：加压培养"
+			x: -3.2d
+			y: 1.3d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理真菌感染：孢子的肿瘤、真菌感染：孢子的生物质，生产真菌感染：孢子的肿瘤。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:tumor"
+			id: "1CF85B555D91270A"
+			rewards: [{
+				id: "51349E27D9653DA7"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "616BC55847C65755"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "64AEAA66AB04C960"
+					item: "spore:tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "电弧培养基：真菌生物质"
+			x: -2.4d
+			y: 1.3d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理真菌感染：孢子的肿瘤、MEK的生物燃料，生产真菌感染：孢子的肿瘤。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:tumor"
+			id: "268170CBD5EC902E"
+			rewards: [{
+				id: "7DF579C7EB64C1E3"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "2A021C2A56AC0BE1"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "5B57DA4CEADD9973"
+					item: "spore:tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "电弧培养基：生物燃料"
+			x: -4.0d
+			y: 2.8d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理真菌感染：孢子的肿瘤、毒膏，生产真菌感染：孢子的肿瘤。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:tumor"
+			id: "526A2AA8C2E78FE7"
+			rewards: [{
+				id: "156A04E7480F9CFA"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "183066E9B3D6B13A"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "14885C71E6FC9121"
+					item: "spore:tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "电弧培养基：毒膏"
+			x: -3.2d
+			y: 2.8d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理真菌感染：孢子的肿瘤、海雪，生产真菌感染：孢子的肿瘤。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:tumor"
+			id: "68534B7816294152"
+			rewards: [{
+				id: "584CBBDF5BB68B76"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "53CD9E7A40661D04"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "262D3AA89D66602C"
+					item: "spore:tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "电弧培养基：海雪"
+			x: -2.4d
+			y: 2.8d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理真菌感染：孢子的肿瘤、鸟粪，生产真菌感染：孢子的肿瘤。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:tumor"
+			id: "030559277CDE90AA"
+			rewards: [{
+				id: "6BDDFA5B0A3E2163"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "3A10C824A98A1F43"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "17A38F39A507E0D4"
+					item: "spore:tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "电弧培养基：鸟粪"
+			x: -4.0d
+			y: 4.8d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理真菌感染：孢子的肿瘤、Alex洞穴的蓝色明胶，生产真菌感染：孢子的肿瘤。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:tumor"
+			id: "23D764AA92E51B5F"
+			rewards: [{
+				id: "37E4C6C5E43FA89E"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "00BCFCD5EBE43352"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "6913607A6870C2B8"
+					item: "spore:tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "电弧培养基：蓝色明胶"
+			x: -3.2d
+			y: 4.8d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理真菌感染：孢子的肿瘤、Alex洞穴的粉红色明胶，生产真菌感染：孢子的肿瘤。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:tumor"
+			id: "792C413C703AC3BE"
+			rewards: [{
+				id: "471F2A528561291E"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "2C5ED3174D11972E"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "0EB114BF60C42D43"
+					item: "spore:tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "电弧培养基：粉色明胶"
+			x: -2.4d
+			y: 4.8d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理真菌感染：孢子的肿瘤、Alex洞穴的黄色明胶，生产真菌感染：孢子的肿瘤。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:tumor"
+			id: "7E976969053A41CA"
+			rewards: [{
+				id: "6D8A6E129FFB17E8"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "2243C86EDA313A3D"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "5B9588D538A25466"
+					item: "spore:tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "电弧培养基：黄色明胶"
+			x: -4.0d
+			y: 6.3d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理真菌感染：孢子的肿瘤、Alex洞穴的绿色明胶，生产真菌感染：孢子的肿瘤。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:tumor"
+			id: "7A6CA46436FC56D5"
+			rewards: [{
+				id: "1710F57D6FFCAD50"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "0641B2F577D686C4"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "6CB8E9985438282D"
+					item: "spore:tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "电弧培养基：绿色明胶"
+			x: -3.2d
+			y: 6.3d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理真菌感染：孢子的肿瘤、Alex洞穴的红色明胶，生产真菌感染：孢子的肿瘤。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:tumor"
+			id: "722FF567E35FAA8D"
+			rewards: [{
+				id: "5ECCA33AF88DAEE1"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "53AE60CCED23AAD2"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "51D9921FE6582B2A"
+					item: "spore:tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "电弧培养基：红色明胶"
+			x: -2.4d
+			y: 6.3d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理真菌感染：孢子的肿瘤、焦糖，生产真菌感染：孢子的肿瘤。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:tumor"
+			id: "323EDEBD015E094F"
+			rewards: [{
+				id: "41E2FBC75E60E712"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "2B32959DDBB37026"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "1403BBFEFF84CC2B"
+					item: "spore:tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "电弧培养基：焦糖"
+			x: -4.0d
+			y: 7.8d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理真菌感染：孢子的肿瘤、机械动力：附属电气的生物质颗粒，生产真菌感染：孢子的肿瘤。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:tumor"
+			id: "2F6E235897061147"
+			rewards: [{
+				id: "37E2AFB695A2BDD5"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "57933B58CA871DBC"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "2B117711AD1AD4BB"
+					item: "spore:tumor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "电弧培养基：生物质颗粒"
+			x: -3.2d
+			y: 7.8d
+		}
+		{
+			dependencies: ["23655DCDEF8629DE"]
+			description: ["使用联合工业设备处理该工艺登记的原料，生产真菌感染：孢子的生物培养装置。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:zoaholic"
+			id: "775BB23FA385B85B"
+			rewards: [{
+				id: "653859CCB413B88A"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "17F472F8B327A316"
+				item: "spore:zoaholic"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Zoaholic：动力合成"
+			x: 3.6d
+			y: -2.88d
+		}
+		{
+			dependencies: ["23655DCDEF8629DE"]
+			description: ["使用联合工业设备处理该工艺登记的原料，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:container"
+			id: "150BDC2C8BD36A70"
+			rewards: [{
+				id: "33901FA65FE18A75"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "609708838A7B303D"
+				item: "spore:container"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "培养容器：动力合成"
+			x: 2.4d
+			y: -1.28d
+		}
+		{
+			dependencies: ["23655DCDEF8629DE"]
+			description: ["使用联合工业设备处理该工艺登记的原料，生产真菌感染：孢子的培养箱。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:incubator"
+			id: "67A659CE5C761E4E"
+			rewards: [{
+				id: "1831DE0958BBFFD3"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "6E3005CF1C01D11B"
+				item: "spore:incubator"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "孵化器：动力合成"
+			x: 3.6d
+			y: -2.08d
+		}
+		{
+			description: ["使用联合工业设备处理该工艺登记的原料，生产真菌感染：孢子的手术台。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:surgery_table"
+			id: "7AC2414CD0889EDA"
+			rewards: [{
+				id: "1E59C5597D9D34DA"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "35E989127A2F8126"
+				item: "spore:surgery_table"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "手术台：动力合成"
+			x: 2.4d
+			y: -0.48d
+		}
+		{
+			dependencies: ["23655DCDEF8629DE"]
+			description: ["使用联合工业设备处理该工艺登记的原料，生产真菌感染：孢子的强化门。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:reinforced_door"
+			id: "42D0FFDC4AEF8207"
+			rewards: [{
+				id: "25840B10CDC8BD4F"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "070863D135199ED4"
+				item: "spore:reinforced_door"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "强化门：动力合成"
+			x: 3.6d
+			y: -1.28d
+		}
+		{
+			dependencies: ["23655DCDEF8629DE"]
+			description: ["使用工作台 / 锻造台处理该工艺登记的原料，生产真菌感染：孢子的冰封强化门。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:frozen_reinforced_door"
+			id: "6F57605099F18B0D"
+			rewards: [{
+				id: "3BF077F394A69568"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "2A5B87D843B0719D"
+				item: "spore:frozen_reinforced_door"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "冻结强化门"
+			x: 3.6d
+			y: 0.8d
+		}
+		{
+			dependencies: ["23655DCDEF8629DE"]
+			description: ["使用工作台 / 锻造台处理该工艺登记的原料，生产真菌感染：孢子的锈蚀强化门。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:rusted_reinforced_door"
+			id: "05024C3E0AADE701"
+			rewards: [{
+				id: "1BB4CC201885E204"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "392D818C3AC82FBB"
+				item: "spore:rusted_reinforced_door"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "锈蚀强化门"
+			x: 3.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["23655DCDEF8629DE"]
+			description: ["使用高炉处理真菌感染：孢子的冰封强化门，生产真菌感染：孢子的强化门。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:reinforced_door"
+			id: "71D89EFB4990B518"
+			rewards: [{
+				id: "4AC924D9C5A8723A"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "051D6A5644FA0C75"
+					item: "minecraft:blast_furnace"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1703F21784F5D06A"
+					item: "spore:reinforced_door"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "冻结门：解冻回收"
+			x: 4.56d
+			y: -0.8d
+		}
+		{
+			description: [
+				"使用机械动力的机械搅拌机，以 Alex洞穴 洞穴酸液处理多种感染方块，可以回收酸蚀晶簇，并产生需要继续治理的污染废水。"
+				"深板岩、泥土、末地石、砂砾、下界岩、沙、灵魂沙、砖石、黏土与实验室感染建材等都属于这套回收协议；具体可处理方块以 JEI 中的当前配方为准。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:acid_etched_geode"
+			id: "39AC7324EE5C3EE8"
+			rewards: [{
+				id: "3EA1CCA972709772"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4A89E8CEEDD3BFC8"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "05037493FA177C5A"
+					item: "kubejs:acid_etched_geode"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "污染废墟：酸蚀回收"
+			x: -5.6d
+			y: -1.6d
+		}
+		{
+			description: [
+				"使用机械动力的机械搅拌机处理MEK的营养糊剂，生产真菌感染：孢子的生物质。"
+				"孢子污染可以被送入工业处理，但接入回收线前应先隔离污染源并规划管线。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:biomass"
+			id: "74733E5FADB30207"
+			rewards: [{
+				id: "7B7EE2EBCF5242E4"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "2F1B7C909E0BBF3D"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1953594E14EEB270"
+					item: "spore:biomass"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "孢子云：工业生物质"
+			x: 4.8d
+			y: -2.4d
+		}
+		{
+			description: [
+				"使用MEK的加压反应室处理该工艺登记的原料，生产真菌感染：孢子的生物质。"
+				"孢子污染可以被送入工业处理，但接入回收线前应先隔离污染源并规划管线。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:biomass"
+			id: "52483BC8885678C0"
+			rewards: [{
+				id: "0A7A5E0E24C48679"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "1A3DC5132C6FCA36"
+					item: "mekanism:pressurized_reaction_chamber"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1E734EF136B96359"
+					item: "spore:biomass"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "孢子云：加压培养"
+			x: 4.8d
+			y: -1.6d
+		}
+		{
+			description: [
+				"使用沉浸工程的挤压机处理环境污染的孢子云，生产真菌感染：孢子的生物质。"
+				"孢子污染可以被送入工业处理，但接入回收线前应先隔离污染源并规划管线。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:biomass"
+			id: "09C2874EBB2F2B86"
+			rewards: [{
+				id: "5E492B2A65EA1463"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_squeezer"
+					criterion: ""
+					id: "0B7B0680E0A7AD81"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "41A46BAE73B40C9D"
+					item: "spore:biomass"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "孢子云：工业挤压回收"
+			x: 5.44d
+			y: -0.8d
+		}
+		{
+			description: [
+				"“生物危害控制预警：严禁将使用过的注射器与常规医疗物资混放。我们已经为这条规定付过足够多的学费。”"
+				"空注射器可以从携带突变样本的感染体上抽取血液，也可以从已经发生突变的真菌装备上移除样本。注射枪则允许在更安全的距离完成采样或投送针剂。"
+				"样本既能用于装备突变，也能直接作用于生物体；后者通常会伴随菌丝感染风险。"
+			]
+			hide_dependency_lines: false
+			icon: "spore:syringe"
+			id: "7AFF19254D19A791"
+			rewards: [{
+				id: "5FF097B362259A46"
+				type: "xp"
+				xp: 8
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "3AC5121CBD6D0972"
+				item: "spore:syringe"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "致命抽吸"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: [
+				"不是所有感染体都携带同一种突变样本。工程部已经把可采样目标整理进配方与物品索引；携带空注射器或注射枪进行采样前，先确认你真正需要哪一种血液。"
+				"样本宿主会随着真菌生态调整而变化，因此本档案不固定怪物名单；JEI 中的当前样本来源记录具有更高优先级。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "spore:syringe_gun"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4874B77E84010A57"
+			rewards: [{
+				id: "776E05EDAF554B4E"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "20F6BF364E4045FD"
+				item: {
+					Count: 1
+					id: "spore:syringe_gun"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "屠宰清单"
+			x: -0.5d
+			y: 1.32d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: ["用于武器突变。命中目标时可以抽取生命反哺持有者，但武器会牺牲一部分直接破坏力；直接注射时提供恢复效果，同时带来感染风险。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:vampiric_syringe"
+			id: "517C6DBCD4312AEA"
+			rewards: [{
+				id: "157E300FC397E68B"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "5B63E7164B88189A"
+				item: "spore:vampiric_syringe"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "摄元样本"
+			x: -0.5d
+			y: 2.32d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: ["用于武器突变。让武器获得更强的击退与沉重冲击，但会牺牲攻击节奏；直接注射时提供短暂抗性，同时带来感染风险。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:calcified_syringe"
+			id: "18D24904F4804128"
+			rewards: [{
+				id: "16F244E0CBC3B569"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "09BDA98056AA5B25"
+				item: "spore:calcified_syringe"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钙化样本"
+			x: -0.5d
+			y: 3.32d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: ["用于武器突变。战斗中可能以更快的饥饿消耗换取力量、速度或补给反馈；直接注射也会短暂强化机体，同时带来感染风险。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:bezerk_syringe"
+			id: "1E1389B24A78A958"
+			rewards: [{
+				id: "6A4DDFF0B13FB2E0"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "1FA929430F1F4C5D"
+				item: "spore:bezerk_syringe"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "狂暴样本"
+			x: -0.5d
+			y: 4.32d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: ["用于武器突变。攻击会向伤口注入毒性组织，但武器自身磨损会明显加重；直接注射会造成中毒并伴随感染。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:toxic_syringe"
+			id: "3E23FF0351C46A0A"
+			rewards: [{
+				id: "3F3A5FED60CB979C"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "1ECDD4F565B020DA"
+				item: "spore:toxic_syringe"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "剧毒样本"
+			x: -0.5d
+			y: 5.32d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: ["用于武器突变。攻击会向目标施加腐败与凋零性质的伤害，同时加速武器磨损；直接注射同样会伤害宿主并伴随感染。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:rotten_syringe"
+			id: "6C16E9F39968B5C0"
+			rewards: [{
+				id: "5B9AAFF5C86697B7"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "46316396255C4C7B"
+				item: "spore:rotten_syringe"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "腐化样本"
+			x: -0.5d
+			y: 6.32d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: ["用于防具突变。让防具形成更厚重的生物装甲，提高正面防护，但会拖慢穿戴者的机动；直接注射可提供额外缓冲，同时带来感染风险。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:reinforced_syringe"
+			id: "032FE5FAA06E721B"
+			rewards: [{
+				id: "46B0392346A343A3"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "6A426C5007DFAA1C"
+				item: "spore:reinforced_syringe"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "强壮样本"
+			x: -0.5d
+			y: 7.32d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: ["用于防具突变。以部分基础防护换取韧性与机动能力；直接注射时提供抗性，同时带来感染风险。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:skeletal_syringe"
+			id: "57B3909324AD186D"
+			rewards: [{
+				id: "0560DB0F4D2F47DA"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "4202456898DD675E"
+				item: "spore:skeletal_syringe"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "骨刺样本"
+			x: -0.5d
+			y: 8.32d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: ["用于防具突变。显著改善水下机动与适应性，但会让穿戴者更畏惧高温与火焰；直接注射可提供水下呼吸，同时带来感染风险。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:drowned_syringe"
+			id: "2115FC09CB53D24C"
+			rewards: [{
+				id: "6D47892613E3FD67"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "3E288F03166E6706"
+				item: "spore:drowned_syringe"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "渊流样本"
+			x: -0.5d
+			y: 9.32d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: ["用于防具突变。降低火焰威胁，并让近身反击带上灼烧性质，但防具受到攻击时会付出更高的耐久代价；直接注射可提供耐火能力，同时带来感染风险。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:charred_syringe"
+			id: "6B491EF35D55A788"
+			rewards: [{
+				id: "358136E56F06AAB5"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "07EFB0C205CD6F9F"
+				item: "spore:charred_syringe"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "焦化样本"
+			x: -0.5d
+			y: 10.32d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: [
+				"共生试剂可以作用于真菌武器与防具，使其获得“共生重塑”性质：当宿主处于孢子共生状态时，受损装备能够自行恢复。"
+				"它同时是其余高级试剂的基础。所有试剂都有附带真菌诅咒的风险——这些技术从来没有真正意义上的“安全版本”。"
+			]
+			hide_dependency_lines: false
+			icon: "spore:symbiotic_reagent"
+			id: "78CB073AF0EF348B"
+			rewards: [{
+				id: "7DC297288D20A82E"
+				type: "xp"
+				xp: 6
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "4A4DE91C76EFF078"
+				item: "spore:symbiotic_reagent"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "寄生契约"
+			x: 0.6d
+			y: 1.2d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: ["可作用于真菌武器与防具，使受损装备能够吞食肉类进行修复；用于头部装备时，还会把战斗中的捕食行为转化为额外饱食反馈。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:voracious_reagent"
+			id: "270E2B5C2D796CCB"
+			rewards: [{
+				id: "4C1D4D53F92FBE68"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "2387B16666AC58C3"
+				item: "spore:voracious_reagent"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "贪食试剂"
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: ["用于真菌武器，使攻击带上腐蚀性，削弱目标的装甲并持续侵蚀防护。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:corrosive_reagent"
+			id: "12AC6BAE26B61D7F"
+			rewards: [{
+				id: "4D67E59697C62EA8"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "1DB96483EDC20CFF"
+				item: "spore:corrosive_reagent"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "腐蚀试剂"
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: ["用于真菌武器，使攻击积累冻结并强化对真菌目标的低温压制能力。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:cryogenic_reagent"
+			id: "2B81E870A8FA490C"
+			rewards: [{
+				id: "4221D167D71A9B86"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "465F0C8850AD2C57"
+				item: "spore:cryogenic_reagent"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "低温试剂"
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: ["用于真菌武器，使攻击附带胆汁污染，压低目标的机动、攻击节奏与作战能力。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:gastric_reagent"
+			id: "064E8339DBAF12F8"
+			rewards: [{
+				id: "5C55E8A89759417C"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "6324436935AF0395"
+				item: "spore:gastric_reagent"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "胃液试剂"
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7AFF19254D19A791"]
+			description: ["用于真菌防具，使攻击穿戴者的敌人受到反伤，并可能被毒性或腐蚀性组织继续侵蚀。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:serrated_reagent"
+			id: "46A87C2AB51D7CB7"
+			rewards: [{
+				id: "6AB3D88ABA3BABB3"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "7A09DE013ED5B025"
+				item: "spore:serrated_reagent"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "锯齿试剂"
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			description: [
+				"试剂强化不是常规附魔。任何一种试剂都可能同时留下真菌诅咒：武器可能反过来帮助感染体扩散或进化，防具也可能在受击时把异常状态倒灌给穿戴者。"
+				"在把一件高价值活体装备送进这套体系之前，先接受最坏结果：你可能得到一件必须封存而不是继续使用的成品。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:cryogenic_reagent"
+			id: "6E825E3B0A34FF1B"
+			rewards: [{
+				id: "484790D0E71B1306"
+				type: "xp"
+				xp: 6
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "02B5F23E0374E513"
+				item: "spore:cryogenic_reagent"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "排异反应"
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			description: [
+				"高阶真菌器官是禁忌技术的重要样本来源。不要因为它们能进入配方，就把获取过程当成普通采集任务。"
+				"可以通过精神隶属器定位现存的真菌心智。"
+				"&4但是！尝试饲喂心智并获取材料是非常危险的行为！&r"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "spore:zoaholic"
+				tag: { }
+			}
+			id: "1B7BF552B21EBDB9"
+			rewards: [{
+				id: "08D9B4AE54113D8A"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "407DB943FA31CEE4"
+				item: "spore:zoaholic"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Proto Finder 3000"
+			x: 4.8d
+			y: -3.52d
+		}
+		{
+			dependencies: [
+				"23655DCDEF8629DE"
+				"6E825E3B0A34FF1B"
+			]
+			description: ["感染组织现在拥有回收、培养、设备、手术与共生接口。工程部已经证明这些技术可以规模化；伦理委员会没有证明它们应该规模化。"]
+			hide_dependency_lines: false
+			icon: "spore:living_core"
+			id: "5A8C414326240F98"
+			rewards: [{
+				id: "22AE750A90FDBF60"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "生物工业实验记录"
+			tasks: [{
+				consume_items: false
+				id: "1842F6D82345ACFD"
+				item: "spore:living_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "血肉已经进入流水线"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"【培养室】一份发酵蜘蛛眼与 300 mB 营养糊可得到两份蜘蛛眼。Create、IE 与 Mekanism 是平行处理方案，不必串成一条线。"
+				"Mekanism 氧气作为循环气氛等量返还。动物圈也可收纳蜘蛛与洞穴蜘蛛，为线等物资提供辅助来源。"
+			]
+			hide_text_until_complete: false
+			icon: "minecraft:spider_eye"
+			id: "118F64288715D7F1"
+			optional: true
+			rewards: [{
+				id: "002A78E18D9365BB"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "121EFEFD1E23E6CB"
+				item: "minecraft:spider_eye"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "蜘蛛眼培养"
+			x: 18.5d
+			y: -3.0d
+		}
+		{
+			description: [
+				"【生化资源处】Spore 生物质可按机器能力转成 Mekanism 生物燃料。IE 工业破碎稳定高产，Create 破碎有概率副产，基础设备则有不同损耗。"
+				"海带另有玻璃罩、PRC 与搅拌培养，适合补充基础生物资源；不要把不同机器的产率混为一谈。"
+			]
+			hide_text_until_complete: false
+			icon: "mekanism:bio_fuel"
+			id: "5BB38EF51F673C50"
+			optional: true
+			rewards: [{
+				id: "138134C30A1A90F4"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "5190BDF05D369F93"
+				item: "mekanism:bio_fuel"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "生物质燃料化"
+			x: 2.0d
+			y: -6.0d
+		}
+	]
+	title: "Spore 感染生态与生物工程"
+}

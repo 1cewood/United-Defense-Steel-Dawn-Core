@@ -1,0 +1,4936 @@
+{
+	autofocus_id: "032B9726D5AD659C"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "64D46D94DC36B38C"
+	group: "2C1B69DFBD56CDDD"
+	icon: "superbwarfare:vehicle_assembling_table"
+	id: "64D46D94DC36B38C"
+	order_index: 3
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"载具修复泡沫胶囊可修复 SBW 与龙之崛起的存活受损载具。右键释放，半径 8 格，每辆恢复最大生命的 15%，冷却 60 秒；范围内玩家获得 30 秒抗火、40 点伤害吸收和缓慢 I。空放也消耗。"
+				"载具修复泡沫发生器接 FE 后持续耗电 128 FE/t，内部缓冲 12,800 FE。每 5 秒在 5×5×5 格内优先修理最近的受损载具，最多 4 台，各恢复最大生命的 5%。空手右键查看储能。"
+			]
+			icon: "kubejs:vehicle_repair_foam_capsule"
+			id: "032B9726D5AD659C"
+			shape: "square"
+			tasks: [{
+				id: "1F3C3962DA1D7CA6"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "野外抢修与车库维修"
+			x: 7.4d
+			y: -16.1d
+		}
+		{
+			description: [
+				"主手持凭证在载具 3 格内右键空气绑定最近符合条件的目标。附近没有载具时普通右键会清空绑定；潜行右键空气才是索赔。"
+				"普通证限最大生命不超过 800 的载具。50% 概率失效，仅补一张空白普通证；成功召回同款空货舱、零电量载具。pro 记录适用弹药，每种至多 128、合计至多 512，不保其他货物与弹药附加 NBT。"
+			]
+			icon: "kubejs:vehicle_insurance_voucher_basic"
+			id: "4B88074AFBD66B85"
+			shape: "square"
+			tasks: [{
+				id: "2C1AC562D74271FD"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "普通投保与 pro 投保"
+			x: 9.8d
+			y: -16.1d
+		}
+		{
+			description: [
+				"现代箭：BOCEK 专用通用箭矢。"
+				"碳素强化箭：高强度碳素箭体，拥有更高伤害与弹速。"
+				"钨合金助推箭：重型高穿甲箭矢，弹速较低且射击扰动巨大。"
+				"贫铀箭：高伤害重型箭矢，具有极高爆头倍率。"
+				"铅重头助推箭：极慢速重型箭矢，以高基础伤害换取弹道性能。"
+				"轻质钛钢强化箭：由轻质钛钢强化的高速碳素箭。"
+				"充能水晶箭：以充能赛特斯石英作为箭头的能量箭矢。"
+				"充能红石水晶箭：以充能红石水晶作为箭头的高伤害能量箭矢。"
+				"湮灭箭：以反物质弹丸为箭头的终局湮灭箭矢。"
+			]
+			icon: "kubejs:modern_arrow"
+			id: "0886A19F177A2361"
+			shape: "square"
+			tasks: [{
+				id: "2DFCD0BE875707FD"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "BOCEK 箭矢 · 弹体与材料"
+			x: 12.2d
+			y: -16.1d
+		}
+		{
+			description: [
+				"高爆箭：命中实体或方块时爆炸，腰射降低单枚爆炸伤害。"
+				"强冷箭：瞄准命中：冻伤 VI（10 秒）。腰射命中：冻伤 I（2 秒）。"
+				"酸蚀箭：瞄准命中：盔甲腐蚀 VI（60 秒）。腰射命中：盔甲腐蚀 II（15 秒）。"
+				"电击箭：瞄准命中：电击 VI（60 秒）。腰射命中：电击 II（15 秒）。"
+				"创伤箭：瞄准命中：创伤 II（120 秒）。腰射命中：创伤 I（12 秒）。"
+				"烟雾箭：每枚弹体在落点释放烟雾。直击施加黑暗：瞄准 60 秒，腰射 6 秒。"
+				"布雷箭：命中任意方块面布雷。瞄准部署 TM-62，腰射部署 BLU-43。"
+				"丛林猛兽信标箭：瞄准召唤撼地龙，腰射召唤阔鼻迅猛龙。恐龙归射手所有，受附近同类数量限制。"
+				"深海卫队信标箭：瞄准召唤一名深潜者法师和两名骑士。腰射每枚命中有 50% 概率召唤一名深潜者。"
+			]
+			icon: "kubejs:high_explosive_arrow"
+			id: "660C8BDE23B96B36"
+			shape: "square"
+			tasks: [{
+				id: "1E322CD5BB9B8895"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "BOCEK 箭矢 · 特殊效果与信标"
+			x: 14.6d
+			y: -16.1d
+		}
+		{
+			description: ["玻璃瓶居中，四角放南洋杉树脂，四边放聚合物板。也可用硬质合金原粉、盐粉、钢粉和玻璃瓶无序合成。"]
+			icon: "kubejs:vehicle_repair_foam_capsule"
+			id: "08EBFE28A29892A2"
+			shape: "square"
+			tasks: [{
+				id: "6529906B30DB19A8"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "维修胶囊 · 工作台"
+			x: 7.4d
+			y: -13.3d
+		}
+		{
+			description: [
+				"充电站是一个为本模组载具和炮塔无线提供电力的方块，既可以用燃料发电，也可以接收其他模组产生的电力"
+				"无线充电范围默认是以充电站为中心半径8格"
+			]
+			id: "269D92436DEF89DC"
+			rewards: [{
+				id: "6311530CC3803318"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "072EC260B078D054"
+				item: "superbwarfare:charging_station"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 1.5d
+			y: -7.5d
+		}
+		{
+			description: [
+				"制作各种载具(飞机,汽车,战车等),防御装置，战车可以提供部分防护能力"
+				"建议用电力系列防御炮塔，"
+				""
+				"&m（个人感觉飞机真难开）&r"
+			]
+			id: "19CFA02132048E86"
+			rewards: [{
+				id: "75D3E60F4B52143B"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "03F45C4C527246B0"
+				item: "superbwarfare:vehicle_assembling_table"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 1.5d
+			y: -6.5d
+		}
+		{
+			description: ["直接右键,没有弹夹"]
+			id: "1F0C38ABEC270062"
+			rewards: [{
+				id: "1F5F01C46860284D"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "36864826B85631AD"
+				item: "superbwarfare:handgun_ammo"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			description: [
+				"枪械强化插件的材料。"
+				"有些强化卡只能通过村民购买，还有一些被ban了。"
+			]
+			id: "259948673C1B077F"
+			rewards: [{
+				id: "6C41F4BF9A542C67"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "7E431D49C3D0FA11"
+				item: "superbwarfare:empty_perk"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			description: [
+				"强化枪械,配合模组使用"
+				"按(H)可以改装枪械"
+				"每把枪械有三个强化槽，左上角有色彩区别，同色卡只能使用一张。"
+				"强化枪械需要武器升级（使用武器击杀生物）"
+			]
+			id: "3ECB53FF24826E0B"
+			rewards: [{
+				id: "5880F72CF217A624"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "50C0E12BFF27E2EB"
+				item: "superbwarfare:reforging_table"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			description: [
+				"辅助显示所有生物"
+				"可以射击诸元提供坐标"
+			]
+			id: "2D858862EBDEA1E1"
+			tasks: [{
+				consume_items: false
+				id: "69B12893FB9B840B"
+				item: "superbwarfare:fumo_25"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1B3AFFC4DDB2442C"]
+			description: [
+				"想玩自爆!这个适合你!"
+				"可挂载手雷,用遥控器连击后，对空气右键切换无人机"
+				"左键投弹，或者直接撞上去"
+			]
+			id: "129AA9F909AE52DC"
+			tasks: [
+				{
+					consume_items: false
+					id: "0D9D1C6BE3391D9F"
+					item: "superbwarfare:drone"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "24EBA095534A4F16"
+					item: "superbwarfare:monitor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["1B3AFFC4DDB2442C"]
+			description: [
+				"设计诸元放副手,主手望远镜记录坐标."
+				"射击诸元右键迫击炮,调整位置."
+				"漏斗(物品接口)导入弹药,自动发射"
+				"用遥控器右键建立智能火炮"
+			]
+			id: "073CAAF196814D81"
+			tasks: [{
+				consume_items: false
+				id: "2C1D3FD4BFB5D3F5"
+				item: "superbwarfare:mortar_deployer"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -1.0d
+			y: -6.5d
+		}
+		{
+			description: [
+				"恐怖分子来哦!我想你会用的!"
+				"只沾物品"
+			]
+			id: "7AE9FAF1A42636C5"
+			tasks: [
+				{
+					consume_items: false
+					id: "40F1AD6AC27D45C1"
+					item: "superbwarfare:c4_bomb"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "40D57D5E6C53C831"
+					item: "superbwarfare:detonator"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			description: [
+				"&4答应我,不要在家附近使用!!!&r"
+				"&5不然你会后悔的&r"
+			]
+			id: "31B9DE6FF57F8394"
+			tasks: [{
+				consume_items: false
+				id: "38E0F43E5BAEA73D"
+				item: "superbwarfare:tm_62"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -1.0d
+			y: -7.5d
+		}
+		{
+			description: ["部署后先接入充电站。这座塔的储能上限是 50 万 FE，每次开火消耗 5 万 FE。若阵地只能短暂开火，先查塔内电量和补能速度。"]
+			id: "260AF0163F1FAFF5"
+			tasks: [{
+				consume_items: false
+				id: "08D7287BDA79CBE8"
+				item: "superbwarfare:container"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "激光防御塔"
+			x: 3.5d
+			y: -7.5d
+		}
+		{
+			description: [
+				"耗电大户，是破坏力最强的固定武器。120米内毁天灭地。"
+				"不能对低于自己的Y轴攻击"
+			]
+			id: "3B6AE770434462DA"
+			tasks: [{
+				consume_items: false
+				id: "09C10E292BAB84B2"
+				item: "superbwarfare:container"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "歼灭者能量炮"
+			x: 4.5d
+			y: -7.5d
+		}
+		{
+			description: [
+				"顾名思义，可以维修先锋中的各种载具，防御装置"
+				"最大攻击距离:3.5M"
+			]
+			id: "4F323FBBAACDA2E4"
+			tasks: [{
+				consume_items: false
+				id: "5CD024E87B825929"
+				item: "superbwarfare:repair_tool"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			description: [
+				"又名电击枪"
+				"最大攻击距离:15M"
+			]
+			id: "62C33E7F287D0B84"
+			tasks: [{
+				consume_items: false
+				id: "55E3FA8CD4ED01C3"
+				item: "superbwarfare:taser"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -0.5d
+			y: -4.0d
+		}
+		{
+			description: ["部署后先接入充电站。这座塔的储能上限是 1,000 万 FE，每次开火消耗 500 万 FE。若阵地只能短暂开火，先查塔内电量和补能速度。"]
+			id: "5E5F24A295CC1ED3"
+			tasks: [{
+				consume_items: false
+				id: "35ED4BFFD9267712"
+				item: "superbwarfare:container"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "波能塔"
+			x: 5.5d
+			y: -7.5d
+		}
+		{
+			description: ["这项阵地装备使用中型火箭弹。补给时分清穿甲、高爆和集束三种弹型。打开载具界面或对应弹药的物品说明核对库存。"]
+			id: "327A2B51D758C8E3"
+			tasks: [{
+				consume_items: false
+				id: "74B6C066F72CE965"
+				item: "superbwarfare:container"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "63式107mm多管火箭炮的补给"
+			x: 3.5d
+			y: -6.5d
+		}
+		{
+			description: [
+				"物品介绍"
+				"有射速的可以联射"
+				"有的可以按 H  键改装"
+			]
+			id: "6C38D5035CA51F12"
+			tasks: [{
+				id: "3B39BC5A3401D55F"
+				title: "枪械介绍"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			description: ["按住右键瞄准,左键锁定,再松开,发射炮弹"]
+			id: "7C828DBDABDB885A"
+			tasks: [{
+				consume_items: false
+				id: "68E0AB3EFF2FC83E"
+				item: "superbwarfare:javelin"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1B3AFFC4DDB2442C"]
+			description: ["请细看介绍"]
+			id: "2C801B93FF6BA424"
+			tasks: [{
+				consume_items: false
+				id: "26416848B8C4A29E"
+				item: "superbwarfare:artillery_indicator"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			description: [
+				"&4解决问题,一发不够,那就炮火洗地&r"
+				"先用遥控器.再用指示器"
+				"无人机定位,长按左键开火"
+			]
+			id: "1B3AFFC4DDB2442C"
+			tasks: [{
+				id: "48315F6F41E45468"
+				title: "智能火炮"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			id: "4FE4BCDC45A2697C"
+			rewards: [{
+				id: "20D4A4B2751166AB"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "7D4EFA4E94396D3E"
+				item: "superbwarfare:rifle_ammo"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			id: "29009267CEECB3E9"
+			rewards: [{
+				id: "1C0A1D7D7918FFE4"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "1C31AF9E64087431"
+				item: "superbwarfare:sniper_ammo"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 5.5d
+			y: -4.0d
+		}
+		{
+			id: "11F166B35B5E3941"
+			rewards: [{
+				id: "6C4E4A393B2F251F"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "521FC7F9FBE2D276"
+				item: "superbwarfare:shotgun_ammo"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 6.5d
+			y: -4.0d
+		}
+		{
+			description: ["服务器PVP最佳引人物品，伤害不大，声光大"]
+			id: "40BDBB43FD84E228"
+			tasks: [{
+				consume_items: false
+				id: "45AD0493739DDD99"
+				item: "superbwarfare:blu_43_mine"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.0d
+			y: -7.5d
+		}
+		{
+			description: ["近防炮，可以切换为自动模式，输出高但是弹药消耗极大"]
+			id: "630171ECC73D7CA4"
+			tasks: [{
+				consume_items: false
+				id: "1E5F93AFA0738D5E"
+				item: "superbwarfare:hpj_11_blueprint"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "近防炮"
+			x: 6.5d
+			y: -7.5d
+		}
+		{
+			description: [
+				"【联合基地资料室】这份手册可以单独领取。先按自己的物资与兴趣选择研究方向，再沿章内路线组织生产。"
+				"档案开放不代表作战许可已经批准。难度限制与设备使用条件仍需按各自条例执行。"
+			]
+			hide_text_until_complete: false
+			icon: "minecraft:book"
+			id: "1BD196D3FD15A316"
+			optional: true
+			rewards: [{
+				id: "6BC76F864345989D"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "19642C9B86F19BF8"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "卓越前线 · 接收档案"
+			x: -2.0d
+			y: -10.5d
+		}
+		{
+			description: [
+				"【军械部·出发前一分钟】背包里有炮弹，不代表手中武器已经选中了炮弹。检查当前弹药、射击模式、弹匣与供能，再离开掩体。"
+				"高爆弹负责爆破与范围压制；普通子弹和葡萄弹不能替代它。M79 用火箭时与用榴弹时的弹道不同，先在无资产的安全位置熟悉落点。"
+				"M98B、NTW-20 的特殊弹药说明也列在兵工厂任务中；按键请以本地设置为准。"
+			]
+			hide_text_until_complete: false
+			icon: "superbwarfare:small_shell_he"
+			id: "53FB43E19E0B191E"
+			optional: true
+			rewards: [{
+				id: "4D0244406212A344"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "6965173B4BFEABCA"
+				title: "已阅读并理解这份档案"
+				type: "checkmark"
+			}]
+			title: "出发前，确认弹种"
+			x: 22.3d
+			y: -10.8d
+		}
+		{
+			description: [
+				"“机器没有疲劳，也不会怜悯。只要履带还在转，大炮就有粮食。”"
+				"本章记录弹药流水线、特殊弹药、载具工业核心与防御装甲。可按库存分别选择弹药、载具或防御装甲工艺。"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "superbwarfare:heavy_ammo"
+			id: "38F0B8966BF96EC9"
+			rewards: [{
+				id: "44FB41234FC9B974"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "51B255C927542CFC"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "全口径镇压"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["38F0B8966BF96EC9"]
+			description: ["使用机械动力的序列装配处理弹壳、底火、高能炸药与对应弹头材料，生产手枪弹药。该流程负责连续装填，而不是工作台手工拼装。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:handgun_ammo"
+			id: "03873B681AA198C4"
+			rewards: [{
+				id: "04E0339E1AB00FBF"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "577E5474788B3647"
+					item: "superbwarfare:handgun_ammo"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6B3578436D0DA535"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "手枪弹药"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["03873B681AA198C4"]
+			description: [
+				"已有散装弹药时，工作盆压实 30 发同类弹药与 1 张纸板或 1 块纤维板，得到 1 盒。"
+				"动力合成器也能直接出盒。投入 4 铜锭、3 个底火，再选 3 火药或 3 高能炸药，两种工单分别产出 6 盒或 12 盒。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:handgun_ammo_box"
+			id: "63450C2178F72CA4"
+			rewards: [{
+				id: "4AF30FC717F06FFD"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "7DB3F8BFF056961C"
+				item: "superbwarfare:handgun_ammo_box"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "手枪弹药箱"
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["38F0B8966BF96EC9"]
+			description: ["使用机械动力的序列装配处理弹壳、底火、高能炸药与对应弹头材料，生产步枪弹药。该流程负责连续装填，而不是工作台手工拼装。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:rifle_ammo"
+			id: "458D25009760AEDF"
+			rewards: [{
+				id: "3801B6CF8E38A74A"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4582CCC05FD0D8F6"
+					item: "superbwarfare:rifle_ammo"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "219A796E963D45A8"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "步枪弹药"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["458D25009760AEDF"]
+			description: [
+				"已有散装弹药时，工作盆压实 30 发同类弹药与 1 张纸板或 1 块纤维板，得到 1 盒。"
+				"动力合成器也能直接出盒。投入 1 钢锭、3 铜锭、3 个底火，再选 3 火药或 3 高能炸药，两种工单分别产出 4 盒或 9 盒。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:rifle_ammo_box"
+			id: "202CCBDC462EFF04"
+			rewards: [{
+				id: "47D2A9BE90FE3E0B"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "3D8BC1C894511419"
+				item: "superbwarfare:rifle_ammo_box"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "步枪弹药箱"
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["38F0B8966BF96EC9"]
+			description: ["使用机械动力的序列装配处理弹壳、底火、高能炸药与对应弹头材料，生产霰弹枪弹药。该流程负责连续装填，而不是工作台手工拼装。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:shotgun_ammo"
+			id: "6F4E547199C113F4"
+			rewards: [{
+				id: "4C810984F7DC1D5D"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "01AE25BABF394BAF"
+					item: "superbwarfare:shotgun_ammo"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0CD74CEA06A27318"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "霰弹枪弹药"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6F4E547199C113F4"]
+			description: [
+				"已有散装弹药时，工作盆压实 12 发同类弹药与 1 张纸板或 1 块纤维板，得到 1 盒。"
+				"动力合成器也能直接出盒。投入 3 铅锭、3 铜锭、3 个底火，再选 3 火药或 3 高能炸药，两种工单分别产出 6 盒或 12 盒。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:shotgun_ammo_box"
+			id: "1A5A49F07F083D6E"
+			rewards: [{
+				id: "7414F64ED8945037"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "188B7963432F2074"
+				item: "superbwarfare:shotgun_ammo_box"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "霰弹枪弹药箱"
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["38F0B8966BF96EC9"]
+			description: ["原工作台配方的产量已经调整。用 1 个钨锭、2 个铜板、1 份火药和 1 个底火得到 8 发。机械动力的序列装配线从铜板开始，依次装入钨锭、高能炸药、底火，辊压后得到 16 发。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:sniper_ammo"
+			id: "4BE315971E5389AE"
+			rewards: [{
+				id: "1D126BBCB96214C0"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "5AF9A1C9AE79AEFF"
+				item: "superbwarfare:sniper_ammo"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "狙击弹药"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4BE315971E5389AE"]
+			description: ["工作盆压实 12 发狙击枪弹药和 1 张纸板或 1 块纤维板，得到 1 盒。动力合成器投入 1 个钨锭、3 铜锭、3 高能炸药和 3 个底火，一次得到 2 盒。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:sniper_ammo_box"
+			id: "29E8B621675AC0DE"
+			rewards: [{
+				id: "3D8124066799607C"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "671E5465E528BB2D"
+				item: "superbwarfare:sniper_ammo_box"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "狙击弹药箱"
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["38F0B8966BF96EC9"]
+			description: ["使用机械动力的序列装配处理弹壳、底火、高能炸药与对应弹头材料，生产重型弹药。该流程负责连续装填，而不是工作台手工拼装。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:heavy_ammo"
+			id: "4D9DED403594D1CF"
+			rewards: [{
+				id: "09086A9D71F92551"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "39DFEF7DC1456EA7"
+					item: "superbwarfare:heavy_ammo"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "599C0B4ADAC8C256"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "重型弹药"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4D9DED403594D1CF"]
+			description: ["早期可用带有底火的小口径发射药和相应弹芯制造，四种弹型的单批产量见《小口径炮弹 · 共用发射药》。已有反物质时，反质子核合成器用 64 发重型弹药和 1 mB 反物质，60 秒得到 64 发小口径穿甲炮弹。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:small_shell_ap"
+			id: "4DC49A30DF785453"
+			rewards: [{
+				id: "568B55D2F3085D0B"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "261401D3BD656416"
+				item: "superbwarfare:small_shell_ap"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "小型炮弹"
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4D9DED403594D1CF"]
+			description: ["在反质子核合成器中投入 4 发小口径穿甲炮弹和 1 mB 反物质，20 秒得到 4 枚小型火箭弹。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:small_rocket"
+			id: "3A6F58AC97AF7325"
+			rewards: [{
+				id: "231F432DF59CFF25"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "384B10DD791B9D8C"
+				item: "superbwarfare:small_rocket"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "火箭弹"
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4D9DED403594D1CF"]
+			description: ["在反质子核合成器中投入 6 枚小型火箭弹和 1 mB 反物质，30 秒得到 6 发 40 mm 榴弹。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:grenade_40mm"
+			id: "64048A34CD5F4CC9"
+			rewards: [{
+				id: "7BE60829E69282D0"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "72216D934FF5FB9E"
+				item: "superbwarfare:grenade_40mm"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "40毫米榴弹"
+			x: 5.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4D9DED403594D1CF"]
+			description: ["在合成栏无序投入 4 枚迫击炮弹和 1 个白磷弹头组件，一次制得 4 枚白磷迫击炮弹。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:mortar_shell_wp"
+			id: "074570D220B1271C"
+			rewards: [{
+				id: "274981F546F3345C"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "6F4277F9CE2032BC"
+				item: "superbwarfare:mortar_shell_wp"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "白磷迫击炮弹"
+			x: 7.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["38F0B8966BF96EC9"]
+			description: [
+				"空白武器模组可作词条研究的底材。蓝图研究台放入空白武器模组和对应类别的词条芯片，标准研究耗时 4 分钟。"
+				"需要指定词条时，下方列出了工程师工作台的材料清单。相应工程师蓝图向五级军械师购买，也可选择电弧炉路线。"
+			]
+			hide_dependency_lines: false
+			icon: "superbwarfare:empty_perk"
+			id: "4CF26CFEE1E495F8"
+			rewards: [{
+				id: "7551DE37FA0C5C24"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "战争工业生产记录"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "17C2AF9282874C89"
+				item: "superbwarfare:empty_perk"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "异端弹道学"
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、16 钨块。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:ap_bullet"
+			id: "4028E562030AE0F0"
+			rewards: [{
+				id: "6890477BB8B3EED5"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "48E3869C516303D3"
+				item: "superbwarfare:ap_bullet"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "穿甲弹"
+			x: -1.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、16 铜块。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:jhp_bullet"
+			id: "50BC4CC3A76FF319"
+			rewards: [{
+				id: "4C39215E55062165"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "6C8BA1FA6FC65601"
+				item: "superbwarfare:jhp_bullet"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "空尖弹"
+			x: 1.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、16 银块。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:silver_bullet"
+			id: "2CAEE43BC3B58AF4"
+			rewards: [{
+				id: "3D8595FF7483D7DC"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "2E4A8D54EC4B6C46"
+				item: "superbwarfare:silver_bullet"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "银弹"
+			x: 3.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、16 铅块。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:poisonous_bullet"
+			id: "54F69775E5948DF1"
+			rewards: [{
+				id: "25B560BA6BB63993"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "7FFF7735F3662EF3"
+				item: "superbwarfare:poisonous_bullet"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "淬毒弹"
+			x: 5.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、16 推进药柱。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:micro_missile"
+			id: "0DFABBED399F6538"
+			rewards: [{
+				id: "1507979A5C031991"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "51ABD6E297C34374"
+				item: "superbwarfare:micro_missile"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "微型导弹"
+			x: 7.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、16 烈焰粉。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:incendiary_bullet"
+			id: "083C3EB50B9C57AA"
+			rewards: [{
+				id: "46C371F690DAC423"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4093597D511AF596"
+				item: "superbwarfare:incendiary_bullet"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "燃烧弹"
+			x: 9.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、16 饲料堆、16 下界疣。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:cupid_arrow"
+			id: "4CD03BAE43BABA59"
+			rewards: [{
+				id: "4423C4D08612309F"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1886A11EB7EC19D9"
+				item: "superbwarfare:cupid_arrow"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "丘比特箭"
+			x: -1.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、16 黏液块。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:riot_bullet"
+			id: "5A311F7423519681"
+			rewards: [{
+				id: "3B1D90F92038972E"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "3896F920F18B2A8D"
+				item: "superbwarfare:riot_bullet"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "防暴弹药"
+			x: 1.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、6 下界合金锭、16 穿甲弹头。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:phase_penetrating_bullet"
+			id: "4F2CAB3DD1341564"
+			rewards: [{
+				id: "799A9FF67F3DB49B"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0C5F589EAED99C30"
+				item: "superbwarfare:phase_penetrating_bullet"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "相位穿透弹"
+			x: 3.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、4 军刀。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:blade_bullet"
+			id: "51F23EF407CB2FBC"
+			rewards: [{
+				id: "4C17E0F44B907011"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "22F841C7D3FC7B9C"
+				item: "superbwarfare:blade_bullet"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "刃弹"
+			x: 5.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、32 阳光探测器、16 红石块。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:regeneration"
+			id: "194F667CB2D44D28"
+			rewards: [{
+				id: "51F628A4A3869CA3"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0E63F2F17C0CA07C"
+				item: "superbwarfare:regeneration"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "再生模组"
+			x: 7.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、8 活塞、16 扇叶。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:turbo_charger"
+			id: "743F8B14124267D2"
+			rewards: [{
+				id: "7DF251955A1D28A9"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1C881B267D50DF21"
+				item: "superbwarfare:turbo_charger"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "涡轮增压模组"
+			x: 9.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、8 磁流核。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:powerful_attraction"
+			id: "53AE8F7AB345334E"
+			rewards: [{
+				id: "653B10A31B3927FD"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "2A34B3790688B750"
+				item: "superbwarfare:powerful_attraction"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "强力吸附模组"
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、8 古代处理器。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:intelligent_chip"
+			id: "5A6D6F2B17F28FD0"
+			rewards: [{
+				id: "67ECC70F8D56A428"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "5DEF5025E99C7C5B"
+				item: "superbwarfare:intelligent_chip"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "智能芯片模组"
+			x: 2.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、16 末影箱。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:backpack_linked_magazine"
+			id: "138929E84123578F"
+			rewards: [{
+				id: "1558219DCB8735A7"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1C67EF406ECA9579"
+				item: "superbwarfare:backpack_linked_magazine"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "背包联动弹匣"
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、64 蓝冰。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:powerful_cooler"
+			id: "5309908BC8D28240"
+			rewards: [{
+				id: "1216C3BEB2DD8D7B"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "3B4F5D01CB291C92"
+				item: "superbwarfare:powerful_cooler"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "强效冷却器"
+			x: 6.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["4CF26CFEE1E495F8"]
+			description: [
+				"旧模组制造路线已重做。取得五级军械师出售的对应工程师蓝图后，在工程师工作台投入以下物资。"
+				"1 空白模组、64 高能炸药。"
+				"也可以走 IE 电弧炉路线，主槽使用电弧催化核心或电弧生物核心，辅料按该炉的工单备齐。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:firefly"
+			id: "3DF1DAAFB3F5498A"
+			rewards: [{
+				id: "1BAC6F1449FF0861"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0A5000E53DD04347"
+				item: "superbwarfare:firefly"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "萤火虫模组"
+			x: 8.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["38F0B8966BF96EC9"]
+			description: ["现代载具不再只由钢板和发动机构成。六类工业核心负责火控、索敌、稳定、雷达、航电与能源管理。每一种核心都允许机械动力、MEK 与沉浸工程三套工业体系生产。"]
+			hide_dependency_lines: false
+			icon: "kubejs:fire_control_core"
+			id: "7F72EA23AE52A77F"
+			rewards: [{
+				id: "6A827E2D1F8E7393"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "战争工业生产记录"
+			tasks: [{
+				consume_items: false
+				id: "3055CA8F77AA41B1"
+				item: "kubejs:fire_control_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钢铁巨兽的神经"
+			x: 4.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["7F72EA23AE52A77F"]
+			description: [
+				"通用机械结合器每次投入 16 铜线和 12 琥珀金板，产出一个火控核心。"
+				"机械动力可使用动力合成器，沉浸工程可使用电弧炉。三条路线做出同一个核心，均可交付下游工单。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:fire_control_core"
+			id: "6D7AE2210ED5F239"
+			rewards: [{
+				id: "036403A0FFC4F992"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "7C1D8AD5863C3A8D"
+				item: "kubejs:fire_control_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "火控核心"
+			x: -1.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7F72EA23AE52A77F"]
+			description: [
+				"通用机械结合器每次投入 48 琥珀金线和 24 塑料板，产出一个AI索敌核心。"
+				"机械动力可使用动力合成器，沉浸工程可使用电弧炉。三条路线做出同一个核心，均可交付下游工单。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:ai_targeting_core"
+			id: "542256EA6E291AA6"
+			rewards: [{
+				id: "3C5A26C11C657BDA"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "7D71EF23CD1190A8"
+				item: "kubejs:ai_targeting_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "AI索敌核心"
+			x: 1.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7F72EA23AE52A77F"]
+			description: [
+				"通用机械结合器每次投入 16 钢板和 12 黄铜板，产出一个武器稳定核心。"
+				"机械动力可使用动力合成器，沉浸工程可使用电弧炉。三条路线做出同一个核心，均可交付下游工单。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:stabilizer_core"
+			id: "13EF2D5EB6E3BFC6"
+			rewards: [{
+				id: "1420C3DE6F3F298A"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "01578389C2A117F1"
+				item: "kubejs:stabilizer_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "武器稳定核心"
+			x: 3.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7F72EA23AE52A77F"]
+			description: [
+				"通用机械结合器每次投入 24 琥珀金线和 12 铝板，产出一个雷达核心。"
+				"机械动力可使用动力合成器，沉浸工程可使用电弧炉。三条路线做出同一个核心，均可交付下游工单。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:radar_core"
+			id: "280074ECDA3EDF60"
+			rewards: [{
+				id: "430CE6B0E2DD758D"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1DCEC784CE7F61EE"
+				item: "kubejs:radar_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "雷达核心"
+			x: 5.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7F72EA23AE52A77F"]
+			description: [
+				"通用机械结合器每次投入 16 铝板和 12 琥珀金线，产出一个航电核心。"
+				"机械动力可使用动力合成器，沉浸工程可使用电弧炉。三条路线做出同一个核心，均可交付下游工单。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:avionics_core"
+			id: "25745A6010BC57B2"
+			rewards: [{
+				id: "462F317CE8FA5435"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "64A4F7233190BB93"
+				item: "kubejs:avionics_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "航电核心"
+			x: 7.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7F72EA23AE52A77F"]
+			description: [
+				"通用机械结合器每次投入 32 金线和 16 康铜板，产出一个能源管理核心。"
+				"机械动力可使用动力合成器，沉浸工程可使用电弧炉。三条路线做出同一个核心，均可交付下游工单。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:power_management_core"
+			id: "2944795128252C91"
+			rewards: [{
+				id: "3C7C18940DC6EAC0"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "46ABA9763AD2BDC9"
+				item: "kubejs:power_management_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "能源管理核心"
+			x: 9.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7F72EA23AE52A77F"]
+			description: ["使用机械动力、MEK 与沉浸工程提供的钢、钛、复合材料和反应材料制造现代防御装甲。不同装甲承担不同防护职责，不应只按外观选择。"]
+			hide_dependency_lines: false
+			icon: "create_tank_defenses:steel_armor_block"
+			id: "3CF957E5A261E8FC"
+			rewards: [{
+				id: "41AFC71AC052D7D7"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "战争工业生产记录"
+			tasks: [{
+				consume_items: false
+				id: "1B7BFB3F5EF02B64"
+				item: "create_tank_defenses:steel_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "让工事真正承受炮火"
+			x: 4.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钢制装甲块。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:steel_armor_block"
+			id: "4012248BFCCA4980"
+			rewards: [{
+				id: "3860CA97F6A2E76C"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "41B8C0B32A46BDA5"
+				item: "create_tank_defenses:steel_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钢制装甲块"
+			x: -2.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钢制爆炸反应装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:steel_explosive_reactive_armor_block"
+			id: "446078841F87E065"
+			rewards: [{
+				id: "5E3628A2D294CD2E"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1BE516F938E39063"
+				item: "create_tank_defenses:steel_explosive_reactive_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钢制爆炸反应装甲"
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钢制复合反应装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:steel_composite_reactive_armor_block"
+			id: "2C0C00B4E1D212C3"
+			rewards: [{
+				id: "51E41A860C9BCDA9"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "5B05F4C38A7F117B"
+				item: "create_tank_defenses:steel_composite_reactive_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钢制复合反应装甲"
+			x: 2.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钢制格栅装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:steel_cage_armor"
+			id: "11015147F2DC8E65"
+			rewards: [{
+				id: "7B0CE71473EE95F3"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "2A83916CBD439791"
+				item: "create_tank_defenses:steel_cage_armor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钢制格栅装甲"
+			x: 4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钢制强化格栅装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:steel_reinforced_cage_armor"
+			id: "30A71713E6B3E3A5"
+			rewards: [{
+				id: "099D5F3BE6876840"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "2562FD87E647239E"
+				item: "create_tank_defenses:steel_reinforced_cage_armor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钢制强化格栅装甲"
+			x: 6.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钢制强化装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:steel_reinforced_armor_block"
+			id: "08CE1F5FDECEE46D"
+			rewards: [{
+				id: "542EA13B00C2915F"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "161E19C4D5186981"
+				item: "create_tank_defenses:steel_reinforced_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钢制强化装甲"
+			x: 8.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钢制要塞装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:steel_fortified_armor_block"
+			id: "2E2E2D95572D4BE2"
+			rewards: [{
+				id: "2CE1B2C3A451607F"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "59AD5BBEB989D46E"
+				item: "create_tank_defenses:steel_fortified_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钢制要塞装甲"
+			x: 10.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钢制电磁反应装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:steel_electromagnetic_reactive_armor_block"
+			id: "66BEA0BF40DAFEA0"
+			rewards: [{
+				id: "0FB4BADE11211DF5"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "77C56FACF57DFE34"
+				item: "create_tank_defenses:steel_electromagnetic_reactive_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钢制电磁反应装甲"
+			x: -2.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钢制增压反应装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:steel_pressurized_reactive_armor_block"
+			id: "48D422F3980D968B"
+			rewards: [{
+				id: "57310F740F763940"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "71F2F4D8F7343DA7"
+				item: "create_tank_defenses:steel_pressurized_reactive_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钢制增压反应装甲"
+			x: 0.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钢制防爆玻璃。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:steel_blast_glass"
+			id: "3E16E443D0BBFE5F"
+			rewards: [{
+				id: "2CB43146D1B1EC63"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "315551D56F87A7F6"
+				item: "create_tank_defenses:steel_blast_glass"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钢制防爆玻璃"
+			x: 2.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钢制强化防爆玻璃。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:steel_reinforced_blast_glass"
+			id: "228452DB1E276C5B"
+			rewards: [{
+				id: "0CF99D9B7FEB9B8E"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1982884D7EFC6086"
+				item: "create_tank_defenses:steel_reinforced_blast_glass"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钢制强化防爆玻璃"
+			x: 4.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产苔藓防弹玻璃。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:moss_bulletproof_glass"
+			id: "42EDE4D3CD7602EB"
+			rewards: [{
+				id: "60EC6C916FBCED9E"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "7BF03F65DD90D647"
+				item: "create_tank_defenses:moss_bulletproof_glass"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "苔藓防弹玻璃"
+			x: 6.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产苔藓链式装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:moss_chain_armor_block"
+			id: "342C6A2D4EE3EB59"
+			rewards: [{
+				id: "55D10F5B79E1EE9E"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "77DCF07DECDE528C"
+				item: "create_tank_defenses:moss_chain_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "苔藓链式装甲"
+			x: 8.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产苔藓灭火装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:moss_fire_supression_system_block"
+			id: "0C66296797C18DEE"
+			rewards: [{
+				id: "578DBAEDB75045AE"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "109249D873A70266"
+				item: "create_tank_defenses:moss_fire_supression_system_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "苔藓灭火装甲"
+			x: 10.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钛制装甲块。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:titanium_armor_block"
+			id: "4AC9FAE17D404FFF"
+			rewards: [{
+				id: "0EEEA9EDC78F6738"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1806132668618626"
+				item: "create_tank_defenses:titanium_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钛制装甲块"
+			x: -2.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钛制强化装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:titanium_reinforced_armor_block"
+			id: "00837A3E506415F4"
+			rewards: [{
+				id: "4A2C113C171AC37B"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4FD2F1BCD7471E8F"
+				item: "create_tank_defenses:titanium_reinforced_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钛制强化装甲"
+			x: 0.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钛制要塞装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:titanium_fortified_armor_block"
+			id: "23DB160C6BDD9D0F"
+			rewards: [{
+				id: "000B5E55FF2DF409"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "7A4258715B73B45B"
+				item: "create_tank_defenses:titanium_fortified_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钛制要塞装甲"
+			x: 2.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钛制爆炸反应装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:titanium_explosive_reactive_armor_block"
+			id: "152F3697A1F549D4"
+			rewards: [{
+				id: "78D7B873E73A2086"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "6F8940690D470CC8"
+				item: "create_tank_defenses:titanium_explosive_reactive_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钛制爆炸反应装甲"
+			x: 4.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钛制复合反应装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:titanium_composite_reactive_armor_block"
+			id: "1D77FA9C2ABD692E"
+			rewards: [{
+				id: "77E1D51A80BE48F6"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4A7BD2A7C4C60B45"
+				item: "create_tank_defenses:titanium_composite_reactive_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钛制复合反应装甲"
+			x: 6.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钛制电磁反应装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:titanium_eletromagnetic_reactive_armor_block"
+			id: "47878D2C4E6F68B4"
+			rewards: [{
+				id: "1B9E4368031390F6"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4B0BEA72CE3F0054"
+				item: "create_tank_defenses:titanium_eletromagnetic_reactive_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钛制电磁反应装甲"
+			x: 8.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钛制增压反应装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:titanium_pressurized_reactive_armor_block"
+			id: "0C322DDB36793AD5"
+			rewards: [{
+				id: "73AE366A83024B16"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "730B6893DE64B629"
+				item: "create_tank_defenses:titanium_pressurized_reactive_armor_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钛制增压反应装甲"
+			x: 10.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钛制格栅装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:titanium_cage_armor"
+			id: "7E384E6389BDBA60"
+			rewards: [{
+				id: "67A5C0F531FA0B5F"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "5ADFF268C20B22F9"
+				item: "create_tank_defenses:titanium_cage_armor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钛制格栅装甲"
+			x: 1.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钛制强化格栅装甲。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:titanium_reinforced_cage_armor"
+			id: "0448A571E3BFF62C"
+			rewards: [{
+				id: "1751E285F315C45D"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "566F5E100E92ABE6"
+				item: "create_tank_defenses:titanium_reinforced_cage_armor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钛制强化格栅装甲"
+			x: 3.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钛制防爆玻璃。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:titanium_blast_glass"
+			id: "084346DE186C92B0"
+			rewards: [{
+				id: "32D91329853BBE95"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "3AD8893B9D981672"
+				item: "create_tank_defenses:titanium_blast_glass"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钛制防爆玻璃"
+			x: 5.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用工作台与对应工业材料生产钛制强化防爆玻璃。该方块属于载具/工事防护体系，可进入基地外墙、炮塔阵地或载具装甲结构。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:titanium_reinforced_blast_glass"
+			id: "5EFD65AACBC6F25B"
+			rewards: [{
+				id: "10A598658E236347"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "7531C97EA418C31C"
+				item: "create_tank_defenses:titanium_reinforced_blast_glass"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "钛制强化防爆玻璃"
+			x: 7.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["3CF957E5A261E8FC"]
+			description: ["使用沉浸工程的高炉或电弧炉处理淘汰的钢制、钛制装甲构件，回收基础金属。染色或同类变体不再分别建立任务。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:slag"
+			id: "2EAAC8B5EC373774"
+			rewards: [{
+				id: "3978517678B547DB"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "战争工业生产记录"
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+				criterion: ""
+				id: "17D32A6F9BD62945"
+				type: "advancement"
+			}]
+			title: "装甲不是一次性耗材"
+			x: 4.0d
+			y: 28.5d
+		}
+		{
+			description: [
+				"普通载具投保凭证可从专家或大师正式袭击的波次补给中抽到，只保最大生命不超过 800 的载具。主手持证，在目标 3 格内右键空气绑定。潜行右键空气索赔；附近无载具时普通右键会清空绑定。"
+				"普通证索赔有一半概率失效并补发空白普通证，成功时载具货舱和电量清空。pro 在工作台用 6 个传说材料包、2 个重型武装模块与 1 个终局阶段完成凭证合成；适用弹药每种最多保留 128，合计最多 512。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:vehicle_insurance_voucher"
+			id: "33FDD50C30E064E4"
+			optional: true
+			rewards: [
+				{
+					id: "15E5C377F23699FF"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5FFEB46C94EB7761"
+					item: "kubejs:vehicle_insurance_voucher_basic"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "0D4A12D84D763A38"
+				type: "checkmark"
+			}]
+			title: "普通载具投保凭证与 pro"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"卓越前线的物品接口可以把固定武器接入精致存储或应用能源网络，为阵地持续供应对应弹药。"
+				"自动供弹不会替代武器本身的操控，但它能把最危险、最乏味的搬运工作从射手手里拿走。大型舰炮和固定机枪阵地应当优先预留物流接口。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:superb_item_interface"
+			id: "44B50DA0640D99C0"
+			rewards: [{
+				id: "36C102A509DA1FC9"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "防区工程档案"
+			tasks: [{
+				consume_items: false
+				id: "4D4F9E5AD58F424F"
+				item: "superbwarfare:superb_item_interface"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "弹链不能靠人搬"
+			x: 4.5d
+			y: -6.5d
+		}
+		{
+			description: [
+				"卓越前线已经兼容车万女仆。使用女仆模组的坐垫，可以把女仆部署到载具、手动舰炮或固定机枪的可用座位上，让她承担驾驶或武器席位。"
+				"这意味着固定火器不再必须长期占用真人玩家。给女仆留下安全的上下车空间、稳定供弹和友军射界，比单纯堆高火力更重要。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:saddle"
+			id: "09A71EC281DB5442"
+			rewards: [{
+				id: "099C1F16865F427D"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			subtitle: "防区工程档案"
+			tasks: [{
+				id: "2CCCF154DDE4E40F"
+				title: "已阅读女仆火力席部署说明"
+				type: "checkmark"
+			}]
+			title: "让女仆接管火力席"
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			description: [
+				"武器蓝图可以从相应集装箱、军械师和战区补给取得。专家防区开放蓝图研究台，工作台用 7 个硬质合金锭、1 个大脑、1 个特斯拉球组装。"
+				"研究台原配方已替换。常规研究放入同级数据芯片、纸和该级材料，得到该级池内一张蓝图。逆向研究改放同级蓝图、数据芯片基板和该级材料，还原一个芯片。下方六张芯片工单列有材料与研究时间。"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "superbwarfare:blueprint_research_table"
+			id: "14C34D73C76EEF95"
+			rewards: [{
+				id: "061122C1AD23B5D1"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "5F0AD197887C0DEA"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "兵工厂从不睡眠"
+			x: 19.8d
+			y: -10.8d
+		}
+		{
+			dependencies: ["14C34D73C76EEF95"]
+			description: [
+				"使用机械动力的序列装配、MEK 的冶金灌注机，或沉浸工程的电弧炉处理电子与金属材料，生产卓越前线的数据芯片基板。"
+				"基板是所有蓝图芯片和研究模块的共同工业底座。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:data_chip_substrate"
+			id: "0150D86D81F2CBAC"
+			rewards: [{
+				id: "3B7B42CF93369BA3"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0C8A675EF99855C5"
+				item: "superbwarfare:data_chip_substrate"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "蓝图不是从纸上开始"
+			x: 18.8d
+			y: -8.8d
+		}
+		{
+			description: [
+				"【兵工厂档案处】SBW 蓝图研究台消耗芯片、研究模块与武器蓝图；IE 工程师工作台则读取已鉴定的工程师蓝图，两套生产制度各有职责。"
+				"工程师蓝图提供批量增产、节材或中间件展开。并非所有配方都统一增产一半，单件核心不应被复制，具体以图纸的实际物料单为准。"
+				"电池和大型电池使用能在工作台内处理的可堆叠材料；三种电池包不再提供工程师蓝图路线。武器模组工程师蓝图由军械师出售，不进入未鉴定蓝图袋。"
+				"CBC 转 SBW 的通用弹药转化蓝图属于工程师蓝图：大口径从重武器袋鉴定，小口径可从单兵武器袋或重武器袋鉴定。"
+				"档案可以修复、注墨和检索，检索时随机进入 IE 工业袋或 SBW 蓝图战利品表。联合基地奖励以封袋交付，不能预先保证指定图纸。"
+				"真菌档案也能作 SBW 研究燃料；它来自感染体和战场遗留物，不是基地免费发放的通用补给。先决定用于燃料还是修复，避免把唯一一份档案烧掉。"
+			]
+			disable_toast: true
+			icon: "superbwarfare:blueprint_research_table"
+			id: "7F340F9B3C53C54D"
+			rewards: [{
+				id: "36DEE3279B658047"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "军械研发档案"
+			tasks: [{
+				consume_items: false
+				id: "3BF8DDE492188BF3"
+				item: "superbwarfare:blueprint_research_table"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "把蓝图变成生产协议"
+			x: 20.8d
+			y: -8.8d
+		}
+		{
+			dependencies: ["7F340F9B3C53C54D"]
+			description: [
+				"工作台中央放数据芯片基板，四角各放 1 个铁锭。四边可混用电子管（机械动力）、电子元件、基础控制电路、Spore 电路板或精密构件。一次得到 1 个芯片。"
+				"将芯片、纸和 1 个铁锭放入蓝图研究台，常规研究耗时 2 分钟。IE 电弧炉另有三枚一批的芯片配方。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:common_blueprint_data_chip"
+			id: "60577B0278733DAA"
+			rewards: [{
+				id: "4137A2D8B655A1D2"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4E45E4088CEF6FC8"
+				item: "superbwarfare:common_blueprint_data_chip"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "普通蓝图数据芯片"
+			x: 14.8d
+			y: -6.800000000000001d
+		}
+		{
+			dependencies: ["7F340F9B3C53C54D"]
+			description: [
+				"工作台中央放数据芯片基板，四角各放 1 个强化合金。四边可混用电子管（机械动力）、电子元件、基础控制电路、Spore 电路板或精密构件。一次得到 1 个芯片。"
+				"将芯片、纸和 1 个强化合金放入蓝图研究台，常规研究耗时 4 分钟。IE 电弧炉另有三枚一批的芯片配方。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:rare_blueprint_data_chip"
+			id: "5E8697E5A54F2A33"
+			rewards: [{
+				id: "0A97C2AB7A07B908"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "09A04BE94DDCCD26"
+				item: "superbwarfare:rare_blueprint_data_chip"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "稀有蓝图数据芯片"
+			x: 16.8d
+			y: -6.800000000000001d
+		}
+		{
+			dependencies: ["7F340F9B3C53C54D"]
+			description: [
+				"工作台中央放数据芯片基板，四角各放 1 个原子合金。四边可混用电子管（机械动力）、电子元件、基础控制电路、Spore 电路板或精密构件。一次得到 1 个芯片。"
+				"将芯片、纸和 1 个原子合金放入蓝图研究台，常规研究耗时 6 分钟。IE 电弧炉另有三枚一批的芯片配方。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:epic_blueprint_data_chip"
+			id: "0716985ED99EF35A"
+			rewards: [{
+				id: "0DBE728AA13E179C"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1891B8A7A974D77E"
+				item: "superbwarfare:epic_blueprint_data_chip"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "史诗蓝图数据芯片"
+			x: 18.8d
+			y: -6.800000000000001d
+		}
+		{
+			dependencies: ["7F340F9B3C53C54D"]
+			description: [
+				"工作台中央放数据芯片基板，四角各放 1 个下界合金锭。四边可混用电子管（机械动力）、电子元件、基础控制电路、Spore 电路板或精密构件。一次得到 1 个芯片。"
+				"将芯片、纸和 1 个下界合金锭放入蓝图研究台，常规研究耗时 8 分钟。IE 电弧炉另有三枚一批的芯片配方。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:legendary_blueprint_data_chip"
+			id: "71346BBE03B3C60B"
+			rewards: [{
+				id: "49C54AC1FE16475C"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "7690160BA10F720D"
+				item: "superbwarfare:legendary_blueprint_data_chip"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "传说蓝图数据芯片"
+			x: 20.8d
+			y: -6.800000000000001d
+		}
+		{
+			dependencies: ["7F340F9B3C53C54D"]
+			description: [
+				"工作台中央放数据芯片基板，四角各放 1 个终局阶段完成凭证。四边可混用电子管（机械动力）、电子元件、基础控制电路、Spore 电路板或精密构件。一次得到 1 个芯片。"
+				"将芯片、纸和 1 个终局阶段完成凭证放入蓝图研究台，常规研究耗时 10 分钟。IE 电弧炉另有三枚一批的芯片配方。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:superb_blueprint_data_chip"
+			id: "58719DBE215437F8"
+			rewards: [{
+				id: "7060D4C0B5EC317B"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4A344FE72C8CEFF0"
+				item: "superbwarfare:superb_blueprint_data_chip"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "卓越蓝图数据芯片"
+			x: 22.8d
+			y: -6.800000000000001d
+		}
+		{
+			dependencies: ["7F340F9B3C53C54D"]
+			description: [
+				"工作台中央放数据芯片基板，四角各放 1 个反物质靶丸。四边可混用电子管（机械动力）、电子元件、基础控制电路、Spore 电路板或精密构件。一次得到 1 个芯片。"
+				"将芯片、纸和 1 个反物质靶丸放入蓝图研究台，常规研究耗时 12 分钟。IE 电弧炉另有三枚一批的芯片配方。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:virtual_blueprint_data_chip"
+			id: "562EDDE9A660329D"
+			rewards: [{
+				id: "12281751C3BD5DC8"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "02B75FCF75362871"
+				item: "superbwarfare:virtual_blueprint_data_chip"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "虚幻蓝图数据芯片"
+			x: 24.8d
+			y: -6.800000000000001d
+		}
+		{
+			dependencies: ["7F340F9B3C53C54D"]
+			description: [
+				"研究时间与标准相同，每次得到两份结果。"
+				"持对应工程师蓝图，在工程师工作台投入4 古代处理器、8 硬质合金锭、4 金锭、16 冰冻肿瘤、16 再处理裂变碎片。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:boost_research_module"
+			id: "555011A74D47D4B3"
+			rewards: [{
+				id: "74E47E99AB8993BC"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "72477F5FE4A16E7D"
+				item: "superbwarfare:boost_research_module"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "倍率研发模块"
+			x: 16.8d
+			y: -4.800000000000001d
+		}
+		{
+			dependencies: ["7F340F9B3C53C54D"]
+			description: [
+				"在对应等级的定向研究工单使用，耗时与同级标准研究相同。"
+				"持对应工程师蓝图，在工程师工作台投入4 古代处理器、8 硬质合金锭、4 金锭、1 哨戒者之眼。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:directional_research_module"
+			id: "0936F68E60BE956F"
+			rewards: [{
+				id: "1096303ED5977629"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "39F3A6260BF5AF81"
+				item: "superbwarfare:directional_research_module"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "定向研发模块"
+			x: 18.8d
+			y: -4.800000000000001d
+		}
+		{
+			dependencies: ["7F340F9B3C53C54D"]
+			description: [
+				"同级蓝图研究时间减半，最低 60 秒。"
+				"持对应工程师蓝图，在工程师工作台投入4 古代处理器、8 硬质合金锭、4 金锭、8 电路板。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:effective_research_module"
+			id: "5268AE3CD6FC5B39"
+			rewards: [{
+				id: "44D50806E9AEE662"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "2864B79D10FA8969"
+				item: "superbwarfare:effective_research_module"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "高效研发模块"
+			x: 20.8d
+			y: -4.800000000000001d
+		}
+		{
+			dependencies: ["7F340F9B3C53C54D"]
+			description: [
+				"在普通至传说四档使用，进入扩大后的结果池，耗时为标准的 1.5 倍。"
+				"持对应工程师蓝图，在工程师工作台投入4 古代处理器、8 硬质合金锭、4 金锭、8 脑组织残块。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:enlargement_research_module"
+			id: "1FEB19C5BDDB278A"
+			rewards: [{
+				id: "318B7C63D9A5AAAC"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4B1FCA600B296CA1"
+				item: "superbwarfare:enlargement_research_module"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "增广研发模块"
+			x: 22.8d
+			y: -4.800000000000001d
+		}
+		{
+			dependencies: ["7F340F9B3C53C54D"]
+			description: [
+				"装配轻型武器的耗材，也出现在部分枪械序列工单中。"
+				"在工作台或持相应图纸的工程师工作台投入4 轻型工程块、4 稀有材料包、1 稀有蓝图数据芯片。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:light_armament_module"
+			id: "78716D59D629BB71"
+			rewards: [{
+				id: "3E631D6FE2C96991"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "7A59DAD9CABF530B"
+				item: "superbwarfare:light_armament_module"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "轻型武装模块"
+			x: 16.8d
+			y: -2.8000000000000007d
+		}
+		{
+			dependencies: ["7F340F9B3C53C54D"]
+			description: [
+				"部分手持武器装配和固定工事使用，也用于制造重型武装模块。"
+				"在工作台或持相应图纸的工程师工作台投入4 重型工程块、4 史诗材料包、1 史诗蓝图数据芯片。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:medium_armament_module"
+			id: "665E34D46919CCB6"
+			rewards: [{
+				id: "0FA681D1BCB68716"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "693A044E406EC3B8"
+				item: "superbwarfare:medium_armament_module"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "中型武装模块"
+			x: 18.8d
+			y: -2.8000000000000007d
+		}
+		{
+			dependencies: ["7F340F9B3C53C54D"]
+			description: [
+				"重型武器装配和载具投保凭证 pro 都需要它。"
+				"在工作台或持相应图纸的工程师工作台投入4 中型武装模块、4 传说材料包、1 传说蓝图数据芯片。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:heavy_armament_module"
+			id: "46F79A7FFA29682A"
+			rewards: [{
+				id: "1BBAA2FE70876091"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "50BBB2FE396147DD"
+				item: "superbwarfare:heavy_armament_module"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "重型武装模块"
+			x: 20.8d
+			y: -2.8000000000000007d
+		}
+		{
+			dependencies: ["7F340F9B3C53C54D"]
+			description: [
+				"从军需物资中取得第一枚古代处理器后，在工作台中央放处理器、四角放远古残骸、四边放金块，消耗母件得到 4 枚。"
+				"IE 电弧炉以同样的主体材料加电弧精密核心，一次得到 5 枚。古代处理器可继续投入研究模块生产。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:ancient_cpu"
+			id: "7FEAD7B189C7E367"
+			rewards: [{
+				id: "462B6E4DA6800BD5"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "602CCD1BA24BE15F"
+				item: "superbwarfare:ancient_cpu"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "古代处理器"
+			x: 22.8d
+			y: -2.8000000000000007d
+		}
+		{
+			dependencies: ["14C34D73C76EEF95"]
+			description: [
+				"下列 36 条武器工单使用对应的武器蓝图起步，旧锻造路线已替换。把蓝图送上第一道工位，机械手依次装入零件；遇到辊压工位则交给动力冲压机。"
+				"每张工单写明一轮的工位顺序和总轮数。未完成件回到线首继续下一轮，成品再送往仓储。"
+			]
+			hide_dependency_lines: false
+			icon: "superbwarfare:superb_material_pack"
+			id: "509E0B8670840D44"
+			rewards: [{
+				id: "67D6C4A8C878BB77"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "军械研发档案"
+			tasks: [{
+				consume_items: false
+				id: "331DE9919F926774"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "superbwarfare:common_material_pack"
+							}
+							{
+								Count: 1b
+								id: "superbwarfare:rare_material_pack"
+							}
+							{
+								Count: 1b
+								id: "superbwarfare:epic_material_pack"
+							}
+							{
+								Count: 1b
+								id: "superbwarfare:legendary_material_pack"
+							}
+							{
+								Count: 1b
+								id: "superbwarfare:virtual_material_pack"
+							}
+							{
+								Count: 1b
+								id: "superbwarfare:superb_material_pack"
+							}
+						]
+					}
+				}
+				match_nbt: false
+				title: "枪械材料包"
+				type: "item"
+			}]
+			title: "流水线开始生产枪械"
+			x: 19.8d
+			y: -0.8000000000000007d
+		}
+		{
+			description: [
+				"将BOCEK复合弓蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"电动弓 → 虚幻材料包 → 中型武装模块 → 虚幻材料包 → 中型武装模块 → 虚幻材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:bocek"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "034C2EF0D2CDE39D"
+			rewards: [{
+				id: "0544E4BB38AB4A25"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3C23509BCBAC84DD"
+					item: "superbwarfare:bocek"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7C3C99F68455D446"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "波塞克弓"
+			x: 12.8d
+			y: 1.1999999999999993d
+		}
+		{
+			description: [
+				"将超级星星炮蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 4 轮。"
+				"卓越材料包 → 重型武装模块 → 卓越材料包 → 重型武装模块 → 卓越材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:super_star_shooter"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "0E43C337A872565D"
+			rewards: [{
+				id: "0C09D7B621A3564C"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "366878201D183E0D"
+					item: "superbwarfare:super_star_shooter"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5DBD6075D5D1A171"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "星星炮"
+			x: 14.8d
+			y: 1.1999999999999993d
+		}
+		{
+			description: [
+				"将M134火神机枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 2 轮。"
+				"大型电动机 → 传说材料包 → 重型武装模块 → 传说材料包 → 重型武装模块 → 传说材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:minigun"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "416AEF0BE300D6EA"
+			rewards: [{
+				id: "220A0B36ACDBD2A2"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "0D319AC4033B9997"
+					item: "superbwarfare:minigun"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "08B8EA8F6E030518"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "M134 迷你炮"
+			x: 16.8d
+			y: 1.1999999999999993d
+		}
+		{
+			description: [
+				"将M2HB重机枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"富集强化黑曜石 → 传说材料包 → 原子合金 → 传说材料包 → 中型武装模块 → 传说材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:m_2_hb"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "0886B817D51FB26D"
+			rewards: [{
+				id: "0D1F4F92902EEE56"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "090EAC8059D0AEC7"
+					item: "superbwarfare:m_2_hb"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6B75AE30046D94AD"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "M2HB 重机枪"
+			x: 18.8d
+			y: 1.1999999999999993d
+		}
+		{
+			description: [
+				"将QL-1031 “轻岚”蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 2 轮。"
+				"大型电池 → 虚幻材料包 → 中型武装模块 → 虚幻材料包 → 中型武装模块 → 虚幻材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:ql_1031"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "6F45B15CEC73A3A1"
+			rewards: [{
+				id: "6C198CB8190982BB"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4FD537CD3D2D8B45"
+					item: "superbwarfare:ql_1031"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3195FFC0245C18A6"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "QL-1031"
+			x: 20.8d
+			y: 1.1999999999999993d
+		}
+		{
+			description: [
+				"将二次灾变蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 2 轮。"
+				"大型电池 → 虚幻材料包 → 大型电池 → 虚幻材料包 → 中型武装模块 → 虚幻材料包。"
+				"【野战用途】支持榴弹和多类火箭，射击模式、弹种与供能会改变表现。远程支援时先熟悉当前模式；并非所有模式都提供爆破。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:secondary_cataclysm"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "3E4FA7FD83C1A327"
+			rewards: [{
+				id: "48F1EF2F63B6957D"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "5257277EB3FCEFC0"
+					item: "superbwarfare:secondary_cataclysm"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2B6838DA80390AB9"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "二次灾变"
+			x: 22.8d
+			y: 1.1999999999999993d
+		}
+		{
+			description: [
+				"将AA-12霰弹枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"精密构件 → 传说材料包 → 下界合金锭 → 传说材料包 → 中型武装模块 → 传说材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:aa_12"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "40A4242E2FC1A706"
+			rewards: [{
+				id: "5461EA1E1902005B"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "62FFAA3D037BEB63"
+					item: "superbwarfare:aa_12"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7D0A9ACA4E377053"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "AA-12"
+			x: 24.8d
+			y: 1.1999999999999993d
+		}
+		{
+			description: [
+				"将标枪导弹蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"激光单元 → 传说材料包 → 古代处理器 → 传说材料包 → 中型武装模块 → 史诗材料包 → 史诗材料包 → 史诗材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:javelin"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "04D6C69CBBA67CCA"
+			rewards: [{
+				id: "45CA6B862B7F9616"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "7EF200C3370FC273"
+					item: "superbwarfare:javelin"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "34E9C7E74B8939A6"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "标枪"
+			x: 26.8d
+			y: 1.1999999999999993d
+		}
+		{
+			description: [
+				"将NTW-20反器材狙击步枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 2 轮。"
+				"传说材料包 → 望远镜 → 硬质合金锭 → 辊压一次 → 重型武装模块 → 传说材料包。"
+				"【野战用途】除重型弹药外兼容小口径炮弹及多类火箭，适合远程重火力。先确认弹种、后坐力和射界，爆破后不要立即冲进刷怪点。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:ntw_20"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "37F045B9C7991EDB"
+			rewards: [{
+				id: "282BCDD77FED3943"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "1CAC258C5266CB76"
+					item: "superbwarfare:ntw_20"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6276F2B437FFC162"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "NTW-20"
+			x: 12.8d
+			y: 2.6999999999999993d
+		}
+		{
+			description: [
+				"将M60通用机枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"精密构件 → 史诗材料包 → 钢锭 → 辊压一次 → 轻型武装模块 → 史诗材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:m_60"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "60C53F21FB0B9212"
+			rewards: [{
+				id: "5587338251021858"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3459360369ADDF23"
+					item: "superbwarfare:m_60"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1EF259C26F5A6CBE"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "M60"
+			x: 14.8d
+			y: 2.6999999999999993d
+		}
+		{
+			description: [
+				"将RPK轻机枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"精密构件 → 史诗材料包 → 原木 → 辊压一次 → 轻型武装模块 → 史诗材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:rpk"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "52F200F9536F46BD"
+			rewards: [{
+				id: "722B53FCE771B474"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3A9010AC7870FE4C"
+					item: "superbwarfare:rpk"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6B6DC17D01AEB46B"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "RPK"
+			x: 16.8d
+			y: 2.6999999999999993d
+		}
+		{
+			description: [
+				"将专注轻机枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"马达 → 虚幻材料包 → 钢锭 → 辊压一次 → 中型武装模块 → 虚幻材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:devotion"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "161CDCED01C030EA"
+			rewards: [{
+				id: "1D0E24A1D7E7E9B6"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "76635807903B6F6D"
+					item: "superbwarfare:devotion"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "30CE5E77972FC6E0"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "专注轻机枪"
+			x: 18.8d
+			y: 2.6999999999999993d
+		}
+		{
+			description: [
+				"将阴险蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"精密构件 → 虚幻材料包 → 硬质合金锭 → 辊压一次 → 中型武装模块 → 虚幻材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:insidious"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "21591AD4AD72438B"
+			rewards: [{
+				id: "572603055BF051AD"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "325D429E74915FBA"
+					item: "superbwarfare:insidious"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6E87D97D8010DE8B"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "阴险"
+			x: 20.8d
+			y: 2.6999999999999993d
+		}
+		{
+			description: [
+				"将短剑冲锋枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"精密构件 → 史诗材料包 → 钢锭 → 辊压一次 → 史诗材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:vector"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "755D30474D4F4CF4"
+			rewards: [{
+				id: "4026977BACAD1071"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3B11E36ADD860827"
+					item: "superbwarfare:vector"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4BD8413FD907D70F"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Vector"
+			x: 22.8d
+			y: 2.6999999999999993d
+		}
+		{
+			description: [
+				"将QBZ-191突击步枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"精密构件 → 史诗材料包 → 钢锭 → 辊压一次 → 轻型武装模块 → 史诗材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:qbz_191"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "69AF109460F73FFC"
+			rewards: [{
+				id: "186E68B1631F2CE1"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "15EBB92272A37BBE"
+					item: "superbwarfare:qbz_191"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3AF34A3B30F845D5"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "QBZ-191"
+			x: 24.8d
+			y: 2.6999999999999993d
+		}
+		{
+			description: [
+				"将“夕雾花”蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"虚幻材料包 → 硬质合金锭 → 精密构件 → 辊压一次 → 中型武装模块 → 虚幻材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:trachelium"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "32518EAB80B4431F"
+			rewards: [{
+				id: "61E884103077AE45"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "7D432EEC505C0EF7"
+					item: "superbwarfare:trachelium"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1F2263AC833BBD06"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "“夕雾花”"
+			x: 26.8d
+			y: 2.6999999999999993d
+		}
+		{
+			description: [
+				"将MK-14EBR射手步枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 2 轮。"
+				"史诗材料包 → 硬质合金锭 → 硬质合金锭 → 精密构件 → 辊压一次 → 轻型武装模块 → 史诗材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:mk_14"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "61487377DC1B3FA2"
+			rewards: [{
+				id: "3C9BE9C5D634FD41"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "5E9CAEF5989ECAE3"
+					item: "superbwarfare:mk_14"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7C1D63D87732411C"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "MK14"
+			x: 12.8d
+			y: 4.199999999999999d
+		}
+		{
+			description: [
+				"将哨兵狙击步枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 2 轮。"
+				"虚幻材料包 → 电池 → 精密构件 → 辊压一次 → 中型武装模块 → 虚幻材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:sentinel"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "0EE5FCB769678A5D"
+			rewards: [{
+				id: "7A6AE61134CAF041"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "7BD24A89707C0A2E"
+					item: "superbwarfare:sentinel"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "59DB83B3FD4DCCA3"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "哨兵狙击步枪"
+			x: 14.8d
+			y: 4.199999999999999d
+		}
+		{
+			description: [
+				"将SVD狙击步枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 2 轮。"
+				"史诗材料包 → 硬质合金锭 → 精密构件 → 辊压一次 → 轻型武装模块 → 史诗材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:svd"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "26941EAFF1D4651A"
+			rewards: [{
+				id: "2A22227BFA55F8CC"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "1ECCA20DEBA58646"
+					item: "superbwarfare:svd"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7D39A13C3BAB7D68"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "SVD"
+			x: 16.8d
+			y: 4.199999999999999d
+		}
+		{
+			description: [
+				"将M98B狙击步枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 2 轮。"
+				"史诗材料包 → 望远镜 → 精密构件 → 辊压一次 → 轻型武装模块 → 史诗材料包。"
+				"【野战用途】可装小口径穿甲／高爆／葡萄弹；远程拆笼应选高爆炮弹，普通狙击弹和葡萄弹不承担相同爆破职责。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:m_98b"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "0D3B913B215EC2AF"
+			rewards: [{
+				id: "598B4D96FF3C9809"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3FF0E3DC3694A8AD"
+					item: "superbwarfare:m_98b"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "562F2C3FDBA34FC9"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "M98B"
+			x: 18.8d
+			y: 4.199999999999999d
+		}
+		{
+			description: [
+				"将AWM狙击步枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 2 轮。"
+				"史诗材料包 → 望远镜 → 钢锭 → 辊压一次 → 轻型武装模块 → 史诗材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:awm"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "1D0C045E15CCB14B"
+			rewards: [{
+				id: "3FB78F75C9492113"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "45680F69289DB2E4"
+					item: "superbwarfare:awm"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "76C5EAA9E8F7C4AB"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "AWM"
+			x: 20.8d
+			y: 4.199999999999999d
+		}
+		{
+			description: [
+				"将IGLA-9K38便携式地空导弹发射器蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 2 轮。"
+				"史诗材料包 → 古代处理器 → 钢锭 → 辊压一次 → 中型武装模块 → 史诗材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:igla_9k38"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "2D3780BC9C28728F"
+			rewards: [{
+				id: "13B3A633D8BD774C"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "25807906BCE25CC5"
+					item: "superbwarfare:igla_9k38"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "48A4DACFAD3CCC0C"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "9K38 针式防空导弹"
+			x: 22.8d
+			y: 4.199999999999999d
+		}
+		{
+			description: [
+				"将M79榴弹发射器蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"稀有材料包 → 发射器 → 铁锭 → 辊压一次 → 重型工程块 → 稀有材料包 → 稀有材料包。"
+				"【野战用途】本包 M79 可装小型火箭、中型 AP／HE／集束火箭。爆破据点先确认选中高爆弹并保留撤退路线，刷怪笼破坏后仍可能释放怪物。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:m_79"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "13208CA2875227ED"
+			rewards: [{
+				id: "52D96568B01BFE16"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "45621A9123AD4DBD"
+					item: "superbwarfare:m_79"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00C0B24D83FB25"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "M79"
+			x: 24.8d
+			y: 4.199999999999999d
+		}
+		{
+			description: [
+				"将猎枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"稀有材料包 → 原木 → 铁锭 → 辊压一次 → 重型工程块 → 稀有材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:hunting_rifle"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "433380AB06C30322"
+			rewards: [{
+				id: "7A8E7AB6CF237B50"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "5CF9291FAEBA468C"
+					item: "superbwarfare:hunting_rifle"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "32E69EF93CC1F2E0"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "猎枪"
+			x: 26.8d
+			y: 4.199999999999999d
+		}
+		{
+			description: [
+				"将KAR-98K蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"稀有材料包 → 原木 → 铁锭 → 精密构件 → 辊压一次 → 重型工程块 → 稀有材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:k_98"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "1A260788BC54777D"
+			rewards: [{
+				id: "6B85542D11CF92C3"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "03EBFAD20D675A72"
+					item: "superbwarfare:k_98"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "552274D562EA8B9C"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Kar98k"
+			x: 12.8d
+			y: 5.699999999999999d
+		}
+		{
+			description: [
+				"将AK-47突击步枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"稀有材料包 → 原木 → 铁锭 → 辊压一次 → 重型工程块 → 稀有材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:ak_47"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "4D25C011D3CD81FD"
+			rewards: [{
+				id: "4A189C96C6003D72"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3FE3144BDF27C6CB"
+					item: "superbwarfare:ak_47"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "18FB6535E7D5C7FC"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "AK-47"
+			x: 14.8d
+			y: 5.699999999999999d
+		}
+		{
+			description: [
+				"将AK-12突击步枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"稀有材料包 → 钢锭 → 精密构件 → 辊压一次 → 重型工程块 → 稀有材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:ak_12"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "7A9FD808A27815F1"
+			rewards: [{
+				id: "1793C28C9B0C2AAC"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "6D88E3CC86ACD4C0"
+					item: "superbwarfare:ak_12"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "16B8ABABF22CD744"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "AK-12"
+			x: 16.8d
+			y: 5.699999999999999d
+		}
+		{
+			description: [
+				"将SKS射手步枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"稀有材料包 → 原木 → 铁锭 → 辊压一次 → 重型工程块 → 稀有材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:sks"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "6517DD1A01622B99"
+			rewards: [{
+				id: "0200B9D02F9AB699"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "74271091DEE74E97"
+					item: "superbwarfare:sks"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "73C28BCD0489AB6D"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "SKS"
+			x: 18.8d
+			y: 5.699999999999999d
+		}
+		{
+			description: [
+				"将M4A1卡宾枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"稀有材料包 → 钢锭 → 精密构件 → 辊压一次 → 重型工程块 → 稀有材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:m_4"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "012C973BF898B0A4"
+			rewards: [{
+				id: "06A79B7B1937CB5C"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "1D8CDA54416D1C23"
+					item: "superbwarfare:m_4"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1A7BCCFBFE94593F"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "M4"
+			x: 20.8d
+			y: 5.699999999999999d
+		}
+		{
+			description: [
+				"将Hk-416突击步枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"稀有材料包 → 钢锭 → 精密构件 → 辊压一次 → 重型工程块 → 稀有材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:hk_416"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "3E726662070DDFB5"
+			rewards: [{
+				id: "63FEA6A9A4F2A98D"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "410C8288E39C9CCF"
+					item: "superbwarfare:hk_416"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7CD0D7F6EFF09555"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "HK416"
+			x: 22.8d
+			y: 5.699999999999999d
+		}
+		{
+			description: [
+				"将95-1式自动步枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"稀有材料包 → 高密度聚乙烯片 → 钢锭 → 辊压一次 → 重型工程块 → 稀有材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:qbz_95"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "4DCFD41FD3CADBDF"
+			rewards: [{
+				id: "673D460A8C97A3A9"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "5C0808DAC620E1E4"
+					item: "superbwarfare:qbz_95"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2D6751A8B01764EE"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "QBZ-95"
+			x: 24.8d
+			y: 5.699999999999999d
+		}
+		{
+			description: [
+				"将M870霰弹枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"稀有材料包 → 钢锭 → 精密构件 → 辊压一次 → 重型工程块 → 稀有材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:m_870"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "1B2DE8E6BF6DDF00"
+			rewards: [{
+				id: "2A2F7344638D42A9"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4CF6F28AFA3C2650"
+					item: "superbwarfare:m_870"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "200F3BC0050812CD"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "M870"
+			x: 26.8d
+			y: 5.699999999999999d
+		}
+		{
+			description: [
+				"将马林1894杠杆步枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"普通材料包 → 原木 → 铁锭 → 铁板 → 辊压一次 → 轻型工程块 → 普通材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:marlin"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "66E01393A7716652"
+			rewards: [{
+				id: "476B300D9982F4B1"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "33E7EF1167AAE2DD"
+					item: "superbwarfare:marlin"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4E19140F282261A1"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Marlin"
+			x: 16.8d
+			y: 7.199999999999999d
+		}
+		{
+			description: [
+				"将RPG-7火箭筒蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 2 轮。"
+				"稀有材料包 → 高爆弹头 → 钢锭 → 稀有材料包 → 重型工程块 → 稀有材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:rpg"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "0A73858FDAFF7187"
+			rewards: [{
+				id: "13B16CD0AFFE5516"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "1A0CD405A6F40CD2"
+					item: "superbwarfare:rpg"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "23467C2BB8890D7D"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "RPG"
+			x: 18.8d
+			y: 7.199999999999999d
+		}
+		{
+			description: [
+				"将莫辛纳甘蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"稀有材料包 → 原木 → 铁锭 → 辊压一次 → 重型工程块 → 稀有材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:mosin_nagant"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "35DCA55313F140B1"
+			rewards: [{
+				id: "2C2C3F6D2A362BBD"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "34D53559AD8D25A1"
+					item: "superbwarfare:mosin_nagant"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "57B1139AC9C30FF2"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "莫辛-纳甘"
+			x: 20.8d
+			y: 7.199999999999999d
+		}
+		{
+			description: [
+				"将MP5冲锋枪蓝图送入机械动力序列装配线。每轮依次经过以下工位，共做 1 轮。"
+				"稀有材料包 → 铁锭 → 精密构件 → 辊压一次 → 重型工程块 → 稀有材料包。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "superbwarfare:mp_5"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "1863346F9082AF63"
+			rewards: [{
+				id: "687B5D9F1B2139ED"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "2604CD01A551E4F4"
+					item: "superbwarfare:mp_5"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "02676638CA372D25"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "MP5"
+			x: 22.8d
+			y: 7.199999999999999d
+		}
+		{
+			description: [
+				"【军需采购单】军械师五级交易围绕工事、基础零件、轻武器弹药、消耗品、前三档武器蓝图与数据芯片展开。武器模组工程师蓝图由军械师供应。"
+				"流浪商人还携带滤材、战术用品、洞穴材料与部分地基，但并不是无限后勤仓库。工程蓝图的批量增产与节材，要按实际图纸和配方核对。"
+			]
+			hide_text_until_complete: false
+			icon: "superbwarfare:blueprint_research_table"
+			id: "552688295D22D122"
+			optional: true
+			rewards: [{
+				id: "1251CF0B8EB106E5"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "0CA0587190A71A4A"
+				title: "已阅读并理解这份档案"
+				type: "checkmark"
+			}]
+			title: "军械师出售什么"
+			x: 21.3d
+			y: -10.8d
+		}
+		{
+			description: [
+				"2 铜锭、1 火药和 1 底火合成带有底火的小口径发射药。通用机械可先用铜锭和底火做已装底火的小口径铜壳，再与火药结合。"
+				"备好发射药后按弹种选弹芯。手工作业每批小口径穿甲炮弹 8、高爆炮弹 8、葡萄炮弹 12、对空炮弹 32；机械动力可序列装配增产，沉浸工业可用电弧炉做八批工单。"
+			]
+			icon: "kubejs:primed_small_shell_propellant"
+			id: "6697064660C5BC12"
+			shape: "square"
+			tasks: [{
+				id: "1A11FEE4C9010C96"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "小口径炮弹 · 共用发射药"
+			x: 9.8d
+			y: -13.3d
+		}
+		{
+			description: [
+				"固定维修位可用硬质合金块、机铁之心和大型电动机制作发生器。任意面接 FE，空手右键查储能。每 5 秒检查一次周围 5×5×5 格，最多修 4 辆，每辆恢复 5% 最大生命。"
+				"外勤带胶囊。机械动力的路线先混合自固化金属泡沫，再用注液器向每个玻璃瓶注入 75 mB；也可选用本章的工作台路线。"
+			]
+			icon: "kubejs:vehicle_repair_foam_generator"
+			id: "208C65CF793A5BE6"
+			shape: "square"
+			tasks: [{
+				id: "7EB64087C994F10B"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "车库设备 · 载具修复泡沫发生器"
+			x: 12.2d
+			y: -13.3d
+		}
+		{
+			description: [
+				"用沉浸工程粉碎机拆解清单内的散装弹药会产生弹药拆解残渣。机械动力水洗只有 0.01% 概率得到一小撮火药。"
+				"有园艺玻璃罩时，残渣可直接用作肥料，肥效倍率为 3。"
+			]
+			icon: "kubejs:ammo_recycling_residue"
+			id: "16335DF0B1D70693"
+			shape: "square"
+			tasks: [{
+				id: "4437C2D06C4CEB67"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "弹药拆解残渣的去向"
+			x: 14.6d
+			y: -13.3d
+		}
+		{
+			dependencies: ["1BD196D3FD15A316"]
+			description: [
+				"八项旧配方已由载具装配台的防御分类接管。M2、DShK、QJZ89 使用 M2HB；MK19 与 ZU23 使用火炮核心；HJ8 与 9M133 使用中型武装模块和火控核心。"
+				"护盾另用 24 钢板、8 铁板、8 坚固板、8 陶瓷板和 1 普通材料包。进入工作台选中具体工事，可以逐项放入材料。"
+			]
+			icon: "superbwarfare:vehicle_assembling_table"
+			id: "22EB7E67CC26346A"
+			shape: "square"
+			tasks: [{
+				id: "16FCEE84D84CE534"
+				type: "checkmark"
+			}]
+			title: "龙之崛起 · 固定工事的八张工单"
+			x: -4.7d
+			y: -11.5d
+		}
+		{
+			dependencies: ["1BD196D3FD15A316"]
+			description: [
+				"从普通集装箱放出的载具要等 300 秒才能重新装箱。幸运集装箱开出的载具不会因开箱获得这项等待时间。"
+				"车组外勤用载具修复泡沫胶囊抢修，固定车库安装泡沫发生器。装箱、修理和投保分别操作。"
+			]
+			icon: "superbwarfare:container"
+			id: "5F9191D0F5BEFB36"
+			shape: "square"
+			tasks: [{
+				id: "5317BC582C0B1C21"
+				type: "checkmark"
+			}]
+			title: "载具离箱后的五分钟"
+			x: 0.8d
+			y: -11.5d
+		}
+		{
+			dependencies: ["1BD196D3FD15A316"]
+			description: [
+				"车轮和大型电动机的旧配方已替换。车轮可用安山合金与铁锭在 5×5 动力合成器一次制作 2 个。大型电动机用 4 个红石块、12 个铜块、8 个琥珀金线圈和 1 个兼容电池，动力合成一批 4 个。"
+				"沼气发电机取消了制造配方，可在相应每日行动、正式袭击和终局物资池中抽到。它是战区后勤物资，建设工厂时可以先使用其他电源。"
+			]
+			icon: "superbwarfare:wheel"
+			id: "087EA14913C88CB0"
+			shape: "square"
+			tasks: [{
+				id: "1B680FBEE4B95FB7"
+				type: "checkmark"
+			}]
+			title: "哪些军需零件改了来源"
+			x: -2.0d
+			y: -13.4d
+		}
+		{
+			description: [
+				"【档案室】沦陷研究所留下的不是整齐图纸，而是被污染的文件。修复、注墨与经验检索能让其中的工程记录重新进入兵工厂。"
+				"工程师蓝图袋按单兵、重武器、载具、电子、防御分域。鉴定后才得到具体图纸；基地奖品以封袋交付，不保证指定技术。"
+				"通用弹药转化-大口径收录于重武器袋；通用弹药转化-小口径同时收录于单兵武器袋和重武器袋。"
+			]
+			hide_text_until_complete: false
+			icon: "spore:documents"
+			id: "56EF152320B442DE"
+			optional: true
+			rewards: [{
+				id: "1967DE15801D2242"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "2E5A875BEA58597F"
+				item: "spore:documents"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "从污染文件到工程蓝图"
+			x: 3.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["56EF152320B442DE"]
+			description: [
+				"【档案修复台】以 Spore 文件为底，纸、纸板、纸循环八轮序列装配。主要结果是未修复文件袋，也可能返还废料。"
+				"稳定线路使用专属装配中间物，不要将它加入其它序列。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:unrepaired_document_bag"
+			id: "6B651B339BC59559"
+			optional: true
+			rewards: [{
+				id: "320863E5A8F2FC35"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "2464E92594244279"
+				item: "kubejs:unrepaired_document_bag"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "修复破损文件"
+			x: 6.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["6B651B339BC59559"]
+			description: [
+				"【修复班】每份破损文件袋注入 500 mB 墨水，成为未鉴定文件袋。另可用八份原始文件与古董墨水批量处理。"
+				"注墨完成还不代表获得可用工程师蓝图。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:unidentified_document_bag"
+			id: "71031A64AB4EF32A"
+			optional: true
+			rewards: [{
+				id: "42D523085874B97C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "75AF5CAB83BBC83F"
+				item: "kubejs:unidentified_document_bag"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "给档案重新注墨"
+			x: 9.500000000000002d
+			y: -8.5d
+		}
+		{
+			dependencies: ["71031A64AB4EF32A"]
+			description: ["未鉴定文件袋与 50 mB 高浓度经验搅拌，得到完成修复的文件袋。主手右键进入 IE 工业袋或 SBW 蓝图表，两条分支各占一半。SBW 表可能同时产生本包追加物资。武器模组工程师蓝图由军械师供应。"]
+			hide_text_until_complete: false
+			icon: "kubejs:completed_repaired_document_bag"
+			id: "38394A91F9C4EDB4"
+			optional: true
+			rewards: [{
+				id: "52FD6490AC08526F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "431E58A71E22C7BA"
+				item: "kubejs:completed_repaired_document_bag"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "经验检索与鉴定"
+			x: 12.500000000000002d
+			y: -8.5d
+		}
+	]
+	title: "卓越前线与龙之崛起"
+}

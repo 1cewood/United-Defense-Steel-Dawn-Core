@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.udsd.pollutionvisualfilter.mixin",
+  "plugin": "com.udsd.pollutionvisualfilter.RenderHandlerPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "SmogMixin",
+    "NauseaOverlayMixin",
+    "VanillaFogMixin",
+    "VanillaLightMixin",
+    "VanillaWorldRenderMixin",
+    "CameraBridgeMixin",
+    "ImmersiveEngineeringFlashMixin",
+    "SporeOverlayMixin",
+    "FrostbiteOverlayMixin",
+    "AlexCavesStunMixin",
+    "SBWShockMixin",
+    "BleedingOverlayMixin",
+    "ShaderEffectsMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

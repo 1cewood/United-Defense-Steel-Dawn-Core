@@ -1,0 +1,13 @@
+{
+	id: "6A11CE0100000002"
+	loot_size: 1
+	order_index: 17
+	rewards: [
+		{ count: 3, item: "minecraft:raw_copper_block" }
+		{ count: 2, item: "minecraft:raw_iron_block" }
+		{ count: 2, item: "create:raw_zinc_block" }
+		{ count: 2, item: "immersiveengineering:raw_block_lead" }
+		{ item: "mekanism:block_raw_osmium" }
+	]
+	title: "废土粗矿"
+}

@@ -1,0 +1,229 @@
+
+# Created by Ruins mod Ingame Parser
+# authoring Player: nick_1cewood
+
+# TEMPLATE PARAMETER SETTINGS:
+#
+# criterion expression specifying mod ids required to load template
+# may include plus (AND), minus (AND NOT), comma (OR), and parentheses
+# all required mods listed must be present; no prohibited mods can be
+requiredMods=
+#
+# likelihood this template will be chosen relative to all others
+# e.g., a weight=6 template is chosen 3X as often as one with weight=2
+# 已弃用 / replaced by supply_post_spore_field_rations (2026-12-17)
+weight=0.000
+#
+# list of dimensions in which this template may spawn, even if generic
+# one or more dimension names, separated by commas (blank = all)
+dimensionsToSpawnIn=udsd_sporefield
+#
+# list of other biomes in which this template may spawn
+# biome corresponding to directory is always assumed, listed or not
+# generic templates should leave this list empty
+biomesToSpawnIn=
+#
+# criterion expression specifying types of biome where template spawns
+# this is in addition to those explicitly listed as biomesToSpawnIn
+# generic templates should leave this list empty
+biomeTypesToSpawnIn=
+#
+# list of biomes in which this template may not spawn
+# takes precedence over biomeTypesToSpawnIn, but NOT biomesToSpawnIn
+# should be empty if biomeTypesToSpawnIn is empty
+biomesToNotSpawnIn=deep_frozen_ocean,deep_ocean,ocean,warm_ocean,lukewarm_ocean,deep_lukewarm_ocean,cold_ocean,deep_cold_ocean,frozen_ocean,alexscaves:abyssal_chasm
+#
+# depth template is pushed down into the surface when built
+# offset is min/max range of random additional bury depth
+embed_into_distance=0
+random_height_offset=0,0
+#
+# whitelist/blacklist of block states on which template may be built
+# specify one, not both; leave the other empty (both empty = allow all)
+# CAUTION: THE DEFAULTS ONLY APPLY TO NON-FLOWING LAVA AND WATER VARIANTS)
+acceptable_target_blocks=
+unacceptable_target_blocks={Name:"minecraft:water",Properties:{level:"0"}},{Name:"minecraft:lava",Properties:{level:"0"}}
+#
+# size of template (#layers, #rows per layer, #blocks per row)
+dimensions=10,7,8
+#
+# max number of missing blocks allowed in surface beneath template
+allowable_overhang=9999
+#
+# depth/height limit affected by terrain leveling
+# also maximum bumpiness tolerated in surface beneath template
+max_leveling=32
+#
+# padding applied to all sides of template horizontal footprint
+# expands area affected by terrain leveling (-1 = no leveling)
+leveling_buffer=-1
+#
+# do not rotate template randomly when built (1 = no rotation)
+preventRotation=0
+#
+# treat water/lava blocks as air and protect them from rule0 (1 = yes)
+preserve_water=0
+preserve_lava=0
+#
+# minimum distance this template must have from instances of itself
+uniqueMinDistance=512
+#
+# min/max distances this template can be from world spawn (0 = no limit)
+# only applies to overworld--i.e., dimension 0
+spawnMinDistance=64
+spawnMaxDistance=0
+#
+# other template built nearby whenever this one is
+# syntax: <name>;<relativeX>;<maxYdifference>;<relativeZ>[;<chance>]
+# may be used more than once to specify multiple neighbors
+adjoining_template=
+
+rule1={Name:"minecraft:spruce_fence",Properties:{east:"true",north:"false",south:"true",waterlogged:"false",west:"false"}}
+rule2={Name:"minecraft:oak_log",Properties:{axis:"y"}}
+rule3={Name:"minecraft:spruce_fence",Properties:{east:"true",north:"false",south:"false",waterlogged:"false",west:"false"}}
+rule4={Name:"minecraft:spruce_planks"}
+rule5={Name:"minecraft:spruce_fence",Properties:{east:"false",north:"false",south:"true",waterlogged:"false",west:"true"}}
+rule6={Name:"minecraft:spruce_stairs",Properties:{facing:"west",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule7={Name:"minecraft:spruce_fence",Properties:{east:"false",north:"true",south:"false",waterlogged:"false",west:"true"}}
+rule8={Name:"minecraft:spruce_fence",Properties:{east:"true",north:"true",south:"false",waterlogged:"false",west:"false"}}
+rule9={Name:"minecraft:ladder",Properties:{facing:"east",waterlogged:"false"}}
+rule10={Name:"minecraft:green_bed",Properties:{facing:"east",occupied:"false",part:"foot"},Ruins:{entity:{}}}
+rule11={Name:"minecraft:composter"}
+rule12={Name:"minecraft:green_bed",Properties:{facing:"east",occupied:"false",part:"head"},Ruins:{entity:{}}}
+rule13={Name:"minecraft:spruce_door",Properties:{facing:"west",half:"lower",hinge:"left",open:"false",powered:"false"}}
+rule14={Name:"minecraft:barrel",Properties:{facing:"north",open:"false"},Ruins:{entity:{Items:[{Count:6b,Slot:0b,id:"minecraft:bread"},{Count:8b,Slot:1b,id:"minecraft:carrot"},{Count:8b,Slot:2b,id:"minecraft:baked_potato"},{Count:4b,Slot:3b,id:"minecraft:cooked_porkchop"},{Count:2b,Slot:4b,id:"minecraft:pumpkin_pie"}]}}}
+rule15={Name:"minecraft:wall_torch",Properties:{facing:"west"}}
+rule16={Name:"minecraft:spruce_slab",Properties:{type:"bottom",waterlogged:"false"}}
+rule17={Name:"minecraft:green_stained_glass_pane",Properties:{east:"false",north:"true",south:"true",waterlogged:"false",west:"false"}}
+rule18={Name:"minecraft:wall_torch",Properties:{facing:"north"}}
+rule19={Name:"minecraft:wall_torch",Properties:{facing:"south"}}
+rule20={Name:"minecraft:green_stained_glass_pane",Properties:{east:"true",north:"false",south:"false",waterlogged:"false",west:"true"}}
+rule21={Name:"minecraft:spruce_door",Properties:{facing:"west",half:"upper",hinge:"left",open:"false",powered:"false"}}
+rule22={Name:"minecraft:spruce_stairs",Properties:{facing:"south",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule23={Name:"minecraft:stone_button",Properties:{face:"wall",facing:"north",powered:"false"}}
+rule24={Name:"minecraft:spruce_fence",Properties:{east:"false",north:"false",south:"false",waterlogged:"false",west:"true"}}
+rule25={Name:"minecraft:wall_torch",Properties:{facing:"east"}}
+rule26={Name:"minecraft:green_stained_glass_pane",Properties:{east:"true",north:"false",south:"false",waterlogged:"false",west:"false"}}
+rule27={Name:"minecraft:spruce_slab",Properties:{type:"double",waterlogged:"false"}}
+rule28={Name:"minecraft:spruce_fence",Properties:{east:"false",north:"false",south:"true",waterlogged:"false",west:"false"}}
+rule29={Name:"minecraft:stripped_spruce_log",Properties:{axis:"y"}}
+rule30={Name:"minecraft:spruce_fence",Properties:{east:"false",north:"true",south:"false",waterlogged:"false",west:"false"}}
+rule31={Name:"minecraft:verdant_froglight"}
+rule32={Name:"minecraft:green_stained_glass_pane",Properties:{east:"true",north:"false",south:"true",waterlogged:"false",west:"false"}}
+rule33={Name:"minecraft:green_stained_glass_pane",Properties:{east:"true",north:"true",south:"false",waterlogged:"false",west:"false"}}
+rule34={Name:"minecraft:green_stained_glass_pane",Properties:{east:"false",north:"true",south:"false",waterlogged:"false",west:"true"}}
+rule35={Name:"minecraft:green_stained_glass_pane",Properties:{east:"false",north:"false",south:"true",waterlogged:"false",west:"true"}}
+rule36={Name:"minecraft:spruce_stairs",Properties:{facing:"east",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule37={Name:"minecraft:spruce_stairs",Properties:{facing:"north",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule38={Name:"minecraft:spruce_stairs",Properties:{facing:"west",half:"bottom",shape:"outer_left",waterlogged:"false"}}
+rule39={Name:"minecraft:spruce_stairs",Properties:{facing:"west",half:"bottom",shape:"outer_right",waterlogged:"false"}}
+rule40={Name:"minecraft:spruce_stairs",Properties:{facing:"east",half:"bottom",shape:"outer_right",waterlogged:"false"}}
+rule41={Name:"minecraft:spruce_stairs",Properties:{facing:"east",half:"bottom",shape:"outer_left",waterlogged:"false"}}
+rule42={Name:"minecraft:green_stained_glass"}
+rule43={Name:"minecraft:spruce_stairs",Properties:{facing:"north",half:"bottom",shape:"inner_right",waterlogged:"false"}}
+rule44={Name:"minecraft:spruce_stairs",Properties:{facing:"south",half:"bottom",shape:"inner_left",waterlogged:"false"}}
+rule45={Name:"minecraft:spruce_stairs",Properties:{facing:"north",half:"bottom",shape:"inner_left",waterlogged:"false"}}
+rule46={Name:"minecraft:spruce_stairs",Properties:{facing:"south",half:"bottom",shape:"inner_right",waterlogged:"false"}}
+
+rule47={Name:"minecraft:spawner",Ruins:{entity:{Limit:0,Delay:0s,MaxNearbyEntities:5s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:32s,SpawnCount:5s,SpawnData:{entity:{id:"spore:inf_pillager"}},SpawnPotentials:[],SpawnRange:4s}}}
+rule48={Name:"minecraft:barrel",Properties:{facing:"east",open:"false"},Ruins:{entity:{LootTable:"superbwarfare:containers/common"}}}
+layer
+0,0,0,0,0,0,0,0
+0,3,2,2,2,2,1,0
+0,2,4,4,4,4,2,0
+0,2,4,4,4,4,2,0
+0,2,4,4,4,4,2,0
+0,7,2,6,2,2,5,0
+0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0
+0,8,4,4,4,4,1,0
+0,4,0,47,48,9,4,0
+0,4,11,0,0,10,4,0
+0,4,14,13,0,12,4,0
+0,7,4,0,4,4,5,0
+0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,15,16,16,15,0,0
+0,8,4,17,17,4,1,0
+19,4,0,0,0,9,4,18
+16,20,0,0,0,0,20,16
+19,4,0,21,0,0,4,18
+0,24,4,23,22,4,5,0
+0,0,25,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0
+0,2,4,17,17,4,2,0
+0,4,0,0,0,9,4,0
+0,26,0,0,0,0,26,0
+0,4,0,0,0,0,4,0
+0,2,4,27,4,4,2,0
+0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,8,29,29,29,29,28,0
+30,2,2,2,2,2,2,1
+29,2,27,27,27,9,2,29
+29,2,27,31,31,27,2,29
+29,2,27,27,27,27,2,29
+30,2,2,2,2,2,2,28
+0,7,29,29,29,29,5,0
+endlayer
+
+layer
+0,3,33,17,17,32,3,0
+30,2,35,0,0,34,2,28
+33,35,0,0,0,0,34,32
+20,0,0,0,0,0,0,20
+34,32,0,0,0,0,33,35
+30,2,32,0,0,33,2,28
+0,24,34,17,17,35,24,0
+endlayer
+
+layer
+0,15,0,0,0,0,15,0
+19,2,0,0,0,0,2,18
+0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0
+19,2,0,0,0,0,2,18
+0,25,0,0,0,0,25,0
+endlayer
+
+layer
+0,36,36,36,36,36,36,0
+37,0,0,0,0,0,0,22
+39,0,0,0,0,0,0,38
+0,0,0,0,0,0,0,0
+41,0,0,0,0,0,0,40
+37,0,0,0,0,0,0,22
+0,6,6,6,6,6,6,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0
+0,16,36,36,36,36,16,0
+0,37,42,0,0,42,22,0
+0,37,42,0,0,42,22,0
+0,37,42,0,0,42,22,0
+0,16,6,6,6,6,16,0
+0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0
+0,0,44,36,36,43,0,0
+0,0,37,42,42,22,0,0
+0,0,46,6,6,45,0,0
+0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0
+endlayer
+

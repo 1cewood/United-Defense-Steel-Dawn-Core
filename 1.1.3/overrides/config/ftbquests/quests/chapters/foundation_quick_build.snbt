@@ -1,0 +1,5252 @@
+{
+	autofocus_id: "072C38472D53F64B"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "foundation_quick_build"
+	group: "2C1B69DFBD56CDDD"
+	icon: "kubejs:tactical_foundation_generator_cost_control_cinder_block"
+	id: "4D7F42415345464E"
+	order_index: 11
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cinder_block"
+			id: "072C38472D53F64B"
+			rewards: [{
+				id: "7ED28C8C0AD33E8C"
+				item: "kubejs:tactical_foundation_generator_cinder_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "48AC41B5CB14D1E6"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "65B3F70EE63CB12E"
+					item: "alexscaves:cinder_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-水泥砖"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_daub_frame"
+			id: "029F47F9A5C63A7F"
+			rewards: [{
+				id: "1FBE1C421650371B"
+				item: "kubejs:tactical_foundation_generator_daub_frame"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "6F9A299DBCE94EA1"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "6EF48B5BF5C939AF"
+					item: "supplementaries:daub_frame"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-粗灰泥框架"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_sandbag"
+			id: "620031BAAA521E7E"
+			rewards: [{
+				id: "74B7C6E284067927"
+				item: "kubejs:tactical_foundation_generator_sandbag"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "4F752BFE7227976A"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "59D548681DF46BBF"
+					item: "create_tank_defenses:sandbag"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-沙袋"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_slag_brick"
+			id: "752034CE60BC28C1"
+			rewards: [{
+				id: "1922B2ABF52C11B9"
+				item: "kubejs:tactical_foundation_generator_slag_brick"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "56F3786FB9D74248"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "64D5B9DC97670ECC"
+					item: "immersiveengineering:slag_brick"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-矿渣砖"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_steel_armor_block"
+			id: "10BE6D4BBA20D811"
+			rewards: [{
+				id: "399E2AA57A2B4873"
+				item: "kubejs:tactical_foundation_generator_steel_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "3DD38D055828C6A4"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "7B608B760D423420"
+					item: "create_tank_defenses:steel_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-钢装甲块"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_washed_steel_armor_block"
+			id: "216F0F7CE96FBF3C"
+			rewards: [{
+				id: "3A5704FAA4B0C8DD"
+				item: "kubejs:tactical_foundation_generator_washed_steel_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "3F800EE9562BB088"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "2F16604D12A3C30D"
+					item: "create_tank_defenses:washed_steel_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-水洗钢装甲块"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_steel_reinforced_armor_block"
+			id: "4E28E058BB52D137"
+			rewards: [{
+				id: "7DA11D8188E56F16"
+				item: "kubejs:tactical_foundation_generator_steel_reinforced_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "6DE25D79E56181E4"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "7F0EEDE7903A2E33"
+					item: "create_tank_defenses:steel_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-钢强化装甲块"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_washed_steel_reinforced_armor_block"
+			id: "642A7444A49D0652"
+			rewards: [{
+				id: "38148124C71809E7"
+				item: "kubejs:tactical_foundation_generator_washed_steel_reinforced_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "4431A34A9FD25A81"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "4C7AF659D1F245E6"
+					item: "create_tank_defenses:washed_steel_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-水洗钢强化装甲"
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_steel_fortified_armor_block"
+			id: "3C755A430A9E18A3"
+			rewards: [{
+				id: "255853B6254A139B"
+				item: "kubejs:tactical_foundation_generator_steel_fortified_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "339992378A548AFD"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "4B39BAF6760A0E70"
+					item: "create_tank_defenses:steel_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-钢要塞装甲"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_washed_steel_fortified_armor_block"
+			id: "05ACDAF59E0ABA6B"
+			rewards: [{
+				id: "4ABD3007466BA6F5"
+				item: "kubejs:tactical_foundation_generator_washed_steel_fortified_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "19C5857F344F3D46"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "5FD27363B14DA43A"
+					item: "create_tank_defenses:washed_steel_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-水洗钢要塞装甲"
+			x: 9.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_concrete"
+			id: "15413FE1943AB2D3"
+			rewards: [{
+				id: "73D0DCD29FDE6244"
+				item: "kubejs:tactical_foundation_generator_concrete"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "5FCAB54B2C25C78E"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "21B052691C67D8C1"
+					item: "immersiveengineering:concrete"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-混凝土"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_concrete_leaded"
+			id: "2431634FD5F9FE80"
+			rewards: [{
+				id: "707DAB2C6D40DAAA"
+				item: "kubejs:tactical_foundation_generator_concrete_leaded"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "4203F075E11745BE"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "0F931B04743475A7"
+					item: "immersiveengineering:concrete_leaded"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-镀铅混凝土"
+			x: 15.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_lab_block"
+			id: "7D25EEE1707A4B81"
+			rewards: [{
+				id: "226A7C1BBBF37256"
+				item: "kubejs:tactical_foundation_generator_lab_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "37A97B1B9008A6B4"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "65CD033EB58BBEF5"
+					item: "spore:lab_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-实验室瓷砖"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_lab_block1"
+			id: "4C79E274E6AB89BD"
+			rewards: [{
+				id: "149EB7AE3DA4CA9B"
+				item: "kubejs:tactical_foundation_generator_lab_block1"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "7C81D523CE78B805"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "057F0482AA1B8409"
+					item: "spore:lab_block1"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-实验室地板"
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_lab_block2"
+			id: "4B024FB4FDC5FBDE"
+			rewards: [{
+				id: "2581A796A38FC60E"
+				item: "kubejs:tactical_foundation_generator_lab_block2"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "14B4285BE512235C"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "1A9F534498BAC568"
+					item: "spore:lab_block2"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-实验室地砖"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_lab_block3"
+			id: "6AE1B258509B6CFE"
+			rewards: [{
+				id: "6C15E2FECF320CA9"
+				item: "kubejs:tactical_foundation_generator_lab_block3"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "3890CD75DBF62566"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "0B7A5B1F0C1EF183"
+					item: "spore:lab_block3"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-实验室砖块"
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_block_refined_obsidian"
+			id: "775A5A7019BC16AA"
+			rewards: [{
+				id: "4E9DB4156341FBA8"
+				item: "kubejs:tactical_foundation_generator_block_refined_obsidian"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "7AB4152B0C873F1A"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "6EB840E5C4478D3A"
+					item: "mekanism:block_refined_obsidian"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-强化黑曜石"
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_obsidian"
+			id: "4C5102F765F4E46D"
+			rewards: [{
+				id: "59B99D3244B47BEA"
+				item: "kubejs:tactical_foundation_generator_obsidian"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "4AD5C80B71B85976"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "2675BAF0F62A21F4"
+					item: "minecraft:obsidian"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-黑曜石"
+			x: 15.0d
+			y: 4.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_bricks"
+			id: "169DB73B0DFE7F35"
+			rewards: [{
+				id: "229B630C270C442B"
+				item: "kubejs:tactical_foundation_generator_bricks"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "1ECD41E5AFFCB61B"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "16620907854E72A5"
+					item: "minecraft:bricks"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-红砖"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_scrap_metal"
+			id: "2FA723F37267E7F5"
+			rewards: [{
+				id: "70E031935CC236A2"
+				item: "kubejs:tactical_foundation_generator_scrap_metal"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "4FE4C1DADE91A4D3"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "6B7620E82BBC1D3E"
+					item: "alexscaves:scrap_metal"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-废金属块"
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_scrap_metal_plate"
+			id: "1612FD1132D20296"
+			rewards: [{
+				id: "35138A9835E0B18A"
+				item: "kubejs:tactical_foundation_generator_scrap_metal_plate"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "38563AF210EDB42A"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "69AF39930FCB692B"
+					item: "alexscaves:scrap_metal_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-废金属镶板"
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_end_stone"
+			id: "07E96EEB46FD8A89"
+			rewards: [{
+				id: "001A36B5B7E30C29"
+				item: "kubejs:tactical_foundation_generator_end_stone"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "4603FAED3B1AF7D6"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "111D919C69BBD43F"
+					item: "minecraft:end_stone"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-末地石"
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可、16512 个主装甲与 16512 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_titanium_armor_block"
+			id: "70EEEBCE0F71939B"
+			rewards: [{
+				id: "1D27C59C7784B252"
+				item: "kubejs:tactical_foundation_generator_titanium_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "1C2D0DCE6BC77FBB"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16512L
+					id: "413302037C412BBC"
+					item: "create_tank_defenses:titanium_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16512L
+					id: "430B7646EC8A36B3"
+					item: "create_tank_defenses:steel_ocean_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-钛装甲"
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可、16512 个主装甲与 16512 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_washed_titanium_armor_block"
+			id: "66555C7FC74621E9"
+			rewards: [{
+				id: "15AB2FA290C95CAB"
+				item: "kubejs:tactical_foundation_generator_washed_titanium_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "244E884CB9B7598D"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16512L
+					id: "79E4DB8B1CF547C3"
+					item: "create_tank_defenses:washed_titanium_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16512L
+					id: "28EBAC769C393B86"
+					item: "create_tank_defenses:washed_steel_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-水洗钛装甲"
+			x: 15.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可、16512 个主装甲与 16512 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_titanium_reinforced_armor_block"
+			id: "2DB36D1CB3ADC29D"
+			rewards: [{
+				id: "7AE3132368553282"
+				item: "kubejs:tactical_foundation_generator_titanium_reinforced_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "7A62D3DA5EBB0D08"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16512L
+					id: "1A5102B164A8568C"
+					item: "create_tank_defenses:titanium_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16512L
+					id: "711D8CD73F6D1ADE"
+					item: "create_tank_defenses:steel_ocean_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-钛强化装甲"
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可、16512 个主装甲与 16512 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_washed_titanium_reinforced_armor_block"
+			id: "73B694AA1624C4B4"
+			rewards: [{
+				id: "2E268D0ACFEFD178"
+				item: "kubejs:tactical_foundation_generator_washed_titanium_reinforced_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "1FBD300D31D209E4"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16512L
+					id: "3AACEFA4A9D884CD"
+					item: "create_tank_defenses:washed_titanium_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16512L
+					id: "4C6355D405275A9B"
+					item: "create_tank_defenses:washed_steel_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-水洗钛强化装甲"
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可、16512 个主装甲与 16512 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_titanium_fortified_armor_block"
+			id: "0FFFE14E0CCE455B"
+			rewards: [{
+				id: "045B8D91657A38D8"
+				item: "kubejs:tactical_foundation_generator_titanium_fortified_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "17694273B5B498C0"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16512L
+					id: "35590F70555E9607"
+					item: "create_tank_defenses:titanium_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16512L
+					id: "013CBBD9A8F734A2"
+					item: "create_tank_defenses:steel_ocean_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-钛要塞装甲"
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可、16512 个主装甲与 16512 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_washed_titanium_fortified_armor_block"
+			id: "008B5748A4663C61"
+			rewards: [{
+				id: "094B6DC812ACF558"
+				item: "kubejs:tactical_foundation_generator_washed_titanium_fortified_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "3C76B44500C8DAA4"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16512L
+					id: "29B628ACD60D8767"
+					item: "create_tank_defenses:washed_titanium_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16512L
+					id: "3B15293B6643095E"
+					item: "create_tank_defenses:washed_steel_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-水洗钛要塞装甲"
+			x: 9.0d
+			y: 8.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_packed_galena"
+			id: "30657DE191CE5AC7"
+			rewards: [{
+				id: "016A6C17261CA0DC"
+				item: "kubejs:tactical_foundation_generator_packed_galena"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "147878C946256497"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "1BA2469AD09F3748"
+					item: "alexscaves:packed_galena"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-致密方铅矿"
+			x: 12.0d
+			y: 8.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_block_refined_glowstone"
+			id: "0D9E8A54CADFDED8"
+			rewards: [{
+				id: "4FCA59426C4A78BD"
+				item: "kubejs:tactical_foundation_generator_block_refined_glowstone"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "3CBCD44C8AAFE571"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "5FD94485B957580C"
+					item: "mekanism:block_refined_glowstone"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-强化荧石"
+			x: 15.0d
+			y: 8.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cemented_carbide_block"
+			id: "795A763F34BCE829"
+			rewards: [{
+				id: "5EC75438FC7965AB"
+				item: "kubejs:tactical_foundation_generator_cemented_carbide_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "40D7CDE3BCAD1583"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "25343A5980C8241A"
+					item: "superbwarfare:cemented_carbide_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-硬质合金块"
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_industrial_iron_block"
+			id: "5DDDDF6CACD01CD7"
+			rewards: [{
+				id: "1E5BF256C67A9F09"
+				item: "kubejs:tactical_foundation_generator_industrial_iron_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "0A6BBFBCB040E1D4"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "387C8AE231929938"
+					item: "create:industrial_iron_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-工业铁块"
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_netherite_block"
+			id: "67C11A50FF64FD1C"
+			rewards: [{
+				id: "56788B60DC68043D"
+				item: "kubejs:tactical_foundation_generator_netherite_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "434713F22015F07B"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "26333D7F142A69AD"
+					item: "minecraft:netherite_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-下界合金块"
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_nethersteel_block"
+			id: "6AD89F08CBA13107"
+			rewards: [{
+				id: "0FF197280D2AF166"
+				item: "kubejs:tactical_foundation_generator_nethersteel_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "027BE8EFA4B82154"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "2CADC22890DED066"
+					item: "createbigcannons:nethersteel_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-下界钢块"
+			x: 9.0d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_stone_bricks"
+			id: "170E22DADE1875EC"
+			rewards: [{
+				id: "6C6624001D2E224D"
+				item: "kubejs:tactical_foundation_generator_stone_bricks"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "6C3FA53C49BCE9AF"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "0E79AC0D090D13BA"
+					item: "minecraft:stone_bricks"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-石砖"
+			x: 12.0d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张标准型部署许可与 33024 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_smooth_stone"
+			id: "644D77546832F478"
+			rewards: [{
+				id: "569EED3A20EBA40A"
+				item: "kubejs:tactical_foundation_generator_smooth_stone"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "3F7898BF45E55E27"
+					item: "kubejs:standard_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 33024L
+					id: "7645C78AEB6C93C3"
+					item: "minecraft:smooth_stone"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§7标准型战术地基生成器-平滑石"
+			x: 15.0d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_cinder_block"
+			id: "4DF47E6C9E437F71"
+			rewards: [{
+				id: "4B3649169931B794"
+				item: "kubejs:tactical_foundation_generator_cost_control_cinder_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "58C0521E33152E38"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "180460EE347B9956"
+					item: "alexscaves:cinder_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-水泥砖"
+			x: -1.28d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_daub_frame"
+			id: "363E821B9BF9A43D"
+			rewards: [{
+				id: "234CDABB8498062F"
+				item: "kubejs:tactical_foundation_generator_cost_control_daub_frame"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "08CBA1A69435C3F9"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "285449FD23A5EE57"
+					item: "supplementaries:daub_frame"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-粗灰泥框架"
+			x: 1.72d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_sandbag"
+			id: "5AF25CA94C8B9154"
+			rewards: [{
+				id: "4CBF82AEED13D185"
+				item: "kubejs:tactical_foundation_generator_cost_control_sandbag"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "3DC9BF7B1418603E"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "1E94D1C742E83A9C"
+					item: "create_tank_defenses:sandbag"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-沙袋"
+			x: 4.72d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_slag_brick"
+			id: "075A26F85DB2D64D"
+			rewards: [{
+				id: "45979A7D095F1E88"
+				item: "kubejs:tactical_foundation_generator_cost_control_slag_brick"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "0572D06843F859AC"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "08FCC631B881A314"
+					item: "immersiveengineering:slag_brick"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-矿渣砖"
+			x: 7.72d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_steel_armor_block"
+			id: "2D06536152D5CCB9"
+			rewards: [{
+				id: "1154BCAD8BF1AE1E"
+				item: "kubejs:tactical_foundation_generator_cost_control_steel_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "09D254D2E32EBCCE"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "32850B786A674DD8"
+					item: "create_tank_defenses:steel_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-钢装甲块"
+			x: 10.72d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_washed_steel_armor_block"
+			id: "09FB3D5FD1104DD4"
+			rewards: [{
+				id: "3D91D8D21AA01F05"
+				item: "kubejs:tactical_foundation_generator_cost_control_washed_steel_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "0EC46D33C2475853"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "07B442BD98AADD00"
+					item: "create_tank_defenses:washed_steel_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-水洗钢装甲块"
+			x: 13.72d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_steel_reinforced_armor_block"
+			id: "25501FCA5A8E0479"
+			rewards: [{
+				id: "0E2E233AD09E0548"
+				item: "kubejs:tactical_foundation_generator_cost_control_steel_reinforced_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "28E00B649F50D74C"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "712225A06E7DF598"
+					item: "create_tank_defenses:steel_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-钢强化装甲块"
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_washed_steel_reinforced_armor_block"
+			id: "7DA01D0C827F205A"
+			rewards: [{
+				id: "44321A84FF3BA975"
+				item: "kubejs:tactical_foundation_generator_cost_control_washed_steel_reinforced_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "46A15D1E34DA30FF"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "6D9CA6C787345507"
+					item: "create_tank_defenses:washed_steel_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-水洗钢强化装甲"
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_steel_fortified_armor_block"
+			id: "74072026AED23A96"
+			rewards: [{
+				id: "705AE388D2F3D461"
+				item: "kubejs:tactical_foundation_generator_cost_control_steel_fortified_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "63FCB4DD7984D2A9"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "2F9D1BC48AA6E5DF"
+					item: "create_tank_defenses:steel_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-钢要塞装甲"
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_washed_steel_fortified_armor_block"
+			id: "72B476B00CB44B23"
+			rewards: [{
+				id: "34A98013F62B598F"
+				item: "kubejs:tactical_foundation_generator_cost_control_washed_steel_fortified_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "3E169FC4C6522F2B"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "6265E019C597F3CF"
+					item: "create_tank_defenses:washed_steel_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-水洗钢要塞装甲"
+			x: 9.0d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_concrete"
+			id: "7CFE73364C9049EB"
+			rewards: [{
+				id: "427F10D9337316AC"
+				item: "kubejs:tactical_foundation_generator_cost_control_concrete"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "428A6CFC9C1DF3B3"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "7E8D5A7279E08F0E"
+					item: "immersiveengineering:concrete"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-混凝土"
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_concrete_leaded"
+			id: "7CD01E28306CABBA"
+			rewards: [{
+				id: "471A71FAF535CFA3"
+				item: "kubejs:tactical_foundation_generator_cost_control_concrete_leaded"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "45E7B8B92A1D5F93"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "25B2E9EB89EF2BEE"
+					item: "immersiveengineering:concrete_leaded"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-镀铅混凝土"
+			x: 15.0d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_lab_block"
+			id: "77C372499998EEB8"
+			rewards: [{
+				id: "0A2A1B6A9D54328A"
+				item: "kubejs:tactical_foundation_generator_cost_control_lab_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "498CB84233FAD4E9"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "5D568C6BFCF54DD8"
+					item: "spore:lab_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-实验室瓷砖"
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_lab_block1"
+			id: "25C866DB77BA7EE1"
+			rewards: [{
+				id: "4F3A3F3AB7281389"
+				item: "kubejs:tactical_foundation_generator_cost_control_lab_block1"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "4ACC9505034D6EB7"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "3BC352692D01643C"
+					item: "spore:lab_block1"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-实验室地板"
+			x: 3.0d
+			y: 14.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_lab_block2"
+			id: "52F071946B6260F1"
+			rewards: [{
+				id: "24ED1748C57A7385"
+				item: "kubejs:tactical_foundation_generator_cost_control_lab_block2"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "365491CCAD62B9B9"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "11497C8EBC6442C0"
+					item: "spore:lab_block2"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-实验室地砖"
+			x: 6.0d
+			y: 14.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_lab_block3"
+			id: "032653CAB78025F9"
+			rewards: [{
+				id: "0DE3F257F7161270"
+				item: "kubejs:tactical_foundation_generator_cost_control_lab_block3"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "01E114E093BFBA1E"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "1BA1AF6BE2DFA09A"
+					item: "spore:lab_block3"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-实验室砖块"
+			x: 9.0d
+			y: 14.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_block_refined_obsidian"
+			id: "2831BA08EF610FB3"
+			rewards: [{
+				id: "4A15E6F29FA75B20"
+				item: "kubejs:tactical_foundation_generator_cost_control_block_refined_obsidian"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "591C76D08CED2AB1"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "4A47FB79D4547DA7"
+					item: "mekanism:block_refined_obsidian"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-强化黑曜石"
+			x: 12.0d
+			y: 14.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_obsidian"
+			id: "082B5F68E9DAF8A9"
+			rewards: [{
+				id: "4D4B7424700CF032"
+				item: "kubejs:tactical_foundation_generator_cost_control_obsidian"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "18EDCFB110C7F812"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "00D77D796ACFFDEA"
+					item: "minecraft:obsidian"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-黑曜石"
+			x: 15.0d
+			y: 14.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_bricks"
+			id: "6F6DA7EBF000CFD3"
+			rewards: [{
+				id: "1E2BC843AB92FFF5"
+				item: "kubejs:tactical_foundation_generator_cost_control_bricks"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "1249CD34A6E958C1"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "7E9215FB5EA1BD07"
+					item: "minecraft:bricks"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-红砖"
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_scrap_metal"
+			id: "3189DB4F99180A8D"
+			rewards: [{
+				id: "3C4B6F3EDBC68732"
+				item: "kubejs:tactical_foundation_generator_cost_control_scrap_metal"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "238CB3F13920326C"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "31CEBCB5F5401928"
+					item: "alexscaves:scrap_metal"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-废金属块"
+			x: 3.0d
+			y: 16.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_scrap_metal_plate"
+			id: "2E6632763D93FE9D"
+			rewards: [{
+				id: "4E4270DA210A9F83"
+				item: "kubejs:tactical_foundation_generator_cost_control_scrap_metal_plate"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "756A80A211DDFC3D"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "639C305B2EC72993"
+					item: "alexscaves:scrap_metal_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-废金属镶板"
+			x: 6.0d
+			y: 16.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_end_stone"
+			id: "2B94BD1A7514B42B"
+			rewards: [{
+				id: "3AB7BE7E54EF618E"
+				item: "kubejs:tactical_foundation_generator_cost_control_end_stone"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "7060C65186BD5C51"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "6B7A76C07D409464"
+					item: "minecraft:end_stone"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-末地石"
+			x: 9.0d
+			y: 16.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可、8320 个主装甲与 8320 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_titanium_armor_block"
+			id: "4C0B95AFDA330C81"
+			rewards: [{
+				id: "25A6E1F4F1189041"
+				item: "kubejs:tactical_foundation_generator_cost_control_titanium_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "37BF5B2A6B3771D6"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8320L
+					id: "3DBE0A7E65639EAE"
+					item: "create_tank_defenses:titanium_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8320L
+					id: "3F719335ACF9EB34"
+					item: "create_tank_defenses:steel_ocean_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-钛装甲"
+			x: 12.0d
+			y: 16.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可、8320 个主装甲与 8320 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_washed_titanium_armor_block"
+			id: "1D629A3A30279716"
+			rewards: [{
+				id: "40F225F3AA3C6417"
+				item: "kubejs:tactical_foundation_generator_cost_control_washed_titanium_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "6ED0A251ABF58965"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8320L
+					id: "24FBE84918408DAB"
+					item: "create_tank_defenses:washed_titanium_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8320L
+					id: "44925B17BD1DAAAE"
+					item: "create_tank_defenses:washed_steel_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-水洗钛装甲"
+			x: 15.0d
+			y: 16.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可、8320 个主装甲与 8320 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_titanium_reinforced_armor_block"
+			id: "7161117C2AE2250D"
+			rewards: [{
+				id: "7F259F1AF13A99FE"
+				item: "kubejs:tactical_foundation_generator_cost_control_titanium_reinforced_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "2D2EC73333524200"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8320L
+					id: "72BF27E6959469D4"
+					item: "create_tank_defenses:titanium_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8320L
+					id: "56076CFE1F8417CB"
+					item: "create_tank_defenses:steel_ocean_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-钛强化装甲"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可、8320 个主装甲与 8320 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_washed_titanium_reinforced_armor_block"
+			id: "42E6591CF5176744"
+			rewards: [{
+				id: "4AA0A8F2C557FEA2"
+				item: "kubejs:tactical_foundation_generator_cost_control_washed_titanium_reinforced_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "6190BC08E88F0063"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8320L
+					id: "3D59319FDA4497B6"
+					item: "create_tank_defenses:washed_titanium_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8320L
+					id: "2EE0D9CE08F132B8"
+					item: "create_tank_defenses:washed_steel_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-水洗钛强化装甲"
+			x: 3.0d
+			y: 18.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可、8320 个主装甲与 8320 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_titanium_fortified_armor_block"
+			id: "5AB5FFD7D9BAE91B"
+			rewards: [{
+				id: "253A95DB5B5F68D9"
+				item: "kubejs:tactical_foundation_generator_cost_control_titanium_fortified_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "317DFE01D448D489"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8320L
+					id: "3B5FAF01C1E6F089"
+					item: "create_tank_defenses:titanium_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8320L
+					id: "281A644B40769DDA"
+					item: "create_tank_defenses:steel_ocean_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-钛要塞装甲"
+			x: 6.0d
+			y: 18.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可、8320 个主装甲与 8320 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_washed_titanium_fortified_armor_block"
+			id: "45D48F3FB85753D9"
+			rewards: [{
+				id: "69B20E35B12B28B6"
+				item: "kubejs:tactical_foundation_generator_cost_control_washed_titanium_fortified_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "0EDC6E76B592FC15"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8320L
+					id: "5B127ADA04AB8F44"
+					item: "create_tank_defenses:washed_titanium_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8320L
+					id: "3A5D18EA75836D07"
+					item: "create_tank_defenses:washed_steel_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-水洗钛要塞装甲"
+			x: 9.0d
+			y: 18.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_packed_galena"
+			id: "4A7E667AB89D6C3B"
+			rewards: [{
+				id: "4E96257FA0318E08"
+				item: "kubejs:tactical_foundation_generator_cost_control_packed_galena"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "6F9752480A5E67BA"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "0E1AC3B701E74442"
+					item: "alexscaves:packed_galena"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-致密方铅矿"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_block_refined_glowstone"
+			id: "347196CDBEB06F34"
+			rewards: [{
+				id: "06CE991546401DE5"
+				item: "kubejs:tactical_foundation_generator_cost_control_block_refined_glowstone"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "5978B37B2E1137B4"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "0C4C429C5B8E4635"
+					item: "mekanism:block_refined_glowstone"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-强化荧石"
+			x: 15.0d
+			y: 18.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_cemented_carbide_block"
+			id: "5715ABD2618663D8"
+			rewards: [{
+				id: "32DBC579EB633BC4"
+				item: "kubejs:tactical_foundation_generator_cost_control_cemented_carbide_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "2A401C3B55D42CE2"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "7F5BEDE8D4038F08"
+					item: "superbwarfare:cemented_carbide_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-硬质合金块"
+			x: 0.0d
+			y: 20.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_industrial_iron_block"
+			id: "76D7E175F6DEAAD8"
+			rewards: [{
+				id: "0BCA3118C22E82E1"
+				item: "kubejs:tactical_foundation_generator_cost_control_industrial_iron_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "5DE64D127E832D47"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "2748B2C13AE97EFF"
+					item: "create:industrial_iron_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-工业铁块"
+			x: 3.0d
+			y: 20.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_netherite_block"
+			id: "45A369314E7AC35D"
+			rewards: [{
+				id: "6E4B61A12D634AF3"
+				item: "kubejs:tactical_foundation_generator_cost_control_netherite_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "5C99BBBAF3C27453"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "29347908C50CCEB1"
+					item: "minecraft:netherite_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-下界合金块"
+			x: 6.0d
+			y: 20.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_nethersteel_block"
+			id: "326D671121A65E3F"
+			rewards: [{
+				id: "36AB8268A10C04FB"
+				item: "kubejs:tactical_foundation_generator_cost_control_nethersteel_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "0F5F777DFE2483AA"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "6CD04F93B4893D25"
+					item: "createbigcannons:nethersteel_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-下界钢块"
+			x: 9.0d
+			y: 20.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_stone_bricks"
+			id: "6DD7974E8F7C6654"
+			rewards: [{
+				id: "5917297FAC4DC085"
+				item: "kubejs:tactical_foundation_generator_cost_control_stone_bricks"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "0BCE8D3ACDFED18B"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "6046A43324672495"
+					item: "minecraft:stone_bricks"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-石砖"
+			x: 12.0d
+			y: 20.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张成本控制型部署许可与 16640 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_cost_control_smooth_stone"
+			id: "69EE54F17D8F317B"
+			rewards: [{
+				id: "5EE4811DAF8BE559"
+				item: "kubejs:tactical_foundation_generator_cost_control_smooth_stone"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "0B7B5CFE148B536D"
+					item: "kubejs:cost_control_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16640L
+					id: "4C3CB6265E45F5C9"
+					item: "minecraft:smooth_stone"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§a成本控制型战术地基生成器-平滑石"
+			x: 15.0d
+			y: 20.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_cinder_block"
+			id: "75C03F22C3F7087D"
+			rewards: [{
+				id: "49DDA0925B3033B5"
+				item: "kubejs:tactical_foundation_generator_height_patch_cinder_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "7E0BE15F91D7A51F"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "622A93871078E505"
+					item: "alexscaves:cinder_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-水泥砖"
+			x: -1.28d
+			y: 20.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_daub_frame"
+			id: "5986E9AF0DDABAF4"
+			rewards: [{
+				id: "78F9443D9203851C"
+				item: "kubejs:tactical_foundation_generator_height_patch_daub_frame"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "6C7BBEBD68F4B7B3"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "3AC5A26401CBBD6A"
+					item: "supplementaries:daub_frame"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-粗灰泥框架"
+			x: 1.72d
+			y: 20.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_sandbag"
+			id: "0FAA892E2E454C0A"
+			rewards: [{
+				id: "2E12539D20AFD97C"
+				item: "kubejs:tactical_foundation_generator_height_patch_sandbag"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "01AA4E5FD94501F9"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "19F1C8CD7C8C4857"
+					item: "create_tank_defenses:sandbag"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-沙袋"
+			x: 4.72d
+			y: 20.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_slag_brick"
+			id: "66218B69FC7E0683"
+			rewards: [{
+				id: "556907A25BE5DAB4"
+				item: "kubejs:tactical_foundation_generator_height_patch_slag_brick"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "18DE10A34E3EEB86"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "79794573E0EA3936"
+					item: "immersiveengineering:slag_brick"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-矿渣砖"
+			x: 7.72d
+			y: 20.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_steel_armor_block"
+			id: "6E3F8DBC8D3F73FF"
+			rewards: [{
+				id: "64F372E9CE9AB51A"
+				item: "kubejs:tactical_foundation_generator_height_patch_steel_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "513B88388CC2281D"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "5259F7B9A2A9A800"
+					item: "create_tank_defenses:steel_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-钢装甲块"
+			x: 10.72d
+			y: 20.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_washed_steel_armor_block"
+			id: "305ED0798573351A"
+			rewards: [{
+				id: "0B3B36FED308417F"
+				item: "kubejs:tactical_foundation_generator_height_patch_washed_steel_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "23C1B41B26D70502"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "046161B64E14D3C7"
+					item: "create_tank_defenses:washed_steel_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-水洗钢装甲块"
+			x: 13.72d
+			y: 20.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_steel_reinforced_armor_block"
+			id: "02CE03BEE798D83F"
+			rewards: [{
+				id: "022A877A7C80DAEB"
+				item: "kubejs:tactical_foundation_generator_height_patch_steel_reinforced_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "3AFB2B5C9F575C0B"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "657E9B0A683BEF8A"
+					item: "create_tank_defenses:steel_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-钢强化装甲块"
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_washed_steel_reinforced_armor_block"
+			id: "35C97680B256EDF8"
+			rewards: [{
+				id: "7396A1D719E11DCA"
+				item: "kubejs:tactical_foundation_generator_height_patch_washed_steel_reinforced_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "4256B216A0894936"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "6F73DDE8F7766D8C"
+					item: "create_tank_defenses:washed_steel_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-水洗钢强化装甲"
+			x: 3.0d
+			y: 22.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_steel_fortified_armor_block"
+			id: "4989BC96566D3868"
+			rewards: [{
+				id: "772E58DF061DE663"
+				item: "kubejs:tactical_foundation_generator_height_patch_steel_fortified_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "69FD9EED46ECCACA"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "1A27E7D630A56E21"
+					item: "create_tank_defenses:steel_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-钢要塞装甲"
+			x: 6.0d
+			y: 22.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_washed_steel_fortified_armor_block"
+			id: "7C41A649EA3679B5"
+			rewards: [{
+				id: "69FCEA80F0C30662"
+				item: "kubejs:tactical_foundation_generator_height_patch_washed_steel_fortified_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "7DBDF0F3038D1D52"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "0DB7B727631EFEAC"
+					item: "create_tank_defenses:washed_steel_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-水洗钢要塞装甲"
+			x: 9.0d
+			y: 22.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_concrete"
+			id: "04EF267AEEC98C21"
+			rewards: [{
+				id: "21D833CB2AEEAE76"
+				item: "kubejs:tactical_foundation_generator_height_patch_concrete"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "0D770A0B458AA914"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "143F59EA6AE0C16C"
+					item: "immersiveengineering:concrete"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-混凝土"
+			x: 12.0d
+			y: 22.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_concrete_leaded"
+			id: "02915802E7E37A19"
+			rewards: [{
+				id: "5EE26A5BF4ABE36C"
+				item: "kubejs:tactical_foundation_generator_height_patch_concrete_leaded"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "2EF682C56E05B92C"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "36C2699792F8575C"
+					item: "immersiveengineering:concrete_leaded"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-镀铅混凝土"
+			x: 15.0d
+			y: 22.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_lab_block"
+			id: "663E01D17DB0CE0C"
+			rewards: [{
+				id: "33712480340B9058"
+				item: "kubejs:tactical_foundation_generator_height_patch_lab_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "339C56FD1E6DB62A"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "21FA12D5591B6134"
+					item: "spore:lab_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-实验室瓷砖"
+			x: 0.0d
+			y: 24.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_lab_block1"
+			id: "07C8C512BD10D132"
+			rewards: [{
+				id: "0BD313CB5D916CB1"
+				item: "kubejs:tactical_foundation_generator_height_patch_lab_block1"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "1C00C9534A6D7309"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "346F50383D3059E0"
+					item: "spore:lab_block1"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-实验室地板"
+			x: 3.0d
+			y: 24.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_lab_block2"
+			id: "163365C801344901"
+			rewards: [{
+				id: "6A3DA429B5F3EB2F"
+				item: "kubejs:tactical_foundation_generator_height_patch_lab_block2"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "177DDC80F8FA72F2"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "5E7C112E79A0D0BC"
+					item: "spore:lab_block2"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-实验室地砖"
+			x: 6.0d
+			y: 24.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_lab_block3"
+			id: "0CF143F3E06B4009"
+			rewards: [{
+				id: "68915C505633A925"
+				item: "kubejs:tactical_foundation_generator_height_patch_lab_block3"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "7CA40FD80D5A864F"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "65A5A12E71E47E13"
+					item: "spore:lab_block3"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-实验室砖块"
+			x: 9.0d
+			y: 24.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_block_refined_obsidian"
+			id: "2788F90DD4660545"
+			rewards: [{
+				id: "599C97F9AED65C23"
+				item: "kubejs:tactical_foundation_generator_height_patch_block_refined_obsidian"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "68FED8A49C476F30"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "5468B587AE547CF9"
+					item: "mekanism:block_refined_obsidian"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-强化黑曜石"
+			x: 12.0d
+			y: 24.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_obsidian"
+			id: "56FD26615474308E"
+			rewards: [{
+				id: "4A8F6DD242946E28"
+				item: "kubejs:tactical_foundation_generator_height_patch_obsidian"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "28907290D4F1BD9A"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "46A974D9513C80BA"
+					item: "minecraft:obsidian"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-黑曜石"
+			x: 15.0d
+			y: 24.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_bricks"
+			id: "7E00BF9113C76E62"
+			rewards: [{
+				id: "5FCCF6909C6E2F32"
+				item: "kubejs:tactical_foundation_generator_height_patch_bricks"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "4160ADB235E089DF"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "2C8561B48207CCD9"
+					item: "minecraft:bricks"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-红砖"
+			x: 0.0d
+			y: 26.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_scrap_metal"
+			id: "2C1E3CC9BA0617A2"
+			rewards: [{
+				id: "4D6CEC6439794ECC"
+				item: "kubejs:tactical_foundation_generator_height_patch_scrap_metal"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "1F2D4432ACADBA9B"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "3BB06B3E9601AB4D"
+					item: "alexscaves:scrap_metal"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-废金属块"
+			x: 3.0d
+			y: 26.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_scrap_metal_plate"
+			id: "3F5DFC1C3F7EED88"
+			rewards: [{
+				id: "6842B2193BBDCD11"
+				item: "kubejs:tactical_foundation_generator_height_patch_scrap_metal_plate"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "1A55EFBCCD94CA97"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "46E9B9B14509D164"
+					item: "alexscaves:scrap_metal_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-废金属镶板"
+			x: 6.0d
+			y: 26.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_end_stone"
+			id: "60A3C6FE770CA65D"
+			rewards: [{
+				id: "2A3BA54B08233E5A"
+				item: "kubejs:tactical_foundation_generator_height_patch_end_stone"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "0D065DD48427E6F0"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "7B7765F6FB5D466D"
+					item: "minecraft:end_stone"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-末地石"
+			x: 9.0d
+			y: 26.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可、2048 个主装甲与 2048 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_titanium_armor_block"
+			id: "48599EB61CE88758"
+			rewards: [{
+				id: "013CC45C1A62F1C6"
+				item: "kubejs:tactical_foundation_generator_height_patch_titanium_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "5F9911804A8A6C48"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2048L
+					id: "710281D66427B38D"
+					item: "create_tank_defenses:titanium_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2048L
+					id: "73515AA4CE227819"
+					item: "create_tank_defenses:steel_ocean_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-钛装甲"
+			x: 12.0d
+			y: 26.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可、2048 个主装甲与 2048 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_washed_titanium_armor_block"
+			id: "76F2A4C372247BBC"
+			rewards: [{
+				id: "6EA83F53C87ADE51"
+				item: "kubejs:tactical_foundation_generator_height_patch_washed_titanium_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "131E7F1C9424A8F3"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2048L
+					id: "70004DD53493563A"
+					item: "create_tank_defenses:washed_titanium_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2048L
+					id: "0119086C5A8F3D9C"
+					item: "create_tank_defenses:washed_steel_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-水洗钛装甲"
+			x: 15.0d
+			y: 26.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可、2048 个主装甲与 2048 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_titanium_reinforced_armor_block"
+			id: "339CA4C7236E654F"
+			rewards: [{
+				id: "5C1376D4DF67AFB8"
+				item: "kubejs:tactical_foundation_generator_height_patch_titanium_reinforced_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "5AC52E3CE021054A"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2048L
+					id: "42469F205200DB2A"
+					item: "create_tank_defenses:titanium_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2048L
+					id: "414525DFBE2D4A99"
+					item: "create_tank_defenses:steel_ocean_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-钛强化装甲"
+			x: 0.0d
+			y: 28.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可、2048 个主装甲与 2048 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_washed_titanium_reinforced_armor_block"
+			id: "70F9560E3EE433BE"
+			rewards: [{
+				id: "0F5B84C8757DC22B"
+				item: "kubejs:tactical_foundation_generator_height_patch_washed_titanium_reinforced_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "0C069B7ED4CB5F03"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2048L
+					id: "42C27B5D4AB267BC"
+					item: "create_tank_defenses:washed_titanium_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2048L
+					id: "1905617F993A5DF9"
+					item: "create_tank_defenses:washed_steel_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-水洗钛强化装甲"
+			x: 3.0d
+			y: 28.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可、2048 个主装甲与 2048 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_titanium_fortified_armor_block"
+			id: "128B11B5D97698C8"
+			rewards: [{
+				id: "3477BBE0976967F0"
+				item: "kubejs:tactical_foundation_generator_height_patch_titanium_fortified_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "0B77EA9E7193E9D7"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2048L
+					id: "44680ED3F55E1941"
+					item: "create_tank_defenses:titanium_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2048L
+					id: "14BF79B71DC8F59C"
+					item: "create_tank_defenses:steel_ocean_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-钛要塞装甲"
+			x: 6.0d
+			y: 28.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可、2048 个主装甲与 2048 个隔离层装甲，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_washed_titanium_fortified_armor_block"
+			id: "2122122019C102EA"
+			rewards: [{
+				id: "0D4EAF0285F0B848"
+				item: "kubejs:tactical_foundation_generator_height_patch_washed_titanium_fortified_armor_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "279CE47C7F3CB4A4"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2048L
+					id: "6E460CEB12DB1C1A"
+					item: "create_tank_defenses:washed_titanium_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2048L
+					id: "05058C1C02711309"
+					item: "create_tank_defenses:washed_steel_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-水洗钛要塞装甲"
+			x: 9.0d
+			y: 28.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_packed_galena"
+			id: "0E44316FA2CFDAC1"
+			rewards: [{
+				id: "5F81293DF3EA9F96"
+				item: "kubejs:tactical_foundation_generator_height_patch_packed_galena"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "6D70C903910792BD"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "2922EE17EADFEE30"
+					item: "alexscaves:packed_galena"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-致密方铅矿"
+			x: 12.0d
+			y: 28.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_block_refined_glowstone"
+			id: "3DED795701D5B376"
+			rewards: [{
+				id: "7B5FF9AF87A8AFA7"
+				item: "kubejs:tactical_foundation_generator_height_patch_block_refined_glowstone"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "18415CF5B644A2FB"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "508D12B407EAFC1A"
+					item: "mekanism:block_refined_glowstone"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-强化荧石"
+			x: 15.0d
+			y: 28.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_cemented_carbide_block"
+			id: "0373221E8F0F485A"
+			rewards: [{
+				id: "16315718F3BA4989"
+				item: "kubejs:tactical_foundation_generator_height_patch_cemented_carbide_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "419CD2642D7CE369"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "6E75A66C3EB8F0CF"
+					item: "superbwarfare:cemented_carbide_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-硬质合金块"
+			x: 0.0d
+			y: 30.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_industrial_iron_block"
+			id: "1B79BFDD8AB0C9C6"
+			rewards: [{
+				id: "5696C0CAE9276151"
+				item: "kubejs:tactical_foundation_generator_height_patch_industrial_iron_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "5BAEE5906220C0B5"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "51A50A21D5602F7B"
+					item: "create:industrial_iron_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-工业铁块"
+			x: 3.0d
+			y: 30.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_netherite_block"
+			id: "1B4E6FB93DA28406"
+			rewards: [{
+				id: "242BFB171F6CB0E3"
+				item: "kubejs:tactical_foundation_generator_height_patch_netherite_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "24AB5882F8D4457C"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "4D8BF0040AAC9FBB"
+					item: "minecraft:netherite_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-下界合金块"
+			x: 6.0d
+			y: 30.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_nethersteel_block"
+			id: "132E4CE2DADB4521"
+			rewards: [{
+				id: "08AA1D813BA10772"
+				item: "kubejs:tactical_foundation_generator_height_patch_nethersteel_block"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "0623330EAA503F42"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "35FCB64059CE94BC"
+					item: "createbigcannons:nethersteel_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-下界钢块"
+			x: 9.0d
+			y: 30.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_stone_bricks"
+			id: "292AACBFE057CD85"
+			rewards: [{
+				id: "0A799E589FE93F38"
+				item: "kubejs:tactical_foundation_generator_height_patch_stone_bricks"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "0FBA0718EBBDD4F9"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "777BAB47DFDAD157"
+					item: "minecraft:stone_bricks"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-石砖"
+			x: 12.0d
+			y: 30.0d
+		}
+		{
+			can_repeat: true
+			description: ["提交 1 张增高补丁型部署许可与 4096 个地基材料，材料数量与 Create 序列装配完全一致。奖励按团队发放，每次完成全队仅获得 1 个成品。"]
+			icon: "kubejs:tactical_foundation_generator_height_patch_smooth_stone"
+			id: "5F45D1D744335C9E"
+			rewards: [{
+				id: "326898ECD9D400FB"
+				item: "kubejs:tactical_foundation_generator_height_patch_smooth_stone"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "6E7F659DAD279D3A"
+					item: "kubejs:height_patch_tactical_foundation_deployment_license"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4096L
+					id: "7DF1486629004763"
+					item: "minecraft:smooth_stone"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "§b增高补丁型战术地基生成器-平滑石"
+			x: 15.0d
+			y: 30.0d
+		}
+		{
+			description: ["使用建筑部署凭证把预制工事、工业平台或炮兵阵地快速投送到前线。部署凭证消耗的是后方工业准备，而不是凭空生成建筑。"]
+			hide_dependency_lines: false
+			icon: "kubejs:advanced_fortress_token"
+			id: "6CDACDD9C5C6B77A"
+			rewards: [{
+				id: "437CEC76A6CE1473"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "0FCF43CE948B5321"
+				item: "kubejs:advanced_fortress_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "把工厂折叠成一张凭证"
+			x: 1.5d
+			y: 34.0d
+		}
+		{
+			description: [
+				"使用工作台或对应工业体系处理建筑核心、结构材料与战术组件，生产RS新手小屋部署凭证。使用后由联合基地部署预制结构。"
+				"【部署操作】左键选定空投锚点，潜行左键解绑，右键部署；预览后确认空间与许可，建筑限主世界。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:starter_hut_rs_token"
+			id: "060055986FCD4B53"
+			rewards: [{
+				id: "0157E4B8B02A61E5"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "7822849E0B479C27"
+				item: "kubejs:starter_hut_rs_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "RS新手小屋"
+			x: 1.0d
+			y: 35.32d
+		}
+		{
+			description: [
+				"使用工作台或对应工业体系处理建筑核心、结构材料与战术组件，生产AE2新手小屋部署凭证。使用后由联合基地部署预制结构。"
+				"【部署操作】左键选定空投锚点，潜行左键解绑，右键部署；预览后确认空间与许可，建筑限主世界。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:starter_hut_ae2_token"
+			id: "45EB37D438610409"
+			rewards: [{
+				id: "3A5B55DF3CEC410D"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "5DB931630A9E76D6"
+				item: "kubejs:starter_hut_ae2_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "AE2新手小屋"
+			x: 2.0d
+			y: 35.32d
+		}
+		{
+			description: [
+				"快速重炮阵地凭证可从困难每日任务或脑块个人首领的特级奖励获得。"
+				"【部署操作】左键选定空投锚点，潜行左键解绑，右键部署；预览后确认空间与许可，建筑限主世界。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:rapid_heavy_cannon_token"
+			id: "0D30E4C32397B9A0"
+			rewards: [{
+				id: "2E881BFC8EFF68F9"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "5D7185928E1A7058"
+				item: "kubejs:rapid_heavy_cannon_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "快速重炮阵地"
+			x: 1.0d
+			y: 36.32d
+		}
+		{
+			description: [
+				"半埋式装甲地堡，占地 7×7，地表以下占用 4 格。请避开地下管线。凭证可从「短期上的批量制作」、困难每日任务或脑块特级奖励获得。"
+				"从橙标舱盖沿梯进入检修间。A 桶内的通量网络接入点装到橙色标记上方，贴着基础能量立方，绑定自己的网络。"
+				"地堡不自带发电机。地表拉杆默认关闭，线圈效果不区分阵营。"
+				"【部署操作】左键选定空投锚点，潜行左键解绑，右键部署；预览后确认空间与许可，建筑限主世界。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:emp_tower_token"
+			id: "597F6F3B1D5A6D31"
+			rewards: [{
+				id: "21EB73BBF1F00134"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "3D32B7DB08905391"
+				item: "kubejs:emp_tower_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "特斯拉地堡"
+			x: 3.0d
+			y: 35.0d
+		}
+		{
+			description: [
+				"早期预警雷达站凭证可从困难每日任务、脑块特级奖励或沦陷区指定木桶获得。"
+				"【部署操作】左键选定空投锚点，潜行左键解绑，右键部署；预览后确认空间与许可，建筑限主世界。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:radar_station_token"
+			id: "494DEC6A1F491F2A"
+			rewards: [{
+				id: "6E40B8C08FA4FA8C"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "727A609EED42CA39"
+				item: "kubejs:radar_station_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "早期预警雷达站"
+			x: 0.0d
+			y: 35.0d
+		}
+		{
+			description: [
+				"快速机炮阵地凭证可从初始配给、困难每日任务或脑块特级奖励获得。"
+				"【部署操作】左键选定空投锚点，潜行左键解绑，右键部署；预览后确认空间与许可，建筑限主世界。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:rapid_autocannon_token"
+			id: "2BAD0D85D1C90447"
+			rewards: [{
+				id: "429C621428F9A0A8"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "79832D9865A4C05B"
+				item: "kubejs:rapid_autocannon_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "快速机炮阵地"
+			x: 1.0d
+			y: 37.32d
+		}
+		{
+			description: [
+				"使用工作台或对应工业体系处理建筑核心、结构材料与战术组件，生产悬浮工业平台部署凭证。使用后由联合基地部署预制结构。"
+				"【部署操作】左键选定空投锚点，潜行左键解绑，右键部署；预览后确认空间与许可，建筑限主世界。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:floating_industrial_platform_token"
+			id: "55AB6345F8AD00A1"
+			rewards: [{
+				id: "7E7A789176263FFA"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "796CCD071C685A8E"
+				item: "kubejs:floating_industrial_platform_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "悬浮工业平台"
+			x: 2.0d
+			y: 36.32d
+		}
+		{
+			description: [
+				"使用工作台或对应工业体系处理建筑核心、结构材料与战术组件，生产进阶要塞框架部署凭证。使用后由联合基地部署预制结构。"
+				"【部署操作】左键选定空投锚点，潜行左键解绑，右键部署；预览后确认空间与许可，建筑限主世界。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:advanced_fortress_token"
+			id: "54F9013796831A5F"
+			rewards: [{
+				id: "3576ECBE47D83B7F"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "0308A4B2D2AFAFEC"
+				item: "kubejs:advanced_fortress_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "进阶要塞框架"
+			x: 2.0d
+			y: 37.32d
+		}
+		{
+			description: [
+				"远程炮兵阵地凭证可从困难每日任务或脑块个人首领的特级奖励获得。"
+				"【部署操作】左键选定空投锚点，潜行左键解绑，右键部署；预览后确认空间与许可，建筑限主世界。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:artillery_battery_token"
+			id: "1280D05E953678C8"
+			rewards: [{
+				id: "035BA04CD3D71D05"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "020EAC3A6861B618"
+				item: "kubejs:artillery_battery_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "远程炮兵阵地"
+			x: 3.0d
+			y: 36.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 45×43，总高 19 格。"
+				"普通正式袭击胜利后有机会获得。困难每日任务与脑块特级奖励也可抽取。也可从沦陷区禁忌研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  S 桶取脉冲净化仓、净化塔和孢子吸纳器。净化仓放大厅绿格，其余两台沿梯送上屋顶绿格，上方留空。"
+			]
+			icon: "kubejs:surface_bunker_token"
+			id: "67B123C49725E3A2"
+			rewards: [{
+				command: "/udsd_prefab surface_bunker"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "603198E4FEF97C72"
+				title: "持证部署 · 全封闭地面避难所"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "6C5A3B9AC9CE5961"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 全封闭地面避难所"
+			x: 0.0d
+			y: 40.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 45×43，总高 21 格。"
+				"普通正式袭击胜利后有机会获得。困难每日任务与脑块特级奖励也可抽取。也可从沦陷区生物研究中心、禁忌研究中心、综合研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 接电。Q 桶取净化设备，脉冲净化仓放大厅绿格，净化塔和吸纳器放屋顶绿格。S 桶取酿药物资，A 桶放地狱疣，B 桶放闪烁西瓜片，C 罐补熔岩。踩板喷淋 1 再生、2 瞬间治疗、3 夜视、4 水下呼吸、5 迅捷。各预装 1000 mB，2 自动补液，其余从同号储罐补液。"
+			]
+			icon: "kubejs:field_hospital_token"
+			id: "66F46325247895A2"
+			rewards: [{
+				command: "/udsd_prefab field_hospital"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "6D78C6874AF675EF"
+				title: "持证部署 · 战地野战医院"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "6C39CE5866DF6095"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 战地野战医院"
+			x: 1.5d
+			y: 40.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 49×45，总高 23 格。"
+				"困难正式袭击胜利后有机会获得。困难每日任务与脑块特级奖励也可抽取。也可从沦陷区机库或车库、航电研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  S 桶取修复泡沫发生器，替换四个绿格。各工位 P 立方接电，橙台储油。充电站和物品接口按车型放置，配件可存入邻桶。"
+			]
+			icon: "kubejs:vehicle_maintenance_center_token"
+			id: "6AA9849590F78BCD"
+			rewards: [{
+				command: "/udsd_prefab vehicle_maintenance_center"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "61BE05F5B8BEB305"
+				title: "持证部署 · 前线载具维护中心"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "62B73CA6E66726A3"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 前线载具维护中心"
+			x: 3.0d
+			y: 40.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 45×45，总高 22 格。"
+				"困难每日任务或普通、困难正式袭击胜利后有机会获得。也可从沦陷区标准锅炉厂、综合研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  四组共 100 台热电发生器，蓝冰和岩浆块形成温差。沿中央通道找到 E 立方，从正面取电。首次启动等待热电重新计算。"
+			]
+			icon: "kubejs:thermoelectric_plant_token"
+			id: "6563E1FD4F6C1CE2"
+			rewards: [{
+				command: "/udsd_prefab thermoelectric_plant"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "627E71C242283EDC"
+				title: "持证部署 · 热电发生器阵列"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "60FF8E4A101D4D7F"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 热电发生器阵列"
+			x: 4.5d
+			y: 40.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 35×33，总高 9 格。"
+				"困难每日任务或普通、困难正式袭击胜利后有机会获得。也可从沦陷区环境研究中心、综合研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  S 桶取 30 台高级太阳能发电机。逐台放在黄条之间的电缆上，上方保留净空。两只 E 立方正面输出。"
+			]
+			icon: "kubejs:solar_array_token"
+			id: "696C9F8AEA6C35AC"
+			rewards: [{
+				command: "/udsd_prefab solar_array"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "6289504509A7A061"
+				title: "持证部署 · 高级太阳能阵列"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "6DF613DF20647730"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 高级太阳能阵列"
+			x: 0.0d
+			y: 41.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 45×45，总高 23 格。"
+				"困难每日任务或普通、困难正式袭击胜利后有机会获得。也可从沦陷区生物研究中心、环境研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 接外电，持续供应园艺玻璃罩、粉碎机和水泵。E 只输出生物发电机的电。上平台从 S 桶取 4 套园艺玻璃罩、泥土和胡萝卜，在紧邻漏斗的绿格放罩，中层出料口对准漏斗。每罩放一份泥土和胡萝卜。"
+			]
+			icon: "kubejs:bio_reactor_plant_token"
+			id: "62BD8021E31D1FF8"
+			rewards: [{
+				command: "/udsd_prefab bio_reactor_plant"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "63D4D07AF9A9DAB3"
+				title: "持证部署 · 生物反应堆厂房"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "6437A45D3F576BB4"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 生物反应堆厂房"
+			x: 1.5d
+			y: 41.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 45×43，总高 23 格。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区标准锅炉厂、重工舰的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  S 桶取工程师锤，从发电机模块露出的一侧敲第二层中央模块。两只 A 罐各供一列兼容柴油，E 立方输出。"
+			]
+			icon: "kubejs:diesel_generator_plant_token"
+			id: "646B8959FEFDE738"
+			rewards: [{
+				command: "/udsd_prefab diesel_generator_plant"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "6DE1CF34E6596B77"
+				title: "持证部署 · 柴油发电机厂房"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "680E0D9C6BDE549E"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 柴油发电机厂房"
+			x: 3.0d
+			y: 41.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 45×45，总高 23 格。"
+				"普通或困难正式袭击胜利后有机会获得。也可从沦陷区大型工厂、人工智能研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  双线独立投料，P 接电，S 桶取启动物资。A 高桶每批投 8 个同种粗矿，B 黄标罐加液态硫酸，C 桶放肥皂，给燃烧室补煤。X 绿标桶收矿粒和返还的肥皂，棕标罐存污水。"
+			]
+			icon: "kubejs:create_mineral_workshop_token"
+			id: "66DB435406D8DC05"
+			rewards: [{
+				command: "/udsd_prefab create_mineral_workshop"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "6060C1EFA0B176C7"
+				title: "持证部署 · 机械合成车间"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "6961A538E3953852"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 机械合成车间"
+			x: 4.5d
+			y: 41.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 47×43，总高 22 格。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区机库、车库或战术研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 接电。LA 至 LE 为独立产线，LE 依靠随机刻生长。IN 是原料桶，OUT 或绿标桶取成品。投料字母和产线对照见部署任务。"
+				"§b产线§r  LA 火药　LB 高能炸药　LC 底火　LD 硝粉"
+				"§b产线§r  LE 硫粉"
+				"§6投料桶§r  A 富集碳 / 煤炭　B 燧石　C 硝粉　D 硫粉"
+				"§6投料桶§r  E 硬化的硝　F 铜板"
+			]
+			icon: "kubejs:munitions_factory_token"
+			id: "671DFE9F226ED492"
+			rewards: [{
+				command: "/udsd_prefab munitions_factory"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "649FD0D146F6A0E8"
+				title: "持证部署 · 全自动军工材料厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "6DEFDBAF575ABCB9"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 全自动军工材料厂"
+			x: 0.0d
+			y: 43.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 47×43，总高 22 格。"
+				"各难度正式袭击胜利后有机会获得。也可从沦陷区机库、车库或战术研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 接电。L01 至 L05 各自投料，前四线出盒，重型散装。S 仅作备用存储。IN 是原料桶，OUT 或绿标桶取成品。字母对照见部署任务。"
+				"§b产线§r  L01 手枪　L02 步枪　L03 狙击　L04 霰弹"
+				"§b产线§r  L05 重型"
+				"§6投料桶§r  A 底火　B 火药　C 钢锭　D 钨锭"
+				"§6投料桶§r  E 铅锭　F 铜锭　G 高能炸药"
+			]
+			icon: "kubejs:ammo_assembly_line_token"
+			id: "62A400753A498A04"
+			rewards: [{
+				command: "/udsd_prefab ammo_assembly_line"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "6F189108EE91BCEE"
+				title: "持证部署 · 弹药组装流水线"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "68E73777FE28849C"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 弹药组装流水线"
+			x: 1.5d
+			y: 43.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 53×47，总高 42 格 · 专家及以上。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区重工舰的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  先断电。S 桶取工程师锤，面向黄标工位敲第二层。蒸馏塔敲红石工程块，焦炭塔敲中央混凝土，高压精炼装置敲中央重型工程块。P 接电，A 加普通原油，B 加重质原油，C 补水，X 取柴油。及时取出馏分、硫与焦。"
+			]
+			icon: "kubejs:oil_refinery_plant_token"
+			id: "679677CFAE57A871"
+			rewards: [{
+				command: "/udsd_prefab oil_refinery_plant"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "6DFF4E4F59CD7328"
+				title: "持证部署 · 原油精炼中心"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "66E80AADE09B09D3"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 原油精炼中心"
+			x: 3.0d
+			y: 43.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 53×41，总高 22 格。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区深层研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 接电，S 桶取辅料。A 投原矿石方块，B 投硫粉，C 投盐，D 投燧石。也可从架上三罐直接补充对应气体。X 桶取锭，换矿前排空浆液。"
+			]
+			icon: "kubejs:ore_processing_plant_token"
+			id: "69F69FBB53034B88"
+			rewards: [{
+				command: "/udsd_prefab ore_processing_plant"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "6238D43E809E4C60"
+				title: "持证部署 · MEK矿物处理中心"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "67EE61ADF62B8A77"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · MEK矿物处理中心"
+			x: 4.5d
+			y: 43.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 45×43，总高 26 格。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区标准锅炉厂的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  S 桶取工程师锤，先从交流发电机外端敲第二层中央轻型工程块，再从涡轮外端敲第二层中央钢块。每组 A 罐加燃料，B 罐排废气。P 接启动电，I 接点火电，点燃后可断开启动电。E 为两组共用的发电输出。"
+			]
+			icon: "kubejs:gas_turbine_plant_token"
+			id: "6A6F77337863715A"
+			rewards: [{
+				command: "/udsd_prefab gas_turbine_plant"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "60AE068A737C65BF"
+				title: "持证部署 · IT燃气轮机发电厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "690CEA2075B7E137"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · IT燃气轮机发电厂"
+			x: 0.0d
+			y: 44.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 57×57，总高 22 格。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区环境研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  S 桶取工程师锤，从中间空隙敲塔基第三层中央轻型工程块。逐面敲 24 座镜架第二层中央银板金属块。A 接水或蒸馏水，X 输出沉浸科技蒸汽。保持露天，与其他集热塔相隔超过 44 格。"
+			]
+			icon: "kubejs:solar_tower_token"
+			id: "6344EE1A3A4DE58A"
+			rewards: [{
+				command: "/udsd_prefab solar_tower"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "63F52FBC350F5325"
+				title: "持证部署 · IT太阳能集热塔"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "6C6199FC7A43EA6C"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · IT太阳能集热塔"
+			x: 1.5d
+			y: 44.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 55×43，总高 26 格 · 专家及以上。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区浮空裂变厂的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 单独接电给水泵，E 接涡轮负载，A 罐接裂变燃料。先检查两座多方块、蒸汽管、回水、端口和废料桶。确认满水和持续负载后再低速启动。提高燃耗前自行扩容。"
+			]
+			icon: "kubejs:fission_reactor_token"
+			id: "6E70B293D4FB8C20"
+			rewards: [{
+				command: "/udsd_prefab fission_reactor"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "65AB9C8B53A267FA"
+				title: "持证部署 · 裂变反应堆厂房"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "6AA5BB1304DF3863"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 裂变反应堆厂房"
+			x: 3.0d
+			y: 44.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 51×45，总高 24 格 · 大师。"
+				"大师正式袭击胜利后有机会获得。也可从沦陷区聚变核心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 为制氘、制氚和燃料处理供电，I 独立供点火激光，E 输出聚变电力。S 桶取太阳能中子活化器，放在紫色标记处，正面对着反应堆。A 桶投锂粉，B 桶取黑体辐射腔，在化学灌注机充满后从顶部装入。点火前检查滤泵、两路燃料和放大器。"
+			]
+			icon: "kubejs:fusion_reactor_token"
+			id: "6C8015A47FE15F02"
+			rewards: [{
+				command: "/udsd_prefab fusion_reactor"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "6986312F523D720A"
+				title: "持证部署 · 聚变反应堆核心"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "6414E31C65B43E93"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 聚变反应堆核心"
+			x: 4.5d
+			y: 44.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 38×38，总高 35 格。"
+				"9×9动力合成，外围三圈放72托盘钢块，中央3×3四角放MEK精英能量立方，四边中点放绝缘玻璃托盘，中心放蓝图加农炮。9张小厂房凭证（3×3排列）与4张大厂房凭证（2×2排列）可用动力合成双向兑换。也可从沦陷区大型工厂的指定木桶抽得。主手持证，左键选点，潜行左键解绑。首层按最近区块网格吸附，同尺寸加层站在屋顶中央凸起釉陶上，先解绑再部署。"
+				"§e右键或勾选后单独领取本任务的部署指令。两个入口均消耗一张对应凭证，仅限主世界未认领区及其安全范围。"
+				"§a启用方法§r  净空 32×32×32。首层吸附区块网格，续建时站在屋顶中央凸起的釉陶上，使用未绑定的同规格凭证，每次升高 34 格。黄框为 3×3 电梯井。拆开墙内色条盖板可接预埋线缆，勿封堵顶部通风口。"
+			]
+			icon: "kubejs:armored_hall_32_token"
+			id: "6003A13B9D81853E"
+			rewards: [{
+				command: "/udsd_prefab armored_hall_32"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "6424A2C3B2AB0B7A"
+				title: "持证部署 · 装甲厂房模块 · 32×32"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "630D1DC14341B756"
+				title: "已核对预览、指定站位与施工范围"
+				type: "checkmark"
+			}]
+			title: "部署 · 装甲厂房模块 · 32×32"
+			x: 0.0d
+			y: 46.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 54×54，总高 35 格。"
+				"9张小厂房凭证（3×3排列）与4张大厂房凭证（2×2排列）可用动力合成双向兑换。也可从沦陷区重工舰的指定木桶抽得。主手持证，左键选点，潜行左键解绑。首层按最近区块网格吸附，同尺寸加层站在屋顶中央凸起釉陶上，先解绑再部署。"
+				"§e右键或勾选后单独领取本任务的部署指令。两个入口均消耗一张对应凭证，仅限主世界未认领区及其安全范围。"
+				"§a启用方法§r  净空 48×48×32。首层吸附区块网格，续建时站在屋顶中央凸起的釉陶上，使用未绑定的同规格凭证，每次升高 34 格。黄框为 3×3 电梯井。拆开墙内色条盖板可接预埋线缆，勿封堵顶部通风口。"
+			]
+			icon: "kubejs:armored_hall_48_token"
+			id: "6A87CC0B710FF840"
+			rewards: [{
+				command: "/udsd_prefab armored_hall_48"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "6A74EDFF0DC8F6C1"
+				title: "持证部署 · 装甲厂房模块 · 48×48"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "68F20DE2D9199846"
+				title: "已核对预览、指定站位与施工范围"
+				type: "checkmark"
+			}]
+			title: "部署 · 装甲厂房模块 · 48×48"
+			x: 1.5d
+			y: 46.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 35×23，总高 18 格。"
+				"困难每日任务或普通、困难正式袭击胜利后有机会获得。也可从沦陷区大型工厂、人工智能研究中心的指定木桶抽得。主手持证，左键选点，潜行左键解绑。进入施工区域前先核对预览，绑定后请离开建筑范围再施工。"
+				"§e右键或勾选后单独领取本任务的部署指令。两个入口均消耗一张对应凭证，仅限主世界未认领区及其安全范围。"
+				"§a启用方法§r  P 接电，A 桶投原矿石方块，X 桶取锭。电泵自动供水，电解分离机供氧，另一槽排放过量。三倍按适用矿石方块计算，粗矿按实际配方结算。"
+			]
+			icon: "kubejs:mek_triple_ore_plant_token"
+			id: "6BE81461E047E0CD"
+			rewards: [{
+				command: "/udsd_prefab mek_triple_ore_plant"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "64BC59D0FCF4C629"
+				title: "持证部署 · MEK三倍矿物处理车间"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "6A27665848234788"
+				title: "已核对预览、指定站位与施工范围"
+				type: "checkmark"
+			}]
+			title: "部署 · MEK三倍矿物处理车间"
+			x: 0.0d
+			y: 47.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 47×37，总高 28 格。"
+				"普通、困难的每日任务及正式袭击胜利奖励均有机会获得。主手持证，左键选点，潜行左键解绑。进入施工区域前先核对预览，绑定后请离开建筑范围再施工。"
+				"§e右键或勾选后单独领取本任务的部署指令。两个入口均消耗一张对应凭证，仅限主世界未认领区及其安全范围。"
+				"§a启用方法§r  远离村庄和其他床部署。S 桶取熔岩桶和 5 枚村民刷怪蛋。将熔岩桶装入对着水槽的发射器，按一次按钮。上层围栏内放 5 名成年村民，关门后让他们睡过一晚，X 桶收铁。开启科技锁时村民蛋需专家或大师权限，也可自行引入村民。"
+			]
+			icon: "kubejs:villager_iron_factory_token"
+			id: "6F63FFE18F6314AF"
+			rewards: [{
+				command: "/udsd_prefab villager_iron_factory"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "619A8A124062D150"
+				title: "持证部署 · 村民刷铁工厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "6B3645A5DA104B75"
+				title: "已核对预览、指定站位与施工范围"
+				type: "checkmark"
+			}]
+			title: "部署 · 村民刷铁工厂"
+			x: 1.5d
+			y: 47.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 29×23，总高 23 格。"
+				"普通、困难的每日任务及正式袭击胜利奖励均有机会获得。也可从沦陷区大型工厂的指定木桶抽得。主手持证，左键选点，潜行左键解绑。进入施工区域前先核对预览，绑定后请离开建筑范围再施工。"
+				"§e右键或勾选后单独领取本任务的部署指令。两个入口均消耗一张对应凭证，仅限主世界未认领区及其安全范围。"
+				"§a启用方法§r  P 接电，S 桶取启动物资。A 高桶每批投 8 个同种粗矿，B 黄标罐加液态硫酸，C 桶放肥皂，给燃烧室补煤。X 绿标桶收矿粒和返还的肥皂，棕标罐存污水。"
+			]
+			icon: "kubejs:create_ore_starter_token"
+			id: "6D88D8652898C68D"
+			rewards: [{
+				command: "/udsd_prefab create_ore_starter"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "6F9356117B3798E7"
+				title: "持证部署 · 机械动力初级倍矿小厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "69706E6F74F88C21"
+				title: "已核对预览、指定站位与施工范围"
+				type: "checkmark"
+			}]
+			title: "部署 · 机械动力初级倍矿小厂"
+			x: 0.0d
+			y: 49.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 45×25，总高 28 格。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区深层研究中心的指定木桶抽得。主手持证，左键选点，潜行左键解绑。进入施工区域前先核对预览，绑定后请离开建筑范围再施工。"
+				"§e右键或勾选后单独领取本任务的部署指令。两个入口均消耗一张对应凭证，仅限主世界未认领区及其安全范围。"
+				"§a启用方法§r  P 接电。A 投同种粗矿，每批 8 个。B 加液态硫酸，C 杂酚油，D 盐水，E 木炭粉，F 红石酸，G 凝固汽油。两座燃烧室分别补燃料，棕标罐排污，X 桶收粉碎粗矿。换矿前清空积料。"
+			]
+			icon: "kubejs:create_gel_refinery_token"
+			id: "6C7E27972A55BA24"
+			rewards: [{
+				command: "/udsd_prefab create_gel_refinery"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "6284150C7AD14152"
+				title: "持证部署 · 机械动力四倍矿凝胶精炼厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "67061D758451882D"
+				title: "已核对预览、指定站位与施工范围"
+				type: "checkmark"
+			}]
+			title: "部署 · 机械动力四倍矿凝胶精炼厂"
+			x: 1.5d
+			y: 49.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 35×23，总高 22 格。"
+				"普通、困难的每日任务及正式袭击胜利奖励均有机会获得。主手持证，左键选点，潜行左键解绑。进入施工区域前先核对预览，绑定后请离开建筑范围再施工。"
+				"§e右键或勾选后单独领取本任务的部署指令。两个入口均消耗一张对应凭证，仅限主世界未认领区及其安全范围。"
+				"§a启用方法§r  P 接电。三条线由水槽刷圆石，动力钻头采集后经石磨和鼓风水洗。各线 X 绿标桶收铁粒和燧石。如需调风向，让风从水槽吹向置物台。"
+			]
+			icon: "kubejs:create_gravel_iron_token"
+			id: "67C36331AFA22AE7"
+			rewards: [{
+				command: "/udsd_prefab create_gravel_iron"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "6FF67F5BD2A41F7B"
+				title: "持证部署 · 机械动力三联砂砾水洗刷铁厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "6F3D476CD838EEFF"
+				title: "已核对预览、指定站位与施工范围"
+				type: "checkmark"
+			}]
+			title: "部署 · 机械动力三联砂砾水洗刷铁厂"
+			x: 3.0d
+			y: 49.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 51×35，总高 24 格。"
+				"困难正式袭击胜利后有机会获得。也可从沦陷区大型工厂的指定木桶抽得。主手持证，左键选点，潜行左键解绑。进入施工区域前先核对预览，绑定后请离开建筑范围再施工。"
+				"§e右键或勾选后单独领取本任务的部署指令。两个入口均消耗一张对应凭证，仅限主世界未认领区及其安全范围。"
+				"§a启用方法§r  断电后从 S 桶取工程师锤，站在黄标面朝机器成型。灌装机敲中央传送带，电解池敲近身底层中央科技工程块。P 接电。A 投同种粗矿，B 硫酸，C 杂酚油，D 盐水，E 硫粉，F 焦炭粉，G 钢粒，H 补焦炭粉。先备辅料再投矿，建议每批 24 个。及时排废液和烟气。电弧炉敲炼药锅，成型后补出锭桶并装入三根石墨电极。"
+			]
+			icon: "kubejs:ie_ore_plant_small_token"
+			id: "60D82D0098162BA1"
+			rewards: [{
+				command: "/udsd_prefab ie_ore_plant_small"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "6CB8303F4B4270B0"
+				title: "持证部署 · 沉浸工程四倍矿加工厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "6CFBEDE053A1DC62"
+				title: "已核对预览、指定站位与施工范围"
+				type: "checkmark"
+			}]
+			title: "部署 · 沉浸工程四倍矿加工厂"
+			x: 0.0d
+			y: 50.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 91×35，总高 31 格。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区重工舰、深层研究中心的指定木桶抽得。主手持证，左键选点，潜行左键解绑。进入施工区域前先核对预览，绑定后请离开建筑范围再施工。"
+				"§e右键或勾选后单独领取本任务的部署指令。两个入口均消耗一张对应凭证，仅限主世界未认领区及其安全范围。"
+				"§a启用方法§r  断电后从 S 桶取工程师锤，站在黄标面朝机器成型。灌装机敲中央传送带，电解池敲近身底层中央科技工程块。P 接电。A 投同种粗矿，B 硫酸，C 杂酚油，D 盐水，E 硫粉，F 焦炭粉，G 钢粒，H 补焦炭粉。先备辅料再投矿，建议每批 24 个。及时排废液和烟气。J 加热水，K 加蒸馏水。精炼厂装银板，L 罐预置 100 mB 石脑油循环。冲压机装九合一压缩模具收锭。"
+			]
+			icon: "kubejs:ie_ore_plant_full_token"
+			id: "64F2431B6C948158"
+			rewards: [{
+				command: "/udsd_prefab ie_ore_plant_full"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "60F11A9FC03459D0"
+				title: "持证部署 · 沉浸工业六倍矿联合工厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "66716F358C90BB4B"
+				title: "已核对预览、指定站位与施工范围"
+				type: "checkmark"
+			}]
+			title: "部署 · 沉浸工业六倍矿联合工厂"
+			x: 1.5d
+			y: 50.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 59×43，总高 23 格。"
+				"可从困难每日任务、困难正式袭击胜利奖励及困难或大师长期防守中获得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 接外电，持续供应园艺玻璃罩、水泵和瓜处理线。E 只输出八台燃气发电机的电。S 桶取 12 套物资，绿格放园艺玻璃罩，中层出料口对准物流管。每罩放一份泥土、西瓜种子和基片。基片自动回送。"
+			]
+			icon: "kubejs:mek_melon_power_plant_token"
+			id: "69286AF1BB4AB142"
+			rewards: [{
+				command: "/udsd_prefab mek_melon_power_plant"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "664F05555F66D911"
+				title: "持证部署 · MEK瓜聚变中心"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "6C8DD981D47B67C1"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · MEK瓜聚变中心"
+			x: 3.0d
+			y: 50.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 47×43，总高 22 格。"
+				"各难度正式袭击胜利后有机会获得。也可从沦陷区机库、车库或战术研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 接电。L01 至 L08 分四排独立运行。IN 是原料桶，OUT 或绿标桶取成品。投料字母和产线对照见部署任务。"
+				"§b产线§r  L01 小口径穿甲炮弹　L02 小口径高爆炮弹　L03 小口径葡萄炮弹　L04 小口径对空炮弹"
+				"§b产线§r  L05 小口径火箭弹　L06 中口径穿甲火箭弹　L07 中口径高爆火箭弹　L08 中口径集束火箭弹"
+				"§6投料桶§r  A 小口径火箭弹　B 底火　C 引信　D 推进药柱"
+				"§6投料桶§r  E 火药　F 穿甲弹头　G 钢锭　H 钨棒"
+				"§6投料桶§r  J 铁锭　K 铅锭　L 铜锭　M 集束弹头"
+				"§6投料桶§r  N 高爆弹头　Q 高能炸药"
+			]
+			icon: "kubejs:small_medium_ammo_factory_token"
+			id: "275E8F5C924B6BF5"
+			rewards: [{
+				command: "/udsd_prefab small_medium_ammo_factory"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "4719B0D750702CED"
+				title: "持证部署 · 中小口径弹药工厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "68AD97B56EECDA1A"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 中小口径弹药工厂"
+			x: 3.0d
+			y: 47.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 47×43，总高 29 格。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区机库、车库或战术研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  两层共用 P 电源，沿 UP 梯上楼。L01 至 L11 在一层，L12 至 L29 在二层。IN 是原料桶，OUT 或绿标桶取成品。S 备用存储。中间件自行转运，字母对照见部署任务。"
+				"§b产线§r  L01 大口径穿甲弹　L02 大口径高爆弹　L03 大口径集束弹　L04 大口径葡萄弹"
+				"§b产线§r  L05 大口径白磷弹　L06 RPG · 标准型　L07 RPG · TBG　L08 40mm枪榴弹"
+				"§b产线§r  L09 泰瑟枪电极　L10 标枪导弹　L11 中型对空导弹　L12 穿甲弹头"
+				"§b产线§r  L13 高爆弹头　L14 集束弹头　L15 葡萄弹头　L16 白磷弹头"
+				"§b产线§r  L17 推进药柱　L18 引信　L19 导引头　L20 导弹发动机"
+				"§b产线§r  L21 M67手榴弹　L22 RGO手榴弹　L23 M18烟雾弹　L24 迫击炮弹"
+				"§b产线§r  L25 中型对地导弹　L26 大型对地导弹　L27 蜂群无人机　L28 中型航空炸弹"
+				"§b产线§r  L29 小型航空炸弹"
+				"§6投料桶§r  A 40mm枪榴弹　B TNT　C 下界石英　D 中型航空炸弹"
+				"§6投料桶§r  E 导引头　F 导弹发动机　G 小麦　H 底火"
+				"§6投料桶§r  J 康铜板　K 引信　L 指南针　M 推进药柱"
+				"§6投料桶§r  N 标枪导弹　Q 火药　R 烈焰粉　T 烟花火箭"
+				"§6投料桶§r  U 电池　V 白磷弹头　W 石头按钮　X 穿甲弹头"
+				"§6投料桶§r  Y 紫水晶碎片　Z 红石比较器　A2 红石粉　B2 线"
+				"§6投料桶§r  C2 绊线钩　D2 葡萄弹头　E2 螺旋桨　F2 避雷针"
+				"§6投料桶§r  G2 钢锭　H2 钨棒　J2 铁板　K2 铁栏杆"
+				"§6投料桶§r  L2 铁粒　M2 铁锭　N2 铅锭　Q2 铜板"
+				"§6投料桶§r  R2 铜锭　T2 集束弹头　U2 马达　V2 骨粉"
+				"§6投料桶§r  W2 高爆弹头　X2 高能炸药"
+			]
+			icon: "kubejs:large_ammo_factory_token"
+			id: "4EE68E179FA3A0D1"
+			rewards: [{
+				command: "/udsd_prefab large_ammo_factory"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "784F9DE113005CCC"
+				title: "持证部署 · 大口径弹药工厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "27B7C47550E710C1"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 大口径弹药工厂"
+			x: 0.0d
+			y: 52.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 47×43，总高 22 格。"
+				"各难度正式袭击胜利后有机会获得。也可从沦陷区机库、车库或战术研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 接电。L01 至 L06 为成品，L07 至 L10 为中间件。IN 是原料桶，OUT 或绿标桶取成品。S 为预留位或备用桶，中间件自行转运。字母对照见部署任务。"
+				"§b产线§r  L01 40mm枪榴弹　L02 RPG · 标准型　L03 RPG · TBG　L04 M67手榴弹"
+				"§b产线§r  L05 RGO手榴弹　L06 M18烟雾弹　L07 高能炸药　L08 底火"
+				"§b产线§r  L09 引信　L10 推进药柱"
+				"§6投料桶§r  A 富集碳 / 煤炭　B 小麦　C 底火　D 康铜板"
+				"§6投料桶§r  E 引信　F 推进药柱　G 火药　H 燧石"
+				"§6投料桶§r  J 石头按钮　K 硝粉　L 红石粉　M 绊线钩"
+				"§6投料桶§r  N 铁板　Q 铁粒　R 铁锭　T 铜板"
+				"§6投料桶§r  U 高能炸药"
+			]
+			icon: "kubejs:infantry_demolition_factory_token"
+			id: "4DB40E337DB2AAF4"
+			rewards: [{
+				command: "/udsd_prefab infantry_demolition_factory"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "29912AB2A899D998"
+				title: "持证部署 · 单兵爆破装备工厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "466D428A6D684B14"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 单兵爆破装备工厂"
+			x: 1.5d
+			y: 52.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 47×43，总高 22 格。"
+				"各难度正式袭击胜利后有机会获得。也可从沦陷区机库、车库或战术研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 接电。L01 至 L05 为成品，L06 至 L12 为中间件，钨锭需外供。IN 是原料桶，OUT 或绿标桶取成品。中间件自行转运，字母对照见部署任务。"
+				"§b产线§r  L01 BLU-43蝴蝶雷　L02 阔剑地雷　L03 TM-62反坦克地雷　L04 PTKM-1R反坦克地雷"
+				"§b产线§r  L05 突刺爆雷　L06 高能炸药　L07 底火　L08 引信"
+				"§b产线§r  L09 推进药柱　L10 钨棒　L11 穿甲弹头　L12 大口径穿甲弹"
+				"§6投料桶§r  A TNT　B 大口径穿甲弹　C 富集碳 / 煤炭　D 底火"
+				"§6投料桶§r  E 引信　F 推进药柱　G 木棍　H 校频幽匿感测体"
+				"§6投料桶§r  J 火药　K 燧石　L 石头按钮　M 石质压力板"
+				"§6投料桶§r  N 硝粉　Q 穿甲弹头　R 红石粉　T 绊线钩"
+				"§6投料桶§r  U 绿色混凝土　V 钢锭　W 钨棒　X 钨锭"
+				"§6投料桶§r  Y 铁栏杆　Z 铁粒　A2 铁锭　B2 铜板"
+				"§6投料桶§r  C2 高能炸药"
+			]
+			icon: "kubejs:landmine_factory_token"
+			id: "2F1ABFED9EA1AD44"
+			rewards: [{
+				command: "/udsd_prefab landmine_factory"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "0A76A180C793906A"
+				title: "持证部署 · 地雷工厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "6F1BB02856712591"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 地雷工厂"
+			x: 3.0d
+			y: 52.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 55×43，总高 29 格。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区标准锅炉厂的指定木桶抽得。开启难度锁时需专家或大师许可。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  A 接外部蒸汽，B 回水，E 从感应矩阵取电。R1 外送回水，R2 回锅炉，拉杆亮起即断开。启用内置锅炉时断开 R1 并接通 R2，C 补水，D 接热导线或用 F 输入过热冷却剂、G 回收冷却剂。矩阵内仅有基础感应元件和供应器各一个。"
+			]
+			icon: "kubejs:turbine_power_center_token"
+			id: "39851AAF21A63CE2"
+			rewards: [{
+				command: "/udsd_prefab turbine_power_center"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "508B278130386772"
+				title: "持证部署 · 涡轮发电中心"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "1A82777039B618EB"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 涡轮发电中心"
+			x: 0.0d
+			y: 53.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 43×39，总高 26 格。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区浮空裂变厂的指定木桶抽得。开启难度锁时需专家或大师许可。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 接电。S 桶取同位素离心机，放在黄格两管之间，正面朝 X 罐。A 投硫粉或硫磺粉，B 投氟石矿石或氟石粉，也可改从 C 直投氟石。D 投铀矿石或每份 3 个粗铀，也可改从 E 直投铀锭。自动取水，X 罐输出裂变燃料。"
+			]
+			icon: "kubejs:fissile_fuel_factory_token"
+			id: "743406ADAEECB47B"
+			rewards: [{
+				command: "/udsd_prefab fissile_fuel_factory"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "316E36523FA939DF"
+				title: "持证部署 · 裂变燃料工厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "76EDD11D84DD78C2"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 裂变燃料工厂"
+			x: 1.5d
+			y: 53.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 51×47，总高 33 格。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区环境研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 接电，沿 UP 梯上层。逐塔从 CTRL 旁取控制器，拆桶后原位安装。T01 至 T06 自动抽水制卤，B 罐取卤水，C 桶收盐，D 罐取钠，E 罐取氯。T07、T08、T09 的 IN 罐分别加盐水、砂砾浆液、粘稠岩浆，一层同号 OUT 罐分别取液态锂、加热砂砾浆液和岩浆。T07 可从 LINK 旁桶取管，补上青标缺口分取盐水。"
+			]
+			icon: "kubejs:mek_brine_center_token"
+			id: "4AF267B29B331512"
+			rewards: [{
+				command: "/udsd_prefab mek_brine_center"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "7AE1D74639822A9C"
+				title: "持证部署 · MEK卤水处理中心"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "331C9BD32FF51021"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · MEK卤水处理中心"
+			x: 3.0d
+			y: 53.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 39×35，总高 25 格。"
+				"困难正式袭击胜利后有机会获得。也可从沦陷区大型工厂的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 接电，S 桶取启动物资。A 桶补坚固板，B 桶补烈焰蛋糕。W 自动供水，机械手自动续火，R 回投坚固板。打开 D 拉杆在 C 罐存卤水，关闭后经 G 气化结晶，X 桶取盐。"
+			]
+			icon: "kubejs:create_brine_workshop_token"
+			id: "585060DF3A7990EA"
+			rewards: [{
+				command: "/udsd_prefab create_brine_workshop"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "39867B9AF8F110B5"
+				title: "持证部署 · 机械动力卤水工坊"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "2CB65217A9CCCC1C"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 机械动力卤水工坊"
+			x: 0.0d
+			y: 55.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 35×31，总高 23 格。"
+				"困难正式袭击胜利后有机会获得。也可从沦陷区大型工厂的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 接电，沿 UP 台阶登上投料台。A 桶投鸡蛋，B 桶投糖，C 桶投余烬面粉，D 罐注岩浆。每块耗 250 mB 岩浆，X 桶收烈焰蛋糕。"
+			]
+			icon: "kubejs:blaze_cake_factory_token"
+			id: "03E0DA044F6D0043"
+			rewards: [{
+				command: "/udsd_prefab blaze_cake_factory"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "7C76A9F7BEBBBF79"
+				title: "持证部署 · 烈焰蛋糕工厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "37E64C9420334F19"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 烈焰蛋糕工厂"
+			x: 1.5d
+			y: 55.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 43×35，总高 22 格。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区重工舰、大型工厂、标准锅炉厂、深层研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  从 KIT 桶取工程师锤、三根石墨电极和一个木桶。站在各黄标处面向设备，依次右击 01 高级焦炉中层正中强化焦炉砖、02 粉碎机中层正中钢栅栏、03 电弧炉底部炼药锅。成型后将木桶放在炼药锅紧邻的绿标上接钢，给电弧炉装三根电极。向 P 接电，再向 COAL、IRON 桶分别投入煤炭、铁锭。焦煤自动粉碎，焦煤粉进入添加剂口。SLAG 桶回收矿渣，OIL 两罐回收杂酚油。及时清空产物、补换电极。"
+			]
+			icon: "kubejs:arc_steel_plant_token"
+			id: "171B6D308E8429E1"
+			rewards: [{
+				command: "/udsd_prefab arc_steel_plant"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "4DC733705C567DCD"
+				title: "持证部署 · 电弧炼钢厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "62E4E8DC10AEF030"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 电弧炼钢厂"
+			x: 3.0d
+			y: 55.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 23×19，总高 20 格。"
+				"普通、困难的每日任务及正式袭击有机会获得。也可从沦陷区大型工厂的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  P 接电。A 桶投铁锭，B 桶投煤炭或木炭。富集碳经分拣机逐件轮送给三台冶金灌注机，炉后 X 桶取钢锭。首次投 1 铁锭配 6 份煤炭或木炭，或 4 铁锭配 15 份。余碳留在机内，后续按需补料。"
+			]
+			icon: "kubejs:mek_steel_workshop_token"
+			id: "08CA5508F64E6554"
+			rewards: [{
+				command: "/udsd_prefab mek_steel_workshop"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "23CE46674CE67B31"
+				title: "持证部署 · MEK炼钢厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "31891CC726294969"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · MEK炼钢厂"
+			x: 0.0d
+			y: 56.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 43×37，总高 24 格。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区生物研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  FE IN 接电，FE OUT 单独输出。A 上桶投感染部位或聚合生物质，下桶收随机矿粉。B 每份感染部位制一个酸蚀孢子晶簇，HCL 罐加 100 mB 液态盐酸，也可在 BRINE 罐供 1000 mB 卤水自动制酸。保留反应室能量升级。B 缓存默认送富集仓制氟石，开启拉杆可留存晶簇，转投 A 可得随机矿物碎块。C 投腐生质，缓存可直接取生物燃料，关闭拉杆向发电机供料。两处拉杆均为通电锁料。"
+			]
+			icon: "kubejs:fungal_material_recovery_token"
+			id: "7E031B28F7374D43"
+			rewards: [{
+				command: "/udsd_prefab fungal_material_recovery"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "6E5D139DA8FD4CF9"
+				title: "持证部署 · 真菌材料回收中心"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "749645CF7CBDF139"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 真菌材料回收中心"
+			x: 1.5d
+			y: 56.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			description: [
+				"§b占地 39×35，总高 25 格。"
+				"困难（专家）或大师正式袭击胜利后有机会获得。也可从沦陷区环境研究中心的指定木桶抽得。主手持对应凭证，左键选点，潜行左键解绑。退出预览范围，确认地形与领地边界。"
+				"§e右键可直接部署。也可勾选后手持凭证，单独领取本任务的部署指令。两个入口均消耗一张凭证，仅限主世界。"
+				"§a启用方法§r  00 基础能量立方接电。每份按编号投料，01 硫粉 5，02 泥土 48，03 小麦 48，04 秽岩 32 或红砂岩 64，05 另投小麦 4。工厂自动取水、制酸、制泥和灌注。06 绿标桶取 1 份粗铝。"
+			]
+			icon: "kubejs:bauxite_synthesis_plant_token"
+			id: "377E09F2057AD74B"
+			rewards: [{
+				command: "/udsd_prefab bauxite_synthesis_plant"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				auto: "disabled"
+				id: "019CC3082A100FCA"
+				title: "持证部署 · 铝土矿合成工厂"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "主手持证 · 单次授权 · 领取后立即施工"
+			tasks: [{
+				id: "0F560C6D30A575CD"
+				title: "已核对预览并离开施工位置"
+				type: "checkmark"
+			}]
+			title: "部署 · 铝土矿合成工厂"
+			x: 3.0d
+			y: 56.5d
+		}
+	]
+	title: "地基快速建造"
+}

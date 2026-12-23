@@ -1,0 +1,1184 @@
+[
+  {
+    "path": "mods/0Pack2Reload-Forge-1.20.1-1.0.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "b5144ad9c250f1c2a52743d0c730c86973c6d637739c6b87c7addb977e2cdf54"
+  },
+  {
+    "path": "mods/0World2Create-Universal-1.19-1.20.X-1.0.0.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "ddf923ce4d0bb1573ecf06d6c57e1c85d2e0419d4ccea591e3dec0d405132ff5"
+  },
+  {
+    "path": "mods/CreativeCore_FORGE_v2.12.39_mc1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "3565ddea132785a044ddfca670610a870c976e52d47a957d0a5f1db78563d046"
+  },
+  {
+    "path": "mods/ForgeEndertech-1.20.1-11.1.11.1-build.2351.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "11785a031747d0a75011f08607e519ae4dd003eed1283a6a0c657fbe5b1d1434"
+  },
+  {
+    "path": "mods/Glodium-1.20-1.5-forge.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "fc419cb5bf511750c0a2da498b925f5122ac4f78617aca6630fe80abf0b6f460"
+  },
+  {
+    "path": "mods/Icterine-forge-1.20.0-1-1.3.0.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "5f3d366c74d2f5b9a30268f5fa7b41de711069752b4d328899752d037c146ff3"
+  },
+  {
+    "path": "mods/Placebo-1.20.1-8.6.3.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571"
+  },
+  {
+    "path": "mods/YungsApi-1.20-Forge-4.0.6.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1"
+  },
+  {
+    "path": "mods/[1cewood掉落物空指针修复]UDSD_ItemTick_Diagnostic-1.1.0-forge-1.20.1-NaN-Fuse.jar",
+    "server": true,
+    "source": "repository",
+    "sha256": "c384bb0fd0d238e056d6b567f0223c0616ecec5966bc826862558250993a71b9"
+  },
+  {
+    "path": "mods/[1cewood的Ruins修复]ruins-1.20.1.2-worlddir-xzcollision-fix.jar",
+    "server": true,
+    "source": "release",
+    "sha256": "a4efda19e0a4f8efd79c6bb65cad6df9ea840190d14de5d12a380d2e586b178a"
+  },
+  {
+    "path": "mods/[1cewood的spore投掷修复]udsd_spore_throw_guard-1.0.0.jar",
+    "server": true,
+    "source": "repository",
+    "sha256": "c485954699a225ece7ee68db5ced8dbc0ea02bcdfb108cb929500c7e623f894f"
+  },
+  {
+    "path": "mods/[1cewood的保育体修复]udsd_spore_verva_crash_fix-1.0.2-spore2.2.0j.jar",
+    "server": true,
+    "source": "repository",
+    "sha256": "0ce85c94bcf613a5c96c07bbb21383536a55a134ed4c0e18f3091500e29e1773"
+  },
+  {
+    "path": "mods/[1cewood的力场空指针修复]UDSD_MFFS_Safe_Load_Patch-1.0.0-forge-1.20.1.jar",
+    "server": true,
+    "source": "repository",
+    "sha256": "fde5fb6cd32ee7a3f5d52d3af5f220503fb4dbcf433f558a26f06f380704af52"
+  },
+  {
+    "path": "mods/[1cewood的哨兵充能修复]icewood_sbw_sentinel_charge_fix-1.3.0.jar",
+    "server": true,
+    "source": "repository",
+    "sha256": "f4746c37f2fcd3f658c66e52168734b11834cc92ab0c3838e2ae4d97e1469b79"
+  },
+  {
+    "path": "mods/[1cewood的女仆枪械平衡]maid-gun-balance-1.1.0-forge-1.20.1.jar",
+    "server": true,
+    "source": "repository",
+    "sha256": "49a77bcc146aad14f5e73db8caeac91eb9b2f2f31bb796e5b38b280ccc1e2198"
+  },
+  {
+    "path": "mods/[1cewood的日志助手]UDSD_Player_Chat_Logger-1.1.1-forge-1.20.1.jar",
+    "server": true,
+    "source": "repository",
+    "sha256": "4e41eb38b5f4079a2253bdde83ebd220129ff99914c6683319e1d55adca4fd4c"
+  },
+  {
+    "path": "mods/[1cewood的污染防护目镜]UDSD_Pollution_Visual_Filter_Compat-1.4.3.jar",
+    "server": true,
+    "source": "repository",
+    "sha256": "363e83e752106477d5b18d2a9a97355ef2b3e014de6fc972578a813d052dcf16"
+  },
+  {
+    "path": "mods/[1cewood的沉浸工程电灯修复]udsd_ie_floodlight_spawn_fix-1.0.0-ie10.2.0-183.jar",
+    "server": true,
+    "source": "repository",
+    "sha256": "ac838bfd45c3b7fab00e37812658e3bfd354fb58346d6564d616f66454ee6f16"
+  },
+  {
+    "path": "mods/[1cewood的沦陷区]udsd_sporefield-1.3.0.jar",
+    "server": true,
+    "source": "repository",
+    "sha256": "ea94d2d80094029b54ec2d576af0d3139259e7a0f47e0a96d19eb99679088dfe"
+  },
+  {
+    "path": "mods/[1cewood的破坏面板时运禁用]UDSD_Fortune_Guard-1.0.0-forge-1.20.1.jar",
+    "server": true,
+    "source": "repository",
+    "sha256": "377a979c710168df878efa8e27b54fd82a7ae9ded8e67345a3f9191905bd306c"
+  },
+  {
+    "path": "mods/[1cewood的离线登录修复]udsd_trueuuid_fix-1.0.0.jar",
+    "server": false,
+    "source": "repository",
+    "sha256": "245340a85cc3cf013e12af60d4383025ea868e08ebb897732e33871f36dd2cb9"
+  },
+  {
+    "path": "mods/[1cewood的蓝图加农炮刷怪笼保护]udsd_schematicannon_spawner_guard-1.0.0.jar",
+    "server": true,
+    "source": "repository",
+    "sha256": "c297de0de7816f319ebac9b28b3bdeb52dc324f40461635f826205482759e608"
+  },
+  {
+    "path": "mods/[AE2扩展] ExtendedAE-1.20-1.4.21-forge.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "30fc8abe66d4b96919f0fd7b33badd0bb2013b31e2ee57f6aeaa63ffae37df4b"
+  },
+  {
+    "path": "mods/[AE2无线终端] ae2wtlib-15.3.3-forge.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "39e5cede37d5c6a07592d6c1e83398791e037f3d434bc44f7460cd085a4de5f4"
+  },
+  {
+    "path": "mods/[AE2请求器]merequester-forge-1.20.1-1.2.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "490de12be0237e5699aba8ae57d9c40a97ae7491d6ae33ecb1fc5d3b30f391ea"
+  },
+  {
+    "path": "mods/[AE2输入输出卡] ae2insertexportcard-1.20.1-1.3.0.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "329dff2184edc476e7261b073f17239015636543a22c16df1161fafe547d6b1c"
+  },
+  {
+    "path": "mods/[AE新手指南指引]guideme-20.1.15.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "cf8052ab3da121012efc59a20e731c24bfe7488dfa556c9b88809f42dea3b24a"
+  },
+  {
+    "path": "mods/[Alex 的洞穴] alexscaves-2.0.2.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "131e205ce3eed384d701b336d8a0d4a671108ed56b6eff6014f0e407db2997f0"
+  },
+  {
+    "path": "mods/[Alex的锅炉]nuclearboiler-1.0.0.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "eb35249bca9ea1af30a21d7f1822ceea75637b9515911349fa741282be04a38f"
+  },
+  {
+    "path": "mods/[FTB 团队] ftb-teams-forge-2001.3.2.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07"
+  },
+  {
+    "path": "mods/[FTB任务]ftb-quests-forge-2001.4.22.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "9ea9d159a78a2724cfe0457b024680fdb52a2126eff9cfa5280a30578f647a68"
+  },
+  {
+    "path": "mods/[FTB前置]ftb-library-forge-2001.2.13.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7"
+  },
+  {
+    "path": "mods/[FTB区块]ftb-chunks-forge-2001.3.8.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "783f7aa42089b6f72500801284796f7cc8eb641ecddcf76f65bf586c017efb02"
+  },
+  {
+    "path": "mods/[FTB命令]ftb-essentials-forge-2001.2.4.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "e0022bfe29dc10e373947701dae1bc4ce75ee15fe21f6d89269677fbb9aebf73"
+  },
+  {
+    "path": "mods/[FTB备份2] ftbbackups2-forge-1.20-1.0.23.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "19cea280a56e533b9669d4f866aef38ebe54f6d8627efe6798016e17b6b4afda"
+  },
+  {
+    "path": "mods/[Icewood's IE Enhancement]icewoods_ie_enhancement-1.4.0.jar",
+    "server": true,
+    "source": "repository",
+    "sha256": "7f8eada48d0c02e0d4ed40983b2c2c43b990aece0d217be5dbf7afa3e3011aef"
+  },
+  {
+    "path": "mods/[JEI物品管理器] jei-1.20.1-forge-15.75.0.242.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "266057cffa5a95759a1f9b91c065a83a28e8873009e92a3258785567ab9d8046"
+  },
+  {
+    "path": "mods/[Majrusz的进阶难度] majruszs-difficulty-forge-1.20.1-1.9.10.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "3a47dee789e49050e2819e1c173c7fc4d8020a8604e7ed9afb4017a941ba86f3"
+  },
+  {
+    "path": "mods/[S炮塔]silence_s_turrets-2.14.3-forge-1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "bc3c1fdc31b1fc88367a5133ae4811bed833b2c22ddac4d2a197def2e7415093"
+  },
+  {
+    "path": "mods/[[SBW]卓越前线]superbwarfare-0.8.9-final-mc1.20.1-6effe4385-all.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "6eece0df9c927bddee3bd373fe90a2bbcba7157e9408ee0f94d13e04dc638395"
+  },
+  {
+    "path": "mods/[[SBW]龙之崛起：重铸] [SBW089]dragonrise_reforge-1.4.1.01-hotfix1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "5370c17edf8eb204845fe73510a4a5043da89905c93fde38ef908a566df68c50"
+  },
+  {
+    "path": "mods/[cloth-config]-11.1.136-forge.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2"
+  },
+  {
+    "path": "mods/[feng的酒]1.20.1forge-bydalc-1.0.0.jar",
+    "server": true,
+    "source": "release",
+    "sha256": "c1805908a7bc9005b3decc0c68114bcbe2e6431028c9a006b1f4264156ec2676"
+  },
+  {
+    "path": "mods/[kjs]kubejs-forge-2001.6.5-build.26.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "1769312192fbf9d72f45054ba61130523bfb471b5f480a4bff8c210ec09400bb"
+  },
+  {
+    "path": "mods/[kjscreate]kubejs-create-forge-2001.3.0-build.8.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "7ed3229677a98159badd9250f8e9555b5e8f7f7b55981f1a99b11e30574bafd4"
+  },
+  {
+    "path": "mods/[kjsmek]kubejs-mekanism-forge-2001.1.5.1-build.2.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "05977291c847103e410180e0630befb6aaff391be5e13820c0702e2589dadf2d"
+  },
+  {
+    "path": "mods/[letdo葡园酒香]letsdo-vinery-forge-1.4.41.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "5d7e11f6e2218562ce75d60788fdcfc9ccf59e4532757c18bf37759d5fc739ee"
+  },
+  {
+    "path": "mods/[maz的库]majrusz-library-forge-1.20.1-7.0.8.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "4d58fc2db26343d6b163dbb8f8c98e554ada6fffb634b9896c2d274629090548"
+  },
+  {
+    "path": "mods/[xaero世界地图]xaeroworldmap-forge-1.20.1-1.47.0.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "88c6d844163c95a94d92bc6d87d9011cc840bd6207c3099a81b113d4450a3f6b"
+  },
+  {
+    "path": "mods/[xaero小地图]xaerominimap-forge-1.20.1-26.6.0.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "9b39cd06094d7631c8614d172d0ba8399c71c981530af417f12a7909fcb855bd"
+  },
+  {
+    "path": "mods/[全局数据资源包加载器]Paxi-1.20-Forge-4.0.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "dd18dd9696d099137b170076676e8411e3d8385af15941f68472f21167266f1a"
+  },
+  {
+    "path": "mods/[内存泄漏修复] alltheleaks-1.1.6-1.20.1-forge.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "6f5ad3c243b7425e181a61e973d31c7c415dd467e49638d3c5c2ffd25142dca0"
+  },
+  {
+    "path": "mods/[创世神] worldedit-mod-7.2.15.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "17db6b3e94f52d25426684663e1e1846823cbb7907f1c365ac329e5bc7bfaf2c"
+  },
+  {
+    "path": "mods/[刷怪笼控制]SpawnerControl-FORGE-1.20.[1-4]-v1.4.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "3e407645262b6ab93b06fa2e17e0e3603562ce3f63b1b2a724b8426a1230c245"
+  },
+  {
+    "path": "mods/[前置]baguettelib-1.20.1-Forge-2.0.5.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "97646cb92d00b6a8027ffab845e2b71bf42fbf7be19feabe8ab8aa8ddd5a9652"
+  },
+  {
+    "path": "mods/[前置]polylib-forge-2000.0.3-build.143.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "abf42a3240b083fc96b9c022a049323cd4130844fcef338e1ab8b2cd6502a04b"
+  },
+  {
+    "path": "mods/[力场护盾]mffs-5.1.29-all.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "fcbb2cbe60df8eeacaf6c0ee1da5d243c03327cd22f07045df987965b88e063d"
+  },
+  {
+    "path": "mods/[功能性存储] functionalstorage-1.20.1-1.2.14.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "b627f558ae16352ca4988834c5397d10b9de8541188ff0d99121fff0f5ecf5f7"
+  },
+  {
+    "path": "mods/[咕咕咕的炮塔掉落自动收集]ud_drop_collector-1.0.0.jar",
+    "server": true,
+    "source": "release",
+    "sha256": "2f03e567ebc62669d4b3ba05ae57b94a780a8c97a259fd384f1cf9c5ebf55ab2"
+  },
+  {
+    "path": "mods/[咕咕咕的车万女仆回档修复]tlm_cmd_echo-1.0.0.jar",
+    "server": true,
+    "source": "release",
+    "sha256": "7c99125125136f02e5e514b01ce2b4dda4d7c8044a11cf07e13acaea40c01269"
+  },
+  {
+    "path": "mods/[咕咕咕的预载服务器保护]login_denied-0.5.1.jar",
+    "server": true,
+    "source": "release",
+    "sha256": "6a54c8c220acf3e51bffa7927e6bb199b8871c59f238a47894df56be30ec7cd0"
+  },
+  {
+    "path": "mods/[地形优化]tectonic-forge-1.20.1-2.4.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "1e8a9f1c929ccea1adda609233dad8b52f0d44d73b5c73254bed92a8b0d0f992"
+  },
+  {
+    "path": "mods/[多态合成] polymorph-forge-0.49.11+1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "cb633f3a3220ccfd00efbb57fb37bf7be44b5266195103af26add462fa71d86a"
+  },
+  {
+    "path": "mods/[女仆效能指令]1.20.1-maid_useful_task-1.4.2.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "b2b6ed7dbe4e303751a790d370d8c8a4fe534cb3e4b219688da3058034626ed8"
+  },
+  {
+    "path": "mods/[女仆附加]maidaddition-1.1.4-beta-all.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "984eba7948429b9f14a2288d6f5bba1978b70b92e7dab79a3ca163fcd9fabf78"
+  },
+  {
+    "path": "mods/[客户端AreYouOK崩溃提示] ruok-forge_1.20.1_Pre-Release_6-1.7.4.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "4f293723b1ac7e9b691c9deedfa1844398c666388275f11a6465a0abb420d6dd"
+  },
+  {
+    "path": "mods/[客户端JER]JustEnoughResources-1.20.1-1.4.0.247.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "311d3a83db489d27b96cd15deb690ce64c78cffb552c25c3dff85956a14ec09e"
+  },
+  {
+    "path": "mods/[客户端OpenGL渲染相关] threatengl-forge-2.0.4-release.10.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "04ac04556e2bbff72e05ebaa5155b06656caac9b549508ca43bb95b007affd0e"
+  },
+  {
+    "path": "mods/[客户端][xaero地图显示领地]ftbxaerocompat-forge-1.4.0-1.20.1.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "34149d097ca3418953d874f83c3cf70bd3d124275adc4befbaba9d4de00f3e85"
+  },
+  {
+    "path": "mods/[客户端][可视化按键绑定管理]New Visual Keybing-1.20.1-forge-0.6.16.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "0fa3278d16fd15dada8ff4d2a2f1ca31b74c38dc79ec2e58b2f0fbacdcea6e09"
+  },
+  {
+    "path": "mods/[客户端][生电实用功能]Tweakerge-0.1.5-mc1.20.1.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "291dd6e9e3c9ae22bbf1668d42a0e686f3bd0d4b2005669dccbd0c798a4c63fc"
+  },
+  {
+    "path": "mods/[客户端][输入法冲突修复]IMBlocker-5.6.2.1-forge+1.17-1.20.4.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "d429017d6ad053acf6bccbb77750c9da398826a4782bda91cc3e142cb9e33c2a"
+  },
+  {
+    "path": "mods/[客户端mek光影优化]mekalus-mc1.20.1-1.8.0.1.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "413fd1cd450cb1b3682651e505db0978fd688cc718a02d306ef5cbc93bc01eec"
+  },
+  {
+    "path": "mods/[客户端万用皮肤补丁] CustomSkinLoader_Universal-15.1.jar.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb"
+  },
+  {
+    "path": "mods/[客户端光影前置]MaFgLib-0.1.14-mc1.20.1.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "2918c4f511b93d559ec8b85d87402e195baeec7634307740961d06435c4e7ed1"
+  },
+  {
+    "path": "mods/[客户端光影前置]sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "37ec0b6248f04e856e6e5ba2066c4ded9981ce128282a9b45cdb10b67b9c8415"
+  },
+  {
+    "path": "mods/[客户端光速启动加速] lightspeed-1.20.1-2.0.7hotfix.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "cc123c61d364766fca6a1e26ca01c1ca40310caa8315e39391adb0f4668eb854"
+  },
+  {
+    "path": "mods/[客户端前置]Forgematica-0.1.13-mc1.20.1.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "d2c7c9c9075ee4bd6a60e75bfcb14ea397a054ec441029960fc6890f330e539f"
+  },
+  {
+    "path": "mods/[客户端前置]MaFgLib-0.1.14-mc1.20.1.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "2918c4f511b93d559ec8b85d87402e195baeec7634307740961d06435c4e7ed1"
+  },
+  {
+    "path": "mods/[客户端前置]Searchables-forge-1.20.1-1.0.3.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "c1a76e93886210574d3f298c0461241fb711e52ac22c7a04d3236840f29e6576"
+  },
+  {
+    "path": "mods/[客户端实体渲染剔除] entityculling-forge-1.12.2-mc1.20.1.jar.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d"
+  },
+  {
+    "path": "mods/[客户端局域网联机属性拓展] lanserverproperties-1.11.1-forge.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "dd59193804b778cf8d42284695b325d945150e4a973fb04e961fcd8b0c807b89"
+  },
+  {
+    "path": "mods/[客户端已加载模组导出器]LoadedModsExporter-5.0.jar",
+    "server": false,
+    "source": "release",
+    "sha256": "7edf3bdd0898c7c105d15caf6dc4e18c77490648bb8aaea9d32f293c885b87e1"
+  },
+  {
+    "path": "mods/[客户端建筑预览]udsd_preview-1.0.2.jar",
+    "server": false,
+    "source": "repository",
+    "sha256": "472485c223648953f81ec31591db13505e16d199a3a8b6f977d8e367a308981b"
+  },
+  {
+    "path": "mods/[客户端快速Ping] fast-ip-ping-v1.0.12-mc1.20.4-forge.jar.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "559115ba1031affa8733c89c4558f44cc97471210f28de7437270684b4242f7a"
+  },
+  {
+    "path": "mods/[客户端快速启动] fastboot-1.20.x-1.2.jar.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "66c44b0648a3e3d4115c37593208b85668a97ce012355bad3d33f3cd8142a11f"
+  },
+  {
+    "path": "mods/[客户端更好的F3界面] BetterF3-7.0.2-Forge-1.20.1.jar.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "e46ced73bdf78a59573a7188cfbe7256353f21a67eef752dc39b5e5816fc61c0"
+  },
+  {
+    "path": "mods/[客户端机械动力光影优化]colorwheel-forge-1.3.2+mc1.20.1.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "a6c949775f1d51414bbeaee6330a1a4a783829c4fc628a08f417f064b77492d4"
+  },
+  {
+    "path": "mods/[客户端机械动力光影优化附属]colorwheel_patcher-forge-1.0.5+mc1.20.1.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "77cf4d1602af673cd427dfbb21d359859ea10abcf2bff46da2602535a24e5c63"
+  },
+  {
+    "path": "mods/[客户端极致响应立即渲染优化] ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035"
+  },
+  {
+    "path": "mods/[客户端物理效果]physics-mod-3.0.20-mc-1.20.1-forge.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "d5a08637bd3a3c77486fc42908f2aaada730e86e443f86483e1b52023872ec3b"
+  },
+  {
+    "path": "mods/[客户端现代化 UI] ModernUI-Forge-1.20.1-3.12.0.1-universal.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "49fea599522316ef7abd8897e8bcad3ed742d935f0a53726eba1f00c9ca8fe4c"
+  },
+  {
+    "path": "mods/[客户端禁止实验性窗口]YeetusExperimentus-Forge-2.3.0-build.4+mc1.20.1.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "beee36b4cc00ad66f8b46694c5f2ff597960768ddd2d8fc993a0f27345baa21c"
+  },
+  {
+    "path": "mods/[客户端秒退] Fastquit-3.0.2+1.20.1forge.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "ece1f13c417acaf4f38c4368341741e251560fd7039cecfa18400adf325f042a"
+  },
+  {
+    "path": "mods/[客户端自动汉化更新] I18nUpdateMod-3.8.0-all.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "340116c57f1aee1d8f69e8c120ae996c3057026b12e44ca960b1c2ee984a02ee"
+  },
+  {
+    "path": "mods/[客户端通用拼音搜索] jecharacters-1.20.1-forge-4.6.12.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "0fbd81e9e0deb0bbe6802ea05e0d2b105a2eb634919cc5e9dcd0e4596f610f9d"
+  },
+  {
+    "path": "mods/[客户端键位冲突显示] Controlling-forge-1.20.1-12.0.2.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "516308a93824119f6a1ebc75425aa21ee8f8de0c331942793a054ba6d9c24944"
+  },
+  {
+    "path": "mods/[客户端镁钠的Forge版渲染优化]embeddium-0.3.31+mc1.20.1.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
+  },
+  {
+    "path": "mods/[客户端飞轮优化]createbetterfps-1.20.1-1.1.3.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "da6cffea14d931d60226233428a01b9532367a8080176247e27c1f0d781ddf51"
+  },
+  {
+    "path": "mods/[客户端鼠标手势] MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08"
+  },
+  {
+    "path": "mods/[属性修复] AttributeFix-Forge-1.20.1-21.0.5.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "43ccfd91c1a24d1b3c9d3ccf2dd6a86e9f0c2ba442b111a2238fbff3cf88af11"
+  },
+  {
+    "path": "mods/[帕秋莉手册] Patchouli-1.20.1-85-FORGE.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5"
+  },
+  {
+    "path": "mods/[应用能源2] appliedenergistics2-forge-15.4.10.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "fbfee05c6674cb6b00fe425e945ca4818d41eb34069b60dcb4a36221a0390fcc"
+  },
+  {
+    "path": "mods/[应用能源：通用机械附属] Applied-Mekanistics-1.4.3.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "e1aafd9c2ae1cab7bb6905ec61718aed41b9f07c05148c9a033e4bb886173d2c"
+  },
+  {
+    "path": "mods/[应用通量] AppliedFlux-1.20-1.3.7-forge.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "7673b0e44ee5f247fe224c09b8178f500a01a96e7d07baa77a4a5a110462eaea"
+  },
+  {
+    "path": "mods/[建筑手杖] constructionwand-1.20.1-2.11.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "b55ca6f0e734bad848adb06949675136f1d05cb4fb3efdde084c9842c40e1eec"
+  },
+  {
+    "path": "mods/[快速熔炉] FastFurnace-1.20.1-8.0.2.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "970c11c090e7a364e2e006aabb5e573f79901e710e97195334ee5802317776e8"
+  },
+  {
+    "path": "mods/[战利品箱]lootr-forge-1.20-0.7.35.94.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51"
+  },
+  {
+    "path": "mods/[无限范围增幅]RSInfinityBooster-1.20.1-1.0+41.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "af6bd5436b8ed88681a9e85973abf99ba9a640b4d2e71da962aa73779ecf7114"
+  },
+  {
+    "path": "mods/[日志清理屏蔽报错]Log-Begone-Forge-1.20.1-1.0.8.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "7ac59d4a83c7841f46d1182b626f7b0d229b9159b8ec1a63d7a7dd40fc817adc"
+  },
+  {
+    "path": "mods/[显存占用监控] GPUTape-1.18x-1.21x-1.0.5.1-forge.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "73b92c4f1d4bf3a99320ae9f936698974cbee44caf278d3a349f172ec85dcb17"
+  },
+  {
+    "path": "mods/[更多模组结构]compatstructures-1.0.3.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "496f83a6ce96b0565b8924214869b1bb028e0d601af2a6ec4a3287b8afd1d22b"
+  },
+  {
+    "path": "mods/[机械动力] create-1.20.1-6.0.8.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+  },
+  {
+    "path": "mods/[机械动力火炮：弹药]cbc_ballistics-1.3.0a.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "56999079b0672efdbf6f5de532280c9d8c4e60fc006e13d230eb5dfe248aadb1"
+  },
+  {
+    "path": "mods/[机械动力火炮：核弹]cbc_nukes-2.1.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "40a88dd938baf5b5cbfb85e44045a8aab03d9c64889747d06eead682fc2c96e8"
+  },
+  {
+    "path": "mods/[机械动力附加]createaddition-1.20.1-1.3.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "874660529d7e521f26af8a98bf95e630e15755ed9dec7a860bbd54f6a2865997"
+  },
+  {
+    "path": "mods/[机械动力：交易站点] trading_floor-forge-1.20.1-2.0.5.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "60cc683061c80d532f7c63ca71fc9cb36f483479c565cdc669c9599ccb1f4a7b"
+  },
+  {
+    "path": "mods/[机械动力：伪装方块+] copycats-3.0.7+mc.1.20.1-forge.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "bc59446d8aff50924f805286927a1bda3df16c6f4e6f893865f410e581b62f1a"
+  },
+  {
+    "path": "mods/[机械动力：创意传动] create_connected-1.1.10-mc1.20.1-all.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "997619c2496ccfb0dd99cc8dca078678161feacd365ad38401e21f678b48278f"
+  },
+  {
+    "path": "mods/[机械动力：原子计划] create_oppenheimered-1.0.5.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "6d6a162385e0280d4781008ee60f5672150a46c4b9aecc3df164bd815e79a2a5"
+  },
+  {
+    "path": "mods/[机械动力：坦克防御] CreateTankDefenses v0.80.jar",
+    "server": true,
+    "source": "release",
+    "sha256": "2eb2559b648ffa7a93fc1d4383e55ce5ffeb98324b462d6ca0f9f99c68483ba5"
+  },
+  {
+    "path": "mods/[机械动力：懒惰刻] CreateLazyTick-2.6.25-6.0.x-forge-1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "18f8a2cce6f3617b04a73041509bc600482bbb4c225b51a245b4fbd8f4137c45"
+  },
+  {
+    "path": "mods/[机械动力：更快的蓝图加农炮] CreateFastSchematicCannon-1.4.1-6.0.x-forge-1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "d6c225571852e98532c7629491b52745ff30e9604580c664dac7590d51a71357"
+  },
+  {
+    "path": "mods/[机械动力：火炮] createbigcannons-5.11.2+mc.1.20.1-forge.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "f94c0a70ab5f9c1bff4e2757a06484ae5fa21462cf3a46b906bc903e7f7fa3b9"
+  },
+  {
+    "path": "mods/[机械动力：物流附加] createadditionallogistics-1.20.1-1.4.5.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "d45120d6c1fef30ccf393925d9a60eeece43c35f1c9834f523fd46979559c9f9"
+  },
+  {
+    "path": "mods/[机械动力：附魔工业] create_enchantment_industry-1.3.3-for-create-6.0.6.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "8a8b1ba1d5348cf737701697f534ce7570f28b4d00557f9b8b2eca1e7aaefc71"
+  },
+  {
+    "path": "mods/[机械动力：雷达] create_radar-0.4.3+mc1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "007c066cc80f7c6452731fbeef34ba77043bdbfaa00dd3979bf3d2090b7dfbc3"
+  },
+  {
+    "path": "mods/[树叶快速腐烂] FastLeafDecay-32.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "ce48db06bfb5830c147969793771a8f8b5a5774b182543b906bc439efd4e9469"
+  },
+  {
+    "path": "mods/[正版离线共存] trueuuid-1.3.0-forge-1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "4ad014cf05a9a14620579b54b01f5ee14a306c58665c7b632d84ba1f116eee88"
+  },
+  {
+    "path": "mods/[氪网络协议栈数据包优化]Krypton Reno-forge-1.20.1-26.1.1-1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "e0f6da577a9b4b4089a5dfa6e89f56483d7c0e8290c8339b4ac598ea3f09e6ce"
+  },
+  {
+    "path": "mods/[沉浸前置]ImmersiveConvergence-1.20.1-1.0.0-b87-release.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "b6f8660f7b97e95276bd530f611ffee720a9744e01e2191a777b19b9ffe9527c"
+  },
+  {
+    "path": "mods/[沉浸原油] ImmersivePetroleum-1.20.1-4.3.1-36b.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "cec000b892ae56452c54471a6411ee8f7afcec9b37eb7a3fb0319cf015983173"
+  },
+  {
+    "path": "mods/[沉浸工程] ImmersiveEngineering-1.20.1-10.2.0-183.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "061dd0e8e066dc39277736d5607a47a18fee4aff428de3363882f96e5c405aaa"
+  },
+  {
+    "path": "mods/[沉浸工程修复] immersivefixes-1.7.0.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "6bdfd75460233b45b1c712c44c160c962e920259a7aa7b7df7105d801107989f"
+  },
+  {
+    "path": "mods/[沉浸工程性能优化]immersive_optimization-forge-1.20.1-0.2.0.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "61e2272d4fc27989d9a0e721057d6e7af99a25d06b1c8aa89768a1c4e5350d75"
+  },
+  {
+    "path": "mods/[沉浸科技] MCT-ImmersiveTechnology-1.20.1-2.1.0-b7392-release.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "8fc834c683b865ae9ac9aced8cf0f33ad85ef7eddd50375f9c0a5e12882ce535"
+  },
+  {
+    "path": "mods/[火炬大师] torchmaster-20.1.9.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "7c8984a2dc11c29147d0677958e9146a18578068bc00fbfcb1cddbaa60557682"
+  },
+  {
+    "path": "mods/[火花] spark-1.10.53-forge.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed"
+  },
+  {
+    "path": "mods/[物品栏HUD+] inventoryhud.forge.1.20.1-3.4.26.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "01d9a2d1e26fffff78eb47f3e4837189e7567dde849810b1bf6d278520c1e971"
+  },
+  {
+    "path": "mods/[物品过滤器] item-filters-forge-2001.1.0-build.59.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "99417b1342ba51ccb9611b17ab01fc1299971aa34e8f9d2a8b3c63df5713eb49"
+  },
+  {
+    "path": "mods/[犀牛] rhino-forge-2001.2.3-build.10.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6"
+  },
+  {
+    "path": "mods/[玉 🔍] Jade-1.20.1-Forge-11.13.3.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4"
+  },
+  {
+    "path": "mods/[玩家救援]PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "beeb560232c8ee691ea446d53194358902eed8ed38d198515906ac724bdde1fb"
+  },
+  {
+    "path": "mods/[环境污染／领域的污染] AdPother-1.20.1-8.1.44.0-build.2174.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "baa4324ca928b50ce776a0c8d652559bc1d7876685314bff093b9daa943d0a9a"
+  },
+  {
+    "path": "mods/[现代修复综合性启动与内存优化]modernfix-forge-5.28.0+mc1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "bf470a500fdb4d9ec83e7efef32a8202fb9dd80ce6eeeb09fa51d948206619fd"
+  },
+  {
+    "path": "mods/[真菌感染：孢子] spore_1.20.1_2.2.0j.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "d20c4be6606f9752ecfd964eba625363eb76a28e327d67fe6dda4be748401489"
+  },
+  {
+    "path": "mods/[禁止科比前置]cupboard-1.20.1-3.9.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "e24e1d4c6ffbe8fca9b8da4aad14f3ea9b685b2830ddc33d67ab51aaea0c3d51"
+  },
+  {
+    "path": "mods/[禁用聊天举报]NoChatReports-FORGE-1.20.1-v2.2.2.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "ef7fa5096dfd492c3d3ae7228888ca4b92ce07d9b8e302297ceb2ceb1f8d238c"
+  },
+  {
+    "path": "mods/[精妙核心] sophisticatedcore-1.20.1-1.5.40.2493.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "288e21d74ffce28350ccfb0d4852e3bcebe97c48bd3a55fbfe499e1edbb37bb5"
+  },
+  {
+    "path": "mods/[精妙背包] sophisticatedbackpacks-1.20.1-3.26.22.2264.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "a0c6411fbc481b7e234727544b0f1fad820e8c35fc91d70e71b9891d8aedceda"
+  },
+  {
+    "path": "mods/[精致存储] refinedstorage-1.12.4.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "d8ae3926c2121336efcd6956c43d91f21ce405b77ac7c7201c559d4c19f380d2"
+  },
+  {
+    "path": "mods/[精致存储附属] refinedstorageaddons-0.10.0.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "fd6c6822552cca0f6f14e21d0e8d374124ed03e98c5715a589d3824f04341fbb"
+  },
+  {
+    "path": "mods/[统一]instantunify-1.0.0-1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "505e9289113b52eb23875f796230351f91af6b7d634adb13d97b830295c802cc"
+  },
+  {
+    "path": "mods/[群系间谍] biomespy-1.3.3-all.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "e1bb7f07b14c28ef216e391eb19b11520ebff30570bef4e53f90bb3fdbdea86f"
+  },
+  {
+    "path": "mods/[自动整理]inventorysorter-1.20.1-23.1.9.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "c49bc29241c0e501355cf1227c86d8d58e5c1ef25654b11f5115aa42a68d507c"
+  },
+  {
+    "path": "mods/[舒适用品] comforts-forge-6.4.0+1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "56398103e0e3821c98f21a5b556d57deb0686b9f50868b4278ecb73cc9d2f42c"
+  },
+  {
+    "path": "mods/[苹果皮] appleskin-forge-mc1.20.1-2.5.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426"
+  },
+  {
+    "path": "mods/[警卫村民] guardvillagers-1.20.1-1.6.19.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "4c48c88144bcd8d47820baa5ca0d0c1cab8984da4ec2ceeb7ed164c27d1266f3"
+  },
+  {
+    "path": "mods/[让我消失]letmedespawn-forge-1.20.1-1.26.11.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "1ebb0dab42f0e4d22650c5819ffea6484d3c5421464444a6e3d774a52d0c6824"
+  },
+  {
+    "path": "mods/[车万女仆]touhoulittlemaid-1.5.3-forge+mc1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "8c341567e57aa3c006f9fa85c7a5e3bc36a53b1cca4e3538c3db705eeeea1bbc"
+  },
+  {
+    "path": "mods/[连锁破坏] ftb-ultimine-forge-2001.1.8.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "b80dde55b2c91fd27f09f15ed2aefb0756c7bd704316e488ae8a06b179e85730"
+  },
+  {
+    "path": "mods/[通用机械] Mekanism-1.20.1-10.4.16.80.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "3b0d191fa4a45e662f9725991d76a30192f30186abb2ba694b873b5f7b9358d2"
+  },
+  {
+    "path": "mods/[通用机械发电机] MekanismGenerators-1.20.1-10.4.16.80.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "be2d5b8553f8638cfabf491002f95cef6acef210f627addb391f5af713502512"
+  },
+  {
+    "path": "mods/[通用机械工具] MekanismTools-1.20.1-10.4.16.80.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "29089222fd52d272d767d7d2f62b9e6b401b3280a212be096eaedb0fc48aacfb"
+  },
+  {
+    "path": "mods/[通用机械炮塔]mekanism_turrets-1.3.2.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "8e0a119ffe404196f4117af44b83a4eb5613cad9fb7dd60940801428229cd5a0"
+  },
+  {
+    "path": "mods/[通量网络] FluxNetworks-1.20.1-7.2.1.15.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "8d24f39b6e1b2d83426a28a62ae0b65294b7e6e925e39a26b62f8ae077f54a89"
+  },
+  {
+    "path": "mods/[遗体] corpse-forge-1.20.1-1.0.23.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "9f639204588512abe767bb5c2ff97d41f50352af916de939ac8029c95d57ae7b"
+  },
+  {
+    "path": "mods/[遗体饰品栏兼容]corpsecurioscompat-1.20.1-Forge-4.2.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "e175615cfc77c09b29c1312d9f93cc1e624523c589bb3eb8bfdaebcaeee7c6a9"
+  },
+  {
+    "path": "mods/[钛] titanium-1.20.1-3.8.37.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "e71e6400cb2e6b137d7c319ef58912c8e3bf652e74c1b8221160a85649b8ec5f"
+  },
+  {
+    "path": "mods/[铁素体内存占用大幅优化] ferritecore-6.0.1-forge.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+  },
+  {
+    "path": "mods/[锦致装饰] supplementaries-1.20-3.1.43-forge.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "6132fc23a2fe1da0ca57439b35526ee9a1a8d898397ff8e61b2d08fb951cdf6a"
+  },
+  {
+    "path": "mods/[阿卡什宝典] AkashicTome-1.7-27.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "7f34259f2f4a01bf510eae55b308334ce45ba26bd52c5c1a3fa09c5c4c41149e"
+  },
+  {
+    "path": "mods/[预生成区块] Chunky-1.3.146.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141"
+  },
+  {
+    "path": "mods/[饰品栏API]curios-forge-5.14.1+1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
+  },
+  {
+    "path": "mods/[饲养槽]animal_pen-forge-1.20-2.4.3.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "366256d428d77451b4b6c0fd8d0c6ad8e9f43de5804f21d6c6839b91341a36bc"
+  },
+  {
+    "path": "mods/[高效哈希底层运算优化] efficient_hashing-forge-1.0.2+1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "9447e9826ca9d52000c349e1b1bb6596db76c1ec3f79ea1155d6fe13e6c7fb31"
+  },
+  {
+    "path": "mods/[高级烟囱]AdChimneys-1.20.1-10.1.33.0-build.2358.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "0aaad4c1cc948b8d720ada5b48b74f891492c728b0521b3b77a8b6fa16492242"
+  },
+  {
+    "path": "mods/almanac-forge-1.20.1-1.26.11.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "b230b2a50d14314a6c2df25d925e0caa8fc6e322cebf20a6de420b67db3686ed"
+  },
+  {
+    "path": "mods/architectury-9.2.14-forge.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
+  },
+  {
+    "path": "mods/citadel-2.6.3-1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce"
+  },
+  {
+    "path": "mods/compatapi-1.0.3.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "aca0dff86a90681bf24958cc601f2b8a02e20ab348e3beb38ea639dedddb7051"
+  },
+  {
+    "path": "mods/coroutil-forge-1.20.1-1.3.7.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "11448808a42c17425cf2ea39701841008683d6ad6e2838a34eef0253251a870f"
+  },
+  {
+    "path": "mods/flerovium-forge-1.20.1-1.2.19-all.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "d61acdac6509bae8e5a962876cb623d451fd625eb105a16e020d160de5635b25"
+  },
+  {
+    "path": "mods/ftb-xmod-compat-forge-2.1.3.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "16a8eb9de88d5c33d29cb076cc39dfb337b2c54348e1ef1efe9dd60cf85e5f72"
+  },
+  {
+    "path": "mods/geckolib-forge-1.20.1-4.8.4.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747"
+  },
+  {
+    "path": "mods/gnetum-2.5.0+1.20.1-forge.jar",
+    "server": false,
+    "source": "index",
+    "sha256": "1648db58fb7594938d64b439d47ec8ca0de0f4137c0cd39cbd3e44bb3c58353c"
+  },
+  {
+    "path": "mods/insanelib-1.23.4.6.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "cadc3902d8bb6d454f6b5039381da3995220640a1945b65400a2a16f4052a318"
+  },
+  {
+    "path": "mods/kotlinforforge-4.12.0-all.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae"
+  },
+  {
+    "path": "mods/lazyyyyy-lexforge-core-0.14.19.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "5a34ec4c93990f46813c6bde29fd401c1b2954e3d6f8872f6d861a2a0719801e"
+  },
+  {
+    "path": "mods/mezz_config-1.20.1-forge-0.6.10.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "3f549623d8490077ee13a3f3899ff3fbe51f36af0a492b81974c456608e623c1"
+  },
+  {
+    "path": "mods/moonlight-1.20-2.16.35-forge.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "55e60e041318c5fabcb02d41e989db2c8b784ba7a991525fa461c6522a67719e"
+  },
+  {
+    "path": "mods/octo-arms-1.8.0-mc1.20.1.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "cc0aec729d0e752076eae13cc9036d96be8e0c5b3e58fedbb9e5fb552b17ad57"
+  },
+  {
+    "path": "mods/quick-pack-forge-1.5.2+1.20.1-all-srg.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "229532253ad4961bde1ce83648c7f0bde80e4fb99401e58000c439ad75fc3ac1"
+  },
+  {
+    "path": "mods/ritchiesprojectilelib-2.1.1+mc.1.20.1-forge.jar",
+    "server": true,
+    "source": "index",
+    "sha256": "5531ec454792f98993fa29d55f8810444ba3e9ef8f04331c5811b84ec8d0c3dc"
+  },
+  {
+    "path": "mods/udsd_defense_line_nodes-1.3.0.jar",
+    "server": true,
+    "source": "repository",
+    "sha256": "d39379113009d5217ae316a4f18d2d6e958f69d0c3ea9358fca8f6b3175d38ad"
+  },
+  {
+    "path": "resourcepacks/AE2 Backport Integration.zip",
+    "server": false,
+    "source": "index",
+    "sha256": "59fee13c3790292b0a9c9a2c60691b79a57282f52e20eb7ba9e4fe4734a2d551"
+  },
+  {
+    "path": "resourcepacks/AE2-1.20.1-Guide-zh_CN_v2.0.zip",
+    "server": false,
+    "source": "index",
+    "sha256": "1b0e56cbb6c6c613060aaf6c086e0bfac5b868a6a0f549179cab6aa968b9064b"
+  }
+]

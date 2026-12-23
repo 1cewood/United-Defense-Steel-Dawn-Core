@@ -1,0 +1,1256 @@
+{
+	autofocus_id: "27E99DBC0EECEC49"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "field_logistics"
+	group: "2C1B69DFBD56CDDD"
+	icon: "kubejs:realtime_price_terminal"
+	id: "62E3FB1D55B1559B"
+	order_index: 13
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"回收车只计目录内托盘与包装流体。实时物价终端可分页看行情，潜行查看本车锁价；交入车中的货物全部消耗。"
+				"同一物品最多 50 分计入总分，超过部分逐整分换经验颗粒。物资回收请求器派来的车独立结算，已有日常委托可能因此结束。"
+			]
+			icon: "kubejs:realtime_price_terminal"
+			id: "27E99DBC0EECEC49"
+			shape: "square"
+			tasks: [{
+				id: "4643B4074E5D5736"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "交货前核对本车报价"
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			description: [
+				"战地回收车使用联合基地的计分与结算规则；炮塔售货机使用 S炮塔交易币。主手持炮塔科技回收件才能在炮塔终端兑换交易币。"
+				"制作联合基地代币铸模需要最高统御之证。在超级加热的工作盆中放入铸模、联合基地假币和 500 mB 超级经验液，可得联合基地代币并取回铸模。"
+			]
+			icon: "kubejs:coalition_base_token"
+			id: "153AA9E538E3ED01"
+			shape: "square"
+			tasks: [{
+				id: "1BEE8A6A40C47537"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "联合基地代币与炮塔交易币"
+			x: 5.5d
+			y: 5.5d
+		}
+		{
+			description: ["这是管理员用于纠正女仆计数异常的道具。遇到名册计数错误时记录实际数量并联系管理员。生存玩法使用正常招募途径。"]
+			icon: "kubejs:maid_roster_correction_voucher"
+			id: "25950AEB2BF6EDD8"
+			shape: "square"
+			tasks: [{
+				id: "193F9AEA20D08C1B"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "女仆名册修正凭证"
+			x: 6.5d
+			y: 5.5d
+		}
+		{
+			description: [
+				"“军械处警告：在拥有可靠热兵器和固定火力以前，你只是一盒移动缓慢的外卖。”"
+				"最初几天优先保证食物、照明和撤退路线。遇到无法处理的感染体时，保存装备和生命比证明勇气更重要。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:campfire"
+			id: "1111F16F8524165A"
+			rewards: [{
+				id: "1B2BB769025BF7BA"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "7E9959F3C8840D1A"
+				stat: "minecraft:sprint_one_cm"
+				title: "先离开暴露位置"
+				type: "stat"
+				value: 50
+			}]
+			title: "用双腿赢得生存"
+			x: -3.0d
+			y: 10.2d
+		}
+		{
+			description: [
+				"【侦察部·失守地带通告】主世界的公路旁仍有民宅与仓库，但许多重工业园、军用据点和研究设施已经被菌群拖进封锁线后的沦陷区。旧地图上的军工坐标，不再意味着那里还有一座等你接收的工厂。"
+				"前期优先搜刮民用建筑与外围设施。面对仍在运转的刷怪笼，先读本章上方《先拆笼，再进门》；重型遗迹留给有撤离准备、可靠火力与队友的远征队。"
+				"【旧军图更正】感染冶炼厂、感染炼油厂、MEK 综合设施、AE2／RS 核心设施，连同研究中心、重型机库、装甲阵地和感染舰船，均应沿沦陷区航线寻找。主世界仍有少数工业堡垒、炼油堡垒与军用设施；发现这些外围幸存点，并不意味着整片感染工业区也留在原处。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:scaffolding"
+			id: "52F04E8BA94DDCC4"
+			rewards: [{
+				id: "474904D87706B1D5"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "096FA20455DCF109"
+				title: "我已知晓遗迹风险评估结果"
+				type: "checkmark"
+			}]
+			title: "建筑学风险评估"
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"【气象与空域安全局警告】感染并不完全依赖自然繁殖。部分真菌组织能够被远距离投送到地表，并在落点继续发育。"
+				"收到异常坠落警报后应尽快清除感染源。不要因为周围照明充足，就误以为基地已经脱离孢子威胁。"
+			]
+			hide_dependency_lines: false
+			icon: "spore:fungal_stem_sapling"
+			id: "36D54E0EF4168C5D"
+			rewards: [{
+				id: "408EAB0C37728CDE"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "1B6D9C3DDEF39D54"
+				title: "我已知晓真菌投送威胁"
+				type: "checkmark"
+			}]
+			title: "疫病"
+			x: -3.75d
+			y: 9.375d
+		}
+		{
+			dependencies: ["52F04E8BA94DDCC4"]
+			description: ["【空域安全记录】高处能提供射界，也会把基地暴露给飞行感染体和特殊高空事件。悬崖与高台可以利用，但不要把“地面单位走不上来”当作完整防空方案。"]
+			icon: "minecraft:feather"
+			id: "0C5A76BD42EE4108"
+			rewards: [{
+				id: "2C81E00B251AAE74"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "5D8063ECCBE3AD22"
+				type: "checkmark"
+			}]
+			title: "致命高点"
+			x: 5.5d
+			y: 10.5d
+		}
+		{
+			description: [
+				"选址确认后，首先建立的是能拖慢敌人的物理障碍。早期没有复合装甲，也没有自动火控，木料、石材和铁丝网就是防线。"
+				"防御工事的意义不是永远挡住敌人，而是替你争取装填、撤退和集中火力的时间。"
+			]
+			hide_dependency_lines: false
+			icon: "superbwarfare:barbed_wire"
+			id: "493864F2D19FC670"
+			rewards: [{
+				id: "10CD2C637E3645A9"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "2B30BB55EEB4C2D8"
+				item: "superbwarfare:barbed_wire"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "第一道拒马"
+			x: -4.375d
+			y: 10.625d
+		}
+		{
+			dependencies: ["52F04E8BA94DDCC4"]
+			description: ["管线沟、仓储夹层和机器背面必须留下照明与检修空间。无法进入的角落最终会积累掉落物、感染体和污染，而这些问题通常只会在机器停转时被发现。"]
+			icon: "minecraft:lantern"
+			id: "74368CA7382BEB0C"
+			rewards: [
+				{
+					count: 8
+					id: "0E9A25608840AB55"
+					item: "minecraft:lantern"
+					type: "item"
+				}
+				{
+					id: "16136F85CE207D00"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "3421BEB89D00AB0F"
+				type: "checkmark"
+			}]
+			title: "留出检修通道"
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["52F04E8BA94DDCC4"]
+			description: ["【地下工程记录】深层掩体拥有天然遮蔽，但狭窄空间、污染积聚和维护困难会放大事故。地下可以用于储存和工业设施，不适合作为唯一的逃避方案。"]
+			icon: "minecraft:deepslate"
+			id: "104DC458DBE2876E"
+			rewards: [{
+				id: "236C2BE343592182"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "1BC668CA07683385"
+				type: "checkmark"
+			}]
+			title: "深度感染"
+			x: 5.5d
+			y: 12.0d
+		}
+		{
+			description: [
+				"【后勤部锚点登记】扫描仪确认二十种设施后，登记坐标将用于补给、每日行动与防区事务。背包里有扫描仪，并不等于已经登记成功。"
+				"搬迁以后重新扫描。建议营地设在主世界 Y=0～130 的地表区域，保留无遮挡的空投空间；地下与高空据点会给值守人员带来额外压力。"
+				"每次自然扫描未改变防线位置，或扫描失败，都会增加一次“定居点累计防守时间”。合法且未迁移的自然扫描额外奖励 100 经验；坐标真正更新时累计归零，并重置最近每日任务完成状态。"
+				"确认聊天已经显示登记成功，再勾选本页。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:beacon"
+			id: "1DD7F0A81016BB79"
+			rewards: [
+				{
+					id: "69D689E57789C3B2"
+					type: "xp"
+					xp: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "56F1DC6A7CAB22F9"
+					table_id: 5828434895780366717L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "1936EE804DAD8241"
+				title: "已使用扫描仪并收到定居点登记成功提示"
+				type: "checkmark"
+			}]
+			title: "定居点与远程仓库"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"联合基地新闻系统既是剧情播报，也是世界事件和奖励入口。某些新闻会带来物资，另一些只会告诉你“麻烦已经在路上”。"
+				"每日清晨，全服共享同一种新闻，每位在线玩家按结算时的个人难度计算威胁变化：坏新闻普通增加 10 点，专家与大师增加 20 点；一般新闻不变；好新闻普通与专家减少 5 点，大师不变。"
+				"新闻同时结算昨日镇压：普通累计 10 / 30 / 50 个，专家 30 / 60 / 90 个，大师 40 / 80 / 120 个，分别减少 5 / 10 / 15 点威胁。只取达到的最高一档，不叠加，超过最高档也最多减少 15 点。"
+				"新闻与镇压合并结算，威胁最低为 0，结算后再检查 100 点袭击触发线。提示会显示具体击杀数和实际减少值。未达到首档不发送镇压提示，但每次结算仍会清空计数。"
+				"只结算当时在线的玩家，离线期间不补新闻；重新上线立即清空镇压计数。是否取得空投、定居点是否登记、奖励资格是否被冻结，均不影响这次威胁与镇压结算。"
+				"{@pagebreak}"
+				"物资和信用规则继续独立生效。大师坏新闻带来的新闻尸潮由联合基地 100% 拦截，但坏新闻增加的 20 点威胁仍按规则结算。好新闻的力量支援还要求最近一次任务成功。"
+				"最近任务成功且累计防守时间达到 3 时，每日军用空投会额外生成“长期防守奖励”木桶。每累计 3 次增加 1 格，最多 27 格；所有难度固定从基础军需池抽取弹药、投掷物及少量后勤物资。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:bell"
+			id: "34F95B98EF7D5E91"
+			rewards: [{
+				id: "511367335E23E644"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "28C162AB28A05A62"
+				type: "checkmark"
+			}]
+			title: "无线电里不全是好消息"
+			x: -1.0d
+			y: 7.0d
+		}
+		{
+			description: [
+				"“第17次拾荒与工业复兴法案附录：所有仍保持通讯的防区必须配发个人战术终端。”"
+				"终端汇总防区评级、每日任务、威胁、镇压累计、个人袭击冷却、全服集结 / 交战状态、定居点累计防守时间、长期奖励格数和前线观察员增益。威胁显示为“当前值 / 100”，颜色在 20、50、100 点分档；100 是正式袭击触发线，并非储存硬上限。"
+			]
+			disable_toast: true
+			icon: "kubejs:coalition_tactical_terminal"
+			id: "124B0C25A51094F8"
+			rewards: [{
+				id: "4AE4BCEE380935E1"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "10D37BF7189C96B7"
+				title: "领取个人终端"
+				type: "checkmark"
+			}]
+			title: "联合基地战术终端"
+			x: -2.32d
+			y: 7.0d
+		}
+		{
+			description: [
+				"在已登记定居点内，你可以另外指定一个更适合投放木桶与补给的坐标。这样就不必让补给砸在机器顶上、屋顶上或防线外。"
+				"该信标只负责登记投放点，不会凭空生成奖励。"
+			]
+			disable_toast: true
+			icon: "kubejs:portable_airdrop_beacon"
+			id: "58EFECB439921A9C"
+			rewards: [{
+				id: "31A71E9F7DA39FF2"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "65BA8BC65322D393"
+				item: "kubejs:portable_airdrop_beacon"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "便携式空投信标"
+			x: 0.32d
+			y: 8.0d
+		}
+		{
+			description: ["定居点一旦被认可，联合基地会将周期补给和新闻奖励优先投向你的登记区域。空投坐标未加载或任务奖励资格被冻结时，系统不会为了“补偿”强行生成物资。长期防守奖励随每日新闻另装一桶，固定使用基础军需池，最高 27 格。"]
+			icon: "minecraft:barrel"
+			id: "70EDBEB662114DA7"
+			rewards: [
+				{
+					id: "7291C136CAC7790E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1BD2DCBAEB1555DB"
+					table_id: 7643116546314731521L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "4F2437307CF624CD"
+				type: "checkmark"
+			}]
+			title: "十分钟补给与新闻空投"
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			description: [
+				"长时间无法确认有效定居点时，系统会逐步把你视为失去后勤支持的流浪人员。补给状态会恶化，并逐渐附加更严重的生存惩罚。"
+				"无定居点本身不会凭空替你刷一支真菌军团；真正危险的是你失去了稳定后勤与防区锚点。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:rotten_flesh"
+			id: "533C1C85538FBDB5"
+			rewards: [
+				{
+					id: "14C0F93B8AF3190A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5923DDE744475777"
+					table_id: 7643116546314731528L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "11F3B806A6BFD217"
+				type: "checkmark"
+			}]
+			title: "流浪不是一种战略"
+			x: -3.64d
+			y: 7.5d
+		}
+		{
+			dependencies: ["34F95B98EF7D5E91"]
+			description: ["新闻奖励仍受每日任务信用状态影响。任务失败后，即使广播里传来好消息，联合基地也可能拒绝发放对应物资。"]
+			icon: "minecraft:emerald_block"
+			id: "264D035C0D143952"
+			rewards: [{
+				id: "0BE547FC90DFAE07"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "38198C4F91151F60"
+				type: "checkmark"
+			}]
+			title: "绿色频道：信用优先"
+			x: -1.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["34F95B98EF7D5E91"]
+			description: ["敌对事件、聚落危机和异常环境并不会因为你没有打开新闻界面就消失。基地需要为“消息送达以前事件已经发生”做好准备。"]
+			icon: "minecraft:redstone_block"
+			id: "365072E0AD44157E"
+			rewards: [
+				{
+					id: "124789A41F3DE672"
+					type: "xp"
+					xp: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F22F924520F436F"
+					table_id: 6568973918805570383L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "146AF4AF48981FB5"
+				type: "checkmark"
+			}]
+			title: "坏消息从不需要签收"
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"Normal 防区可接到：紧急物资求援、武装逃犯、坠机回收、战地回收、妄念魔清除。"
+				"Expert 还会加入：温迪戈清除、Vigil 清除、人质保护、失联干员资产回收。"
+				"Master 额外开放灾厄处决。"
+				"不同任务的目标和奖励逻辑不同，不要把所有任务都理解成“去坐标杀一只怪”。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:book"
+			id: "65662246E3B232DA"
+			rewards: [
+				{
+					count: 8
+					id: "7BBD5F708A89BDAE"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "76EBD9B8FDFE5A23"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "4301F550B4F61DCA"
+				type: "checkmark"
+			}]
+			title: "目前登记的任务类型"
+			x: -7.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["34F95B98EF7D5E91"]
+			description: [
+				"大型定居点始终处在动态压力之下。施工、交易、地下感染、散落物堆积与持续战斗都会改变局部环境，使原本稳定的区域转入事故状态。"
+				"所谓“稳定”只是一段暂时没有突破阈值的记录。第一次警告出现后，维护部门必须处理诱因，而不是等待下一份事故报告。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:observer"
+			id: "51DE4D196A675778"
+			rewards: [
+				{
+					id: "39936CCD7354B563"
+					type: "xp"
+					xp: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "014345BAF3D8BD27"
+					table_id: 7643116546314731521L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "13A517D990F6F00C"
+				type: "checkmark"
+			}]
+			title: "这个世界不会等你准备好"
+			x: 0.0d
+			y: 10.32d
+		}
+		{
+			dependencies: ["65662246E3B232DA"]
+			description: [
+				"运输车会带来一份随机需求清单。你不必完成清单上的每一项，提交的那一项必须满足数量要求。"
+				"保护运输车本身也是任务的一部分；车辆或指挥官失联时，后勤部不会把已经丢失的物资当成完成。"
+			]
+			icon: "minecraft:chest_minecart"
+			id: "0A5348FA48A02130"
+			rewards: [
+				{
+					count: 4
+					id: "5A0ED09BE4EA9EF5"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "0B0918B5F778E73C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "5AA8C47C26B42B84"
+				type: "checkmark"
+			}]
+			title: "紧急物资求援"
+			x: -9.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["65662246E3B232DA"]
+			description: ["部分任务就是明确的歼灭行动。逃犯会还击，真菌目标则可能拥有自己的异常机制。击杀成立以后，奖励会投放在目标死亡区域的安全高度。"]
+			icon: {
+				Count: 1
+				id: "minecraft:crossbow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3D4AB0B01130E110"
+			rewards: [{
+				id: "1602E7E86CD0F814"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "326B4ACC0A21B430"
+				type: "checkmark"
+			}]
+			title: "武装逃犯与歼灭任务"
+			x: -8.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["65662246E3B232DA"]
+			description: ["运输机失控后，真正重要的是坠机点的资产和撤离交接，不是把飞机本体完整带回家。找到任务物资，并把它送到系统指定的回收环节。"]
+			icon: {
+				Count: 1
+				id: "minecraft:elytra"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "30FA0E0968673B68"
+			rewards: [{
+				id: "237511E62FF346BE"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "456EBA04C00CF37F"
+				type: "checkmark"
+			}]
+			title: "坠机物资回收"
+			x: -7.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["65662246E3B232DA"]
+			description: [
+				"【后勤部·回收交接】回收车只接收指定托盘与包装流体。所有托盘基础0.2分，包装流体基础0.1分，再乘本车锁定报价；单一物品最多计50分，超出每满1分换1个经验颗粒。"
+				"普通/困难/大师需分别超过1/5/10分才成功，分数上限100/300/1000。25～100分每25分一份，100～300分部分每50分一份，300分以上部分每100分一份。单品超过50的分数不进总分，直接换经验颗粒；成功任务未达下一奖励档的有效余分也按每满1分换1颗粒。所有入车货物一律消耗、不返还，×0货物正常计0分。15/20/25分分别减1/2/3点威胁，满分额外减10点。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:minecart"
+			id: "519B74EB749508E1"
+			rewards: [{
+				id: "2D8525E0DB96C717"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "7E1E005289F337DC"
+				type: "checkmark"
+			}]
+			title: "战地回收协议"
+			x: -5.68d
+			y: 11.0d
+		}
+		{
+			dependencies: ["09627E0264B7E41E"]
+			description: [
+				"【人员调度处】至少两名村民形成的聚落可能吸引流浪者与守卫。交易站和职业设施也能传递这里有人生活的信号；附近已有五名流浪商人时，不再继续增派。"
+				"援军可能携带感染。大师防区位于突出部，联合基地会将幸存者引向其他据点；不要把繁荣视为无条件的人口补给。"
+			]
+			icon: "minecraft:emerald"
+			id: "233AA34F71D6DCD9"
+			rewards: [{
+				id: "5CE63D019BA5E915"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "55385732F606BFBD"
+				type: "checkmark"
+			}]
+			title: "繁荣会发出声音"
+			x: -2.0d
+			y: 11.5d
+		}
+		{
+			description: ["持续施工会产生足以被环境与菌群捕捉的活动信号。极端高度、聚落规模与附近感染结构，都可能让一次普通扩建升级为紧急事故。"]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "538E7D80993793B5"
+			rewards: [{
+				id: "478D417C37325D73"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "528DC20984DD3A08"
+				type: "checkmark"
+			}]
+			title: "工地回声"
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			description: ["高空施工与高空基地可能遭遇飞行真菌小队。开阔视野值得保留，但真正的安全来自能覆盖天空的防御体系。"]
+			icon: "minecraft:spyglass"
+			id: "7568FDF87EE7AB2B"
+			rewards: [{
+				id: "316AF73A0D264276"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "736D5429AD6B55F3"
+				type: "checkmark"
+			}]
+			title: "天空不属于我们"
+			x: 1.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["65662246E3B232DA"]
+			description: ["有些报告只剩尸体和被感染的干员。你需要从危险目标处夺回关键资产，再把资产送往撤离车辆。你可以选择让他们安息，但是这并非任务要求。"]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1B718852D83CA6B0"
+			rewards: [
+				{
+					count: 6
+					id: "0C109009CA93E93D"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "2409045BC7387446"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "1C4F6BA12608404C"
+				type: "checkmark"
+			}]
+			title: "失联干员资产回收"
+			x: -9.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["65662246E3B232DA"]
+			description: ["Expert 以后可能接到真正的防守任务。目标不是“找到村民后立刻结束”，而是赶到现场、构筑临时防线并让高价值目标活到撤离完成。"]
+			icon: {
+				Count: 1
+				id: "minecraft:shield"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "426454F9147795D0"
+			rewards: [{
+				id: "15261D89D5E65704"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "36AA509E4760CD9B"
+				type: "checkmark"
+			}]
+			title: "人质保护"
+			x: -8.0d
+			y: 13.0d
+		}
+		{
+			description: [
+				"【通信部告警】交易员、交易站与职业设施都会发出聚落信号。与村民交谈可能引来袭击，使用交易设施则会直接进入一次袭击判定；附近没有真实村民时不会凭空招来护送队。"
+				"一次行动或拦截后有三个游戏日的独立冷却。普通防区有较多拦截机会，大师防区仍可能漏网；异维度聚落还要提防感染与从村民上方降落的敌军。"
+			]
+			icon: "minecraft:villager_spawn_egg"
+			id: "09627E0264B7E41E"
+			rewards: [{
+				id: "7B5960DA850616D1"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "07800EA2757EF17F"
+				type: "checkmark"
+			}]
+			title: "交易活动会暴露坐标"
+			x: -2.0d
+			y: 13.0d
+		}
+		{
+			description: ["仓储夹层、基地地下、管线沟和设备背面如果长期聚集感染体，真菌心智会把这里视作正在形成的感染热点，从而产生越来越多的怪物。维护通道因此不是美观问题，而是防止工厂从内部失守的最低要求。"]
+			icon: "minecraft:iron_trapdoor"
+			id: "60E174DD85AA1707"
+			rewards: [{
+				id: "1E083F50376A4267"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3CA1252EEBD6EAD2"
+				type: "checkmark"
+			}]
+			title: "卫生死角"
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			description: [
+				"大量掉落物长时间堆在同一小片区域，会先出现警告；如果仍然不清理，它们可能成为感染结构的养料。"
+				"漏斗、传送带、吸附器或者垃圾处理设备都比把资源扔在地上可靠。"
+			]
+			icon: "minecraft:hopper"
+			id: "4EA0E93332831E0E"
+			rewards: [{
+				id: "4EAD60EB0CED2842"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "0A0F2748138F087D"
+				type: "checkmark"
+			}]
+			title: "遗落物堆积协议"
+			x: 2.0d
+			y: 13.0d
+		}
+		{
+			description: ["运输、战地回收、坠机撤离与干员回收都有关键任务单位。系统允许短暂的区块卸载或信号丢失，但关键单位真正死亡或持续失联仍会导致失败。"]
+			icon: "minecraft:lead"
+			id: "226B2D3187B2B530"
+			rewards: [{
+				id: "0D2D4BFE4EFC050F"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "65281F4522ABFF49"
+				type: "checkmark"
+			}]
+			title: "资产与人员必须归队"
+			x: -7.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["519B74EB749508E1"]
+			description: [
+				"回声碎片与发信器可以制造物资回收请求器。在主世界右键发送高频请求，在附近呼叫一辆战地回收车。"
+				""
+				"已有普通每日任务时，立即按超时失败处理。已有回收车时，会立即按车内现有物资尝试结算。如果旧车仍待结算，需等旧车结算完毕后重新呼叫，本次不消耗请求器。"
+				""
+				"道具召来的回收车按正常供货规则结算，但供货成功或失败都不会改写每日任务完成记录。"
+				""
+				"首次呼叫有 20% 概率惊扰菌群。同一玩家连续呼叫时必定惊扰菌群，触发后会收到真菌敌人可能在附近的提示。完成击杀、救援人质、坠机回收或尸体回收任务可解除连续呼叫标记。"
+			]
+			disable_toast: true
+			icon: "kubejs:material_recovery_requester"
+			id: "7708461F4E9BD96C"
+			rewards: [{
+				id: "183C59EFB4110C5E"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "00BABCCC3B2F8C7D"
+				item: "kubejs:material_recovery_requester"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "物资回收请求器"
+			x: -6.0d
+			y: 13.5d
+		}
+		{
+			description: ["它显示联合基地当前的大宗物资估值，是决定“今天该回收什么”的最好工具。"]
+			disable_toast: true
+			icon: "kubejs:realtime_price_terminal"
+			id: "0B816E95BE2E269C"
+			rewards: [{
+				id: "427A43A1C440DC27"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "641B5946E09EF5B3"
+				item: "kubejs:realtime_price_terminal"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "实时物价终端"
+			x: -5.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["3D4AB0B01130E110"]
+			description: ["随着防区评级上升，任务池会加入更危险的特殊感染体；最高评级还可能要求处决已经被重创、但仍足以摧毁普通阵地的灾厄生物。"]
+			icon: {
+				Count: 1
+				id: "minecraft:netherite_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1295528257ABA6A4"
+			rewards: [{
+				id: "3378753800EB9D96"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "2D0CBED554730B15"
+				type: "checkmark"
+			}]
+			title: "高危歼灭清单"
+			x: -8.0d
+			y: 14.0d
+		}
+		{
+			description: ["处于严重菌丝感染状态时继续受伤，可能把污染直接扩散到周围环境。先处理感染，不要把战斗带进工厂内部。"]
+			icon: "spore:biomass"
+			id: "1BC5575321DA51CC"
+			rewards: [{
+				id: "1AC0AC3E198A277A"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "42D50A613DC52733"
+				type: "checkmark"
+			}]
+			title: "带着感染继续挨打"
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			description: ["当一个区域已经形成高密度感染时，短时间内持续清剿可能引发菌群的报复性反应。清场结束后仍需观察战场状态，不要立刻解除警戒去收集遗留物资。"]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "48097531606A0579"
+			rewards: [{
+				id: "729D231B7D6AE023"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "32F15B787161A7E3"
+				type: "checkmark"
+			}]
+			title: "血腥回声"
+			x: 1.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["7708461F4E9BD96C"]
+			description: [
+				"主动呼叫战地回收车有20%概率惊扰菌群；自然指派必定尝试以登记定居点为中心，在80～88格外圈生成敌人，不再围绕车辆投放。连续供货不再扣分或没收奖励。"
+				"实时物价终端只显示非标准倍率物品；再次使用翻页，蹲下查看当前车的锁定报价。新闻只报告当日变动项；涨价物资单品原始提交分超过50时，全服倍率回落0.5，最低回到标准价。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:echo_shard"
+			id: "60A405134D3772A9"
+			rewards: [{
+				id: "4DA6B9BD95CEB708"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "4407B5C69CA8FDE5"
+				type: "checkmark"
+			}]
+			title: "高频呼叫的代价"
+			x: -6.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["0B816E95BE2E269C"]
+			description: ["战况、新闻和联合基地库存都会改变物资的收购优先级。今天被列为紧缺品的材料，下一次补给周期未必仍在名单之中；大批量回收前应先核对终端。"]
+			icon: "minecraft:gold_ingot"
+			id: "29F5B3158A925C7B"
+			rewards: [{
+				id: "46FDA95FEB76C533"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "492D0DE2E9D5BA8B"
+				type: "checkmark"
+			}]
+			title: "波动即常态"
+			x: -4.68d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"09627E0264B7E41E"
+				"7568FDF87EE7AB2B"
+				"60E174DD85AA1707"
+				"4EA0E93332831E0E"
+			]
+			description: ["村民、施工、掉落物、怪物密度和感染状态都有对应的可控行为。环境事件的共同答案不是“停止游戏”，而是分区、清理、照明、过滤和建立真正的防线。"]
+			hide_dependency_lines: false
+			icon: "minecraft:knowledge_book"
+			id: "428F714C9B64D8D4"
+			rewards: [
+				{
+					id: "289AEC541DDC0B5B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B116DE9C4AE00F0"
+					table_id: 7643116546314731521L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "58D1324B951428B0"
+				type: "checkmark"
+			}]
+			title: "事故记录归档"
+			x: 0.0d
+			y: 15.5d
+		}
+		{
+			description: ["失败后的正确处理方式不是不停重开箱子，而是完成下一项有效任务。一次成功结算会重新打开联合基地的后勤奖励权限。"]
+			hide_dependency_lines: false
+			icon: "minecraft:bell"
+			id: "28CCB92311DA2F2B"
+			rewards: [{
+				id: "1314EE0917DA140E"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "45FD0D48C5D2A97A"
+				type: "checkmark"
+			}]
+			title: "信用恢复"
+			x: -3.0d
+			y: 8.4d
+		}
+		{
+			description: ["用于把个人区域重新设回基础防区。"]
+			disable_toast: true
+			icon: "kubejs:normal_token"
+			id: "716944E3440CB450"
+			rewards: [{
+				id: "7077E7F4F29B4CC8"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "1871BBFA1806D6EB"
+				item: "kubejs:normal_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "普通防区凭证"
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			description: [
+				"正式袭击会绑定一个明确的防区与指挥者。炮塔、载具和友军造成的有效战果同样会被记入防守记录，不需要由指挥者亲自完成最后一击。"
+				"每场正式袭击只结算其所属玩家。其他在线玩家的威胁、镇压和个人冷却独立保留；全服集结和交战锁解除后，可由另一位满足条件的玩家接续开战。"
+			]
+			icon: "minecraft:target"
+			id: "508A4317D2A52FCC"
+			rewards: [{
+				id: "54D0F42CAED5DD81"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "1900A63E630A9C4E"
+				type: "checkmark"
+			}]
+			title: "防区归属"
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			description: [
+				"找不到最后一个军团成员时，在工作台用 8 个荧石粉围住钻石制作军团高亮指令，手持右键标示当前波次目标。"
+				"军团肃清指令和军团停战指令均从钻石开始序列装配，分别需 10 轮和 4 轮。肃清处理当前波次，停战会取消后续空投。大师防区禁用停战，晋升冲击期间两者都禁用。"
+			]
+			icon: "minecraft:compass"
+			id: "4EDEB9C00C88F9F0"
+			rewards: [{
+				id: "347A23BDC2896130"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "62BC19B0D7F9D83E"
+				type: "checkmark"
+			}]
+			title: "找出最后一名军团成员"
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			description: [
+				"拾取亡灵军旗时，统一模组会将它自动换成真菌军旗。部分每日行动与袭击物资也会直接给真菌军旗。"
+				"在主世界持真菌军旗右键。成功生成肉囊后，军旗消耗，个人威胁变为 99，同时解除个人袭击冷却。留在肉囊附近将它击破，威胁达到 100 后按广播回防。"
+				"晋升冲击、全服集结或交战、终局战及其冷却期间无法使用真菌军旗。"
+			]
+			icon: "kubejs:fungal_battle_standard"
+			id: "00484A148910348E"
+			rewards: [{
+				id: "430522F78EE3D30F"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "1F30D8174DA88AFF"
+				type: "checkmark"
+			}]
+			title: "真菌军旗 · 获取与使用"
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			description: [
+				"【后勤装箱单】八个对应方块可包装成一托盘，材料标签允许合格的不同来源混用。工作台需要底板，Create 压实路线使用纸板。"
+				"拆包配方返还八个代表方块、不返还包装；回收车交货不会返还任何资源。全部托盘统一基础0.2分，并乘该具体物品的报价。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:pallet_iron_block"
+			id: "6307E41603CCABA5"
+			optional: true
+			rewards: [{
+				id: "7847AFED61A5F659"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "485723D6FB3089BC"
+				item: "kubejs:pallet_iron_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "八块一托盘"
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"【液体物资交接】每份包装流体含 250 mB，使用精确流体标签。IE、Create 与 Mekanism 的封装成本不同；拆包只取回流体，不返还塑料。"
+				"托盘与包装流体按后勤稀有度分档投送，箱子已经装满时不会额外挤入。请求清单与实际战利品不是同一份回执。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:packaged_distilled_water"
+			id: "39DB069B8D627823"
+			optional: true
+			rewards: [{
+				id: "62EE913A84569EFB"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "0F0EABF55C3C218E"
+				item: "kubejs:packaged_distilled_water"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "把流体装成货物"
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"【人员档案】手持凭证左键村民，记录职业、等级、交易与锁定状态；潜行右键消耗凭证召回对应交易员。流浪商人不受理。"
+				"新派遣的交易员存在感染和异变风险。记录的是交易档案，不是安全复活保证。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:trader_insurance_voucher"
+			id: "1F89D2E679357902"
+			optional: true
+			rewards: [{
+				id: "3E558D2B7D723E6B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "3A998C5DA9C93B56"
+				item: "kubejs:trader_insurance_voucher"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "交易员投保"
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"【聚落维护卡】手持令牌左键村民切换静滞；它仍是一次攻击，村民会受伤。静滞后不再移动寻路，但可交易。"
+				"静滞村民不会补货。需要补货时解冻；潜行右键只解冻周围八格内的村民，令牌不消耗。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:villager_freeze_token"
+			id: "3F5A2CEE01C079D3"
+			optional: true
+			rewards: [{
+				id: "32072D0E07DFED0A"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "34DF25B58F7EA094"
+				item: "kubejs:villager_freeze_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "交易员静滞"
+			x: 10.5d
+			y: 4.0d
+		}
+		{
+			description: ["制造军团肃清指令，将轨道级火力作为极端情况下的军团处置手段。最高级战争阶段会限制这类直接跳过战斗的权限。"]
+			hide_dependency_lines: false
+			icon: "kubejs:undead_killall_token"
+			id: "46C0424D309AC6F6"
+			rewards: [
+				{
+					id: "558F94B50C9BA173"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3678707B67823229"
+					table_id: 7643116546314731528L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "440D72FDE862377A"
+				item: "kubejs:undead_killall_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "终极协议"
+			x: 1.2d
+			y: 15.6d
+		}
+	]
+	title: "防区行动与联合基地后勤"
+}

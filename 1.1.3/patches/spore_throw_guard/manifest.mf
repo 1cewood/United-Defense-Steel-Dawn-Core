@@ -1,0 +1,3 @@
+Manifest-Version: 1.0
+MixinConfigs: udsd_spore_throw_guard.mixins.json
+

@@ -1,0 +1,13 @@
+{
+	icon: "minecraft:diamond"
+	id: "5B29AEF9A936334F"
+	loot_size: 1
+	order_index: 12
+	rewards: [
+		{ count: 5, item: "minecraft:raw_copper" }
+		{ count: 4, item: "minecraft:raw_iron" }
+		{ count: 20, item: "minecraft:redstone" }
+		{ count: 6, item: "minecraft:lapis_lazuli" }
+	]
+	title: "普通矿物"
+}

@@ -1,0 +1,396 @@
+{
+	autofocus_id: "73C00AB0CF31CEF1"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "memorial"
+	group: "2C1B69DFBD56CDDD"
+	hide_quest_until_deps_complete: true
+	icon: "kubejs:1cewood_highest_respect"
+	id: "1D4FE54CB43C2C41"
+	order_index: 21
+	progression_mode: "linear"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"终局自第 3 阶段起，成功完成奇数阶段，中心掉落 1 枚敬意。其余 20 件纪念道具均可在工作台制作。外围八格各放一枚敬意，中央只放本页对应的主题材料。"
+				"任一成品可直接拆出 1 枚敬意；已耗尽的女仆大军也可回收。保留敬意可以继续合成，也可自行食用或喂给女仆。点开下方图标查看材料与用法。"
+			]
+			icon: "kubejs:1cewood_highest_respect"
+			id: "73C00AB0CF31CEF1"
+			shape: "octagon"
+			tasks: [{
+				id: "718AEABB574A1BF2"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "敬意与主题材料"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放时钟，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"清理周围 3×3 区块，并召回一位来自过去的访客。"
+			]
+			icon: "kubejs:xhg_back_to_the_past"
+			id: "7B35790C730C3BFD"
+			shape: "square"
+			tasks: [{
+				id: "47AA6E255F9A2535"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "xhg的回到过去"
+			x: -4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放幻翼膜，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"在漂浮与缓降之间切换，也可以把女仆送上天。"
+			]
+			icon: "kubejs:enderman_free_flight"
+			id: "0EC4E75F24DCBD13"
+			shape: "square"
+			tasks: [{
+				id: "0A67292F1685ED23"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "Star_St_Sea的自由飞行"
+			x: -2.3d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放蛋糕，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"对原版蛋糕使用，随机增减使用者的女仆上限。"
+			]
+			icon: "kubejs:inuyasha_endless_call"
+			id: "7A45236F03BA4E3E"
+			shape: "square"
+			tasks: [{
+				id: "4E65149619FF0F3D"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "Inuyasha的女仆大军"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放雕刻南瓜，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"右键空气会随机部署傀儡结构、召出强化铁傀儡或活动炮兵构造体，请留足空间。"
+			]
+			icon: "kubejs:zmmlol_deus_ex_machina"
+			id: "4B2F7A95C0853655"
+			shape: "square"
+			tasks: [{
+				id: "0344AEB6C743FA45"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "zmmlol的机械降神"
+			x: 2.3d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放玻璃瓶，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"每次使用获得一张“邦友的酒”唱片和一瓶随机 Vinery 成品酒。"
+			]
+			icon: "kubejs:feng_wine"
+			id: "233A06AF64FE40A5"
+			shape: "square"
+			tasks: [{
+				id: "3A9DBF3D82722BCF"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "FENG的酒"
+			x: 4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放铁锄，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"复制原版花草，或从原版农作物中无损取得 1 个产物。"
+			]
+			icon: "kubejs:tura1j_endless_labor"
+			id: "18A22E090072D7C1"
+			shape: "square"
+			tasks: [{
+				id: "124FA18FAD177F6F"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "Tura1J的无尽劳作"
+			x: -4.6d
+			y: 2.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放铅锭，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"清除 Mekanism 辐射源与实体辐射，并治疗使用者的 Alex 辐射。"
+			]
+			icon: "kubejs:181_radiation_relief"
+			id: "6CD4673F1AF7344C"
+			shape: "square"
+			tasks: [{
+				id: "5535D82E63294906"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "181的消辐宁"
+			x: -2.3d
+			y: 2.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放钓鱼竿，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"把目标的四件护甲钓到地上，也可能钓走自己的装备。"
+			]
+			icon: "kubejs:iganyu_canine_fishing_rod"
+			id: "0A2B0AA6314E6975"
+			shape: "square"
+			tasks: [{
+				id: "6968316B834D701C"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "IGanYu的犬牙钓竿"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放马铃薯，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"召唤一名只做马铃薯生意的流浪商人。"
+			]
+			icon: "kubejs:gbpotato_botato"
+			id: "1AE540492B0342B9"
+			shape: "square"
+			tasks: [{
+				id: "493D9ABDE0E8332F"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "GBPotato的Botato"
+			x: 2.3d
+			y: 2.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放生猪排，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"召唤四只获得强化的随机灾厄，明确排除噬袭魔。"
+			]
+			icon: "kubejs:carbrion_calamity_raid"
+			id: "1C5D1739187FD306"
+			shape: "square"
+			tasks: [{
+				id: "0E266FEB35C7C8D8"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "carbrion的灾厄奇袭"
+			x: 4.6d
+			y: 2.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放铁锹，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"清空整个所在区块（保留基岩），随后把基岩层至 Y=63 填满沙子。"
+			]
+			icon: "kubejs:gugugu_ancestral_method"
+			id: "3CB458A0C8ABBA62"
+			shape: "square"
+			tasks: [{
+				id: "67EF361763878904"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "咕咕咕的祖宗之法"
+			x: -4.6d
+			y: 4.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放钻石，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"随机获得能量立方，或召唤会周期呼叫机械援军的磁控机兵。"
+			]
+			icon: "kubejs:goushifu_mechanical_prayer"
+			id: "42F69C9B5738C858"
+			shape: "square"
+			tasks: [{
+				id: "72AD204B563AD060"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "狗师傅的机械祈愿"
+			x: -2.3d
+			y: 4.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放指南针，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"按使用瞬间的面朝方向触发一次正常正式袭击。"
+			]
+			icon: "kubejs:suzukinan_directional_beacon"
+			id: "0A098CAF4B5C8DA9"
+			shape: "square"
+			tasks: [{
+				id: "77BB4F841D55E208"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "铃木楠的定向信标"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放深色橡树树苗，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"记住使用位置，持续为没有离开该方块的玩家刷新增益。"
+			]
+			icon: "kubejs:baobaozi_silent_eternity"
+			id: "2A1F0B561BE7ACA1"
+			shape: "square"
+			tasks: [{
+				id: "0300D4BA105230CB"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "包包子的静籁永恒"
+			x: 2.3d
+			y: 4.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放熔炉，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"为 Mekanism 流体储罐补满水，或将其中的水蒸馏为 1/10 体积的盐水。"
+			]
+			icon: "kubejs:yhmx_ovo_portable_distiller"
+			id: "6B1D5F17043D706D"
+			shape: "square"
+			tasks: [{
+				id: "1E772EE05760153B"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "yhmx_OvO的便携蒸馏器"
+			x: 4.6d
+			y: 4.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放铃兰，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"用副手的原版花朵为 Mekanism 能量立方充能，并随机触发一种产能花效果。"
+			]
+			icon: "kubejs:chuhen_botanical_magic"
+			id: "49AB367FAC2D5ADF"
+			shape: "square"
+			tasks: [{
+				id: "7C447AC5B0FC127E"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "chuhen的植物魔法"
+			x: -4.6d
+			y: 6.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放青金石，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"等概率在脚下启动 Alex 核弹，或召唤一门获得额外生命的菌械重炮。"
+			]
+			icon: "kubejs:scheiren_nuclear_solution"
+			id: "7A68A111A7BD867A"
+			shape: "square"
+			tasks: [{
+				id: "0160DFA57A65361F"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "Scheiren的核方案"
+			x: -2.3d
+			y: 6.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放木棍，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"使用时对玩家半径 3 格内的 MEK、IE、机械动力、RS、AE 及附属方块统一判定。"
+				"幸运时按每个方块获得对应资源；厄运时所有目标方块变为未精炼废料。"
+			]
+			icon: "kubejs:abei_mysterious_wrench"
+			id: "35E21DEC7E2555AF"
+			shape: "square"
+			tasks: [{
+				id: "054E70C215A96228"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "阿北的神秘扳手"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放橡树树苗，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"无论坐标是否合法都登记当前位置，再按坐标条件给予奖励或惩罚。"
+				"作为终局纪念道具，它刷新定居点坐标时不会清零“定居点累计防守时间”，也不会重置最近每日任务完成状态。"
+			]
+			icon: "kubejs:zjie_engineering_beacon"
+			id: "0EC835935D941469"
+			shape: "square"
+			tasks: [{
+				id: "29F956E8799465B6"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "zjie的工程信标"
+			x: 2.3d
+			y: 6.0d
+		}
+		{
+			dependencies: ["50329F8BF8C13075"]
+			description: [
+				"工作台中央放生鳕鱼，外围放 8 枚「1CEWOOD的最高敬意」。"
+				"每分钟必须在附近见证十只指定怪物死亡，否则持续受到致死伤害。"
+			]
+			icon: "kubejs:sujing_death_wish"
+			id: "5774F560E9F1392F"
+			shape: "square"
+			tasks: [{
+				id: "333BCA9C377F2319"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "sujing的死亡之愿"
+			x: 4.6d
+			y: 6.0d
+		}
+	]
+	title: "纪念道具"
+}

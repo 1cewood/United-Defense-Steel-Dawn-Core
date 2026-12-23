@@ -1,0 +1,10 @@
+{
+	id: "6A11CE010000000D"
+	loot_size: 1
+	order_index: 29
+	rewards: [
+		{ item: "kubejs:starter_hut_rs_token" }
+		{ item: "kubejs:starter_hut_ae2_token" }
+	]
+	title: "新手小屋（RS / AE2 二选一）"
+}

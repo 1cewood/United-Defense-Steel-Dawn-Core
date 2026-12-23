@@ -1,0 +1,27 @@
+{
+  "ignoreRestrictions": true,
+  "spawnLimit": true,
+  "spawnLimitValue": 8,
+  "dropXp": true,
+  "dropXpValueBase": 15,
+  "dropXpValueAdd1": 15,
+  "dropXpValueAdd2": 15,
+  "spawnCount": 3,
+  "spawnRange": 4,
+  "spawnDelay": 600,
+  "minSpawnDelay": 600,
+  "maxSpawnDelay": 1200,
+  "playerRange": 48,
+  "maxNearbyEntities": 4,
+  "lootDropType": "ROLL",
+  "lootDropChance": 1.0,
+  "lootDropList": [
+    "minecraft:redstone=4",
+    "minecraft:glowstone_dust=2",
+    "create_tank_defenses:titanium_dust=2",
+    "mekanism:dust_emerald=1",
+    "create_tank_defenses:alpha_titanium_dust=1",
+    "create_tank_defenses:plastanium_dust=2",
+    "createbigcannons:nitropowder=2"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+	id: "2D4CA56C8B96D586"
+	loot_size: 1
+	order_index: 15
+	rewards: [
+		{ count: 2, item: "minecraft:iron_ingot" }
+		{ count: 6, item: "minecraft:stone_bricks" }
+		{ count: 4, item: "minecraft:glass" }
+	]
+	title: "设备扩建物资"
+}

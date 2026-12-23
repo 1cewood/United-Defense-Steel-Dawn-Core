@@ -1,0 +1,1631 @@
+
+["Despawning system"]
+	"Maximum number of hyper infected" = 16
+	"Maximum number of organoids" = 65
+	"Maximum number of scents" = 10
+	"Maximum number of regular infected" = 100
+	"Maximum number of evolved infected" = 75
+	"Mobs that will not be despawned by the system" = ["spore:mound", "spore:proto", "spore:reconstructor", "spore:gastgaber", "spore:vanguard", "spore:reaper", "spore:specter", "spore:inf_contruct", "spore:scamper", "spore:inf_player"]
+	"Dissable despawn system?" = false
+
+[Spawns]
+	"mob|weight|minimum|maximum" = ["spore:inf_pillager|50|2|4", "spore:inf_vindicator|30|1|3", "spore:inf_evoker|10|1|1", "spore:hvindicator|5|1|1", "spore:scavenger|10|1|1", "spore:ogre|1|1|1"]
+	"Mobs that spawn in laboratory type structures" = ["spore:lacerator|20|1|2", "spore:inf_hazmat|20|1|2", "spore:plagued|10|1|1", "spore:saugling|10|1|2", "spore:inebriater|30|2|3", "spore:chemist|30|2|3", "spore:conductor|30|2|3", "spore:biobloob|10|1|2"]
+	#Default false
+	"Should mobs be also able to spawn in daytime?" = true
+	#Default minecraft:is_overworld
+	"Dictates in what biome the infected spawn" = ["minecraft:is_nether", "forge:is_nether", "minecraft:nether_wastes", "minecraft:crimson_forest", "minecraft:warped_forest", "minecraft:soul_sand_valley", "minecraft:basalt_deltas", "minecraft:is_end", "forge:is_end"]
+	#Default 40
+	MobCap = 40
+	#Default forge:is_cold,minecraft:deep_dark
+	"Dictates in what biome the infected will NOT spawn" = ["minecraft:is_end", "forge:is_end"]
+
+["Global Variables"]
+	#Default true
+	"Should a calamity load chunks?" = false
+	#Default true
+	"Should evolved and hyper have a damage cap on hard mode?" = false
+	"Hunger in seconds" = 30
+	#Default true
+	"Should the infected starve overtime?" = true
+	"The amount of needed Proto Hiveminds for the world to change (Proto World Modifier)" = 3
+	#Default true
+	"Should certain mobs wear costumes on occasions?" = false
+	#Default false
+	"Move the hivemind to the surface once it forms?" = true
+	"Global Health Modifier" = 1.0
+	#Default true
+	"Should the infected be weak to cold?" = false
+	"Mobs to not render spore armor on" = ["minecraft:zombie"]
+	"Global Armor Modifier" = 1.0
+	#Default true
+	"Should some infected have higher thinking such as opening doors or trying to break certain blocks?" = true
+	"Global Damage Modifier" = 1.0
+	#Default false
+	"Should the costumes be always active?" = false
+
+[Explosion]
+	#Default 3
+	"Volatile explosion" = 6
+	#Default 2
+	"Tumor explosion" = 2
+	#Default 3
+	"Infected Scientist gastank explosion" = 6
+	#Default 16
+	"Hindenburg nuke" = 16
+	#Default 2
+	"Kamikaze Phayres explosion" = 3
+
+["Flesh Exoskeleton"]
+	#Default 0
+	#Range: > 0
+	"Armor Toughness" = 4.0
+	#Default 0
+	#Range: > 0
+	"Armor Knockback Resistance" = 0.5
+
+	["Flesh Exoskeleton".Helmet]
+		#Default 2
+		#Range: > 1
+		"Helmet Protection" = 4
+		#Default 350
+		#Range: > 1
+		"Helmet Durability" = 700
+
+	["Flesh Exoskeleton".Leggings]
+		#Default 5
+		#Range: > 1
+		"Leggings Protection" = 7
+		#Default 400
+		#Range: > 1
+		"Leggings Durability" = 800
+
+	["Flesh Exoskeleton".Boots]
+		#Default 350
+		#Range: > 1
+		"Boots Durability" = 700
+		#Default 2
+		#Range: > 1
+		"Boots Protection" = 4
+
+	["Flesh Exoskeleton".Chestplate]
+		#Default 6
+		#Range: > 1
+		"Chestplate Protection" = 8
+		#Default 500
+		#Range: > 1
+		"Chestplate Durability" = 1000
+
+["Targeting Tasks"]
+	#Default false
+	"Should attack Animals?" = true
+	"Mobs Not Targeted" = ["minecraft:armor_stand", "minecraft:creeper", "minecraft:allay", "minecraft:dolphin", "minecraft:glow_squid", "minecraft:squid", "minecraft:bat", "creeperoverhaul:", "sculkhorde:", "fromanotherworld:"]
+	"Mobs that will run from infected" = ["minecraft:villager", "minecraft:wandering_trader", "roamers:bandit", "minecraft:creeper", "spore:gastgaber", "spore:scamper", "minecraft:zombie", "minecraft:skeleton", "minecraft:spider"]
+	"Mobs ALWAYS Targeted" = ["minecraft:villager", "minecraft:wandering_trader", "minecraft:iron_golem", "mca:female_villager", "mca:male_villager", "#kubejs:spore_targets"]
+	#Default true
+	"Should attack other mobs?" = true
+	"Mobs that will target infected" = ["touhou_little_maid:fairy", "minecraft:skeleton", "minecraft:zombie_villager", "minecraft:zombie", "minecraft:iron_golem", "minecraft:snow_golem", "guardvillagers:guard", "roamers:roamer", "minecraft:pillager", "minecraft:evoker", "minecraft:vindicator", "minecraft:witch", "#custom_entity_tags:automaton", "minecraft:husk", "minecraft:stray", "minecraft:drowned", "minecraft:piglin", "minecraft:zombified_piglin", "minecraft:piglin_brute", "minecraft:ghast", "minecraft:wither_skeleton", "minecraft:blaze"]
+
+[Compatibilities]
+	#Default true
+	"Should there be a compatibility with FAW?" = true
+	#Default true
+	"Should there be a compatibility with Sculk Infection?" = true
+
+["Music System"]
+	#Default true
+	"Should we play songs in certain entity encounters?" = true
+	#Default true
+	"Should we play songs in the minecraft world?" = true
+	"Time before ambient songs start playing in minutes" = 7
+	#Default true
+	"Turn off Vanilla music?" = true
+	#Default false
+	"Turn off the system?" = false
+	#Default true
+	"Should we play songs in the minecraft menu?" = true
+
+["Mob Roles, decides some of the interactions between the infected mobs"]
+	Disposable = ["spore:inf_human", "spore:inf_villager", "spore:inf_wanderer", "spore:knight", "spore:griefer", "spore:slasher", "spore:volatile", "spore:inf_vindicator"]
+	Ranged = ["spore:spitter", "spore:inf_pillager", "spore:braiomil", "spore:inf_evoker"]
+	Support = ["spore:inf_witch", "spore:braiomil", "spore:howler", "spore:busser"]
+	"Basic Infecteds" = ["spore:inf_human", "spore:inf_villager", "spore:inf_wanderer", "spore:inf_witch", "spore:inf_pillager", "spore:inf_player"]
+	"Evolved Infecteds" = ["spore:braiomil", "spore:knight", "spore:griefer", "spore:busser", "spore:spitter", "spore:leaper", "spore:slasher", "spore:howler", "spore:stalker", "spore:brute", "spore:inf_evoker", "spore:inf_vindicator"]
+
+["Living Upgraded Chestplate"]
+
+	["Living Upgraded Chestplate"."Boots Upgraded"]
+		#Default 400
+		#Range: > 1
+		"Boots Durability" = 800
+		#Default 5
+		#Range: > 1
+		"Boots Protection" = 9
+
+	["Living Upgraded Chestplate"."Leggings Upgraded"]
+		#Default 10
+		#Range: > 1
+		"Leggings Protection" = 12
+		#Default 650
+		#Range: > 1
+		"Leggings Durability" = 1300
+
+	["Living Upgraded Chestplate"."Chestplate Upgraded"]
+		#Default 13
+		#Range: > 1
+		"Chestplate Protection" = 14
+		#Default 700
+		#Range: > 1
+		"Chestplate Durability" = 1400
+
+	["Living Upgraded Chestplate"."Helmet Upgraded"]
+		#Default 6
+		#Range: > 1
+		"Helmet Protection" = 9
+		#Default 600
+		#Range: > 1
+		"Helmet Durability" = 1200
+
+["Living Guns"]
+	#Default 5
+	#Range: > 1
+	"Mist Maker Saw Damage" = 8
+	#Default 300
+	#Range: > 1
+	"Mist Maker Durability" = 100
+	#Default 8
+	#Range: > 1
+	"Bile Blaster Damage" = 12
+	#Default 15
+	#Range: > 1
+	"Acidic Assassin Damage" = 23
+	#Default 300
+	#Range: > 1
+	"Toxic Terroriser Durability" = 100
+	#Default 5
+	#Range: > 1
+	"Mist Maker Pallet Damage" = 8
+	#Default 300
+	#Range: > 1
+	"Bile Blaster Durability" = 100
+	#Default 5
+	#Range: > 1
+	"Toxic Terroriser Damage" = 8
+	#Default 300
+	#Range: > 1
+	"Acidic Assassin Durability" = 100
+
+[Effects]
+	"Should the effect overlays be active ?" = true
+	"Mobs that are immune to the mycelium infection" = ["minecraft:iron_golem", "minecraft:snow_golem", "minecraft:stray", "minecraft:wither", "minecraft:ghast", "minecraft:magma_cube", "minecraft:mooshroom", "minecraft:phantom", "minecraft:skeleton_horse", "minecraft:skeleton"]
+	"Mobs that are damaged by corrosion" = ["minecraft:iron_golem"]
+
+["Mob Evolutions and Infection System"]
+
+	["Mob Evolutions and Infection System".Infections]
+		#Default true
+		"Should the player be infected on death?" = true
+		"Mobs and their infected counterparts" = ["alexscaves:teletor|spore:inf_contruct", "alexscaves:magnetron|spore:inf_contruct", "alexscaves:subterranodon|spore:scavenger", "alexscaves:vallumraptor|spore:saugling", "alexscaves:grottoceratops|spore:brute", "alexscaves:relicheirus|spore:ogre", "alexscaves:tremorsaurus|spore:ogre", "alexscaves:brainiac|spore:biobloob", "alexscaves:hullbreaker|spore:leviathan", "alexscaves:deep_one|spore:bloater", "alexscaves:deep_one_knight|spore:bloater", "alexscaves:deep_one_mage|spore:naiad", "alexscaves:underzealot|spore:saugling", "alexscaves:watcher|spore:wendigo", "alexscaves:corrodent|spore:jagd", "alexscaves:vesper|spore:busser", "alexscaves:forsaken|spore:sieger", "alexscaves:caniac|spore:volatile", "alexscaves:candicorn|spore:nuclea", "alexscaves:gum_worm|spore:hohlfresser", "alexscaves:licowitch|spore:mephitic", "minecraft:zombie|spore:inf_human", "minecraft:husk|spore:inf_husk", "minecraft:drowned|spore:inf_drowned", "minecraft:mooshroom|spore:saugling", "minecraft:zombified_piglin|spore:inf_husk", "minecraft:iron_golem|spore:inf_contruct", "minecraft:pillager|spore:inf_pillager", "minecraft:villager|spore:inf_villager", "guardvillagers:guard|spore:inf_villager", "recruits:recruit|spore:inf_villager", "recruits:bowman|spore:inf_villager", "recruits:recruit_shieldman|spore:inf_villager", "recruits:nomad|spore:inf_villager", "recruits:horseman|spore:inf_villager", "minecraft:witch|spore:inf_witch", "minecraft:wandering_trader|spore:inf_wanderer", "minecraft:evoker|spore:inf_evoker", "minecraft:vindicator|spore:inf_vindicator", "hunterillager:hunterillager|spore:inf_vindicator", "roamers:roamer|spore:inf_player", "roamers:bandit|spore:inf_player", "minecraft:bee|spore:claw", "minecraft:cat|spore:saugling", "minecraft:chicken|spore:saugling", "minecraft:cow|spore:saugling", "minecraft:dolphin|spore:naiad", "minecraft:donkey|spore:nuclea", "minecraft:endermite|spore:claw", "minecraft:fox|spore:saugling", "minecraft:frog|spore:saugling", "minecraft:goat|spore:saugling", "minecraft:hoglin|spore:biobloob", "minecraft:horse|spore:nuclea", "minecraft:ocelot|spore:saugling", "minecraft:panda|spore:saugling", "minecraft:parrot|spore:saugling", "minecraft:pig|spore:saugling", "minecraft:polar_bear|spore:biobloob", "minecraft:rabbit|spore:saugling", "minecraft:ravager|spore:biobloob", "minecraft:sheep|spore:saugling", "minecraft:shulker|spore:verva", "minecraft:strider|spore:saugling", "minecraft:trader_llama|spore:saugling", "minecraft:turtle|spore:naiad", "minecraft:wolf|spore:saugling", "minecraft:zoglin|spore:biobloob", "minecraft:piglin_brute|spore:thorn", "alexsmobs:alligator_snapping_turtle|spore:verva", "alexsmobs:anaconda|spore:jagd", "alexsmobs:anteater|spore:saugling", "alexsmobs:bald_eagle|spore:scavenger", "alexsmobs:bison|spore:biobloob", "alexsmobs:blue_jay|spore:saugling", "alexsmobs:cahalot_whale|spore:leviathan", "alexsmobs:caiman|spore:jagd", "alexsmobs:capuchin_monkey|spore:saugling", "alexsmobs:centipede_head|spore:claw", "alexsmobs:cockroack|spore:claw", "alexsmobs:cosmaw|spore:scavenger", "alexsmobs:crimson_mosquito|spore:claw", "alexsmobs:crocodile|spore:jagd", "alexsmobs:crow|spore:saugling", "alexsmobs:devils_hole_pupfish|spore:naiad", "alexsmobs:dropbear|spore:jagd", "alexsmobs:elephant|spore:biobloob", "alexsmobs:endergrade|spore:saugling", "alexsmobs:farseer|spore:saugling", "alexsmobs:flutter|spore:saugling", "alexsmobs:emu|spore:saugling", "alexsmobs:frilled_shark|spore:naiad", "alexsmobs:gazelle|spore:saugling", "alexsmobs:gelada_monkey|spore:saugling", "alexsmobs:giant_squid|spore:leviathan", "alexsmobs:gorilla|spore:biobloob", "alexsmobs:grizzly_bear|spore:biobloob", "alexsmobs:hammerhead_shark|spore:naiad", "alexsmobs:kangaroo|spore:saugling", "alexsmobs:komodo_dragon|spore:jagd", "alexsmobs:laviathan|spore:leviathan", "alexsmobs:maned_wolf|spore:jagd", "alexsmobs:mantis_shrimp|spore:claw", "alexsmobs:mimic_octopus|spore:naiad", "alexsmobs:mimicube|spore:saugling", "alexsmobs:moose|spore:biobloob", "alexsmobs:mudskipper|spore:naiad", "alexsmobs:murmur|spore:inf_witch", "alexsmobs:orca|spore:naiad", "alexsmobs:platypus|spore:saugling", "alexsmobs:potoo|spore:saugling", "alexsmobs:raccoon|spore:saugling", "alexsmobs:rain_frog|spore:saugling", "alexsmobs:rattlesnake|spore:jagd", "alexsmobs:rhinoceros|spore:biobloob", "alexsmobs:roadrunner|spore:saugling", "alexsmobs:rocky_roller|spore:thorn", "alexsmobs:sea_bear|spore:saugling", "alexsmobs:seal|spore:naiad", "alexsmobs:warped_toad|spore:biobloob", "alexsmobs:shoebill|spore:saugling", "alexsmobs:skreecher|spore:scavenger", "alexsmobs:skunk|spore:saugling", "alexsmobs:snow_leopard|spore:jagd", "alexsmobs:straddler|spore:saugling", "alexsmobs:tarantula_hawk|spore:claw", "alexsmobs:tasmanian_devil|spore:jagd", "alexsmobs:tiger|spore:jagd", "alexsmobs:toucan|spore:saugling", "alexsmobs:tusklin|spore:biobloob", "minecraft:enderman|spore:busser", "mca:female_villager|spore:inf_player", "mca:male_villager|spore:inf_player", "minecraft:piglin|spore:inf_husk", "ars_nouveau:whirlisprig|ars_fauna:deepsprig", "ars_fauna:seasprig|ars_fauna:deepsprig", "ars_fauna:thornsprig|ars_fauna:deepsprig", "cataclysm:nameless_sorcerer|spore:inf_evoker", "illagerinvasion:invoker|spore:inf_evoker", "illagerinvasion:sorcerer|spore:inf_witch", "illagerinvasion:necromancer|spore:inf_evoker", "illagerinvasion:provoker|spore:inf_pillager", "illagerinvasion:alchemist|spore:inf_witch", "illagerinvasion:archivist|spore:inf_witch", "illagerinvasion:basher|spore:inf_vindicator", "illagerinvasion:inquisitor|spore:brute", "illagerinvasion:marauder|spore:inf_pillager", "illagerinvasion:firecaller|spore:inf_witch", "twilightforest:minotaur|twilightforest:minoshroom", "illageandspillage:igniter|spore:braiomil", "illageandspillage:twittollager|spore:volatile", "illageandspillage:preserver|spore:knight", "illageandspillage:absorber|spore:brute", "illageandspillage:magispeller|spore:inf_evoker", "illageandspillage:old_magispeller|spore:inf_evoker", "illageandspillage:spiritcaller|spore:inf_evoker", "illageandspillage:freakager|spore:inf_evoker", "illageandspillage:old_freakager|spore:inf_evoker", "illageandspillage:ragno|spore:sieger", "illageandspillage:old_ragno|spore:sieger", "minecraft:zombie_villager|spore:inf_diseased_villager", "minecraft:zombie_horse|spore:nuclea", "minecraft:skeleton_horse|spore:nuclea"]
+
+	["Mob Evolutions and Infection System".Evolutions]
+		"Infected Human Evolutions" = ["spore:knight", "spore:griefer", "spore:braiomil", "spore:busser", "spore:scamper", "spore:spitter", "spore:brute"]
+		#Default 1
+		"Minimum amount of kills to start the evolution" = 1
+		"Infected Villager Evolutions" = ["spore:slasher", "spore:leaper"]
+		#Default 600
+		"Evolution Timer in seconds for hyper" = 120
+		"Infected Pillager Evolutions" = ["spore:howler", "spore:stalker"]
+		#Default 300
+		"Evolution Timer in seconds" = 60
+		#Default 7
+		"Minimum amount of kills to start the hyper evolution" = 3
+		"Infected Witch Evolutions" = ["spore:volatile", "spore:mephitic", "spore:gorgon"]
+		"Infected Husk Evolutions" = ["spore:thorn", "spore:jagd", "spore:scavenger"]
+		"Infected Drowned Evolutions" = ["spore:bloater", "spore:naiad"]
+		"Infected Adventurer Evolutions" = ["spore:nuclea", "spore:protector", "spore:gargoyle"]
+
+[Mobs]
+
+	[Mobs.Braurei]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Braurei Armor" = 3.0
+		"Braurei buffs" = ["minecraft:speed", "minecraft:strength", "minecraft:resistance", "minecraft:fire_resistance", "minecraft:regeneration", "minecraft:absorption"]
+		"Hazard Braurei debuffs" = ["minecraft:slowness", "minecraft:weakness", "minecraft:wither", "minecraft:poison", "spore:mycelium_ef", "spore:marker"]
+		#Default 80
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Braurei Max health" = 80.0
+
+	[Mobs."Infected Human"]
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Human Max health" = 10.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Human Damage" = 6.0
+		#Default 1
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Infected Human Armor" = 0.5
+
+	[Mobs.Hexenmeister]
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Infected Hexenmeister Armor" = 7.0
+		#Default 80
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Infected Hexenmeister Max health" = 600.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Infected Hexenmeister Damage" = 16.0
+
+	[Mobs.Chemist]
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Chemist Damage" = 7.0
+		#Default 3
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Chemist Armor" = 1.5
+		#Default 2.5
+		"Explosion Radius" = 2.5
+		#Default 30
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Chemist Max health" = 30.0
+		#Default true
+		"Should explosion break blocks ?" = true
+
+	[Mobs.Lacerator]
+		#Default 30
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Lacerator Max health" = 60.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Lacerator Damage" = 8.0
+		#Default 8
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Lacerator Armor" = 8.0
+
+	[Mobs."Infected Drowned"]
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Drowned Damage" = 5.0
+		#Default 16
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Drowned Max health" = 8.0
+		#Default 1
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Drowned Armor" = 1.0
+
+	[Mobs.Gargoyle]
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gargoyle Damage" = 12.0
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gargoyle Max health" = 75.0
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gargoyle Armor" = 6.0
+
+	[Mobs.Braiomil]
+		#Default values: minecraft:poison|120|0 ,spore:mycelium|600|0 ,spore:marker|2400|1
+		"Braiomil Effects" = ["minecraft:poison|120|0", "spore:mycelium_ef|600|1", "spore:marker|2400|1"]
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Braiomil Melee Damage" = 8.0
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Braiomil Max health" = 35.0
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Braiomil Armor" = 2.0
+
+	[Mobs.Tendril]
+		#Default true
+		"Should tendrils go to spawners ?" = true
+		#Default true
+		"Should tendrils go to food containers ?" = true
+		#Default true
+		"Should tendrils go to human remains ?" = true
+
+	[Mobs.Ogre]
+		#Default 12
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Ogre Armor" = 12.0
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Ogre Damage" = 20.0
+		#Default 100
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Ogre Max health" = 900.0
+
+	[Mobs.Grakensenker]
+		#Default values: minecraft:darkness|600|0, spore:mycelium|600|1, minecraft:mining_fatigue|600|0
+		"Grakensenker debuffs" = ["minecraft:darkness|600|0", "spore:mycelium_ef|600|1", "minecraft:mining_fatigue|600|0"]
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Grakensenker Armor" = 4.0
+		#Default 100
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Grakensenker Damage Cap , set to 0 to disable" = 3600.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Grakensenker Damage" = 15.0
+		#Default 400
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Grakensenker Max health" = 3600.0
+		#Default values: minecraft:strength|600|0, minecraft:conduit_power|600|0, minecraft:resistance|600|1
+		"Grakensenker buffs" = ["minecraft:strength|600|0", "minecraft:conduit_power|600|0", "minecraft:resistance|600|1"]
+
+	[Mobs.Bloater]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Bloater Damage" = 6.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Bloater Armor" = 3.0
+		#Default 40
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Bloater Max health" = 80.0
+
+	[Mobs.Griefer]
+		#Default 2
+		"Explosion Radius" = 6
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Griefer Damage" = 5.0
+		#Default 3
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Griefer Armor" = 1.5
+		#Default 45
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Griefer Max health" = 60.0
+		#Default true
+		"Should explosion break blocks ?" = true
+
+	[Mobs.Brotkatze]
+		#Default values: minecraft:poison|120|0 ,spore:mycelium|600|0 ,spore:marker|2400|1
+		"Braiomil Effects" = ["minecraft:wither|200|0", "minecraft:weakness|300|1", "spore:mycelium_ef|600|1", "spore:marker|2400|1"]
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Brotkatze Armor" = 9.0
+		#Default 70
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Brotkatze Max health" = 350.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Brotkatze Damage" = 15.0
+
+	[Mobs.Plagued]
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Plagued Max health" = 15.0
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Plagued Damage" = 5.0
+		#Default 5
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Plagued Armor" = 2.5
+
+	[Mobs.Knight]
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Knight Max health" = 60.0
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Knight Damage" = 8.0
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Knight Armor" = 7.0
+
+	[Mobs.Mound]
+		#Default 2
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mound Armor" = 1.0
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mound range at the age of 4" = 25.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mound range at the age of 3" = 20.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mound range at the age of 2" = 15.0
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mound default range" = 10.0
+		#Default true
+		"Should the mound spread foliage and infect blocks?" = true
+		#Default 900
+		#Range: > 1
+		"Sets Mound Ageing Cooldown" = 60
+		#Default 80
+		#Range: > 1
+		"Sets the range in which a mound checks for feedable blocks" = 64
+		#Default false
+		"Should mounds be moved to the surface when summoned by a scamper?" = false
+		#Default 30
+		#Range: > 1
+		"Sets Mound Infection Cooldown" = 25
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mound Max health" = 60.0
+		#Default 2
+		#Range: > 1
+		"Sets the amount of biomass a mound can feed a structure block at once" = 2
+
+	[Mobs.Scavenger]
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Scavenger Max health" = 45.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Scavenger Damage" = 12.0
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Scavenger Armor" = 4.0
+
+	[Mobs.Scamper]
+		#Default 3
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Scamper Armor" = 1.5
+		#Default 600
+		#Range: > 1
+		"Sets Scamper Age" = 300
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Scamper Damage" = 12.0
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Scamper Max health" = 25.0
+		#Default true
+		"Should Scampers summon Mounds on death?" = true
+
+	[Mobs.Nuke]
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The Damage of the Nuke" = 16.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The Damage range of the Nuke at max" = 16.0
+		#Default 300
+		#Range: > 1
+		"The lifespan of a Nuke" = 300
+
+	[Mobs.Hohlfresser]
+		#Default 1
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hohlfresser Ramged Damage" = 4.0
+		#Default 70
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Hohlfresser Damage Cap , set to 0 to disable" = 900.0
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hohlfresser Damage" = 20.0
+		#Default 250
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hohlfresser Max health" = 900.0
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hohlfresser Armor" = 60.0
+		#Default values: minecraft:weakness|600|1 ,spore:mycelium|600|1 ,minecraft:slowness|600|1
+		"Hohlfresser debuffs" = ["minecraft:weakness|600|0", "minecraft:mining_fatigue|600|0", "spore:mycelium_ef|600|1"]
+		#Default values: minecraft:speed|600|0 ,minecraft:strength|600|0 ,minecraft:resistance|600|1
+		"Hohlfresser buffs" = ["minecraft:speed|600|0", "minecraft:strength|600|0", "minecraft:resistance|600|1"]
+
+	[Mobs.Womb]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets the base armor of the Womb" = 24.0
+		"Mobs that are summoned for air support" = ["spore:hindenburg", "spore:verfall"]
+		#Default 30
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets the base health of the Womb" = 300.0
+		#Default 100
+		#Range: > 1
+		"Sets the required biomass before it summons a calamity" = 50
+		"Mobs that are summoned for underground support" = ["spore:hohlfresser"]
+		#Default 30
+		#Range: > 1
+		"Sets the time before the Womb gains one biomass" = 1
+		#Default 5
+		#Range: > 1
+		"How much biomass does it get from consuming infected" = 100
+		"Mobs that are summoned for water support" = ["spore:gazenbreacher", "spore:kraken", "spore:leviathan"]
+		"Mobs that are summoned for ground support" = ["spore:sieger", "spore:howitzer", "spore:stahl"]
+
+	[Mobs.Gorgon]
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gorgon Armor" = 8.0
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gorgon Damage" = 12.0
+		#Default 50 
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gorgon Max health" = 85.0
+		#Default 2
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gorgon Ranged Damage" = 6.0
+
+	[Mobs.Inebrieter]
+		"Buffs the Inebrieter might give to its patient" = ["minecraft:regeneration|300|1", "minecraft:resistance|400|0", "minecraft:speed|200|1"]
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Inebrieter Damage" = 3.0
+		#Default 30
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Inebrieter Max health" = 45.0
+		#Default 3
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Inebrieter Armor" = 3.0
+
+	[Mobs.Phayres]
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Phayres Armor" = 5.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Phayres ranged Damage" = 12.0
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Phayres Max health" = 35.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Phayres Damage" = 12.0
+
+	[Mobs."Proto Hivemind"]
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Proto Damage Cap, set to 0 to disable" = 9600.0
+		#Default true
+		"Should the hivemind spread madness?" = true
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Proto Melee damage" = 30.0
+		#Default 3.0
+		#Range: 0.1 ~ 1.7976931348623157E308
+		"Sets The chance for a raid to start" = 3.0
+		"Sentient Mobs targeted by the hivemind" = ["minecraft:villager", "minecraft:pillager", "guardvillagers:guard", "minecraft:evoker", "minecraft:vindicator", "recruits:recruit", "recruits:bowman", "recruits:recruit_shieldman", "recruits:nomad", "recruits:horseman", "roamers:roamer", "mca:female_villager", "mca:male_villager"]
+		#Default 15
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Chance for the death of a linked evolved infected to trigger the hivemind" = 10.0
+		"Mobs that the proto can summon to defend itself" = ["spore:vigil", "spore:umarmed", "spore:usurper", "spore:braurei", "spore:verva", "spore:delusioner"]
+		#Default 300
+		#Range: > 1
+		"Sets the linking range" = 300
+		#Default 100
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Proto Max health" = 9600.0
+		#Default true
+		"Should the hivemind send Vigils to raid?" = true
+		#Default true
+		"Should the hivemind build a wall of flesh around itself?" = true
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Proto Armor" = 36.0
+		#Default true
+		"Should the hivemind generate a chunkloader at its location?" = true
+
+	[Mobs.Mephetic]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mephetic Damage" = 6.0
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mephetic Armor" = 4.0
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mephetic Max health" = 50.0
+		"Potions that are used to attack others , NOT effects" = ["minecraft:harming", "minecraft:weakness", "minecraft:poison", "spore:mycelium_potion", "spore:marker_potion"]
+
+	[Mobs.Umarmer]
+		#Default 70
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Umarmer Max health" = 140.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Umarmer Armor" = 6.0
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Umarmer Damage" = 8.0
+
+	[Mobs."Infested Construct"]
+		#Default 50
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infested Construct Golem Max health" = 300.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infested Construct Armor" = 28.0
+		#Default 70
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The chance for an iron golem to be corrupted" = 100.0
+		"Infested Construct Metal values" = ["minecraft:iron_block|108", "minecraft:anvil|372", "minecraft:dispenser|16", "minecraft:dropper|12", "minecraft:hopper|60", "minecraft:repeater|24", "minecraft:comparator|12", "minecraft:iron_ore|64", "minecraft:deepslate_iron_ore|64", "minecraft:blast_furnace|108", "minecraft:iron_door|48", "minecraft:piston|32", "alexscaves:scrap_metal|36", "alexscaves:metal_rebar|24", "alexscaves:scrap_metal_plate|48", "alexscaves:metal_barrel|72", "spore:reinforced_door|120", "spore:vent_plate|32", "superbwarfare:barbed_wire|16", "mekanism_turrets:basic_laser_turret|100", "mekanism_turrets:advanced_laser_turret|160", "mekanism_turrets:elite_laser_turret|240", "mekanism_turrets:ultimate_laser_turret|360", "create_tank_defenses:steel_cage_armor|60", "create_tank_defenses:steel_snow_cage_armor|60", "create_tank_defenses:steel_sunflower_cage_armor|60", "create_tank_defenses:steel_crimson_cage_armor|60", "create_tank_defenses:steel_muddy_cage_armor|60", "create_tank_defenses:steel_forest_cage_armor|60", "create_tank_defenses:steel_moss_cage_armor|60", "create_tank_defenses:steel_desert_cage_armor|60", "create_tank_defenses:steel_purity_cage_armor|60", "create_tank_defenses:steel_river_cage_armor|60", "create_tank_defenses:steel_ocean_cage_armor|60", "create_tank_defenses:steel_morning_cage_armor|60", "create_tank_defenses:steel_foggy_cage_armor|60", "create_tank_defenses:steel_swamp_cage_armor|60", "create_tank_defenses:steel_sea_cage_armor|60", "create_tank_defenses:steel_cell_cage_armor|60", "create_tank_defenses:steel_caramel_cage_armor|60", "create_tank_defenses:steel_charcoal_cage_armor|60", "create_tank_defenses:steel_dusty_cage_armor|60", "create_tank_defenses:steel_ceramic_cage_armor|60", "create_tank_defenses:steel_overgrown_cage_armor|60", "create_tank_defenses:steel_military_cage_armor|60", "create_tank_defenses:steel_vengeful_cage_armor|60", "create_tank_defenses:steel_woods_cage_armor|60", "create_tank_defenses:steel_cream_cage_armor|60", "create_tank_defenses:steel_reinforced_cage_armor|100", "create_tank_defenses:steel_mesa_reinforced_cage_armor|100", "create_tank_defenses:steel_reinforced_crimson_cage_armor|60", "create_tank_defenses:steel_military_reinforced_cage_armor|100", "create_tank_defenses:steel_snow_reinforced_cage_armor|100", "create_tank_defenses:steel_foggy_reinforced_cage_armor|100", "create_tank_defenses:steel_muddy_reinforced_cage_armor|100", "create_tank_defenses:steel_vengeful_reinforced_cage_armor|100", "create_tank_defenses:steel_swamp_reinforced_cage_armor|100", "create_tank_defenses:steel_morning_reinforced_cage_armor|100", "create_tank_defenses:steel_ocean_reinforced_cage_armor|100", "create_tank_defenses:steel_desert_reinforced_cage_armor|100", "create_tank_defenses:steel_cream_reinforced_cage_armor|100", "create_tank_defenses:steel_caramel_reinforced_cage_armor|100", "create_tank_defenses:steel_purity_reinforced_cage_armor|100", "create_tank_defenses:steel_forest_reinforced_cage_armor|100", "create_tank_defenses:steel_dusty_reinforced_cage_armor|100", "create_tank_defenses:steel_charcoal_reinforced_cage_armor|100", "create_tank_defenses:steel_moss_reinforced_cage_armor|100", "create_tank_defenses:steel_cell_reinforced_cage_armor|100", "create_tank_defenses:steel_overgrown_reinforced_cage_armor|100", "create_tank_defenses:steel_ceramic_reinforced_cage_armor|100", "create_tank_defenses:steel_river_reinforced_cage_armor|100", "create_tank_defenses:steel_sunflower_reinforced_cage_armor|100", "create_tank_defenses:steel_woods_reinforced_cage_armor|100", "create_tank_defenses:steel_sea_reinforced_cage_armor|100", "create_tank_defenses:steel_blast_glass|48", "create_tank_defenses:steel_snow_blast_glass|48", "create_tank_defenses:steel_woods_blast_glass|48", "create_tank_defenses:steel_crimson_blast_glass|48", "create_tank_defenses:steel_purity_blast_glass|48", "create_tank_defenses:steel_forest_blast_glass|48", "create_tank_defenses:steel_river_blast_glass|48", "create_tank_defenses:steel_cream_blast_glass|48", "create_tank_defenses:steel_charcoal_blast_glass|48", "create_tank_defenses:steel_sea_blast_glass|48", "create_tank_defenses:steel_morning_blast_glass|48", "create_tank_defenses:steel_foggy_blast_glass|48", "create_tank_defenses:steel_swamp_blast_glass|48", "create_tank_defenses:steel_cell_blast_glass|48", "create_tank_defenses:steel_dusty_blast_glass|48", "create_tank_defenses:steel_ocean_blast_glass|48", "create_tank_defenses:steel_desert_blast_glass|48", "create_tank_defenses:steel_mesa_blast_glass|48", "create_tank_defenses:steel_ceramic_blast_glass|48", "create_tank_defenses:steel_overgrown_blast_glass|48", "create_tank_defenses:steel_vengeful_blast_glass|48", "create_tank_defenses:steel_caramel_blast_glass|48", "create_tank_defenses:steel_muddy_blast_glass|48", "create_tank_defenses:steel_sunflower_blast_glass|48", "create_tank_defenses:steel_moss_blast_glass|48", "create_tank_defenses:steel_military_blast_glass|48", "create_tank_defenses:steel_reinforced_blast_glass|80", "create_tank_defenses:steel_mesa_reinforced_blast_glass|80", "create_tank_defenses:steel_desert_reinforced_blast_glass|80", "create_tank_defenses:steel_caramel_reinforced_blast_glass|80", "create_tank_defenses:steel_crimson_reinforced_blast_glass|80", "create_tank_defenses:steel_ocean_reinforced_blast_glass|80", "create_tank_defenses:steel_charcoal_reinforced_blast_glass|80", "create_tank_defenses:steel_foggy_reinforced_blast_glass|80", "create_tank_defenses:steel_purity_reinforced_blast_glass|80", "create_tank_defenses:steel_vengeful_reinforced_blast_glass|80", "create_tank_defenses:steel_sea_reinforced_blast_glass|80", "create_tank_defenses:steel_woods_reinforced_blast_glass|80", "create_tank_defenses:steel_forest_reinforced_blast_glass|80", "create_tank_defenses:steel_moss_reinforced_blast_glass|80", "create_tank_defenses:steel_military_reinforced_blast_glass|80", "create_tank_defenses:steel_cell_reinforced_blast_glass|80", "create_tank_defenses:steel_morning_reinforced_blast_glass|80", "create_tank_defenses:steel_sunflower_reinforced_blast_glass|80", "create_tank_defenses:steel_cream_reinforced_blast_glass|80", "create_tank_defenses:steel_swamp_reinforced_blast_glass|80", "create_tank_defenses:steel_dusty_reinforced_blast_glass|80", "create_tank_defenses:steel_snow_reinforced_blast_glass|80", "create_tank_defenses:steel_muddy_reinforced_blast_glass|80", "create_tank_defenses:steel_river_reinforced_blast_glass|80", "create_tank_defenses:steel_ceramic_reinforced_blast_glass|80", "create_tank_defenses:steel_overgrown_reinforced_blast_glass|80", "create_tank_defenses:steel_armor_block|140", "create_tank_defenses:steel_foggy_armor_block|140", "create_tank_defenses:steel_desert_armor_block|140", "create_tank_defenses:steel_mesa_armor_block|140", "create_tank_defenses:steel_moss_armor_block|140", "create_tank_defenses:steel_cell_armor_block|140", "create_tank_defenses:steel_river_armor_block|140", "create_tank_defenses:steel_forest_armor_block|140", "create_tank_defenses:steel_morning_armor_block|140", "create_tank_defenses:steel_crimson_armor_block|140", "create_tank_defenses:steel_overgrown_armor_block|140", "create_tank_defenses:steel_charcoal_armor_block|140", "create_tank_defenses:steel_dusty_armor_block|140", "create_tank_defenses:steel_purity_armor_block|140", "create_tank_defenses:steel_sea_armor_block|140", "create_tank_defenses:steel_muddy_armor_block|140", "create_tank_defenses:steel_ceramic_armor_block|140", "create_tank_defenses:steel_ocean_armor_block|140", "create_tank_defenses:steel_caramel_armor_block|140", "create_tank_defenses:steel_snow_armor_block|140", "create_tank_defenses:steel_woods_armor_block|140", "create_tank_defenses:steel_reinforced_armor_block|220", "create_tank_defenses:steel_caramel_reinforced_armor_block|220", "create_tank_defenses:steel_ceramic_reinforced_armor_block|220", "create_tank_defenses:steel_purity_reinforced_armor_block|220", "create_tank_defenses:steel_sea_reinforced_armor_block|220", "create_tank_defenses:steel_forest_reinforced_armor_block|220", "create_tank_defenses:steel_muddy_reinforced_armor_block|220", "create_tank_defenses:steel_river_reinforced_armor_block|220", "create_tank_defenses:steel_overgrown_reinforced_armor_block|220", "create_tank_defenses:steel_dusty_reinforced_armor_block|220", "create_tank_defenses:steel_cream_reinforced_armor_block|220", "create_tank_defenses:steel_ocean_reinforced_armor_block|220", "create_tank_defenses:steel_military_reinforced_armor_block|220", "create_tank_defenses:steel_moss_reinforced_armor_block|220", "create_tank_defenses:steel_morning_reinforced_armor_block|220", "create_tank_defenses:steel_charcoal_reinforced_armor_block|220", "create_tank_defenses:steel_vengeful_reinforced_armor_block|220", "create_tank_defenses:steel_cell_reinforced_armor_block|220", "create_tank_defenses:steel_woods_reinforced_armor_block|220", "create_tank_defenses:steel_desert_reinforced_armor_block|220", "create_tank_defenses:steel_crimson_reinforced_armor_block|220", "create_tank_defenses:steel_snow_reinforced_armor_block|220", "create_tank_defenses:steel_mesa_reinforced_armor_block|220", "create_tank_defenses:steel_foggy_reinforced_armor_block|220", "create_tank_defenses:steel_fortified_armor_block|320", "create_tank_defenses:steel_purity_fortified_armor_block|320", "create_tank_defenses:steel_caramel_fortified_armor_block|320", "create_tank_defenses:steel_swamp_fortified_armor_block|320", "create_tank_defenses:steel_woods_fortified_armor_block|320", "create_tank_defenses:steel_ceramic_fortified_armor_block|320", "create_tank_defenses:steel_muddy_fortified_armor_block|320", "create_tank_defenses:steel_overgrown_fortified_armor_block|320", "create_tank_defenses:steel_crimson_fortified_armor_block|320", "create_tank_defenses:steel_mesa_fortified_armor_block|320", "create_tank_defenses:steel_charcoal_fortified_armor_block|320", "create_tank_defenses:steel_dusty_fortified_armor_block|320", "create_tank_defenses:steel_cream_fortified_armor_block|320", "create_tank_defenses:steel_military_fortified_armor_block|320", "create_tank_defenses:steel_desert_fortified_armor_block|320", "create_tank_defenses:steel_moss_fortified_armor_block|320", "create_tank_defenses:steel_forest_fortified_armor_block|320", "create_tank_defenses:steel_sea_fortified_armor_block|320", "create_tank_defenses:steel_vengeful_fortified_armor_block|320", "create_tank_defenses:steel_snow_fortified_armor_block|320", "create_tank_defenses:steel_ocean_fortified_armor_block|320", "create_tank_defenses:steel_foggy_fortified_armor_block|320", "create_tank_defenses:steel_river_fortified_armor_block|320", "create_tank_defenses:steel_sunflower_fortified_armor_block|320", "create_tank_defenses:steel_morning_fortified_armor_block|320", "create_tank_defenses:steel_cell_fortified_armor_block|320", "create_tank_defenses:steel_composite_reactive_armor_block|400", "create_tank_defenses:steel_dusty_composite_reactive_armor_block|400", "create_tank_defenses:steel_forest_composite_reactive_armor_block|400", "create_tank_defenses:steel_river_composite_reactive_armor_block|400", "create_tank_defenses:steel_snow_composite_reactive_armor_block|400", "create_tank_defenses:steel_ocean_composite_reactive_armor_block|400", "create_tank_defenses:steel_desert_composite_reactive_armor_block|400", "create_tank_defenses:steel_muddy_composite_reactive_armor_block|400", "create_tank_defenses:steel_ceramic_composite_reactive_armor_block|400", "create_tank_defenses:steel_morning_composite_reactive_armor_block|400", "create_tank_defenses:steel_mesa_composite_reactive_armor_block|400", "create_tank_defenses:steel_crimson_composite_reactive_armor_block|400", "create_tank_defenses:steel_sunflower_composite_reactive_armor_block|400", "create_tank_defenses:steel_foggy_composite_reactive_armor_block|400", "create_tank_defenses:steel_overgrown_composite_reactive_armor_block|400", "create_tank_defenses:steel_swamp_composite_reactive_armor_block|400", "create_tank_defenses:steel_military_composite_reactive_armor_block|400", "create_tank_defenses:steel_sea_composite_reactive_armor_block|400", "create_tank_defenses:steel_cell_composite_reactive_armor_block|400", "create_tank_defenses:steel_moss_composite_reactive_armor_block|400", "create_tank_defenses:steel_woods_composite_reactive_armor_block|400", "create_tank_defenses:steel_cream_composite_reactive_armor_block|400", "create_tank_defenses:steel_purity_composite_reactive_armor_block|400", "create_tank_defenses:steel_vengeful_composite_reactive_armor_block|400", "create_tank_defenses:steel_caramel_composite_reactive_armor_block|400", "create_tank_defenses:steel_charcoal_composite_reactive_armor_block|400", "create_tank_defenses:steel_explosive_reactive_armor_block|440", "create_tank_defenses:steel_snow_explosive_reactive_armor_block|440", "create_tank_defenses:steel_river_explosive_reactive_armor_block|440", "create_tank_defenses:steel_cream_explosive_reactive_armor_block|440", "create_tank_defenses:steel_charcoal_explosive_reactive_armor_block|440", "create_tank_defenses:steel_woods_explosive_reactive_armor_block|440", "create_tank_defenses:steel_crimson_explosive_reactive_armor_block|440", "create_tank_defenses:steel_vengeful_explosive_reactive_armor_block|440", "create_tank_defenses:steel_morning_explosive_reactive_armor_block|440", "create_tank_defenses:steel_mesa_explosive_reactive_armor_block|440", "create_tank_defenses:steel_sunflower_explosive_reactive_armor_block|440", "create_tank_defenses:steel_swamp_explosive_reactive_armor_block|440", "create_tank_defenses:steel_foggy_explosive_reactive_armor_block|440", "create_tank_defenses:steel_muddy_explosive_reactive_armor_block|440", "create_tank_defenses:steel_overgrown_explosive_reactive_armor_block|440", "create_tank_defenses:steel_ceramic_explosive_reactive_armor_block|440", "create_tank_defenses:steel_dusty_explosive_reactive_armor_block|440", "create_tank_defenses:steel_ocean_explosive_reactive_armor_block|440", "create_tank_defenses:steel_desert_explosive_reactive_armor_block|440", "create_tank_defenses:steel_forest_explosive_reactive_armor_block|440", "create_tank_defenses:steel_cell_explosive_reactive_armor_block|440", "create_tank_defenses:steel_military_explosive_reactive_armor_block|440", "create_tank_defenses:steel_sea_explosive_reactive_armor_block|440", "create_tank_defenses:steel_purity_explosive_reactive_armor_block|440", "create_tank_defenses:steel_moss_explosive_reactive_armor_block|440", "create_tank_defenses:steel_caramel_explosive_reactive_armor_block|440", "create_tank_defenses:steel_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_sea_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_swamp_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_muddy_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_foggy_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_morning_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_charcoal_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_sunflower_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_forest_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_snow_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_ocean_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_ceramic_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_vengeful_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_river_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_overgrown_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_military_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_purity_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_cell_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_cream_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_mesa_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_crimson_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_moss_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_woods_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_caramel_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_desert_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_dusty_electromagnetic_reactive_armor_block|480", "create_tank_defenses:steel_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_river_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_woods_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_morning_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_foggy_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_sunflower_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_vengeful_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_ocean_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_charcoal_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_mesa_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_cell_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_snow_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_purity_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_muddy_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_ceramic_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_forest_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_crimson_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_swamp_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_military_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_caramel_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_cream_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_desert_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_sea_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_overgrown_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_moss_pressurized_reactive_armor_block|480", "create_tank_defenses:steel_dusty_pressurized_reactive_armor_block|480", "create_tank_defenses:washed_steel_armor_block|100", "create_tank_defenses:washed_steel_reinforced_armor_block|140", "create_tank_defenses:washed_steel_fortified_armor_block|200", "create_tank_defenses:washed_steel_composite_reactive_armor_block|260", "create_tank_defenses:washed_steel_explosive_reactive_armor_block|280", "create_tank_defenses:washed_steel_electromagnetic_reactive_armor_block|320", "create_tank_defenses:washed_steel_pressurized_reactive_armor_block|320", "create_tank_defenses:titanium_snow_reinforced_cage_armor|160", "create_tank_defenses:titanium_muddy_reinforced_blast_glass|120", "create_tank_defenses:titanium_reinforced_cage_armor|160", "create_tank_defenses:titanium_dusty_reinforced_armor_block|320", "create_tank_defenses:titanium_river_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_sunflower_blast_glass|72", "create_tank_defenses:titanium_vengeful_reinforced_blast_glass|120", "create_tank_defenses:titanium_ceramic_fortified_armor_block|440", "create_tank_defenses:titanium_cream_fortified_armor_block|440", "create_tank_defenses:titanium_foggy_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_sunflower_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_forest_cage_armor|100", "create_tank_defenses:titanium_woods_cage_armor|100", "create_tank_defenses:titanium_woods_blast_glass|72", "create_tank_defenses:titanium_river_fortified_armor_block|440", "create_tank_defenses:titanium_desert_reinforced_cage_armor|160", "create_tank_defenses:titanium_overgrown_composite_armor_block|560", "create_tank_defenses:titanium_caramel_blast_glass|72", "create_tank_defenses:titanium_woods_composite_reactive_armor_block|560", "create_tank_defenses:titanium_swamp_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_charcoal_cage_armor|100", "create_tank_defenses:titanium_sunflower_cage_armor|100", "create_tank_defenses:titanium_cell_armor_block|220", "create_tank_defenses:titanium_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_swamp_fortified_armor_block|440", "create_tank_defenses:titanium_forest_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_sea_reinforced_blast_glass|120", "create_tank_defenses:titanium_forest_reinforced_cage_armor|160", "create_tank_defenses:titanium_caramel_cage_armor|100", "create_tank_defenses:titanium_vengeful_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_vengeful_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_woods_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_swamp_cage_armor|100", "create_tank_defenses:titanium_moss_composite_reactive_armor_block|560", "create_tank_defenses:titanium_moss_armor_block|220", "create_tank_defenses:titanium_dusty_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_ceramic_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_crimson_reinforced_armor_block|320", "create_tank_defenses:titanium_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_mesa_fortified_armor_block|440", "create_tank_defenses:titanium_charcoal_armor_block|220", "create_tank_defenses:titanium_river_reinforced_cage_armor|160", "create_tank_defenses:titanium_military_reinforced_armor_block|320", "create_tank_defenses:titanium_sea_reinforced_cage_armor|160", "create_tank_defenses:titanium_desert_armor_block|220", "create_tank_defenses:titanium_foggy_reinforced_cage_armor|160", "create_tank_defenses:titanium_purity_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_military_fortified_armor_block|440", "create_tank_defenses:titanium_snow_reinforced_blast_glass|120", "create_tank_defenses:titanium_muddy_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_vengeful_cage_armor|100", "create_tank_defenses:titanium_composite_reactive_armor_block|560", "create_tank_defenses:titanium_cream_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_dusty_cage_armor|100", "create_tank_defenses:titanium_mesa_reinforced_blast_glass|120", "create_tank_defenses:titanium_mesa_reinforced_armor_block|320", "create_tank_defenses:titanium_foggy_reinforced_armor_block|320", "create_tank_defenses:titanium_snow_fortified_armor_block|440", "create_tank_defenses:titanium_foggy_cage_armor|100", "create_tank_defenses:titanium_reinforced_armor_block|320", "create_tank_defenses:titanium_cream_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_mesa_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_cream_reinforced_cage_armor|160", "create_tank_defenses:titanium_swamp_reinforced_blast_glass|120", "create_tank_defenses:titanium_cell_cage_armor|100", "create_tank_defenses:titanium_snow_cage_armor|100", "create_tank_defenses:swamp_armor_block|140", "create_tank_defenses:titanium_ceramic_composite_reactive_armor_block|560", "create_tank_defenses:titanium_woods_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_crimson_cage_armor|100", "create_tank_defenses:titanium_caramel_fortified_armor_block|440", "create_tank_defenses:steel_mesa_cage_armor|60", "create_tank_defenses:titanium_vengeful_fortified_armor_block|440", "create_tank_defenses:titanium_crimson_reinforced_blast_glass|120", "create_tank_defenses:titanium_vengeful_composite_armor_block|560", "create_tank_defenses:titanium_moss_pressurized_reactive_armor_block|640", "create_tank_defenses:cream_armor_block|140", "create_tank_defenses:titanium_sea_cage_armor|100", "create_tank_defenses:titanium_cell_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_cream_cage_armor|100", "create_tank_defenses:titanium_military_composite_reactive_armor_block|560", "create_tank_defenses:titanium_cell_composite_reactive_armor_block|560", "create_tank_defenses:titanium_purity_fortified_armor_block|440", "create_tank_defenses:sunflower_reinforced_armor_block|220", "create_tank_defenses:titanium_cell_reinforced_armor_block|320", "create_tank_defenses:titanium_dusty_blast_glass|72", "create_tank_defenses:titanium_forest_blast_glass|72", "create_tank_defenses:titanium_mesa_armor_block|220", "create_tank_defenses:titanium_muddy_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_morning_reinforced_blast_glass|120", "create_tank_defenses:titanium_cream_composite_reactive_armor_block|560", "create_tank_defenses:titanium_mesa_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_morning_cage_armor|100", "create_tank_defenses:titanium_muddy_blast_glass|72", "create_tank_defenses:titanium_overgrown_reinforced_cage_armor|160", "create_tank_defenses:titanium_sea_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_moss_reinforced_cage_armor|160", "create_tank_defenses:titanium_purity_armor_block|220", "create_tank_defenses:titanium_swamp_armor_block|220", "create_tank_defenses:titanium_charcoal_explosive_reactive_armor_block|600", "create_tank_defenses:sunflower_armor_block|140", "create_tank_defenses:titanium_woods_armor_block|220", "create_tank_defenses:titanium_morning_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_charcoal_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_forest_armor_block|220", "create_tank_defenses:titanium_muddy_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_morning_reinforced_armor_block|320", "create_tank_defenses:titanium_vengeful_armor_block|220", "create_tank_defenses:titanium_dusty_fortified_armor_block|440", "create_tank_defenses:titanium_sunflower_fortified_armor_block|440", "create_tank_defenses:titanium_swamp_blast_glass|72", "create_tank_defenses:titanium_desert_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_morning_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_cream_armor_block|220", "create_tank_defenses:titanium_swamp_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_crimson_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_military_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_ceramic_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_snow_blast_glass|72", "create_tank_defenses:titanium_forest_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_crimson_armor_block|220", "create_tank_defenses:titanium_snow_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_foggy_blast_glass|72", "create_tank_defenses:titanium_sunflower_armor_block|220", "create_tank_defenses:titanium_muddy_composite_armor_block|560", "create_tank_defenses:titanium_sunflower_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_military_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_overgrown_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_crimson_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_desert_composite_reactive_armor_block|560", "create_tank_defenses:titanium_ceramic_reinforced_armor_block|320", "create_tank_defenses:titanium_morning_blast_glass|72", "create_tank_defenses:titanium_overgrown_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_woods_reinforced_blast_glass|120", "create_tank_defenses:titanium_sea_reinforced_armor_block|320", "create_tank_defenses:titanium_morning_fortified_armor_block|440", "create_tank_defenses:titanium_overgrown_fortified_armor_block|440", "create_tank_defenses:titanium_foggy_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_ashes_blast_glass|72", "create_tank_defenses:titanium_forest_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_cell_reinforced_cage_armor|160", "create_tank_defenses:titanium_caramel_reinforced_blast_glass|120", "create_tank_defenses:titanium_sea_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_overgrown_cage_armor|100", "create_tank_defenses:titanium_military_cage_armor|100", "create_tank_defenses:titanium_cell_fortified_armor_block|440", "create_tank_defenses:titanium_vengeful_reinforced_cage_armor|160", "create_tank_defenses:titanium_charcoal_fortified_armor_block|440", "create_tank_defenses:titanium_forest_fortified_armor_block|440", "create_tank_defenses:titanium_caramel_reinforced_armor_block|320", "create_tank_defenses:titanium_river_blast_glass|72", "create_tank_defenses:titanium_river_armor_block|220", "create_tank_defenses:titanium_charcoal_reinforced_armor_block|320", "create_tank_defenses:titanium_charcoal_blast_glass|72", "create_tank_defenses:titanium_foggy_armor_block|220", "create_tank_defenses:titanium_fortified_armor_block|440", "create_tank_defenses:titanium_sea_armor_block|220", "create_tank_defenses:titanium_muddy_cage_armor|100", "create_tank_defenses:titanium_snow_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_cream_blast_glass|72", "create_tank_defenses:titanium_caramel_reinforced_cage_armor|160", "create_tank_defenses:titanium_blast_glass|72", "create_tank_defenses:titanium_snow_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_cream_reinforced_armor_block|320", "create_tank_defenses:titanium_muddy_reinforced_armor_block|320", "create_tank_defenses:titanium_purity_reinforced_blast_glass|120", "create_tank_defenses:titanium_woods_fortified_armor_block|440", "create_tank_defenses:titanium_ceramic_blast_glass|72", "create_tank_defenses:titanium_ashes_cage_armor|100", "create_tank_defenses:titanium_river_reinforced_armor_block|320", "create_tank_defenses:titanium_sea_fortified_armor_block|440", "create_tank_defenses:titanium_ceramic_reinforced_blast_glass|120", "create_tank_defenses:titanium_caramel_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_military_reinforced_cage_armor|160", "create_tank_defenses:titanium_ceramic_armor_block|220", "create_tank_defenses:titanium_ashes_armor_block|220", "create_tank_defenses:titanium_forest_reinforced_armor_block|320", "create_tank_defenses:titanium_desert_reinforced_armor_block|320", "create_tank_defenses:titanium_reinforced_blast_glass|120", "create_tank_defenses:titanium_ashes_reinforced_armor_block|320", "create_tank_defenses:titanium_cell_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_purity_reinforced_cage_armor|160", "create_tank_defenses:titanium_sea_blast_glass|72", "create_tank_defenses:titanium_moss_reinforced_armor_block|320", "create_tank_defenses:titanium_mesa_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_snow_composite_reactive_armor_block|560", "create_tank_defenses:titanium_river_reinforced_blast_glass|120", "create_tank_defenses:titanium_forest_reinforced_blast_glass|120", "create_tank_defenses:titanium_moss_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_cell_reinforced_blast_glass|120", "create_tank_defenses:titanium_river_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_crimson_reinforced_cage_armor|160", "create_tank_defenses:titanium_purity_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_cell_blast_glass|72", "create_tank_defenses:titanium_woods_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_mesa_reinforced_cage_armor|160", "create_tank_defenses:titanium_desert_reinforced_blast_glass|120", "create_tank_defenses:titanium_sunflower_reinforced_cage_armor|160", "create_tank_defenses:titanium_purity_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_purity_blast_glass|72", "create_tank_defenses:titanium_caramel_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_foggy_fortified_armor_block|440", "create_tank_defenses:titanium_vengeful_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_charcoal_reinforced_cage_armor|160", "create_tank_defenses:titanium_caramel_composite_reactive_armor_block|560", "create_tank_defenses:titanium_military_reinforced_blast_glass|120", "create_tank_defenses:titanium_purity_composite_reactive_armor_block|560", "create_tank_defenses:titanium_ceramic_reinforced_cage_armor|160", "create_tank_defenses:titanium_ashes_fortified_armor_block|440", "create_tank_defenses:titanium_muddy_reinforced_cage_armor|160", "create_tank_defenses:titanium_cream_reinforced_blast_glass|120", "create_tank_defenses:titanium_ashes_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_dusty_composite_reactive_armor_block|560", "create_tank_defenses:titanium_moss_cage_armor|100", "create_tank_defenses:titanium_vengeful_blast_glass|72", "create_tank_defenses:titanium_overgrown_armor_block|220", "create_tank_defenses:titanium_dusty_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_vengeful_reinforced_armor_block|320", "create_tank_defenses:titanium_morning_armor_block|220", "create_tank_defenses:titanium_ashes_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_overgrown_blast_glass|72", "create_tank_defenses:titanium_morning_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_crimson_fortified_armor_block|440", "create_tank_defenses:titanium_desert_cage_armor|100", "create_tank_defenses:titanium_moss_fortified_armor_block|440", "create_tank_defenses:titanium_purity_reinforced_armor_block|320", "create_tank_defenses:titanium_sunflower_reinforced_armor_block|320", "create_tank_defenses:titanium_cell_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_river_cage_armor|100", "create_tank_defenses:titanium_dusty_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_military_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_forest_composite_reactive_armor_block|560", "create_tank_defenses:titanium_overgrown_reinforced_blast_glass|120", "create_tank_defenses:titanium_snow_reinforced_armor_block|320", "create_tank_defenses:titanium_crimson_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_ashes_reinforced_blast_glass|120", "create_tank_defenses:titanium_morning_reinforced_cage_armor|160", "create_tank_defenses:titanium_military_armor_block|220", "create_tank_defenses:titanium_swamp_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_muddy_fortified_armor_block|440", "create_tank_defenses:titanium_mesa_cage_armor|100", "create_tank_defenses:titanium_dusty_reinforced_blast_glass|120", "create_tank_defenses:titanium_ceramic_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_caramel_armor_block|220", "create_tank_defenses:titanium_mesa_composite_reactive_armor_block|560", "create_tank_defenses:titanium_moss_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_river_composite_reactive_armor_block|560", "create_tank_defenses:titanium_sea_composite_armor_block|560", "create_tank_defenses:titanium_swamp_reinforced_cage_armor|160", "create_tank_defenses:titanium_foggy_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_charcoal_reinforced_blast_glass|120", "create_tank_defenses:titanium_dusty_armor_block|220", "create_tank_defenses:titanium_desert_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_foggy_composite_reactive_armor_block|560", "create_tank_defenses:titanium_purity_cage_armor|100", "create_tank_defenses:titanium_cream_electromagnetic_reactive_armor_block|640", "create_tank_defenses:military_armor_block|140", "create_tank_defenses:titanium_sunflower_reinforced_blast_glass|120", "create_tank_defenses:titanium_desert_blast_glass|72", "create_tank_defenses:titanium_overgrown_reinforced_armor_block|320", "create_tank_defenses:titanium_morning_composite_reactive_armor_block|560", "create_tank_defenses:titanium_crimson_composite_reactive_armor_block|560", "create_tank_defenses:titanium_moss_blast_glass|72", "create_tank_defenses:titanium_desert_explosive_reactive_armor_block|600", "create_tank_defenses:titanium_river_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_woods_reinforced_armor_block|320", "create_tank_defenses:titanium_sunflower_composite_reactive_armor_block|560", "create_tank_defenses:titanium_mesa_blast_glass|72", "create_tank_defenses:titanium_ashes_composite_reactive_armor_block|560", "create_tank_defenses:titanium_caramel_pressurized_reactive_armor_block|640", "create_tank_defenses:swamp_reinforced_armor_block|220", "create_tank_defenses:titanium_sunflower_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_desert_fortified_armor_block|440", "create_tank_defenses:titanium_moss_reinforced_blast_glass|120", "create_tank_defenses:titanium_charcoal_composite_reactive_armor_block|560", "create_tank_defenses:titanium_ashes_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_dusty_reinforced_cage_armor|160", "create_tank_defenses:titanium_crimson_blast_glass|72", "create_tank_defenses:titanium_swamp_composite_reactive_armor_block|560", "create_tank_defenses:titanium_ashes_reinforced_cage_armor|160", "create_tank_defenses:titanium_swamp_reinforced_armor_block|320", "create_tank_defenses:titanium_cage_armor|100", "create_tank_defenses:titanium_military_blast_glass|72", "create_tank_defenses:titanium_woods_reinforced_cage_armor|160", "create_tank_defenses:steel_vengeful_armor_block|140", "create_tank_defenses:titanium_ceramic_cage_armor|100", "create_tank_defenses:titanium_snow_armor_block|220", "create_tank_defenses:titanium_overgrown_electromagnetic_reactive_armor_block|640", "create_tank_defenses:titanium_charcoal_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_armor_block|220", "create_tank_defenses:titanium_sea_pressurized_reactive_armor_block|640", "create_tank_defenses:titanium_muddy_armor_block|220", "create_tank_defenses:titanium_foggy_reinforced_blast_glass|120"]
+		#Default 60
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infested Construct Max health" = 50.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infested Construct Damage" = 18.0
+
+	[Mobs.Hollenhound]
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hollenhound Damage" = 16.0
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hollenhound Ranged Damage" = 12.0
+		#Default 65
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hollenhound Max health" = 250.0
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hollenhound Armor" = 14.0
+
+	[Mobs.Saugling]
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Saugling Max health" = 10.0
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Saugling Armor" = 5.0
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Saugling Damage" = 7.0
+
+	[Mobs.Usurper]
+		#Default 60
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Usurper Max health" = 60.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Usurper Armor" = 6.0
+
+	[Mobs.Hindenburg]
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hindenburg Danage" = 30.0
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hindenburg Armor" = 10.0
+		#Default 400
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hindenburg Max health" = 2400.0
+		#Default values: minecraft:jump_boost|600|0, minecraft:slow_falling|600|0, minecraft:resistance|600|1
+		"Hindenburg buffs" = ["minecraft:jump_boost|600|0", "minecraft:slow_falling|600|0", "minecraft:resistance|600|1"]
+		#Default 40
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Hindenburg Damage Cap , set to 0 to disable" = 2000.0
+		#Default values: minecraft:nausea|600|1 ,spore:mycelium|600|1 ,minecraft:slowness|600|1
+		"Hindenburg debuffs" = ["minecraft:nausea|600|1", "spore:mycelium_ef|600|1", "minecraft:slowness|600|1"]
+		#Default values: minecraft:wither, spore:mycelium, minecraft:weakness, minecraft:poison, spore:corrosion, minecraft:blindness
+		"Hindenburg explosion ranged effects" = ["minecraft:wither", "spore:mycelium_ef", "minecraft:weakness", "minecraft:poison", "spore:corrosion", "minecraft:blindness"]
+
+	[Mobs.Slasher]
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Slasher Max health" = 35.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Slasher Damage" = 16.0
+		#Default 2
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Slasher Armor" = 1.0
+
+	[Mobs.Wendigo]
+		#Default true
+		"Should the wendigo take off ur armor?" = false
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Wendigo Armor" = 12.0
+		#Default 75
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Wendigo Max health" = 550.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Wendigo Damage" = 20.0
+
+	[Mobs.Gazenbreacher]
+		#Default values: minecraft:darkness|600|0, spore:mycelium|600|1, minecraft:hunger|600|1
+		"Gazenbreacher debuffs" = ["minecraft:darkness|600|0", "spore:mycelium_ef|600|1", "minecraft:hunger|600|1"]
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gazenbreacher Damage" = 25.0
+		#Default 100
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Gazenbreacher Damage Cap , set to 0 to disable" = 3000.0
+		#Default values: minecraft:speed|600|0, minecraft:conduit_power|600|0, minecraft:resistance|600|1
+		"Gazenbreacher buffs" = ["minecraft:speed|600|0", "minecraft:conduit_power|600|0", "minecraft:resistance|600|1"]
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gazenbreacher Armor" = 28.0
+		#Default 350
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gazenbreacher Max health" = 2000.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gazenbreacher bile damage" = 16.0
+
+	[Mobs.Conductor]
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Conductor Max health" = 110.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Conductor Damage" = 12.0
+		#Default 3
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Conductor Armor" = 4.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Conductor Discharge Damage" = 12.0
+		#Default 2
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Conductor Arc Damage" = 4.0
+
+	[Mobs.Scent]
+		#Default 4000
+		"Scent life" = 1000
+		#Default 5
+		"The chance for the scent to spawn from a mob dying (1-100)" = 2
+		#Default true
+		"Should Scents have particles?" = true
+		#Default 300
+		"The average amount of time it will take for a mob to be summoned" = 500
+		#Default true
+		"Should Scents spawn?" = true
+		"Overcharged Scent buff effect list" = ["minecraft:regeneration", "minecraft:speed", "minecraft:health_boost", "minecraft:strength"]
+		#Default 5
+		"The max amount of Scents that can spawn in an area" = 2
+		"Mobs that can be summoned by the Scent" = ["spore:chemist", "spore:conductor", "spore:inebriater", "spore:gorgon", "spore:gargoyle", "spore:braurei", "spore:verva", "spore:umarmed", "spore:usurper", "spore:delusioner"]
+		#Default 4
+		"Overcharged Scent bonus kill points" = 4
+		#Default true
+		"Should scent summon entities?" = true
+
+	[Mobs.Nuckelave]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Nuckelave Armor" = 6.0
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Nuckelave Damage" = 8.0
+		#Default 45
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Nuckelave Max health" = 110.0
+
+	[Mobs.Jagdhund]
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Jagdhund Damage" = 12.0
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Jagdhund Max health" = 50.0
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Jagdhund Armor" = 2.0
+
+	[Mobs."Infected Hazmat"]
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Hazmat Max health" = 15.0
+		#Default 1
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Infected Hazmat Armor" = 3.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Hazmat Damage" = 6.0
+
+	[Mobs."Infected Vindicator"]
+		#Default 28
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Vindicator Max health" = 16.0
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Vindicator Armor" = 2.0
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Vindicator Damage" = 7.0
+
+	[Mobs.Hallucination]
+		#Default 10%
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"chance for a hallucination to spawn when the victim is mad" = 10.0
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The mental damage dealt by hallucinations" = 10.0
+
+	[Mobs.Reaper]
+		#Default 5
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Spit Damage Armor" = 5.0
+		#Default 80
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Reaper Max health" = 300.0
+		#Default 8
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Reaper Armor" = 10.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Reaper Damage" = 15.0
+
+	[Mobs.Inquisitor]
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Inquisitor Armor" = 24.0
+		#Default 60
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Inquisitor Max health" = 480.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Inquisitor Damage" = 16.0
+
+	[Mobs."Infected Witch"]
+		#Default 4
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Infected Witch Melee Damage" = 4.0
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Witch Max health" = 16.0
+		"Potions that are used to attack others , NOT effects" = ["minecraft:weakness", "minecraft:poison", "spore:mycelium_potion", "spore:marker_potion"]
+		#Default 60
+		#Range: > 1
+		"Sets the time before throwing a potion when attacking" = 60
+		#Default true
+		"Should Witches use Potions?" = true
+		"Potions that are used to buff infected , NOT effects" = ["minecraft:invisibility", "minecraft:swiftness", "minecraft:strength"]
+		#Default 40
+		#Range: > 1
+		"Sets the time before throwing a potion when buffing" = 40
+		#Default 1
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Infected Witch Armor" = 0.5
+
+	[Mobs.Stalker]
+		#Default 3
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Stalker Armor" = 1.5
+		#Default 55
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Stalker Max health" = 55.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Stalker Damage" = 16.0
+
+	[Mobs."Infected Player"]
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Infected Player Damage" = 4.0
+		#Default 21
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Infected Player Max health" = 14.0
+		#Default 2
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Infected Player Armor" = 1.0
+
+	[Mobs.Stahlmorder]
+		#Default 50
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Stahlmorder Damage Cap , set to 0 to disable" = 1500.0
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Stahlmorder Slap Damage" = 36.0
+		#Default values: minecraft:weakness|600|1 ,spore:mycelium|600|1 ,minecraft:slowness|600|1
+		"Stahlmorder debuffs" = ["minecraft:weakness|600|1", "spore:mycelium_ef|600|1", "minecraft:slowness|600|1"]
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Stahlmorder Kick Damage" = 24.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Stahlmorder Armor" = 34.0
+		#Default values: minecraft:speed|600|0 ,minecraft:strength|600|0 ,minecraft:jump_boost|600|1
+		"Stahlmorder buffs" = ["minecraft:speed|600|0", "minecraft:strength|600|0", "minecraft:jump_boost|600|1"]
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Stahlmorder Sword Damage" = 60.0
+		#Default 200
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Stahlmorder Max health" = 1800.0
+
+	[Mobs.Bioblob]
+		#Default 30
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Bioblob Max health" = 350.0
+		#Default 8
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Bioblob Armor" = 4.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Bioblob Damage" = 12.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Bioblob Ranged Damage" = 6.0
+
+	[Mobs.Leaper]
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Leaper Damage" = 12.0
+		#Default 40
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Leaper Max health" = 45.0
+		#Default 3
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Leaper Armor" = 3.0
+
+	[Mobs.Howler]
+		"Mobs that can be summoned by the Howler" = ["spore:inf_human", "spore:inf_villager", "spore:inf_pillager", "spore:knight"]
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Howler Armor" = 2.0
+		#Default 32
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Howler Max health" = 32.0
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Howler Damage" = 5.0
+		"Howler buff effect list" = ["minecraft:regeneration", "minecraft:speed", "minecraft:health_boost", "minecraft:strength", "minecraft:resistance"]
+
+	[Mobs."Infected Villager"]
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Villager Max health" = 16.0
+		#Default 1
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Infected Villager Armor" = 0.5
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Villager Damage" = 6.0
+
+	[Mobs.Verwahrung]
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verwahrung Max health" = 40.0
+		#Default 2
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verwahrung Armor" = 1.0
+		"Verwahrung summons" = ["spore:braiomil", "spore:knight", "spore:griefer", "spore:busser", "spore:scavenger", "spore:bloater", "spore:jagd", "spore:thorn", "spore:volatile", "spore:leaper", "spore:slasher", "spore:spitter", "spore:howler", "spore:stalker", "spore:brute", "spore:nuclea", "spore:scavenger", "spore:inf_vindicator", "spore:protector", "spore:mephitic", "spore:scamper", "spore:naiad"]
+		"Verwahrung buffs" = ["minecraft:speed", "minecraft:strength", "minecraft:regeneration"]
+
+	[Mobs.Howitzer]
+		#Default 100
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Howitzer Damage Cap , set to 0 to disable" = 2500.0
+		#Default values: minecraft:blindness|600|0, spore:mycelium|600|1, minecraft:slowness|600|1
+		"Howitzer debuffs" = ["minecraft:blindness|600|0", "spore:mycelium_ef|600|1", "minecraft:slowness|600|1"]
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Howitzer Armor" = 10.0
+		#Default values: minecraft:speed|600|0, minecraft:strength|600|0, minecraft:resistance|600|1
+		"Howitzer buffs" = ["minecraft:speed|600|0", "minecraft:strength|600|0", "minecraft:resistance|600|1"]
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Howitzer Damage" = 30.0
+		"Mobs that may spawn out of its dropped bombs" = ["spore:conductor", "spore:chemist", "spore:griefer", "spore:inquisitor", "spore:wendigo", "spore:grober", "spore:bloater", "spore:lacerator", "spore:hvindicator", "spore:protector", "spore:slasher", "spore:thorn", "spore:volatile"]
+		#Default 500
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Howitzer Max health" = 2800.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Howitzer Ranged Damage" = 20.0
+
+	[Mobs.Groberfub]
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Groberfub Armor" = 12.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Groberfub Damage" = 18.0
+		#Default 75
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Groberfub Max health" = 350.0
+
+	[Mobs.Sieger]
+		#Default 300
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Sieger Max health" = 2800.0
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Sieger Armor" = 20.0
+		#Default 70
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Sieger Damage Cap , set to 0 to disable" = 2000.0
+		#Default values: minecraft:wither ,spore:mycelium ,minecraft:weakness
+		"Sieger explosion ranged effects" = ["minecraft:wither", "spore:mycelium_ef", "minecraft:weakness"]
+		#Default 30
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Sieger Damage" = 30.0
+		#Default values: minecraft:speed|600|0 ,minecraft:strength|600|0 ,minecraft:resistance|600|1
+		"Sieger buffs" = ["minecraft:speed|600|0", "minecraft:strength|600|0", "minecraft:resistance|600|1"]
+		#Default values: minecraft:weakness|600|1 ,spore:mycelium|600|1 ,minecraft:slowness|600|1
+		"Sieger debuffs" = ["minecraft:weakness|600|1", "spore:mycelium_ef|600|1", "minecraft:slowness|600|1"]
+
+	[Mobs."Infected Pillager"]
+		#Default 2
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Pillager Armor" = 1.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Pillager Damage" = 6.0
+		#Default 1.6f
+		"Sets Infected Pillager Range Damage" = 1.6
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Pillager Max health" = 14.0
+
+	[Mobs.Brute]
+		#Default 70
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Brute Max health" = 100.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Brute Armor" = 7.5
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Brute Damage" = 10.0
+
+	[Mobs.Naiad]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Naiad Damage" = 12.0
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Naiad Max health" = 70.0
+		#Default 3
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Naiad Armor" = 4.0
+
+	[Mobs.Vervathorn]
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Vervathorn Damage" = 6.0
+		#Default 40
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Vervathorn Max health" = 100.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Vervathorn Armor" = 10.0
+
+	[Mobs.Specter]
+		#Default 70
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Specter Max health" = 350.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Specter Damage" = 10.0
+		#Default 8
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Specter Armor" = 12.0
+
+	[Mobs."Infected Evoker"]
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Evoker Damage" = 7.0
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Claw Damage" = 7.0
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Evoker Max health" = 35.0
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Evoker Armor" = 2.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Claw Max health" = 15.0
+		#Default 3
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Claw Armor" = 1.5
+
+	[Mobs.Bairn]
+		#Default 12
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Bairn Max health" = 12.0
+		#Default 1
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Bairn Armor" = 0.5
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Bairn Damage" = 4.0
+
+	[Mobs.Volatile]
+		"Buffs the Volatile might give to its target" = ["minecraft:poison", "minecraft:weakness", "minecraft:hunger", "spore:marker"]
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Volatile Max health" = 70.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Volatile Damage" = 6.0
+		"Buffs the Volatile might get when hurt" = ["minecraft:regeneration", "minecraft:speed", "minecraft:resistance", "minecraft:fire_resistance"]
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Volatile Armor" = 4.0
+
+	[Mobs.Verfalldrache]
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verfalldrache Sonic Damage" = 30.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verfalldrache Electrical Damage" = 55.0
+		#Default values: minecraft:weakness|600|1 ,spore:mycelium|600|1 ,minecraft:slowness|600|1
+		"Verfalldrache debuffs" = ["minecraft:weakness|600|1", "spore:mycelium_ef|600|1", "minecraft:slowness|600|1"]
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verfalldrache Damage" = 40.0
+		#Default 300
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verfalldrache Max health" = 1800.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verfalldrache Armor" = 16.0
+		#Default 50
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Verfalldrache Damage Cap , set to 0 to disable" = 1500.0
+		#Default values: minecraft:speed|600|0 ,minecraft:strength|600|0 ,minecraft:resistance|600|1
+		"Verfalldrache buffs" = ["minecraft:speed|600|0", "minecraft:strength|600|0", "minecraft:resistance|600|1"]
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verfalldrache Tar Damage" = 25.0
+
+	[Mobs."Infected Wandering Trader"]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Wandering Trader Damage" = 6.0
+		#Default 1
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Infected Wandering Trader Armor" = 0.5
+		#Default true
+		"Can the Infected Wandering Trader use Potions" = true
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Wandering Trader Max health" = 20.0
+
+	[Mobs.Gastgeber]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gastgeber Armor" = 15.0
+		#Default 600
+		#Range: > 1
+		"Seconds before Gastgeber moves from the area" = 60
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gastgeber Damage" = 14.0
+		#Default 25
+		#Range: > 1
+		"Infection Range" = 16
+		#Default 70
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gastgeber Max health" = 900.0
+		#Default 30
+		#Range: > 1
+		"Seconds before Gastgeber spreads foliage" = 30
+
+	[Mobs.Hivetumor]
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hivetumor Melee damage" = 20.0
+		#Default true
+		"Should the Hivetumor spread madness?" = true
+		#Hivetumor 50
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hivetumor Max health" = 4800.0
+		"Sentient Mobs targeted by the Hivetumor" = ["minecraft:villager", "minecraft:pillager", "guardvillagers:guard", "minecraft:evoker", "minecraft:vindicator", "recruits:recruit", "recruits:bowman", "recruits:recruit_shieldman", "recruits:nomad", "recruits:horseman", "roamers:roamer"]
+		#Default 128
+		#Range: > 1
+		"Sets the linking range" = 128
+		#Default 1200
+		#Range: > 1
+		"Time before it grows back into a hivemind" = 3600
+		"Mobs that the Hivetumor can summon to defend itself" = ["spore:mound", "spore:umarmed", "spore:usurper", "spore:braurei"]
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hivetumor Armor" = 10.0
+
+	[Mobs.Leviathan]
+		#Default values: minecraft:mining_fatigue|600|0, spore:mycelium|600|1, minecraft:hunger|600|1
+		"Leviathan debuffs" = ["minecraft:mining_fatigue|600|0", "spore:mycelium_ef|600|1", "minecraft:hunger|600|1"]
+		#Default 30
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Leviathan Damage" = 40.0
+		#Default 450
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Leviathan Max health" = 3000.0
+		#Default values: minecraft:wither ,spore:mycelium ,minecraft:weakness
+		"Leviathan explosion effects" = ["minecraft:wither", "spore:mycelium_ef", "minecraft:weakness"]
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Leviathan Armor" = 10.0
+		#Default 100
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Leviathan Damage Cap , set to 0 to disable" = 2600.0
+		#Default values: minecraft:speed|600|0, minecraft:conduit_power|600|0, minecraft:resistance|600|1
+		"Leviathan buffs" = ["minecraft:speed|600|0", "minecraft:conduit_power|600|0", "minecraft:resistance|600|1"]
+
+	[Mobs."Infected Husk"]
+		#Default 3
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Infected Husk Armor" = 1.5
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Husk Damage" = 6.0
+		#Default 21
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Husk Max health" = 18.0
+
+	[Mobs.Axtwerfer]
+		#Default 80
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Axtwerfer Max health" = 520.0
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Axtwerfer Armor" = 13.0
+		#Default 18
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Axtwerfer Damage" = 18.0
+		#Default 9
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Axtwerfer Ranged Damage" = 20.0
+
+	[Mobs.Vigil]
+		#The max wave of infected a vigil can summon
+		"Vigil max wave" = ["spore:gargoyle", "spore:gorgon", "spore:conductor", "spore:hvindicator", "spore:wendigo", "spore:hollen", "spore:grober"]
+		#The mixed wave of infected a vigil can summon
+		"Vigil mix wave" = ["spore:gargoyle", "spore:gorgon", "spore:volatile", "spore:mephitic", "spore:inebriater", "spore:chemist", "spore:conductor", "spore:hvindicator", "spore:wendigo"]
+		#Default 60
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Vigil Max health" = 60.0
+		#The base wave of infected a vigil can summon
+		"Vigil min wave" = ["spore:gargoyle", "spore:inebriater", "spore:chemist", "spore:inf_witch", "spore:inf_pillager", "spore:inf_vindicator"]
+		#Default 15
+		#Range: > 1
+		"Sets the maximum size of the wave" = 15
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Vigil Armor" = 2.5
+
+	[Mobs.Vanguard]
+		#Default 12
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Vanguard Damage" = 18.0
+		#Default 8
+		#Range: > 2
+		"Sets The size of the Vanguard raid" = 48
+		#Default 8
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Vanguard Armor" = 4.0
+		"Raid Mobs , mob_id|value" = ["spore:hevoker|1", "spore:reaper|3", "spore:specter|1", "spore:wendigo|1", "spore:ogre|1", "spore:hvindicator|3", "spore:mephitic|3", "spore:volatile|4", "spore:gorgon|8", "spore:howler|5", "spore:stalker|8", "spore:brute|6", "spore:inf_evoker|15", "spore:inf_witch|18", "spore:inf_vindicator|35", "spore:inf_pillager|100"]
+		#Default 110
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Vanguard Max health" = 550.0
+		#Should a Vanguard load chunks on its way towards a village ?
+		"Default true" = false
+
+	[Mobs.Spitter]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Spitter Damage at long range" = 9.0
+		#Default 1
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Spitter Armor" = 1.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Spiter Max health" = 15.0
+		#Default 1
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Spitter Damage at close range" = 2.0
+
+	[Mobs.Delusioner]
+		#Default 2
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Delusioner Armor" = 1.0
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Delusioner Max health" = 105.0
+
+	[Mobs.Protector]
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Protector Damage" = 6.0
+		#Default 50
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Protector Max health" = 200.0
+		#Default 12
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Protector Armor" = 48.0
+
+[Elytron]
+	#Default 0
+	#Range: > 0
+	"Knockback Resistance" = 0
+	#Default 1
+	#Range: > 0
+	Toughness = 1
+	#Default 500
+	#Range: > 1
+	Durability = 500
+	#Default 5
+	#Range: > 1
+	Protection = 5
+
+["Plated Exoskeleton"]
+	#Default 1
+	#Range: > 0
+	"Armor Toughness" = 6.0
+	#Default 0
+	#Range: > 0
+	"Armor Knockback Resistance" = 1.0
+
+	["Plated Exoskeleton".Helmet]
+		#Default 4
+		#Range: > 1
+		"Helmet Protection" = 5
+		#Default 350
+		#Range: > 1
+		"Helmet Durability" = 450
+
+	["Plated Exoskeleton".Leggings]
+		#Default 6
+		#Range: > 1
+		"Leggings Protection" = 8
+		#Default 400
+		#Range: > 1
+		"Leggings Durability" = 500
+
+	["Plated Exoskeleton".Boots]
+		#Default 350
+		#Range: > 1
+		"Boots Durability" = 450
+		#Default 3
+		#Range: > 1
+		"Boots Protection" = 5
+
+	["Plated Exoskeleton".Chestplate]
+		#Default 8
+		#Range: > 1
+		"Chestplate Protection" = 10
+		#Default 500
+		#Range: > 1
+		"Chestplate Durability" = 600
+
+["Horse Armor"]
+	#Default 8
+	#Range: > 0
+	"Flesh Horse Armor Protection" = 8
+	#Default 12
+	#Range: > 0
+	"Plated Horse Armor Protection" = 12
+	#Default 20
+	#Range: > 0
+	"Living Horse Armor Protection" = 20
+
+["Living Exoskeleton"]
+	#Default 1
+	#Range: > 0
+	"Armor Toughness" = 7.0
+	#Default 1
+	#Range: > 0
+	"Armor Knockback Resistance" = 2.0
+
+	["Living Exoskeleton".Helmet]
+		#Default 4
+		#Range: > 1
+		"Helmet Protection" = 7
+		#Default 350
+		#Range: > 1
+		"Helmet Durability" = 350
+
+	["Living Exoskeleton".Leggings]
+		#Default 9
+		#Range: > 1
+		"Leggings Protection" = 10
+		#Default 400
+		#Range: > 1
+		"Leggings Durability" = 400
+
+	["Living Exoskeleton".Boots]
+		#Default 350
+		#Range: > 1
+		"Boots Durability" = 350
+		#Default 4
+		#Range: > 1
+		"Boots Protection" = 7
+
+	["Living Exoskeleton".Chestplate]
+		#Default 10
+		#Range: > 1
+		"Chestplate Protection" = 12
+		#Default 500
+		#Range: > 1
+		"Chestplate Durability" = 500
+
+["Griefing Parameters"]
+	"The block breaking hardness of calamities" = 10
+	"The block breaking hardness of experiments" = 5
+	"The block breaking hardness of hyper evolveds" = 6
+
+["Weapons and Tools OwO"]
+
+	["Weapons and Tools OwO".Crossbow]
+		#Default 350
+		"Crossbow Durability" = 350
+		#Default 1.0
+		"Crossbow Range Damage Modifier" = 1.5
+
+	["Weapons and Tools OwO".Shield]
+		#Default 1000
+		Durability = 1000
+		#Default 5
+		#Range: > 1
+		Damage = 8
+
+	["Weapons and Tools OwO".Scythe]
+		#Default 750
+		Durability = 750
+		#Default 10
+		#Range: > 1
+		Damage = 15
+
+	["Weapons and Tools OwO".PSI]
+		#Default 25
+		"Max charge" = 25
+		#Default 3
+		#Range: > 1
+		"Damage Multiplier" = 3
+		#Default 300
+		Durability = 300
+		#Default 6
+		#Range: > 1
+		Damage = 9
+
+	["Weapons and Tools OwO".Pickaxe]
+		#Default 1000
+		Durability = 1000
+		#Default 9
+		#Range: > 1
+		Damage = 14
+
+	["Weapons and Tools OwO".BattleAxe]
+		#Default 750
+		Durability = 750
+		#Default 15
+		#Range: > 1
+		Damage = 23
+
+	["Weapons and Tools OwO".Bow]
+		#Default 350
+		"Bow Durability" = 350
+		#Default 5
+		#Range: > 1
+		Damage = 8
+		#Default 1.0
+		"Bow Range Damage Modifier" = 1.5
+
+	["Weapons and Tools OwO".Chakram]
+		#Default 600
+		Durability = 600
+		#Default 10
+		#Range: > 1
+		Damage = 15
+
+	["Weapons and Tools OwO".Rapier]
+		#Default 750
+		Durability = 750
+		#Default 9
+		#Range: > 1
+		Damage = 14
+
+	["Weapons and Tools OwO".Halberd]
+		#Default 750
+		Durability = 750
+		#Default 11
+		#Range: > 1
+		Damage = 17
+
+	["Weapons and Tools OwO".Maul]
+		#Default 1000
+		Durability = 1000
+		#Default 9
+		#Range: > 1
+		Damage = 14
+
+	["Weapons and Tools OwO".Sickle]
+		#Default 600
+		Durability = 600
+		#Default 9
+		#Range: > 1
+		Damage = 14
+
+	["Weapons and Tools OwO"."Syringe Gun"]
+		#Default 300
+		Durability = 300
+		#Default 5
+		#Range: > 1
+		Damage = 8
+
+	["Weapons and Tools OwO"."Weapon Agents data"]
+		#Toughness increase 3
+		#Range: > 0
+		"Toughness increase 3" = 3
+		#Enchantability increase 6
+		#Range: > 1
+		"Enchantability increase 6" = 6
+		#Protection increase 30%
+		#Range: > 2
+		"Protection increase 30%" = 30
+		#Damage increase 40%
+		#Range: > 2
+		"Damage increase 40%" = 40
+		#Durability increase 60%
+		#Range: > 2
+		"Durability increase 60%" = 60
+
+	["Weapons and Tools OwO".Knife]
+		#Default 250
+		Durability = 250
+		#Default 6
+		#Range: > 1
+		Damage = 9
+
+	["Weapons and Tools OwO".Mace]
+		#Default 600
+		Durability = 600
+		#Default 14
+		#Range: > 1
+		Damage = 21
+
+	["Weapons and Tools OwO"."Combat Shovel"]
+		#Default 1000
+		Durability = 1000
+		#Default 9
+		#Range: > 1
+		Damage = 14
+
+	["Weapons and Tools OwO".Cleaver]
+		#Default 750
+		Durability = 750
+		Decapitation = ["minecraft:skeleton|minecraft:skeleton_skull", "minecraft:wither_skeleton|minecraft:wither_skeleton_skull", "minecraft:zombie|minecraft:zombie_head", "minecraft:creeper|minecraft:creeper_head", "minecraft:piglin|minecraft:piglin_head"]
+		#Default 14
+		#Range: > 1
+		Damage = 21
+
+	["Weapons and Tools OwO".GreatSword]
+		#Default 2
+		#Range: > 1
+		Toughness = 2
+		#Default 8
+		#Range: > 1
+		Armor = 8
+		#Default 750
+		Durability = 750
+		#Default 12
+		#Range: > 1
+		Damage = 18
+
+	["Weapons and Tools OwO".Saber]
+		#Default 750
+		Durability = 750
+		#Default 10
+		#Range: > 1
+		Damage = 15
+
+	["Weapons and Tools OwO"."Gas Masks"]
+		"Gas masks" = ["mekanism:scuba_mask", "createbigcannons:gas_mask", "spore:gas_mask", "spore:inf_up_helmet", "spore:living_helmet", "spore:inf_helmet", "alexscaves:hazmat_mask", "mekanism:mekasuit_helmet", "alexscaves:diving_helmet", "create:copper_diving_helmet", "create:netherite_diving_helmet"]
+
+	["Weapons and Tools OwO".Spear]
+		#Default 600
+		Durability = 600
+		#Default 11
+		#Range: > 1
+		Damage = 17
+
+	["Weapons and Tools OwO".Reaver]
+		"Loot from basic evolved infected" = ["spore:claw_fragment|20", "spore:mutated_fiber|20", "spore:armor_fragment|22", "spore:tumor|10"]
+		"Loot from organoids" = ["spore:organoid_membrane|40", "spore:mutated_fiber|30", "spore:tumor|45"]
+		"Loot from basic hyper infected" = ["spore:claw_fragment|60", "spore:mutated_fiber|50", "spore:armor_fragment|15", "spore:tumor|35"]
+		#Default 300
+		#Range: > 1
+		Durability = 300
+		"Loot from calamities" = ["spore:claw_fragments|100", "spore:claw_fragment|100", "spore:mutated_fiber|100", "spore:tumor|100", "spore:armor_fragment|100"]
+		#Default 6
+		Damage = 9
+		"Loot from basic infected" = ["spore:claw_fragment|5", "spore:mutated_fiber|15", "minecraft:string|7"]
+

@@ -1,0 +1,9 @@
+{
+  "_说明": "TrueUUID 离线令牌兼容补丁（纯客户端）。当启动器（例如 HMCL 离线模式）给出的不是真正的 JWT 会话令牌时，本补丁会让 TrueUUID 客户端按“没有会话”上报，从而允许服务器按其离线策略处理。真正的 JWT 会话（微软正版 / 皮肤站 authlib-injector）完全不受影响。",
+  "_note": "Client-only TrueUUID offline-token patch. Non-JWT launcher placeholder tokens are reported as a missing session so TrueUUID's offline fallback can run; real JWT sessions are never modified.",
+  "enabled": true,
+  "mode": "placeholderLauncher",
+  "_mode说明": "placeholderLauncher = 仅当能判定本次是离线登录时介入（启动参数含未解析占位符，或启动器是 HMCL/PCL/TLauncher 这类带离线模式的启动器且令牌不是 JWT）（默认，影响面最小）；anyNonJwt = 任何非 JWT 令牌都按无会话上报；off = 关闭补丁",
+  "logDecisions": true,
+  "_logDecisions说明": "是否在日志里记录“介入了 / 未介入”的判定结果（不会记录令牌内容）"
+}

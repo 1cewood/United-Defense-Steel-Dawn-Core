@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "kubejs:acid_washed_raw_iron",
+    "material": "铁",
+    "stage": "酸洗粗矿",
+    "file": "assets/kubejs/textures/item/acid_washed_raw_iron.png",
+    "source": "mineral_ore_base.png",
+    "color": "#FFFFFF",
+    "brightness": 0.82
+  },
+  {
+    "id": "kubejs:enriched_raw_iron",
+    "material": "铁",
+    "stage": "富集粗矿",
+    "file": "assets/kubejs/textures/item/enriched_raw_iron.png",
+    "source": "mineral_ore_base.png",
+    "color": "#FFFFFF",
+    "brightness": 1.12
+  },
+  {
+    "id": "kubejs:aggregated_acid_washed_raw_iron",
+    "material": "铁",
+    "stage": "聚合酸洗粗矿",
+    "file": "assets/kubejs/textures/item/aggregated_acid_washed_raw_iron.png",
+    "source": "mineral_ore_base.png",
+    "color": "#FFFFFF",
+    "brightness": 0.96
+  },
+  {
+    "id": "kubejs:iron_cathode_intermediate",
+    "material": "铁",
+    "stage": "阴极中间物",
+    "file": "assets/kubejs/textures/item/iron_cathode_intermediate.png",
+    "source": "mineral_ore_base.png",
+    "color": "#FFFFFF",
+    "brightness": 0.7
+  },
+  {
+    "id": "kubejs:polymerized_iron_mineral_gel",
+    "material": "铁",
+    "stage": "聚合矿物凝胶",
+    "file": "assets/kubejs/textures/item/polymerized_iron_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#FFFFFF",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:electrolyzed_iron_mineral_gel",
+    "material": "铁",
+    "stage": "电解矿物凝胶",
+    "file": "assets/kubejs/textures/item/electrolyzed_iron_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#FFFFFF",
+    "brightness": 1.15
+  },
+  {
+    "id": "kubejs:water_washed_iron_cathode_cake",
+    "material": "铁",
+    "stage": "蒸馏水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/water_washed_iron_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#FFFFFF",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:polluted_iron_cathode_cake",
+    "material": "铁",
+    "stage": "污染阴极滤饼",
+    "file": "assets/kubejs/textures/item/polluted_iron_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#FFFFFF",
+    "brightness": 0.68
+  },
+  {
+    "id": "kubejs:hot_water_washed_iron_cathode_cake",
+    "material": "铁",
+    "stage": "热水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/hot_water_washed_iron_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#FFFFFF",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:deep_washed_iron_cathode_cake",
+    "material": "铁",
+    "stage": "深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/deep_washed_iron_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#FFFFFF",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:crushed_water_washed_iron_cathode_cake",
+    "material": "铁",
+    "stage": "粉碎水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_water_washed_iron_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#FFFFFF",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:crushed_deep_washed_iron_cathode_cake",
+    "material": "铁",
+    "stage": "粉碎深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_deep_washed_iron_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#FFFFFF",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:acid_washed_raw_copper",
+    "material": "铜",
+    "stage": "酸洗粗矿",
+    "file": "assets/kubejs/textures/item/acid_washed_raw_copper.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E07A4F",
+    "brightness": 0.82
+  },
+  {
+    "id": "kubejs:enriched_raw_copper",
+    "material": "铜",
+    "stage": "富集粗矿",
+    "file": "assets/kubejs/textures/item/enriched_raw_copper.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E07A4F",
+    "brightness": 1.12
+  },
+  {
+    "id": "kubejs:aggregated_acid_washed_raw_copper",
+    "material": "铜",
+    "stage": "聚合酸洗粗矿",
+    "file": "assets/kubejs/textures/item/aggregated_acid_washed_raw_copper.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E07A4F",
+    "brightness": 0.96
+  },
+  {
+    "id": "kubejs:copper_cathode_intermediate",
+    "material": "铜",
+    "stage": "阴极中间物",
+    "file": "assets/kubejs/textures/item/copper_cathode_intermediate.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E07A4F",
+    "brightness": 0.7
+  },
+  {
+    "id": "kubejs:polymerized_copper_mineral_gel",
+    "material": "铜",
+    "stage": "聚合矿物凝胶",
+    "file": "assets/kubejs/textures/item/polymerized_copper_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#E07A4F",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:electrolyzed_copper_mineral_gel",
+    "material": "铜",
+    "stage": "电解矿物凝胶",
+    "file": "assets/kubejs/textures/item/electrolyzed_copper_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#E07A4F",
+    "brightness": 1.15
+  },
+  {
+    "id": "kubejs:water_washed_copper_cathode_cake",
+    "material": "铜",
+    "stage": "蒸馏水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/water_washed_copper_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E07A4F",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:polluted_copper_cathode_cake",
+    "material": "铜",
+    "stage": "污染阴极滤饼",
+    "file": "assets/kubejs/textures/item/polluted_copper_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E07A4F",
+    "brightness": 0.68
+  },
+  {
+    "id": "kubejs:hot_water_washed_copper_cathode_cake",
+    "material": "铜",
+    "stage": "热水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/hot_water_washed_copper_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E07A4F",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:deep_washed_copper_cathode_cake",
+    "material": "铜",
+    "stage": "深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/deep_washed_copper_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E07A4F",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:crushed_water_washed_copper_cathode_cake",
+    "material": "铜",
+    "stage": "粉碎水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_water_washed_copper_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#E07A4F",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:crushed_deep_washed_copper_cathode_cake",
+    "material": "铜",
+    "stage": "粉碎深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_deep_washed_copper_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#E07A4F",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:acid_washed_raw_gold",
+    "material": "金",
+    "stage": "酸洗粗矿",
+    "file": "assets/kubejs/textures/item/acid_washed_raw_gold.png",
+    "source": "mineral_ore_base.png",
+    "color": "#FFE34D",
+    "brightness": 0.82
+  },
+  {
+    "id": "kubejs:enriched_raw_gold",
+    "material": "金",
+    "stage": "富集粗矿",
+    "file": "assets/kubejs/textures/item/enriched_raw_gold.png",
+    "source": "mineral_ore_base.png",
+    "color": "#FFE34D",
+    "brightness": 1.12
+  },
+  {
+    "id": "kubejs:aggregated_acid_washed_raw_gold",
+    "material": "金",
+    "stage": "聚合酸洗粗矿",
+    "file": "assets/kubejs/textures/item/aggregated_acid_washed_raw_gold.png",
+    "source": "mineral_ore_base.png",
+    "color": "#FFE34D",
+    "brightness": 0.96
+  },
+  {
+    "id": "kubejs:gold_cathode_intermediate",
+    "material": "金",
+    "stage": "阴极中间物",
+    "file": "assets/kubejs/textures/item/gold_cathode_intermediate.png",
+    "source": "mineral_ore_base.png",
+    "color": "#FFE34D",
+    "brightness": 0.7
+  },
+  {
+    "id": "kubejs:polymerized_gold_mineral_gel",
+    "material": "金",
+    "stage": "聚合矿物凝胶",
+    "file": "assets/kubejs/textures/item/polymerized_gold_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#FFE34D",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:electrolyzed_gold_mineral_gel",
+    "material": "金",
+    "stage": "电解矿物凝胶",
+    "file": "assets/kubejs/textures/item/electrolyzed_gold_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#FFE34D",
+    "brightness": 1.15
+  },
+  {
+    "id": "kubejs:water_washed_gold_cathode_cake",
+    "material": "金",
+    "stage": "蒸馏水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/water_washed_gold_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#FFE34D",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:polluted_gold_cathode_cake",
+    "material": "金",
+    "stage": "污染阴极滤饼",
+    "file": "assets/kubejs/textures/item/polluted_gold_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#FFE34D",
+    "brightness": 0.68
+  },
+  {
+    "id": "kubejs:hot_water_washed_gold_cathode_cake",
+    "material": "金",
+    "stage": "热水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/hot_water_washed_gold_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#FFE34D",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:deep_washed_gold_cathode_cake",
+    "material": "金",
+    "stage": "深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/deep_washed_gold_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#FFE34D",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:crushed_water_washed_gold_cathode_cake",
+    "material": "金",
+    "stage": "粉碎水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_water_washed_gold_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#FFE34D",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:crushed_deep_washed_gold_cathode_cake",
+    "material": "金",
+    "stage": "粉碎深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_deep_washed_gold_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#FFE34D",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:acid_washed_raw_osmium",
+    "material": "锇",
+    "stage": "酸洗粗矿",
+    "file": "assets/kubejs/textures/item/acid_washed_raw_osmium.png",
+    "source": "mineral_ore_base.png",
+    "color": "#BFD6E8",
+    "brightness": 0.82
+  },
+  {
+    "id": "kubejs:enriched_raw_osmium",
+    "material": "锇",
+    "stage": "富集粗矿",
+    "file": "assets/kubejs/textures/item/enriched_raw_osmium.png",
+    "source": "mineral_ore_base.png",
+    "color": "#BFD6E8",
+    "brightness": 1.12
+  },
+  {
+    "id": "kubejs:aggregated_acid_washed_raw_osmium",
+    "material": "锇",
+    "stage": "聚合酸洗粗矿",
+    "file": "assets/kubejs/textures/item/aggregated_acid_washed_raw_osmium.png",
+    "source": "mineral_ore_base.png",
+    "color": "#BFD6E8",
+    "brightness": 0.96
+  },
+  {
+    "id": "kubejs:osmium_cathode_intermediate",
+    "material": "锇",
+    "stage": "阴极中间物",
+    "file": "assets/kubejs/textures/item/osmium_cathode_intermediate.png",
+    "source": "mineral_ore_base.png",
+    "color": "#BFD6E8",
+    "brightness": 0.7
+  },
+  {
+    "id": "kubejs:polymerized_osmium_mineral_gel",
+    "material": "锇",
+    "stage": "聚合矿物凝胶",
+    "file": "assets/kubejs/textures/item/polymerized_osmium_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#BFD6E8",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:electrolyzed_osmium_mineral_gel",
+    "material": "锇",
+    "stage": "电解矿物凝胶",
+    "file": "assets/kubejs/textures/item/electrolyzed_osmium_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#BFD6E8",
+    "brightness": 1.15
+  },
+  {
+    "id": "kubejs:water_washed_osmium_cathode_cake",
+    "material": "锇",
+    "stage": "蒸馏水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/water_washed_osmium_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#BFD6E8",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:polluted_osmium_cathode_cake",
+    "material": "锇",
+    "stage": "污染阴极滤饼",
+    "file": "assets/kubejs/textures/item/polluted_osmium_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#BFD6E8",
+    "brightness": 0.68
+  },
+  {
+    "id": "kubejs:hot_water_washed_osmium_cathode_cake",
+    "material": "锇",
+    "stage": "热水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/hot_water_washed_osmium_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#BFD6E8",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:deep_washed_osmium_cathode_cake",
+    "material": "锇",
+    "stage": "深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/deep_washed_osmium_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#BFD6E8",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:crushed_water_washed_osmium_cathode_cake",
+    "material": "锇",
+    "stage": "粉碎水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_water_washed_osmium_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#BFD6E8",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:crushed_deep_washed_osmium_cathode_cake",
+    "material": "锇",
+    "stage": "粉碎深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_deep_washed_osmium_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#BFD6E8",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:acid_washed_raw_tin",
+    "material": "锡",
+    "stage": "酸洗粗矿",
+    "file": "assets/kubejs/textures/item/acid_washed_raw_tin.png",
+    "source": "mineral_ore_base.png",
+    "color": "#D8DCE0",
+    "brightness": 0.82
+  },
+  {
+    "id": "kubejs:enriched_raw_tin",
+    "material": "锡",
+    "stage": "富集粗矿",
+    "file": "assets/kubejs/textures/item/enriched_raw_tin.png",
+    "source": "mineral_ore_base.png",
+    "color": "#D8DCE0",
+    "brightness": 1.12
+  },
+  {
+    "id": "kubejs:aggregated_acid_washed_raw_tin",
+    "material": "锡",
+    "stage": "聚合酸洗粗矿",
+    "file": "assets/kubejs/textures/item/aggregated_acid_washed_raw_tin.png",
+    "source": "mineral_ore_base.png",
+    "color": "#D8DCE0",
+    "brightness": 0.96
+  },
+  {
+    "id": "kubejs:tin_cathode_intermediate",
+    "material": "锡",
+    "stage": "阴极中间物",
+    "file": "assets/kubejs/textures/item/tin_cathode_intermediate.png",
+    "source": "mineral_ore_base.png",
+    "color": "#D8DCE0",
+    "brightness": 0.7
+  },
+  {
+    "id": "kubejs:polymerized_tin_mineral_gel",
+    "material": "锡",
+    "stage": "聚合矿物凝胶",
+    "file": "assets/kubejs/textures/item/polymerized_tin_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#D8DCE0",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:electrolyzed_tin_mineral_gel",
+    "material": "锡",
+    "stage": "电解矿物凝胶",
+    "file": "assets/kubejs/textures/item/electrolyzed_tin_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#D8DCE0",
+    "brightness": 1.15
+  },
+  {
+    "id": "kubejs:water_washed_tin_cathode_cake",
+    "material": "锡",
+    "stage": "蒸馏水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/water_washed_tin_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#D8DCE0",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:polluted_tin_cathode_cake",
+    "material": "锡",
+    "stage": "污染阴极滤饼",
+    "file": "assets/kubejs/textures/item/polluted_tin_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#D8DCE0",
+    "brightness": 0.68
+  },
+  {
+    "id": "kubejs:hot_water_washed_tin_cathode_cake",
+    "material": "锡",
+    "stage": "热水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/hot_water_washed_tin_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#D8DCE0",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:deep_washed_tin_cathode_cake",
+    "material": "锡",
+    "stage": "深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/deep_washed_tin_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#D8DCE0",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:crushed_water_washed_tin_cathode_cake",
+    "material": "锡",
+    "stage": "粉碎水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_water_washed_tin_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#D8DCE0",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:crushed_deep_washed_tin_cathode_cake",
+    "material": "锡",
+    "stage": "粉碎深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_deep_washed_tin_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#D8DCE0",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:acid_washed_raw_lead",
+    "material": "铅",
+    "stage": "酸洗粗矿",
+    "file": "assets/kubejs/textures/item/acid_washed_raw_lead.png",
+    "source": "mineral_ore_base.png",
+    "color": "#6E6E80",
+    "brightness": 0.82
+  },
+  {
+    "id": "kubejs:enriched_raw_lead",
+    "material": "铅",
+    "stage": "富集粗矿",
+    "file": "assets/kubejs/textures/item/enriched_raw_lead.png",
+    "source": "mineral_ore_base.png",
+    "color": "#6E6E80",
+    "brightness": 1.12
+  },
+  {
+    "id": "kubejs:aggregated_acid_washed_raw_lead",
+    "material": "铅",
+    "stage": "聚合酸洗粗矿",
+    "file": "assets/kubejs/textures/item/aggregated_acid_washed_raw_lead.png",
+    "source": "mineral_ore_base.png",
+    "color": "#6E6E80",
+    "brightness": 0.96
+  },
+  {
+    "id": "kubejs:lead_cathode_intermediate",
+    "material": "铅",
+    "stage": "阴极中间物",
+    "file": "assets/kubejs/textures/item/lead_cathode_intermediate.png",
+    "source": "mineral_ore_base.png",
+    "color": "#6E6E80",
+    "brightness": 0.7
+  },
+  {
+    "id": "kubejs:polymerized_lead_mineral_gel",
+    "material": "铅",
+    "stage": "聚合矿物凝胶",
+    "file": "assets/kubejs/textures/item/polymerized_lead_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#6E6E80",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:electrolyzed_lead_mineral_gel",
+    "material": "铅",
+    "stage": "电解矿物凝胶",
+    "file": "assets/kubejs/textures/item/electrolyzed_lead_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#6E6E80",
+    "brightness": 1.15
+  },
+  {
+    "id": "kubejs:water_washed_lead_cathode_cake",
+    "material": "铅",
+    "stage": "蒸馏水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/water_washed_lead_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#6E6E80",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:polluted_lead_cathode_cake",
+    "material": "铅",
+    "stage": "污染阴极滤饼",
+    "file": "assets/kubejs/textures/item/polluted_lead_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#6E6E80",
+    "brightness": 0.68
+  },
+  {
+    "id": "kubejs:hot_water_washed_lead_cathode_cake",
+    "material": "铅",
+    "stage": "热水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/hot_water_washed_lead_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#6E6E80",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:deep_washed_lead_cathode_cake",
+    "material": "铅",
+    "stage": "深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/deep_washed_lead_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#6E6E80",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:crushed_water_washed_lead_cathode_cake",
+    "material": "铅",
+    "stage": "粉碎水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_water_washed_lead_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#6E6E80",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:crushed_deep_washed_lead_cathode_cake",
+    "material": "铅",
+    "stage": "粉碎深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_deep_washed_lead_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#6E6E80",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:acid_washed_raw_uranium",
+    "material": "铀",
+    "stage": "酸洗粗矿",
+    "file": "assets/kubejs/textures/item/acid_washed_raw_uranium.png",
+    "source": "mineral_ore_base.png",
+    "color": "#3FA33F",
+    "brightness": 0.82
+  },
+  {
+    "id": "kubejs:enriched_raw_uranium",
+    "material": "铀",
+    "stage": "富集粗矿",
+    "file": "assets/kubejs/textures/item/enriched_raw_uranium.png",
+    "source": "mineral_ore_base.png",
+    "color": "#3FA33F",
+    "brightness": 1.12
+  },
+  {
+    "id": "kubejs:aggregated_acid_washed_raw_uranium",
+    "material": "铀",
+    "stage": "聚合酸洗粗矿",
+    "file": "assets/kubejs/textures/item/aggregated_acid_washed_raw_uranium.png",
+    "source": "mineral_ore_base.png",
+    "color": "#3FA33F",
+    "brightness": 0.96
+  },
+  {
+    "id": "kubejs:uranium_cathode_intermediate",
+    "material": "铀",
+    "stage": "阴极中间物",
+    "file": "assets/kubejs/textures/item/uranium_cathode_intermediate.png",
+    "source": "mineral_ore_base.png",
+    "color": "#3FA33F",
+    "brightness": 0.7
+  },
+  {
+    "id": "kubejs:polymerized_uranium_mineral_gel",
+    "material": "铀",
+    "stage": "聚合矿物凝胶",
+    "file": "assets/kubejs/textures/item/polymerized_uranium_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#3FA33F",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:electrolyzed_uranium_mineral_gel",
+    "material": "铀",
+    "stage": "电解矿物凝胶",
+    "file": "assets/kubejs/textures/item/electrolyzed_uranium_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#3FA33F",
+    "brightness": 1.15
+  },
+  {
+    "id": "kubejs:water_washed_uranium_cathode_cake",
+    "material": "铀",
+    "stage": "蒸馏水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/water_washed_uranium_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#3FA33F",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:polluted_uranium_cathode_cake",
+    "material": "铀",
+    "stage": "污染阴极滤饼",
+    "file": "assets/kubejs/textures/item/polluted_uranium_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#3FA33F",
+    "brightness": 0.68
+  },
+  {
+    "id": "kubejs:hot_water_washed_uranium_cathode_cake",
+    "material": "铀",
+    "stage": "热水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/hot_water_washed_uranium_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#3FA33F",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:deep_washed_uranium_cathode_cake",
+    "material": "铀",
+    "stage": "深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/deep_washed_uranium_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#3FA33F",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:crushed_water_washed_uranium_cathode_cake",
+    "material": "铀",
+    "stage": "粉碎水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_water_washed_uranium_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#3FA33F",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:crushed_deep_washed_uranium_cathode_cake",
+    "material": "铀",
+    "stage": "粉碎深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_deep_washed_uranium_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#3FA33F",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:acid_washed_raw_aluminum",
+    "material": "铝",
+    "stage": "酸洗粗矿",
+    "file": "assets/kubejs/textures/item/acid_washed_raw_aluminum.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E3E7EA",
+    "brightness": 0.82
+  },
+  {
+    "id": "kubejs:enriched_raw_aluminum",
+    "material": "铝",
+    "stage": "富集粗矿",
+    "file": "assets/kubejs/textures/item/enriched_raw_aluminum.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E3E7EA",
+    "brightness": 1.12
+  },
+  {
+    "id": "kubejs:aggregated_acid_washed_raw_aluminum",
+    "material": "铝",
+    "stage": "聚合酸洗粗矿",
+    "file": "assets/kubejs/textures/item/aggregated_acid_washed_raw_aluminum.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E3E7EA",
+    "brightness": 0.96
+  },
+  {
+    "id": "kubejs:aluminum_cathode_intermediate",
+    "material": "铝",
+    "stage": "阴极中间物",
+    "file": "assets/kubejs/textures/item/aluminum_cathode_intermediate.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E3E7EA",
+    "brightness": 0.7
+  },
+  {
+    "id": "kubejs:polymerized_aluminum_mineral_gel",
+    "material": "铝",
+    "stage": "聚合矿物凝胶",
+    "file": "assets/kubejs/textures/item/polymerized_aluminum_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#E3E7EA",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:electrolyzed_aluminum_mineral_gel",
+    "material": "铝",
+    "stage": "电解矿物凝胶",
+    "file": "assets/kubejs/textures/item/electrolyzed_aluminum_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#E3E7EA",
+    "brightness": 1.15
+  },
+  {
+    "id": "kubejs:water_washed_aluminum_cathode_cake",
+    "material": "铝",
+    "stage": "蒸馏水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/water_washed_aluminum_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E3E7EA",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:polluted_aluminum_cathode_cake",
+    "material": "铝",
+    "stage": "污染阴极滤饼",
+    "file": "assets/kubejs/textures/item/polluted_aluminum_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E3E7EA",
+    "brightness": 0.68
+  },
+  {
+    "id": "kubejs:hot_water_washed_aluminum_cathode_cake",
+    "material": "铝",
+    "stage": "热水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/hot_water_washed_aluminum_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E3E7EA",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:deep_washed_aluminum_cathode_cake",
+    "material": "铝",
+    "stage": "深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/deep_washed_aluminum_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E3E7EA",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:crushed_water_washed_aluminum_cathode_cake",
+    "material": "铝",
+    "stage": "粉碎水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_water_washed_aluminum_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#E3E7EA",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:crushed_deep_washed_aluminum_cathode_cake",
+    "material": "铝",
+    "stage": "粉碎深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_deep_washed_aluminum_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#E3E7EA",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:acid_washed_raw_zinc",
+    "material": "锌",
+    "stage": "酸洗粗矿",
+    "file": "assets/kubejs/textures/item/acid_washed_raw_zinc.png",
+    "source": "mineral_ore_base.png",
+    "color": "#C9D3CE",
+    "brightness": 0.82
+  },
+  {
+    "id": "kubejs:enriched_raw_zinc",
+    "material": "锌",
+    "stage": "富集粗矿",
+    "file": "assets/kubejs/textures/item/enriched_raw_zinc.png",
+    "source": "mineral_ore_base.png",
+    "color": "#C9D3CE",
+    "brightness": 1.12
+  },
+  {
+    "id": "kubejs:aggregated_acid_washed_raw_zinc",
+    "material": "锌",
+    "stage": "聚合酸洗粗矿",
+    "file": "assets/kubejs/textures/item/aggregated_acid_washed_raw_zinc.png",
+    "source": "mineral_ore_base.png",
+    "color": "#C9D3CE",
+    "brightness": 0.96
+  },
+  {
+    "id": "kubejs:zinc_cathode_intermediate",
+    "material": "锌",
+    "stage": "阴极中间物",
+    "file": "assets/kubejs/textures/item/zinc_cathode_intermediate.png",
+    "source": "mineral_ore_base.png",
+    "color": "#C9D3CE",
+    "brightness": 0.7
+  },
+  {
+    "id": "kubejs:polymerized_zinc_mineral_gel",
+    "material": "锌",
+    "stage": "聚合矿物凝胶",
+    "file": "assets/kubejs/textures/item/polymerized_zinc_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#C9D3CE",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:electrolyzed_zinc_mineral_gel",
+    "material": "锌",
+    "stage": "电解矿物凝胶",
+    "file": "assets/kubejs/textures/item/electrolyzed_zinc_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#C9D3CE",
+    "brightness": 1.15
+  },
+  {
+    "id": "kubejs:water_washed_zinc_cathode_cake",
+    "material": "锌",
+    "stage": "蒸馏水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/water_washed_zinc_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#C9D3CE",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:polluted_zinc_cathode_cake",
+    "material": "锌",
+    "stage": "污染阴极滤饼",
+    "file": "assets/kubejs/textures/item/polluted_zinc_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#C9D3CE",
+    "brightness": 0.68
+  },
+  {
+    "id": "kubejs:hot_water_washed_zinc_cathode_cake",
+    "material": "锌",
+    "stage": "热水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/hot_water_washed_zinc_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#C9D3CE",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:deep_washed_zinc_cathode_cake",
+    "material": "锌",
+    "stage": "深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/deep_washed_zinc_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#C9D3CE",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:crushed_water_washed_zinc_cathode_cake",
+    "material": "锌",
+    "stage": "粉碎水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_water_washed_zinc_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#C9D3CE",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:crushed_deep_washed_zinc_cathode_cake",
+    "material": "锌",
+    "stage": "粉碎深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_deep_washed_zinc_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#C9D3CE",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:acid_washed_raw_nickel",
+    "material": "镍",
+    "stage": "酸洗粗矿",
+    "file": "assets/kubejs/textures/item/acid_washed_raw_nickel.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E0E4C0",
+    "brightness": 0.82
+  },
+  {
+    "id": "kubejs:enriched_raw_nickel",
+    "material": "镍",
+    "stage": "富集粗矿",
+    "file": "assets/kubejs/textures/item/enriched_raw_nickel.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E0E4C0",
+    "brightness": 1.12
+  },
+  {
+    "id": "kubejs:aggregated_acid_washed_raw_nickel",
+    "material": "镍",
+    "stage": "聚合酸洗粗矿",
+    "file": "assets/kubejs/textures/item/aggregated_acid_washed_raw_nickel.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E0E4C0",
+    "brightness": 0.96
+  },
+  {
+    "id": "kubejs:nickel_cathode_intermediate",
+    "material": "镍",
+    "stage": "阴极中间物",
+    "file": "assets/kubejs/textures/item/nickel_cathode_intermediate.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E0E4C0",
+    "brightness": 0.7
+  },
+  {
+    "id": "kubejs:polymerized_nickel_mineral_gel",
+    "material": "镍",
+    "stage": "聚合矿物凝胶",
+    "file": "assets/kubejs/textures/item/polymerized_nickel_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#E0E4C0",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:electrolyzed_nickel_mineral_gel",
+    "material": "镍",
+    "stage": "电解矿物凝胶",
+    "file": "assets/kubejs/textures/item/electrolyzed_nickel_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#E0E4C0",
+    "brightness": 1.15
+  },
+  {
+    "id": "kubejs:water_washed_nickel_cathode_cake",
+    "material": "镍",
+    "stage": "蒸馏水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/water_washed_nickel_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E0E4C0",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:polluted_nickel_cathode_cake",
+    "material": "镍",
+    "stage": "污染阴极滤饼",
+    "file": "assets/kubejs/textures/item/polluted_nickel_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E0E4C0",
+    "brightness": 0.68
+  },
+  {
+    "id": "kubejs:hot_water_washed_nickel_cathode_cake",
+    "material": "镍",
+    "stage": "热水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/hot_water_washed_nickel_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E0E4C0",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:deep_washed_nickel_cathode_cake",
+    "material": "镍",
+    "stage": "深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/deep_washed_nickel_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E0E4C0",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:crushed_water_washed_nickel_cathode_cake",
+    "material": "镍",
+    "stage": "粉碎水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_water_washed_nickel_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#E0E4C0",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:crushed_deep_washed_nickel_cathode_cake",
+    "material": "镍",
+    "stage": "粉碎深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_deep_washed_nickel_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#E0E4C0",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:acid_washed_raw_titanium",
+    "material": "钛",
+    "stage": "酸洗粗矿",
+    "file": "assets/kubejs/textures/item/acid_washed_raw_titanium.png",
+    "source": "mineral_ore_base.png",
+    "color": "#B8AEC8",
+    "brightness": 0.82
+  },
+  {
+    "id": "kubejs:enriched_raw_titanium",
+    "material": "钛",
+    "stage": "富集粗矿",
+    "file": "assets/kubejs/textures/item/enriched_raw_titanium.png",
+    "source": "mineral_ore_base.png",
+    "color": "#B8AEC8",
+    "brightness": 1.12
+  },
+  {
+    "id": "kubejs:aggregated_acid_washed_raw_titanium",
+    "material": "钛",
+    "stage": "聚合酸洗粗矿",
+    "file": "assets/kubejs/textures/item/aggregated_acid_washed_raw_titanium.png",
+    "source": "mineral_ore_base.png",
+    "color": "#B8AEC8",
+    "brightness": 0.96
+  },
+  {
+    "id": "kubejs:titanium_cathode_intermediate",
+    "material": "钛",
+    "stage": "阴极中间物",
+    "file": "assets/kubejs/textures/item/titanium_cathode_intermediate.png",
+    "source": "mineral_ore_base.png",
+    "color": "#B8AEC8",
+    "brightness": 0.7
+  },
+  {
+    "id": "kubejs:polymerized_titanium_mineral_gel",
+    "material": "钛",
+    "stage": "聚合矿物凝胶",
+    "file": "assets/kubejs/textures/item/polymerized_titanium_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#B8AEC8",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:electrolyzed_titanium_mineral_gel",
+    "material": "钛",
+    "stage": "电解矿物凝胶",
+    "file": "assets/kubejs/textures/item/electrolyzed_titanium_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#B8AEC8",
+    "brightness": 1.15
+  },
+  {
+    "id": "kubejs:water_washed_titanium_cathode_cake",
+    "material": "钛",
+    "stage": "蒸馏水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/water_washed_titanium_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#B8AEC8",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:polluted_titanium_cathode_cake",
+    "material": "钛",
+    "stage": "污染阴极滤饼",
+    "file": "assets/kubejs/textures/item/polluted_titanium_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#B8AEC8",
+    "brightness": 0.68
+  },
+  {
+    "id": "kubejs:hot_water_washed_titanium_cathode_cake",
+    "material": "钛",
+    "stage": "热水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/hot_water_washed_titanium_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#B8AEC8",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:deep_washed_titanium_cathode_cake",
+    "material": "钛",
+    "stage": "深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/deep_washed_titanium_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#B8AEC8",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:crushed_water_washed_titanium_cathode_cake",
+    "material": "钛",
+    "stage": "粉碎水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_water_washed_titanium_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#B8AEC8",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:crushed_deep_washed_titanium_cathode_cake",
+    "material": "钛",
+    "stage": "粉碎深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_deep_washed_titanium_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#B8AEC8",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:acid_washed_raw_silver",
+    "material": "银",
+    "stage": "酸洗粗矿",
+    "file": "assets/kubejs/textures/item/acid_washed_raw_silver.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E8E8EE",
+    "brightness": 0.82
+  },
+  {
+    "id": "kubejs:enriched_raw_silver",
+    "material": "银",
+    "stage": "富集粗矿",
+    "file": "assets/kubejs/textures/item/enriched_raw_silver.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E8E8EE",
+    "brightness": 1.12
+  },
+  {
+    "id": "kubejs:aggregated_acid_washed_raw_silver",
+    "material": "银",
+    "stage": "聚合酸洗粗矿",
+    "file": "assets/kubejs/textures/item/aggregated_acid_washed_raw_silver.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E8E8EE",
+    "brightness": 0.96
+  },
+  {
+    "id": "kubejs:silver_cathode_intermediate",
+    "material": "银",
+    "stage": "阴极中间物",
+    "file": "assets/kubejs/textures/item/silver_cathode_intermediate.png",
+    "source": "mineral_ore_base.png",
+    "color": "#E8E8EE",
+    "brightness": 0.7
+  },
+  {
+    "id": "kubejs:polymerized_silver_mineral_gel",
+    "material": "银",
+    "stage": "聚合矿物凝胶",
+    "file": "assets/kubejs/textures/item/polymerized_silver_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#E8E8EE",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:electrolyzed_silver_mineral_gel",
+    "material": "银",
+    "stage": "电解矿物凝胶",
+    "file": "assets/kubejs/textures/item/electrolyzed_silver_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#E8E8EE",
+    "brightness": 1.15
+  },
+  {
+    "id": "kubejs:water_washed_silver_cathode_cake",
+    "material": "银",
+    "stage": "蒸馏水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/water_washed_silver_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E8E8EE",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:polluted_silver_cathode_cake",
+    "material": "银",
+    "stage": "污染阴极滤饼",
+    "file": "assets/kubejs/textures/item/polluted_silver_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E8E8EE",
+    "brightness": 0.68
+  },
+  {
+    "id": "kubejs:hot_water_washed_silver_cathode_cake",
+    "material": "银",
+    "stage": "热水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/hot_water_washed_silver_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E8E8EE",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:deep_washed_silver_cathode_cake",
+    "material": "银",
+    "stage": "深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/deep_washed_silver_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#E8E8EE",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:crushed_water_washed_silver_cathode_cake",
+    "material": "银",
+    "stage": "粉碎水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_water_washed_silver_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#E8E8EE",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:crushed_deep_washed_silver_cathode_cake",
+    "material": "银",
+    "stage": "粉碎深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_deep_washed_silver_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#E8E8EE",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:acid_washed_raw_tungsten",
+    "material": "钨",
+    "stage": "酸洗粗矿",
+    "file": "assets/kubejs/textures/item/acid_washed_raw_tungsten.png",
+    "source": "mineral_ore_base.png",
+    "color": "#4A4A55",
+    "brightness": 0.82
+  },
+  {
+    "id": "kubejs:enriched_raw_tungsten",
+    "material": "钨",
+    "stage": "富集粗矿",
+    "file": "assets/kubejs/textures/item/enriched_raw_tungsten.png",
+    "source": "mineral_ore_base.png",
+    "color": "#4A4A55",
+    "brightness": 1.12
+  },
+  {
+    "id": "kubejs:aggregated_acid_washed_raw_tungsten",
+    "material": "钨",
+    "stage": "聚合酸洗粗矿",
+    "file": "assets/kubejs/textures/item/aggregated_acid_washed_raw_tungsten.png",
+    "source": "mineral_ore_base.png",
+    "color": "#4A4A55",
+    "brightness": 0.96
+  },
+  {
+    "id": "kubejs:tungsten_cathode_intermediate",
+    "material": "钨",
+    "stage": "阴极中间物",
+    "file": "assets/kubejs/textures/item/tungsten_cathode_intermediate.png",
+    "source": "mineral_ore_base.png",
+    "color": "#4A4A55",
+    "brightness": 0.7
+  },
+  {
+    "id": "kubejs:polymerized_tungsten_mineral_gel",
+    "material": "钨",
+    "stage": "聚合矿物凝胶",
+    "file": "assets/kubejs/textures/item/polymerized_tungsten_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#4A4A55",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:electrolyzed_tungsten_mineral_gel",
+    "material": "钨",
+    "stage": "电解矿物凝胶",
+    "file": "assets/kubejs/textures/item/electrolyzed_tungsten_mineral_gel.png",
+    "source": "mineral_gel_base.png",
+    "color": "#4A4A55",
+    "brightness": 1.15
+  },
+  {
+    "id": "kubejs:water_washed_tungsten_cathode_cake",
+    "material": "钨",
+    "stage": "蒸馏水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/water_washed_tungsten_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#4A4A55",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:polluted_tungsten_cathode_cake",
+    "material": "钨",
+    "stage": "污染阴极滤饼",
+    "file": "assets/kubejs/textures/item/polluted_tungsten_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#4A4A55",
+    "brightness": 0.68
+  },
+  {
+    "id": "kubejs:hot_water_washed_tungsten_cathode_cake",
+    "material": "钨",
+    "stage": "热水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/hot_water_washed_tungsten_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#4A4A55",
+    "brightness": 0.9
+  },
+  {
+    "id": "kubejs:deep_washed_tungsten_cathode_cake",
+    "material": "钨",
+    "stage": "深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/deep_washed_tungsten_cathode_cake.png",
+    "source": "cathode_cake_base.png",
+    "color": "#4A4A55",
+    "brightness": 1.18
+  },
+  {
+    "id": "kubejs:crushed_water_washed_tungsten_cathode_cake",
+    "material": "钨",
+    "stage": "粉碎水洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_water_washed_tungsten_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#4A4A55",
+    "brightness": 1.05
+  },
+  {
+    "id": "kubejs:crushed_deep_washed_tungsten_cathode_cake",
+    "material": "钨",
+    "stage": "粉碎深洗阴极滤饼",
+    "file": "assets/kubejs/textures/item/crushed_deep_washed_tungsten_cathode_cake.png",
+    "source": "cathode_powder_base.png",
+    "color": "#4A4A55",
+    "brightness": 1.18
+  }
+]

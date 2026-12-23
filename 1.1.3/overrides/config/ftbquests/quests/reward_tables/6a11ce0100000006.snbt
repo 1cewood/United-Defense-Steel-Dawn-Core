@@ -1,0 +1,13 @@
+{
+	id: "6A11CE0100000006"
+	loot_size: 1
+	order_index: 21
+	rewards: [
+		{ count: 3, item: "minecraft:glass_bottle" }
+		{ count: 3, item: "minecraft:bone_meal" }
+		{ count: 3, item: "minecraft:string" }
+		{ count: 4, item: "minecraft:paper" }
+		{ item: "minecraft:leather" }
+	]
+	title: "野外样本采集耗材"
+}

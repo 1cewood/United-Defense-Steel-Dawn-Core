@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "kubejs:pallet_iron_block",
+    "name": "一托盘铁块",
+    "file": "assets/kubejs/textures/item/pallet_iron_block.png",
+    "source": "铁.png",
+    "method": "provided",
+    "color": "#FFFFFF"
+  },
+  {
+    "id": "kubejs:pallet_gold_block",
+    "name": "一托盘金块",
+    "file": "assets/kubejs/textures/item/pallet_gold_block.png",
+    "source": "金.png",
+    "method": "provided",
+    "color": "#FFE34D"
+  },
+  {
+    "id": "kubejs:pallet_copper_block",
+    "name": "一托盘铜块",
+    "file": "assets/kubejs/textures/item/pallet_copper_block.png",
+    "source": "铜.png",
+    "method": "provided",
+    "color": "#E07A4F"
+  },
+  {
+    "id": "kubejs:pallet_diamond_block",
+    "name": "一托盘钻石块",
+    "file": "assets/kubejs/textures/item/pallet_diamond_block.png",
+    "source": "钻石.png",
+    "method": "provided",
+    "color": "#4AEDD9"
+  },
+  {
+    "id": "kubejs:pallet_emerald_block",
+    "name": "一托盘绿宝石块",
+    "file": "assets/kubejs/textures/item/pallet_emerald_block.png",
+    "source": "绿宝石.png",
+    "method": "provided",
+    "color": "#17DD62"
+  },
+  {
+    "id": "kubejs:pallet_netherite_block",
+    "name": "一托盘下界合金块",
+    "file": "assets/kubejs/textures/item/pallet_netherite_block.png",
+    "source": "下届合金.png",
+    "method": "provided",
+    "color": "#4A4145"
+  },
+  {
+    "id": "kubejs:pallet_redstone_block",
+    "name": "一托盘红石块",
+    "file": "assets/kubejs/textures/item/pallet_redstone_block.png",
+    "source": "红石.png",
+    "method": "provided",
+    "color": "#FF3A2E"
+  },
+  {
+    "id": "kubejs:pallet_lapis_block",
+    "name": "一托盘青金石块",
+    "file": "assets/kubejs/textures/item/pallet_lapis_block.png",
+    "source": "青金石.png",
+    "method": "provided",
+    "color": "#2E5BD8"
+  },
+  {
+    "id": "kubejs:pallet_coal_block",
+    "name": "一托盘煤炭块",
+    "file": "assets/kubejs/textures/item/pallet_coal_block.png",
+    "source": "煤炭.png",
+    "method": "provided",
+    "color": "#2B2B2B"
+  },
+  {
+    "id": "kubejs:pallet_quartz_block",
+    "name": "一托盘石英块",
+    "file": "assets/kubejs/textures/item/pallet_quartz_block.png",
+    "source": "石英.png",
+    "method": "provided",
+    "color": "#F0EBE0"
+  },
+  {
+    "id": "kubejs:pallet_amethyst_block",
+    "name": "一托盘紫水晶块",
+    "file": "assets/kubejs/textures/item/pallet_amethyst_block.png",
+    "source": "紫水晶.png",
+    "method": "provided",
+    "color": "#A66BD8"
+  },
+  {
+    "id": "kubejs:pallet_clay",
+    "name": "一托盘黏土",
+    "file": "assets/kubejs/textures/item/pallet_clay.png",
+    "source": "黏土.png",
+    "method": "provided",
+    "color": "#A9AFB5"
+  },
+  {
+    "id": "kubejs:pallet_charcoal_block",
+    "name": "一托盘木炭块",
+    "file": "assets/kubejs/textures/item/pallet_charcoal_block.png",
+    "source": "木炭.png",
+    "method": "provided",
+    "color": "#33302C"
+  },
+  {
+    "id": "kubejs:pallet_coal_coke_block",
+    "name": "一托盘焦煤块",
+    "file": "assets/kubejs/textures/item/pallet_coal_coke_block.png",
+    "source": "焦煤.png",
+    "method": "provided",
+    "color": "#1E1E1E"
+  },
+  {
+    "id": "kubejs:pallet_petcoke_block",
+    "name": "一托盘石油焦块",
+    "file": "assets/kubejs/textures/item/pallet_petcoke_block.png",
+    "source": "石油焦煤.png",
+    "method": "provided",
+    "color": "#22262B"
+  },
+  {
+    "id": "kubejs:pallet_fluorite_block",
+    "name": "一托盘氟石块",
+    "file": "assets/kubejs/textures/item/pallet_fluorite_block.png",
+    "source": "氟石.png",
+    "method": "provided",
+    "color": "#9FE0C0"
+  },
+  {
+    "id": "kubejs:pallet_refined_glowstone_block",
+    "name": "一托盘强化荧石",
+    "file": "assets/kubejs/textures/item/pallet_refined_glowstone_block.png",
+    "source": "强化萤石.png",
+    "method": "provided",
+    "color": "#FFE9A0"
+  },
+  {
+    "id": "kubejs:pallet_refined_obsidian_block",
+    "name": "一托盘强化黑曜石",
+    "file": "assets/kubejs/textures/item/pallet_refined_obsidian_block.png",
+    "source": "强化黑曜石.png",
+    "method": "provided",
+    "color": "#2B2340"
+  },
+  {
+    "id": "kubejs:pallet_pearl_block",
+    "name": "一托盘珍珠块",
+    "file": "assets/kubejs/textures/item/pallet_pearl_block.png",
+    "source": "珍珠.png",
+    "method": "provided",
+    "color": "#F2F0E4"
+  },
+  {
+    "id": "kubejs:pallet_paraffin_wax_block",
+    "name": "一托盘石蜡块",
+    "file": "assets/kubejs/textures/item/pallet_paraffin_wax_block.png",
+    "source": "石蜡.png",
+    "method": "provided",
+    "color": "#F4F1DC"
+  },
+  {
+    "id": "kubejs:pallet_certus_quartz_block",
+    "name": "一托盘赛特斯石英块",
+    "file": "assets/kubejs/textures/item/pallet_certus_quartz_block.png",
+    "source": "赛特斯石英块.png",
+    "method": "provided",
+    "color": "#C9E4F0"
+  },
+  {
+    "id": "kubejs:pallet_aluminum_block",
+    "name": "一托盘铝块",
+    "file": "assets/kubejs/textures/item/pallet_aluminum_block.png",
+    "source": "铝块.png",
+    "method": "provided",
+    "color": "#E3E7EA"
+  },
+  {
+    "id": "kubejs:pallet_bronze_block",
+    "name": "一托盘青铜块",
+    "file": "assets/kubejs/textures/item/pallet_bronze_block.png",
+    "source": "青铜块.png",
+    "method": "provided",
+    "color": "#C97B45"
+  },
+  {
+    "id": "kubejs:pallet_constantan_block",
+    "name": "一托盘康铜块",
+    "file": "assets/kubejs/textures/item/pallet_constantan_block.png",
+    "source": "康铜.png",
+    "method": "provided",
+    "color": "#D9A06A"
+  },
+  {
+    "id": "kubejs:pallet_electrum_block",
+    "name": "一托盘琥珀金块",
+    "file": "assets/kubejs/textures/item/pallet_electrum_block.png",
+    "source": "琥珀金.png",
+    "method": "provided",
+    "color": "#F7E07A"
+  },
+  {
+    "id": "kubejs:pallet_nickel_block",
+    "name": "一托盘镍块",
+    "file": "assets/kubejs/textures/item/pallet_nickel_block.png",
+    "source": "镍.png",
+    "method": "provided",
+    "color": "#E0E4C0"
+  },
+  {
+    "id": "kubejs:pallet_osmium_block",
+    "name": "一托盘锇块",
+    "file": "assets/kubejs/textures/item/pallet_osmium_block.png",
+    "source": "俄.png",
+    "method": "provided",
+    "color": "#BFD6E8"
+  },
+  {
+    "id": "kubejs:pallet_tin_block",
+    "name": "一托盘锡块",
+    "file": "assets/kubejs/textures/item/pallet_tin_block.png",
+    "source": "锡.png",
+    "method": "provided",
+    "color": "#D8DCE0"
+  },
+  {
+    "id": "kubejs:pallet_zinc_block",
+    "name": "一托盘锌块",
+    "file": "assets/kubejs/textures/item/pallet_zinc_block.png",
+    "source": "锌.png",
+    "method": "provided",
+    "color": "#C9D3CE"
+  },
+  {
+    "id": "kubejs:pallet_andesite_alloy_block",
+    "name": "一托盘安山合金块",
+    "file": "assets/kubejs/textures/item/pallet_andesite_alloy_block.png",
+    "source": "安山合金.png",
+    "method": "provided",
+    "color": "#8A8D8F"
+  },
+  {
+    "id": "kubejs:pallet_brass_block",
+    "name": "一托盘黄铜块",
+    "file": "assets/kubejs/textures/item/pallet_brass_block.png",
+    "source": "黄铜.png",
+    "method": "provided",
+    "color": "#E0B44C"
+  },
+  {
+    "id": "kubejs:pallet_tungsten_block",
+    "name": "一托盘钨块",
+    "file": "assets/kubejs/textures/item/pallet_tungsten_block.png",
+    "source": "钨.png",
+    "method": "provided",
+    "color": "#4A4A55"
+  },
+  {
+    "id": "kubejs:pallet_cemented_carbide_block",
+    "name": "一托盘硬质合金块",
+    "file": "assets/kubejs/textures/item/pallet_cemented_carbide_block.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#3A3F45"
+  },
+  {
+    "id": "kubejs:pallet_lead_block",
+    "name": "一托盘铅块",
+    "file": "assets/kubejs/textures/item/pallet_lead_block.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#6E6E80"
+  },
+  {
+    "id": "kubejs:pallet_steel_block",
+    "name": "一托盘钢块",
+    "file": "assets/kubejs/textures/item/pallet_steel_block.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#9AA0A6"
+  },
+  {
+    "id": "kubejs:pallet_silver_block",
+    "name": "一托盘银块",
+    "file": "assets/kubejs/textures/item/pallet_silver_block.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#E8E8EE"
+  },
+  {
+    "id": "kubejs:pallet_uranium_block",
+    "name": "一托盘铀块",
+    "file": "assets/kubejs/textures/item/pallet_uranium_block.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#3FA33F"
+  },
+  {
+    "id": "kubejs:pallet_azure_neodymium_block",
+    "name": "一托盘青钕块",
+    "file": "assets/kubejs/textures/item/pallet_azure_neodymium_block.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#5A7FD8"
+  },
+  {
+    "id": "kubejs:pallet_scarlet_neodymium_block",
+    "name": "一托盘赤钕块",
+    "file": "assets/kubejs/textures/item/pallet_scarlet_neodymium_block.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#D8544F"
+  },
+  {
+    "id": "kubejs:pallet_soap_block",
+    "name": "一托盘肥皂块",
+    "file": "assets/kubejs/textures/item/pallet_soap_block.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#F4E7B8"
+  },
+  {
+    "id": "kubejs:pallet_sugar_block",
+    "name": "一托盘糖块",
+    "file": "assets/kubejs/textures/item/pallet_sugar_block.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#F8F8F8"
+  },
+  {
+    "id": "kubejs:pallet_flint_block",
+    "name": "一托盘燧石块",
+    "file": "assets/kubejs/textures/item/pallet_flint_block.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#4A4A4A"
+  },
+  {
+    "id": "kubejs:pallet_feather_block",
+    "name": "一托盘羽毛块",
+    "file": "assets/kubejs/textures/item/pallet_feather_block.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#F0F0F0"
+  },
+  {
+    "id": "kubejs:pallet_flax_block",
+    "name": "一托盘亚麻捆",
+    "file": "assets/kubejs/textures/item/pallet_flax_block.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#D9C48A"
+  },
+  {
+    "id": "kubejs:pallet_hay_block",
+    "name": "一托盘干草块",
+    "file": "assets/kubejs/textures/item/pallet_hay_block.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#E0C24A"
+  },
+  {
+    "id": "kubejs:pallet_bone_block",
+    "name": "一托盘骨块",
+    "file": "assets/kubejs/textures/item/pallet_bone_block.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#E8E4CE"
+  },
+  {
+    "id": "kubejs:pallet_slime_block",
+    "name": "一托盘黏液块",
+    "file": "assets/kubejs/textures/item/pallet_slime_block.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#7FD46A"
+  },
+  {
+    "id": "kubejs:pallet_honey_block",
+    "name": "一托盘蜜块",
+    "file": "assets/kubejs/textures/item/pallet_honey_block.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#F0A93C"
+  },
+  {
+    "id": "kubejs:pallet_dried_kelp_block",
+    "name": "一托盘干海带块",
+    "file": "assets/kubejs/textures/item/pallet_dried_kelp_block.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#3E3A2A"
+  },
+  {
+    "id": "kubejs:pallet_nether_wart_block",
+    "name": "一托盘下界疣块",
+    "file": "assets/kubejs/textures/item/pallet_nether_wart_block.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#7A1F1F"
+  },
+  {
+    "id": "kubejs:pallet_bricks",
+    "name": "一托盘砖块",
+    "file": "assets/kubejs/textures/item/pallet_bricks.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#A85B4A"
+  },
+  {
+    "id": "kubejs:pallet_nether_bricks",
+    "name": "一托盘下界砖",
+    "file": "assets/kubejs/textures/item/pallet_nether_bricks.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#2E1A1F"
+  },
+  {
+    "id": "kubejs:pallet_mud_bricks",
+    "name": "一托盘泥砖",
+    "file": "assets/kubejs/textures/item/pallet_mud_bricks.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#8A6E4B"
+  },
+  {
+    "id": "kubejs:pallet_prismarine_bricks",
+    "name": "一托盘海晶石砖",
+    "file": "assets/kubejs/textures/item/pallet_prismarine_bricks.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#63A79A"
+  },
+  {
+    "id": "kubejs:pallet_obsidian",
+    "name": "一托盘黑曜石",
+    "file": "assets/kubejs/textures/item/pallet_obsidian.png",
+    "source": "煤炭.png",
+    "method": "derived",
+    "color": "#1A1226"
+  },
+  {
+    "id": "kubejs:pallet_crying_obsidian",
+    "name": "一托盘哭泣的黑曜石",
+    "file": "assets/kubejs/textures/item/pallet_crying_obsidian.png",
+    "source": "煤炭.png",
+    "method": "derived",
+    "color": "#3A1E5E"
+  },
+  {
+    "id": "kubejs:pallet_slag_brick",
+    "name": "一托盘矿渣砖",
+    "file": "assets/kubejs/textures/item/pallet_slag_brick.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#5A5A50"
+  },
+  {
+    "id": "kubejs:pallet_slag_glass",
+    "name": "一托盘矿渣玻璃",
+    "file": "assets/kubejs/textures/item/pallet_slag_glass.png",
+    "source": "煤炭.png",
+    "method": "derived",
+    "color": "#3A4A3A"
+  },
+  {
+    "id": "kubejs:pallet_blastbrick",
+    "name": "一托盘高炉砖",
+    "file": "assets/kubejs/textures/item/pallet_blastbrick.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#6B4A3A"
+  },
+  {
+    "id": "kubejs:pallet_reinforced_blastbrick",
+    "name": "一托盘强化高炉砖",
+    "file": "assets/kubejs/textures/item/pallet_reinforced_blastbrick.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#4A3A4A"
+  },
+  {
+    "id": "kubejs:pallet_hempcrete",
+    "name": "一托盘麻凝土",
+    "file": "assets/kubejs/textures/item/pallet_hempcrete.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#9A9A6A"
+  },
+  {
+    "id": "kubejs:pallet_treated_wood",
+    "name": "一托盘防腐木板",
+    "file": "assets/kubejs/textures/item/pallet_treated_wood.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#6B4A2A"
+  },
+  {
+    "id": "kubejs:pallet_cinder_block",
+    "name": "一托盘水泥砖块",
+    "file": "assets/kubejs/textures/item/pallet_cinder_block.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#4A4A4A"
+  },
+  {
+    "id": "kubejs:pallet_industrial_iron_block",
+    "name": "一托盘工业铁块",
+    "file": "assets/kubejs/textures/item/pallet_industrial_iron_block.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#8A8A8A"
+  },
+  {
+    "id": "kubejs:pallet_asphalt",
+    "name": "一托盘沥青混凝土",
+    "file": "assets/kubejs/textures/item/pallet_asphalt.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#2A2A2A"
+  },
+  {
+    "id": "kubejs:pallet_concrete_leaded",
+    "name": "一托盘镀铅混凝土",
+    "file": "assets/kubejs/textures/item/pallet_concrete_leaded.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#7A7A85"
+  },
+  {
+    "id": "kubejs:pallet_cokebrick",
+    "name": "一托盘焦炉砖",
+    "file": "assets/kubejs/textures/item/pallet_cokebrick.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#3A2A22"
+  },
+  {
+    "id": "kubejs:pallet_light_engineering",
+    "name": "一托盘轻型工程块",
+    "file": "assets/kubejs/textures/item/pallet_light_engineering.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#C8C8C0"
+  },
+  {
+    "id": "kubejs:pallet_heavy_engineering",
+    "name": "一托盘重型工程块",
+    "file": "assets/kubejs/textures/item/pallet_heavy_engineering.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#8A8A92"
+  },
+  {
+    "id": "kubejs:pallet_rs_engineering",
+    "name": "一托盘红石工程块",
+    "file": "assets/kubejs/textures/item/pallet_rs_engineering.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#B03A2A"
+  },
+  {
+    "id": "kubejs:pallet_reinforced_coke_brick",
+    "name": "一托盘强化焦炭砖",
+    "file": "assets/kubejs/textures/item/pallet_reinforced_coke_brick.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#3A3A44"
+  },
+  {
+    "id": "kubejs:pallet_steel_casing",
+    "name": "一托盘钢质机壳",
+    "file": "assets/kubejs/textures/item/pallet_steel_casing.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#A8A8B0"
+  },
+  {
+    "id": "kubejs:pallet_copper_casing",
+    "name": "一托盘铜机壳",
+    "file": "assets/kubejs/textures/item/pallet_copper_casing.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#E07A4F"
+  },
+  {
+    "id": "kubejs:pallet_andesite_casing",
+    "name": "一托盘安山机壳",
+    "file": "assets/kubejs/textures/item/pallet_andesite_casing.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#8A8D8F"
+  },
+  {
+    "id": "kubejs:pallet_brass_casing",
+    "name": "一托盘黄铜机壳",
+    "file": "assets/kubejs/textures/item/pallet_brass_casing.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#E0B44C"
+  },
+  {
+    "id": "kubejs:pallet_rotation_speed_controller",
+    "name": "一托盘转速控制器",
+    "file": "assets/kubejs/textures/item/pallet_rotation_speed_controller.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#9AA0A6"
+  },
+  {
+    "id": "kubejs:pallet_sheetmetal_iron",
+    "name": "一托盘铁板金属",
+    "file": "assets/kubejs/textures/item/pallet_sheetmetal_iron.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#E0E0E0"
+  },
+  {
+    "id": "kubejs:pallet_sheetmetal_steel",
+    "name": "一托盘钢板金属",
+    "file": "assets/kubejs/textures/item/pallet_sheetmetal_steel.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#A8A8B0"
+  },
+  {
+    "id": "kubejs:pallet_sheetmetal_aluminum",
+    "name": "一托盘铝板金属",
+    "file": "assets/kubejs/textures/item/pallet_sheetmetal_aluminum.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#E8ECEF"
+  },
+  {
+    "id": "kubejs:pallet_sheetmetal_lead",
+    "name": "一托盘铅板金属",
+    "file": "assets/kubejs/textures/item/pallet_sheetmetal_lead.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#6E6E80"
+  },
+  {
+    "id": "kubejs:pallet_sheetmetal_constantan",
+    "name": "一托盘康铜板金属",
+    "file": "assets/kubejs/textures/item/pallet_sheetmetal_constantan.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#D9A06A"
+  },
+  {
+    "id": "kubejs:pallet_sheetmetal_electrum",
+    "name": "一托盘琥珀金板金属",
+    "file": "assets/kubejs/textures/item/pallet_sheetmetal_electrum.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#F7E07A"
+  },
+  {
+    "id": "kubejs:pallet_sheetmetal_copper",
+    "name": "一托盘铜板金属",
+    "file": "assets/kubejs/textures/item/pallet_sheetmetal_copper.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#E07A4F"
+  },
+  {
+    "id": "kubejs:pallet_sheetmetal_gold",
+    "name": "一托盘金板金属",
+    "file": "assets/kubejs/textures/item/pallet_sheetmetal_gold.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#FFE34D"
+  },
+  {
+    "id": "kubejs:pallet_sheetmetal_nickel",
+    "name": "一托盘镍板金属",
+    "file": "assets/kubejs/textures/item/pallet_sheetmetal_nickel.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#E0E4C0"
+  },
+  {
+    "id": "kubejs:pallet_sheetmetal_silver",
+    "name": "一托盘银板金属",
+    "file": "assets/kubejs/textures/item/pallet_sheetmetal_silver.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#E8E8EE"
+  },
+  {
+    "id": "kubejs:pallet_sheetmetal_uranium",
+    "name": "一托盘铀板金属",
+    "file": "assets/kubejs/textures/item/pallet_sheetmetal_uranium.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#3FA33F"
+  },
+  {
+    "id": "kubejs:pallet_insulating_glass",
+    "name": "一托盘绝缘玻璃",
+    "file": "assets/kubejs/textures/item/pallet_insulating_glass.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#9FD8E8"
+  },
+  {
+    "id": "kubejs:pallet_basic_induction_cell",
+    "name": "一托盘基础感应元件",
+    "file": "assets/kubejs/textures/item/pallet_basic_induction_cell.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#8A8A92"
+  },
+  {
+    "id": "kubejs:pallet_advanced_induction_cell",
+    "name": "一托盘高级感应元件",
+    "file": "assets/kubejs/textures/item/pallet_advanced_induction_cell.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#C8A05A"
+  },
+  {
+    "id": "kubejs:pallet_elite_induction_cell",
+    "name": "一托盘精英感应元件",
+    "file": "assets/kubejs/textures/item/pallet_elite_induction_cell.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#9A6AD8"
+  },
+  {
+    "id": "kubejs:pallet_ultimate_induction_cell",
+    "name": "一托盘终极感应元件",
+    "file": "assets/kubejs/textures/item/pallet_ultimate_induction_cell.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#E05A5A"
+  },
+  {
+    "id": "kubejs:pallet_basic_induction_provider",
+    "name": "一托盘基础感应供应器",
+    "file": "assets/kubejs/textures/item/pallet_basic_induction_provider.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#7A7A82"
+  },
+  {
+    "id": "kubejs:pallet_advanced_induction_provider",
+    "name": "一托盘高级感应供应器",
+    "file": "assets/kubejs/textures/item/pallet_advanced_induction_provider.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#B89050"
+  },
+  {
+    "id": "kubejs:pallet_elite_induction_provider",
+    "name": "一托盘精英感应供应器",
+    "file": "assets/kubejs/textures/item/pallet_elite_induction_provider.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#8A5AC8"
+  },
+  {
+    "id": "kubejs:pallet_ultimate_induction_provider",
+    "name": "一托盘终极感应供应器",
+    "file": "assets/kubejs/textures/item/pallet_ultimate_induction_provider.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#D04A4A"
+  },
+  {
+    "id": "kubejs:pallet_electromagnetic_coil",
+    "name": "一托盘电磁线圈",
+    "file": "assets/kubejs/textures/item/pallet_electromagnetic_coil.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#D8A02A"
+  },
+  {
+    "id": "kubejs:pallet_saturating_condenser",
+    "name": "一托盘饱和冷凝器",
+    "file": "assets/kubejs/textures/item/pallet_saturating_condenser.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#6AC8D8"
+  },
+  {
+    "id": "kubejs:pallet_pressure_disperser",
+    "name": "一托盘分压元件",
+    "file": "assets/kubejs/textures/item/pallet_pressure_disperser.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#9AA0A6"
+  },
+  {
+    "id": "kubejs:pallet_fission_fuel_assembly",
+    "name": "一托盘裂变燃料组件",
+    "file": "assets/kubejs/textures/item/pallet_fission_fuel_assembly.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#4AC86A"
+  },
+  {
+    "id": "kubejs:pallet_railway_casing",
+    "name": "一托盘列车机壳",
+    "file": "assets/kubejs/textures/item/pallet_railway_casing.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#8A6A4A"
+  },
+  {
+    "id": "kubejs:pallet_item_vault",
+    "name": "一托盘物品保险库",
+    "file": "assets/kubejs/textures/item/pallet_item_vault.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#A8752E"
+  },
+  {
+    "id": "kubejs:pallet_fluid_tank",
+    "name": "一托盘流体储罐",
+    "file": "assets/kubejs/textures/item/pallet_fluid_tank.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#BFD9E6"
+  },
+  {
+    "id": "kubejs:pallet_wine_red",
+    "name": "一托盘红葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_red.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#8E2432"
+  },
+  {
+    "id": "kubejs:pallet_wine_noir",
+    "name": "一托盘诺耶红葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_noir.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#6E1A26"
+  },
+  {
+    "id": "kubejs:pallet_wine_strad",
+    "name": "一托盘Strad唱片白葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_strad.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#D8CBA0"
+  },
+  {
+    "id": "kubejs:pallet_wine_cherry",
+    "name": "一托盘樱桃酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_cherry.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#A8263C"
+  },
+  {
+    "id": "kubejs:pallet_wine_cristel",
+    "name": "一托盘信徒葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_cristel.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#7A1F4A"
+  },
+  {
+    "id": "kubejs:pallet_wine_lilitu",
+    "name": "一托盘Miss Lilitus红葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_lilitu.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#9B1F3A"
+  },
+  {
+    "id": "kubejs:pallet_wine_jo_special_mixture",
+    "name": "一托盘Jo's特调混合酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_jo_special_mixture.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#4A2A6A"
+  },
+  {
+    "id": "kubejs:pallet_wine_bolvar",
+    "name": "一托盘伯瓦尔什锦红葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_bolvar.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#8A3A2A"
+  },
+  {
+    "id": "kubejs:pallet_wine_chorus",
+    "name": "一托盘紫颂果酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_chorus.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#8A4AA8"
+  },
+  {
+    "id": "kubejs:pallet_wine_magnetic",
+    "name": "一托盘磁石葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_magnetic.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#B03A3A"
+  },
+  {
+    "id": "kubejs:pallet_wine_stal",
+    "name": "一托盘Stal唱片红葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_stal.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#7A2A2A"
+  },
+  {
+    "id": "kubejs:pallet_wine_chenet",
+    "name": "一托盘香奈红葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_chenet.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#A03050"
+  },
+  {
+    "id": "kubejs:pallet_wine_bottle_mojang_noir",
+    "name": "一托盘“Mojang诺耶”红葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_bottle_mojang_noir.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#5A1420"
+  },
+  {
+    "id": "kubejs:pallet_wine_glowing",
+    "name": "一托盘阳光白葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_glowing.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#F2E8A0"
+  },
+  {
+    "id": "kubejs:pallet_wine_solaris",
+    "name": "一托盘阳光白葡萄酒(日耀)",
+    "file": "assets/kubejs/textures/item/pallet_wine_solaris.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#F0DFA8"
+  },
+  {
+    "id": "kubejs:pallet_wine_mellohi",
+    "name": "一托盘Mellohi唱片白葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_mellohi.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#D8CFA8"
+  },
+  {
+    "id": "kubejs:pallet_wine_jellie",
+    "name": "一托盘Jellie猫咪葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_jellie.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#C8B090"
+  },
+  {
+    "id": "kubejs:pallet_wine_clark",
+    "name": "一托盘克拉克白葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_clark.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#E0D8B0"
+  },
+  {
+    "id": "kubejs:pallet_wine_villagers_fright",
+    "name": "一托盘“村民梦魇”",
+    "file": "assets/kubejs/textures/item/pallet_wine_villagers_fright.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#C8C8A0"
+  },
+  {
+    "id": "kubejs:pallet_wine_creepers_crush",
+    "name": "一托盘“苦力怕的威压”",
+    "file": "assets/kubejs/textures/item/pallet_wine_creepers_crush.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#9AB04A"
+  },
+  {
+    "id": "kubejs:pallet_wine_kelp_cider",
+    "name": "一托盘海带苹果西打酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_kelp_cider.png",
+    "source": "黏土.png",
+    "method": "derived",
+    "color": "#6A8A4A"
+  },
+  {
+    "id": "kubejs:pallet_wine_aegis",
+    "name": "一托盘神盾葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_aegis.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#D0C878"
+  },
+  {
+    "id": "kubejs:pallet_wine_eiswein",
+    "name": "一托盘冰酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_eiswein.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#C8E4F0"
+  },
+  {
+    "id": "kubejs:pallet_wine_apple_wine",
+    "name": "一托盘苹果葡萄酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_apple_wine.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#D8B04A"
+  },
+  {
+    "id": "kubejs:pallet_wine_apple_cider",
+    "name": "一托盘苹果西打酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_apple_cider.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#C89A3A"
+  },
+  {
+    "id": "kubejs:pallet_wine_mead",
+    "name": "一托盘蜂蜜酒",
+    "file": "assets/kubejs/textures/item/pallet_wine_mead.png",
+    "source": "铁.png",
+    "method": "derived",
+    "color": "#D8A828"
+  }
+]

@@ -1,0 +1,176 @@
+{
+	autofocus_id: "2EAEBD67E36E534C"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "front_14"
+	group: "76C0695A2A955845"
+	hide_quest_until_deps_complete: true
+	icon: "kubejs:expert_token"
+	id: "63A6E016EFF085DD"
+	order_index: 3
+	progression_mode: "linear"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["07F495230091BBC8"]
+			description: ["你的防线在设计时就应当考虑真菌袭击。联合基地会根据你防线足以承受的袭击强度为你开放相应设施。想升为更高难度解锁更多内容，先认清警报、集结与晋升冲击的区别。"]
+			hide_dependency_lines: false
+			icon: "minecraft:honeycomb"
+			id: "2EAEBD67E36E534C"
+			rewards: [{
+				count: 4
+				id: "0710C261A123FD99"
+				item: "minecraft:paper"
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "346E3DBEA2CED20D"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "防区评级"
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2EAEBD67E36E534C"]
+			description: ["威胁按人记录，你附近的真菌会堆积数量产生威胁度，跨过 50 联合基地会向你提出警报。相应的，只需要击杀真菌，且本人或本人登记的定居点在死亡点 80 格内，就获得一次镇压计数。每天清晨的新闻会将昨日镇压折算成威胁减免告知各位指挥官。注意，击杀肉囊会增加而不是减少威胁度，通常给 64 格内存活玩家增加 1 点威胁。"]
+			hide_dependency_lines: false
+			icon: "kubejs:coalition_tactical_terminal"
+			id: "6FB4896A27E3B0CC"
+			rewards: [{
+				id: "7DBDB863B33EF31B"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "6D14A8A82E7D2894"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "威胁度：敌意的总和"
+			x: 0.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["6FB4896A27E3B0CC"]
+			description: [
+				"个人威胁达到 100、全服战区空闲时真菌会进入 120 秒集结倒计时。倒计时结束时，会在定居点最近64格外最远96格内（XZ水平距离）刷新真菌袭击。"
+				"为提供联合基地支援，正式开战时会在定居点生成唯一的前线观察员。观察员死亡或在已加载战区丢失会立即判负；观察员未加载或离开 X/Z 64、Y 32 格保护范围时，每 5 秒检查一次，第 6 次连续非法判负，任一次合法检查会清零计数。"
+				"长期驻守同一地点会累计防守计数。累计防守 3 次时观察员有 150 生命，5 次时有 300 生命，7 次时获得四名 200 生命的卫队傀儡，9 次时获得生命恢复 II；9 次以后每次增加 40 点、持续 30 分钟的伤害吸收，最高 1000 点。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:fungal_battle_standard"
+			id: "436CF30F6B46DEB3"
+			rewards: [{
+				id: "169BD55C5A915202"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "4EE194C806E3691C"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "正式袭击"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["436CF30F6B46DEB3"]
+			description: [
+				"普通、专家、大师正式袭击分别最多 1、4、7 波。开战后以定居点为中心，X、Z 各向外 128 格是有效战区。连续越界 60 秒、下线或跨维度都会按逃离处理。"
+				"正常结算使所属玩家威胁归零，获得一小时恢复窗口。其他玩家保留各自的威胁记录。提前停战会失去后续空投。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:anvil"
+			id: "731B2F9C3CF33C79"
+			rewards: [{
+				id: "65C0CB24214CE398"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "089621547F689653"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "战后窗口"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2EAEBD67E36E534C"]
+			description: [
+				"用蜜脾和强化合金制作专家难度设定凭证。正式交战结束后，站在已登记定居点水平 128 格内右键使用，冲击成功启动才消耗凭证。"
+				"摧毁本场真菌冲击核心，或在申请者附近水平 128 格内累计 60 个 Spore 生物死亡，即获专家许可。炮塔和队友可以帮忙。死亡、下线、跨维度或越出防区连续 30 秒会失败。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:expert_token"
+			id: "399378BD62305334"
+			rewards: [{
+				id: "7F92D32ADFEA38A5"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "65485CABFA02FA65"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "专家资格申请"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["399378BD62305334"]
+			description: ["晋升期间死亡、下线、跨维度，或离开防区连续 30 秒，都会中止申请。重整防线后，再携带对应难度设定凭证发起试炼。"]
+			hide_dependency_lines: false
+			icon: "minecraft:cracked_stone_bricks"
+			id: "41F8A71C207DC890"
+			rewards: [{
+				id: "0AF20B7042E4BA31"
+				item: "majruszsdifficulty:bandage"
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "12C9E9AFF3220DBC"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "晋升失败"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["436CF30F6B46DEB3"]
+			description: ["亡灵军旗拾取后会自动替换为真菌军旗。使用真菌军旗会在主世界生成肉囊，同时把把个人威胁设为 99。留在附近击破肉囊，满足条件后即可触发袭击。"]
+			id: "4535455104961791"
+			rewards: [{
+				id: "2B9E0373BFA21884"
+				item: "majruszsdifficulty:undead_battle_standard"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1BD8AE50557D1C07"
+				item: "kubejs:fungal_battle_standard"
+				type: "item"
+			}]
+			title: "手动触发袭击"
+			x: 3.0d
+			y: -1.0d
+		}
+	]
+	title: "1.4 当防区被发现"
+}

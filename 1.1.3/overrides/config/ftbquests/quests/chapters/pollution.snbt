@@ -1,0 +1,1636 @@
+{
+	autofocus_id: "7A4485EE6B745B5B"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "pollution"
+	group: "2C1B69DFBD56CDDD"
+	icon: {
+		Count: 1
+		id: "kubejs:portable_gas_scrubber"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "29834F7E1EAE8D91"
+	order_index: 15
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"把污染防护目镜放进 Curios 头部槽，可恢复污染雾中的视距。清理炉边的碳、硫、扬尘，用便携式气动洗刷器；清理感染体留下的孢子云方块，用便携式液氮抑制器。"
+				"遇到会叫来增援的支援孢气，对准它用 PCI 左键挥动。常驻据点可以建重型阵列净化塔。"
+			]
+			icon: "kubejs:pollution_visual_filter"
+			id: "7A4485EE6B745B5B"
+			shape: "square"
+			tasks: [{
+				id: "1E81F3AB1E9BF984"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "目镜与两种便携设备"
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"广域垃圾清理装置会发出 15 秒预告，随后清理已加载维度的掉落物及指定灾厄残骸。先通知队友收走战利品。"
+				"常规污染可用重型阵列净化塔。区域孢子吸纳器的上方要留空，脉冲净化仓用于附近生物的真菌感染。"
+			]
+			icon: "kubejs:wide_area_waste_cleanup_device"
+			id: "52C9D32FA76BFCC2"
+			shape: "square"
+			tasks: [{
+				id: "6BFEED9EFDC03889"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "清地面前先捡走物资"
+			x: 1.4d
+			y: -5.0d
+		}
+		{
+			description: [
+				"“第一名工人倒下时，我们以为只是烟尘。后来才确认：工业排放、菌群残留和受污染水体属于完全不同的危害谱系。”"
+				"污染治理必须先识别类型，再选择设备。不要期待一张万能滤网解决全部问题。"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "supplementaries:soap"
+			id: "384D1EAA11F8DC7E"
+			rewards: [{
+				id: "1BDA0EF77691FE0E"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "5C0B8E47C27958C5"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "工业革命的肺"
+			x: -3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["384D1EAA11F8DC7E"]
+			description: [
+				"炉边的碳、硫、扬尘是常规污染，使用便携式气动洗刷器。击杀感染体后留下的孢子云方块交给便携式液氮抑制器。"
+				"另有会呼叫增援的 Spore 支援孢气。手持 PCI 朝它左键挥动，或让重型阵列净化塔处理。污水则需要单独收集并送入处理线。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:sand"
+			id: "773024F744993D37"
+			rewards: [{
+				id: "19069E0725E040BB"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "3FE6D78998B15091"
+				type: "checkmark"
+			}]
+			title: "污染谱系"
+			x: -3.5d
+			y: -3.36d
+		}
+		{
+			dependencies: ["773024F744993D37"]
+			description: ["工业污水不是装饰用水。人员、女仆和其它作业单位直接进入污水都会迅速失去战斗与工作能力。污水池必须封闭、标记，并尽快接入处理线。"]
+			icon: "adpother:polluted_water_bucket"
+			id: "4079C49198C71049"
+			rewards: [{
+				id: "15EBD1CD41E3203B"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "2A0F8B837382E530"
+				item: "adpother:polluted_water_bucket"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "死水"
+			x: -4.82d
+			y: -2.5d
+		}
+		{
+			dependencies: ["773024F744993D37"]
+			description: ["感染体死亡后可能在附近空气中留下孢子云，高阶目标和器官尤其值得留意。看见云团时带上液氮抑制器，再去捡掉落物。"]
+			icon: "spore:biomass"
+			id: "6CFFAB64F6949191"
+			rewards: [{
+				id: "399774A49A8A7793"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "79CEC897A0580680"
+				type: "checkmark"
+			}]
+			title: "尸骸之后"
+			x: -3.5d
+			y: -2.18d
+		}
+		{
+			dependencies: ["773024F744993D37"]
+			description: ["戴上污染防护目镜后，污染雾对视距的压缩会消失。普通目镜仍保留污染染色和粒子；观察空气和设备仍是判断是否需要净化的依据。"]
+			hide_dependency_lines: false
+			icon: "adpother:carbon"
+			id: "42C7B447ED2119F3"
+			rewards: [{
+				id: "43B605DCFD066231"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "5DDCB2654B738FFB"
+				type: "checkmark"
+			}]
+			title: "污染雾中恢复视野"
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["42C7B447ED2119F3"]
+			description: [
+				"把 Alex 或通用机械的防化面罩、机械动力大炮或 Spore 的防毒面具任选其一，配两片指定防护玻璃、两根铝棒和两块工程塑胶板。可走机械动力序列装配、动力合成或 IE 电弧炉；玻璃可用反应堆玻璃或深海玻璃。"
+				"将成品放进 Curios 头部槽。普通目镜与 1 个终局阶段完成凭证可在工作台升级为联合基地污染防护目镜，进一步屏蔽视觉遮挡。两种目镜均不清理环境。"
+			]
+			disable_toast: true
+			id: "0BFA280CB13542CE"
+			rewards: [
+				{
+					count: 4
+					id: "592195D94C4EEF50"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					id: "021370DF1A7E4268"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "745309A8BC32DF53"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "kubejs:pollution_visual_filter"
+							}
+							{
+								Count: 1b
+								id: "kubejs:advanced_pollution_visual_filter"
+							}
+						]
+					}
+				}
+				match_nbt: false
+				title: "污染防护目镜"
+				type: "item"
+			}]
+			title: "污染防护目镜"
+			x: -2.0d
+			y: -1.18d
+		}
+		{
+			dependencies: ["0BFA280CB13542CE"]
+			description: [
+				"把通用机械的火焰喷射器或沉浸工程的化学喷射器与 3 张皮革无序合成。手持右键，清除周围各轴 4 格内的碳、硫和扬尘方块。"
+				"普通版每次启动都会损耗耐久。与终局阶段完成凭证合成可升级为基地版，实际清除污染时才损耗。"
+			]
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "kubejs:portable_gas_scrubber"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "07402CF20EFEC669"
+			rewards: [{
+				id: "04809F56958C936F"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "4FD3A9030236EFB1"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "kubejs:portable_gas_scrubber"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "kubejs:base_portable_gas_scrubber"
+								tag: {
+									Damage: 0
+								}
+							}
+						]
+					}
+				}
+				match_nbt: false
+				title: "便携式气体过滤器"
+				type: "item"
+			}]
+			title: "便携式气动洗刷器"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"在工作台上方放低温试剂、中心放 CDU，中心两侧和下方两角各放一根 HDPE 棒。手持成品右键，清除周围各轴 8 格内的孢子云方块。"
+				"在工作台与 1 个终局阶段完成凭证合成，可升级为基地版。对付呼叫增援的支援孢气请看本章《支援孢气也能清除》。"
+			]
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "kubejs:cryogenic_spore_sweeper"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "513707DEAFCBADC9"
+			rewards: [{
+				id: "662FD6EE35FD50B7"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "54EFD828F30C2552"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "kubejs:cryogenic_spore_sweeper"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "kubejs:base_cryogenic_spore_sweeper"
+								tag: {
+									Damage: 0
+								}
+							}
+						]
+					}
+				}
+				match_nbt: false
+				title: "便携式液氮抑制器"
+				type: "item"
+			}]
+			title: "便携式液氮抑制器"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["07402CF20EFEC669"]
+			description: ["遇到厂房扬尘用气动洗刷器，遇到孢子云方块用液氮抑制器。把这两种工具分开放在快捷栏，回基地前检查耐久。"]
+			hide_dependency_lines: false
+			icon: "minecraft:iron_horse_armor"
+			id: "43FABDEEA308916A"
+			rewards: [{
+				id: "5D888090B7F10601"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "334F505F9832F4F0"
+				title: "完成单兵防化装备验收"
+				type: "checkmark"
+			}]
+			title: "单兵防化组验收"
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"773024F744993D37"
+				"3F86E771DF7BB2D7"
+			]
+			description: [
+				"滤材不是越高级越万能。通用滤网用于应急和混合污染，专用滤材则负责长期处理某一种主要污染源。"
+				"滤材放入过滤面具可以屏蔽对应污染对生物的debuff，放入过滤器可以吸收过滤器接触到的污染。"
+				"下面每一项都是防化部已经验证过的制造方案。稳定运行的大型工厂，最终都需要按污染种类配置不同滤材。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:universal_filter_mesh"
+			id: "30AD36F601CDB934"
+			rewards: [{
+				id: "426E2543569CFCB6"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				consume_items: false
+				id: "1347D5012ED9E938"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "adpother:iron_filter_frame"
+							}
+							{
+								Count: 1b
+								id: "adpother:gold_filter_frame"
+							}
+							{
+								Count: 1b
+								id: "adpother:diamond_filter_frame"
+							}
+						]
+					}
+				}
+				match_nbt: false
+				title: "过滤器框架"
+				type: "item"
+			}]
+			title: "过滤与回收"
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["773024F744993D37"]
+			description: [
+				"工业污水已经移出普通水的匹配标签。把它单独装桶或接储罐；洗涤、絮凝、萃取和电解各自使用专门的污水配方。"
+				"地上的污染碳、硫和灰尘也能回收。选下面相应的工单，可以看到处理设备与产物。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:charcoal"
+			id: "478D82E7F5CB5C85"
+			rewards: [{
+				id: "39CC2812113A3038"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3BB6218F3F7BA51B"
+				type: "checkmark"
+			}]
+			title: "污染物的妙用"
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4AA55823852AD493"]
+			dependency_requirement: "one_completed"
+			description: ["工作台中央放一个黏液球，周围放 8 张工业大麻布，得到 4 张通用滤网。留下几张作应急滤材，其余可升级为本章的专用滤网。"]
+			disable_toast: true
+			icon: "kubejs:universal_filter_mesh"
+			id: "05E6A2BAFED59D26"
+			rewards: [{
+				id: "3F249F2672DDB8DA"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "148601B79F012905"
+				item: "kubejs:universal_filter_mesh"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "通用滤网"
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			description: ["加热的工作盆中投入 1 块肥皂和 100 mB 工业污水。肥皂有 90% 概率返还，木炭粉和硫粉各有 1% 概率产出，灰烬为 5%。"]
+			disable_toast: true
+			icon: "supplementaries:soap"
+			id: "734E7565879D31A1"
+			rewards: [{
+				id: "2C86A1E5CC392A5E"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "4F2F5359748FD63F"
+				item: "supplementaries:soap"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "污水：肥皂热洗"
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			description: ["1 份灰烬和 500 mB 污水可处理成 2 份炉渣。IE 灌装机和机械动力的加热工作盆都能完成。炉渣可继续用于下一道酸液萃取工序。"]
+			disable_toast: true
+			icon: "immersiveengineering:slag"
+			id: "7E1A296B4E9540C3"
+			rewards: [{
+				id: "7870DAFB9180A852"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "0700BAB049FA65C3"
+				item: "immersiveengineering:slag"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "污水：沉浸工程 絮凝"
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			description: ["IE 炼油厂用 200 mB 污水、50 mB 杂酚油和炉渣催化剂制得 50 mB 酸液。也可在加热工作盆用同量原料加工，炉渣有 99% 概率返还。"]
+			disable_toast: true
+			icon: "immersiveengineering:heavy_engineering"
+			id: "2EC59A20744CA4B7"
+			rewards: [{
+				id: "1470C9F3F7B31C03"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "051AB6052036242F"
+				item: "alexscaves:acid_bucket"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "污水：炼油厂酸性萃取"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			description: ["电解分离器每次消耗 10 mB 污水，分别输出 8 mB 氢气和 2 mB 二氧化硫。两个出气端都要预留空间。"]
+			disable_toast: true
+			icon: "mekanism:electrolytic_separator"
+			id: "68E5AA57AE711855"
+			rewards: [{
+				id: "0BC8088829A75B1B"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "29843FAA29A78E77"
+				type: "checkmark"
+			}]
+			title: "污水：MEK 电解"
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			description: ["加压反应室投入 1 生物燃料、100 mB 污水和 50 mB 氧气，得到 1 个黏液球，并排出 100 mB 水蒸气。"]
+			disable_toast: true
+			icon: "mekanism:pressurized_reaction_chamber"
+			id: "30745A23D689694C"
+			rewards: [{
+				id: "39A677832168D88B"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "0C0AC0353B1E61C2"
+				item: "minecraft:slime_ball"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "污水：生物过滤"
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			description: ["在工作盆搅拌 64 个孢子云方块和 50 mB 营养糊，回收 1 个腐生质。若已有加压反应室或工业挤压机，也可走本章另外两条工艺。"]
+			disable_toast: true
+			icon: "spore:biomass"
+			id: "6B2094873302A118"
+			rewards: [{
+				id: "70B6832D35B79D3B"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "1BF800008B01DB64"
+				item: "spore:biomass"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "孢子云：机械动力 压缩培养"
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["05E6A2BAFED59D26"]
+			description: [
+				"在工作台中央放 1 张通用滤网，外围放 8 块蓝冰，制成低温生物质滤网。"
+				"按呼吸器或过滤设备需要的污染类型装入滤材。"
+			]
+			disable_toast: true
+			icon: "kubejs:cryogenic_biomass_filter_mesh"
+			id: "4C1D36BE3F6DFCEC"
+			rewards: [{
+				id: "6AD777CD16CF17BA"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "519C4EE5986BB870"
+				item: "kubejs:cryogenic_biomass_filter_mesh"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "低温生物质滤网"
+			x: -4.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["05E6A2BAFED59D26"]
+			description: [
+				"在工作台中央放 1 张通用滤网，四角放粗青钕，四边放粗赤钕，制成磁性滤网。"
+				"按呼吸器或过滤设备需要的污染类型装入滤材。"
+			]
+			disable_toast: true
+			icon: "kubejs:magnetic_filter_mesh"
+			id: "6372E9A965CB5173"
+			rewards: [
+				{
+					count: 8
+					id: "4C718BE352FB7C2E"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "188AA8F0668DCCCF"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "2FDF6A2186445065"
+				item: "kubejs:magnetic_filter_mesh"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "磁性滤网"
+			x: -3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["05E6A2BAFED59D26"]
+			description: [
+				"在工作台中央放 1 张通用滤网，四角放石英粉，四边放铝粉，制成分子筛滤网。"
+				"按呼吸器或过滤设备需要的污染类型装入滤材。"
+			]
+			disable_toast: true
+			icon: "kubejs:molecular_sieve_filter_mesh"
+			id: "76F6F8455B0F6CBD"
+			rewards: [{
+				id: "241221757E9BF4F7"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "7FB50A401F483C0B"
+				item: "kubejs:molecular_sieve_filter_mesh"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "分子筛滤网"
+			x: -2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["05E6A2BAFED59D26"]
+			description: [
+				"在工作台中央放 1 张通用滤网，外围放 8 个乒乓球树海绵，制成生物海绵滤网。"
+				"按呼吸器或过滤设备需要的污染类型装入滤材。"
+			]
+			disable_toast: true
+			icon: "kubejs:biological_sponge_filter_mesh"
+			id: "4F97CA2BF6AC444E"
+			rewards: [{
+				id: "48FC428DF731FE5E"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "19A531672F6965CD"
+				item: "kubejs:biological_sponge_filter_mesh"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "生物海绵滤网"
+			x: -1.0d
+			y: 6.5d
+		}
+		{
+			description: ["工作盆中搅拌 16 份污染硫和 100 mB 水，得到 100 mB 工业污水，再送去絮凝或酸液萃取。"]
+			disable_toast: true
+			icon: "minecraft:gunpowder"
+			id: "6EF8A27130E00F5D"
+			rewards: [{
+				id: "39124926C787E815"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "300B3B97CB6E4531"
+				type: "checkmark"
+			}]
+			title: "污染硫：溶水处理"
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			description: ["工作盆中用动力冲压机压实 32 份污染碳，得到 1 份木炭粉。"]
+			disable_toast: true
+			icon: "minecraft:charcoal"
+			id: "46DFAC880CFADADE"
+			rewards: [{
+				id: "7D94991A1A8C1CEA"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "4A99EAB050731388"
+				item: "mekanism:dust_charcoal"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "污染碳：压制木炭粉"
+			x: 2.5d
+			y: 6.5d
+		}
+		{
+			description: ["环境灰尘的 IE 粉碎处理工单已停用。改用工作盆搅拌 8 份灰尘和 250 mB 水，可得 3 块肥皂。用蜜脾或石蜡的无序配方产量更高。"]
+			disable_toast: true
+			icon: "minecraft:sand"
+			id: "1D210CE39353EA26"
+			rewards: [{
+				id: "36AEED0211A7F586"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "35AD09D13AF373F4"
+				item: "supplementaries:soap"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "环境灰尘：水洗制皂"
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["05E6A2BAFED59D26"]
+			description: ["把通用滤网放在工作台中央，周围放 8 份南洋杉树脂，得到粘性滤网。原始洞穴随主世界自然生成，外勤时即可顺路采集树脂。"]
+			disable_toast: true
+			icon: "kubejs:sticky_filter_mesh"
+			id: "321045E8434BA56F"
+			rewards: [{
+				id: "00270FA438D26A44"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "772B78D132DA04DE"
+				item: "kubejs:sticky_filter_mesh"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "粘性滤网"
+			x: -4.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["05E6A2BAFED59D26"]
+			description: [
+				"在工作台中央放 1 张通用滤网，外围放 8 份石灰岩，可混用机械动力与 Alex 洞穴的石灰岩，制成碱性滤网。"
+				"按呼吸器或过滤设备需要的污染类型装入滤材。"
+			]
+			disable_toast: true
+			icon: "kubejs:alkaline_filter_mesh"
+			id: "1FC06131850FED94"
+			rewards: [
+				{
+					count: 8
+					id: "6704EBE5EF5A4F77"
+					item: "minecraft:calcite"
+					type: "item"
+				}
+				{
+					id: "5BF27C7809685393"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "75C7A2EA71B1A985"
+				item: "kubejs:alkaline_filter_mesh"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "碱性滤网"
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["05E6A2BAFED59D26"]
+			description: [
+				"在工作台中央放 1 张通用滤网，四角放聚合物板，四边放 HDPE 片，制成毒化聚合物膜滤网。"
+				"按呼吸器或过滤设备需要的污染类型装入滤材。"
+			]
+			disable_toast: true
+			icon: "kubejs:toxic_polymer_membrane_filter_mesh"
+			id: "2606FEF2046177C1"
+			rewards: [{
+				id: "7C24D6121B722FAC"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "1E524F87EBE25A9D"
+				item: "kubejs:toxic_polymer_membrane_filter_mesh"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "毒化聚合物膜滤网"
+			x: -1.5d
+			y: 7.5d
+		}
+		{
+			description: ["在工作台无序合成 8 份环境灰尘和 1 份蜜脾，一次得到 12 块肥皂。"]
+			disable_toast: true
+			icon: "minecraft:honeycomb"
+			id: "39FF30FAEABC66F8"
+			rewards: [{
+				id: "39189B213D5DCA08"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "5E1F3BBA78013F5D"
+				item: "supplementaries:soap"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "环境灰尘与蜜脾制皂"
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			description: ["在工作台无序合成 8 份灰烬和 1 份蜜脾，一次得到 12 块肥皂。"]
+			disable_toast: true
+			icon: "supplementaries:ash"
+			id: "5305BCEA5D814C4F"
+			rewards: [{
+				id: "155EC56BF3CABB99"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "36A79A998546E1A0"
+				item: "supplementaries:soap"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "灰烬与蜜脾制皂"
+			x: 2.5d
+			y: 7.5d
+		}
+		{
+			description: ["在工作台无序合成 8 份环境灰尘和 1 份石蜡，一次得到 12 块肥皂。"]
+			disable_toast: true
+			icon: "immersivepetroleum:paraffin_wax"
+			id: "40FB36DFBAA97B44"
+			rewards: [{
+				id: "7361EFE1F63B6743"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "17DF2BBDA989665C"
+				item: "supplementaries:soap"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "环境灰尘与石蜡制皂"
+			x: 4.0d
+			y: 7.5d
+		}
+		{
+			description: ["在工作台无序合成 8 份灰烬和 1 份石蜡，一次得到 12 块肥皂。"]
+			disable_toast: true
+			icon: "immersivepetroleum:paraffin_wax"
+			id: "27C4E48964AD2782"
+			rewards: [{
+				id: "0A23C1A302585A36"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "50B4C77239325885"
+				item: "supplementaries:soap"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "灰烬与石蜡制皂"
+			x: 5.0d
+			y: 7.5d
+		}
+		{
+			description: ["MEK 化学设备可以把低纯度污染硫重新送回含硫化工。该方案产能受限，但是是当前情况下的无奈选择：至少它能让本该封存的废物重新进入闭环。"]
+			disable_toast: true
+			icon: "mekanism:chemical_dissolution_chamber"
+			id: "6846C98CFA4E3E47"
+			rewards: [{
+				id: "249593FD01C3C252"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "453EC9A6BB7CD738"
+				type: "checkmark"
+			}]
+			title: "污染硫：MEK 化学回收"
+			x: 1.5d
+			y: 8.5d
+		}
+		{
+			description: ["1 份污染碳可为通用机械的冶金灌注机提供 1 点碳灌注值。希望产出可搬运的木炭粉时，用工作盆压实路线。"]
+			disable_toast: true
+			icon: "mekanism:metallurgic_infuser"
+			id: "0F719EA5666A9D24"
+			rewards: [{
+				id: "041CB9190EB4F0A0"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "71C39E839ADFD95A"
+				type: "checkmark"
+			}]
+			title: "污染碳：MEK 灌注源"
+			x: 2.5d
+			y: 8.5d
+		}
+		{
+			description: ["加压反应室投入 32 个孢子云方块、50 mB 营养糊和 100 mB 氧气，得到 1 个腐生质和 50 mB 水蒸气。"]
+			disable_toast: true
+			icon: "mekanism:pressurized_reaction_chamber"
+			id: "5242D6BD0A974CBB"
+			rewards: [{
+				id: "0E5079603D14EE3B"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "632AA2E1EA594566"
+				item: "spore:biomass"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "孢子云：MEK 培养回收"
+			x: 4.0d
+			y: 8.5d
+		}
+		{
+			description: ["工业挤压机每次处理 64 个孢子云方块，得到 1 个腐生质和 50 mB 工业污水。给污水出口接储罐，再送往处理线。"]
+			disable_toast: true
+			icon: "immersiveengineering:light_engineering"
+			id: "347AC518547E1117"
+			rewards: [{
+				id: "6A053B5811F199B8"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "345FC99F090F9929"
+				item: "spore:biomass"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "孢子云：沉浸工程 挤压回收"
+			x: 5.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["05E6A2BAFED59D26"]
+			dependency_requirement: "one_completed"
+			description: ["如果不想永远手持洗涤器巡逻，就需要把污染处理做成固定设施。静电滤床是这套自动化治理的基础模块。"]
+			hide_dependency_lines: false
+			icon: "kubejs:electrostatic_filter_bed_scarlet"
+			id: "5A21DD777517E41F"
+			rewards: [{
+				id: "07D47776BFBB26FD"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "0FABD3D7F09ED5E0"
+				type: "checkmark"
+			}]
+			title: "自动中和"
+			x: -3.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["0F719EA5666A9D24"]
+			description: ["电弧炉主槽放 1 个铁锭，辅料放 64 份污染碳，得到 1 个沉浸工程钢锭和炉渣。"]
+			disable_toast: true
+			icon: "immersiveengineering:ingot_steel"
+			id: "60049498515D2802"
+			rewards: [{
+				id: "08E9B7E8FE206897"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "558F8FC47EFDD15F"
+				item: "immersiveengineering:ingot_steel"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "污染碳：电弧炉炼钢"
+			x: 2.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["5A21DD777517E41F"]
+			description: [
+				"工作台中心放赤钕或青钕的充能方铅岩，外围八格放锇锭，制成对应颜色的静电滤床。固定排污点可用它替代需补充的中和材料。"
+				"要升级耐腐蚀版本，保留同色滤床。可用膜材批量升级，也可选择聚合物板的单块配方。"
+			]
+			disable_toast: true
+			id: "30557A9F373570E4"
+			rewards: [{
+				id: "3BF8678275B0804A"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "606211E58AFA3A43"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "kubejs:electrostatic_filter_bed_scarlet"
+							}
+							{
+								Count: 1b
+								id: "kubejs:electrostatic_filter_bed_azure"
+							}
+						]
+					}
+				}
+				match_nbt: false
+				title: "基础静电滤床"
+				type: "item"
+			}]
+			title: "基础静电滤床"
+			x: -3.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["30557A9F373570E4"]
+			description: [
+				"不想消耗生物膜材时，可以用更多黄金与 Alex洞穴 聚合物板换取单块耐腐蚀升级。"
+				"青色静电滤床同样支持聚合物耐腐蚀升级。取得毒化区域的高分子材料以后，可以用这条方案替代传统膜材。"
+			]
+			disable_toast: true
+			icon: "alexscaves:polymer_plate"
+			id: "375D599628837C43"
+			rewards: [{
+				id: "2F363F680321A32B"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "4C1101D1963FABCB"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "kubejs:corrosion_resistant_electrostatic_filter_bed_scarlet"
+							}
+							{
+								Count: 1b
+								id: "kubejs:corrosion_resistant_electrostatic_filter_bed_azure"
+							}
+						]
+					}
+				}
+				match_nbt: false
+				title: "耐腐蚀静电滤床"
+				type: "item"
+			}]
+			title: "耐腐蚀滤床：聚合物替代"
+			x: -2.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["5A21DD777517E41F"]
+			dependency_requirement: "one_completed"
+			description: ["单兵装备解决事故，大型设备解决日常。下面的设备分别承担工业污染、生物孢子和紧急裂解，不应互相替代。"]
+			hide_dependency_lines: false
+			icon: "kubejs:industrial_purification_tower"
+			id: "7A071E7E7DC88522"
+			rewards: [{
+				id: "2CBA3234A6FE74E9"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "78902532AC8FEC52"
+				type: "checkmark"
+			}]
+			title: "阵列净化网络"
+			x: -3.5d
+			y: 14.5d
+		}
+		{
+			description: [
+				"用动力合成器把钢制机壳、机壳风扇和高级泵升级组装成塔，中心可用高级控制电路或精密构件。放下后会自动登记，对所在区块进行净化，还可清除 Spore 支援孢气。"
+				"单轮清理计数超过 128 时塔会自毁。扳手收走设备后此处停止净化。"
+			]
+			disable_toast: true
+			icon: "kubejs:industrial_purification_tower"
+			id: "1C951105188B59B9"
+			rewards: [{
+				id: "24F745895DE7CE59"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "4C929BF80CB8AE28"
+				item: "kubejs:industrial_purification_tower"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "重型阵列净化塔"
+			x: -4.5d
+			y: 16.0d
+		}
+		{
+			description: [
+				"用动力合成器把钢制机壳、Spore 容器与 CDU 组装成吸纳器，中心可选高级控制电路或精密构件。放在孢子污染所在区块，正上方留直通天空的通道。"
+				"单轮清理计数超过 32 时，吸纳器上方会生成肉囊。处理支援孢气用重型阵列净化塔或 PCI。"
+			]
+			disable_toast: true
+			icon: "kubejs:area_spore_absorber"
+			id: "10B7EBC3010436F1"
+			rewards: [{
+				id: "683E8E213D922F22"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "4511897B9C499C6B"
+				item: "kubejs:area_spore_absorber"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "区域孢子吸纳器"
+			x: -2.5d
+			y: 16.0d
+		}
+		{
+			description: ["工作台四边放铀棒，四角放配方允许的碳基材料，中央放钚丸。到目标区块手持右键，消耗一个装置，按整区块高度清理常规污染，孢子云须另行处理。"]
+			disable_toast: true
+			icon: "kubejs:area_pollution_cracker"
+			id: "2AA45F7132BA9DED"
+			rewards: [{
+				id: "57BAC0AE45B49939"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "733C6C2742B7C162"
+				item: "kubejs:area_pollution_cracker"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "区域污染裂解装置"
+			x: -4.5d
+			y: 17.0d
+		}
+		{
+			description: [
+				"将区域污染裂解装置配方中央的钚丸换为钋丸，制成区域感染裂解装置。在目标区块右键消耗一个，清除该区块的 AdPother 实体和孢子云方块。"
+				"清理被感染的地表方块，另看《治理感染地表》。"
+			]
+			disable_toast: true
+			icon: "kubejs:area_infection_cracker"
+			id: "4E46B18798DE694E"
+			rewards: [{
+				id: "41147B1F20111A81"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "1EACAB9A656FDE9F"
+				item: "kubejs:area_infection_cracker"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "区域感染裂解装置"
+			x: -2.5d
+			y: 17.0d
+		}
+		{
+			description: [
+				"【净化班工艺单】四份木炭粉与 25 mB IE 杂酚油在超级加热工作盆中制成一份活性炭。没有稳定高温时，可查阅硫酸活化与工业浸酸方案。"
+				"木炭、硫酸或早期酸液路线的产率不同，不能将材料名字互换后沿用同一比例。"
+			]
+			disable_toast: true
+			icon: "kubejs:activated_carbon"
+			id: "6C5098298C9364AC"
+			rewards: [
+				{
+					count: 8
+					id: "2B57ECB7DFAB91CB"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "29B2D24597A3E586"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "7045D8D3EBC7C611"
+				item: "kubejs:activated_carbon"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "活性炭：杂酚油高温活化"
+			x: -5.5d
+			y: 4.0d
+		}
+		{
+			description: ["如果已经建立化工体系，也可以用硫酸活化木炭。该路线会同时产生需要继续处理的污水。"]
+			disable_toast: true
+			icon: "minecraft:glass_bottle"
+			id: "4AA55823852AD493"
+			rewards: [
+				{
+					count: 8
+					id: "768E9B322642B653"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "5B473641F8694D85"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				id: "4F883111C8F194F2"
+				title: "活性炭"
+				type: "checkmark"
+			}]
+			title: "活性炭：硫酸活化"
+			x: -4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["30557A9F373570E4"]
+			description: ["动力合成器的 5×5 工单以 9 个同色静电滤床填满中心，四角放金块，剩余 12 格装幻翼膜或类器官膜，一次得到 9 个同色耐腐蚀滤床。"]
+			disable_toast: true
+			icon: "kubejs:corrosion_resistant_electrostatic_filter_bed_scarlet"
+			id: "4DBEB6D610B6D128"
+			rewards: [{
+				id: "56389A5E6962C56F"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "0A7FEE0D612FE808"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "kubejs:corrosion_resistant_electrostatic_filter_bed_scarlet"
+							}
+							{
+								Count: 1b
+								id: "kubejs:corrosion_resistant_electrostatic_filter_bed_azure"
+							}
+						]
+					}
+				}
+				match_nbt: false
+				title: "抗腐蚀静电滤床"
+				type: "item"
+			}]
+			title: "耐腐蚀滤床：膜材批量升级"
+			x: -5.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"43FABDEEA308916A"
+				"30AD36F601CDB934"
+				"478D82E7F5CB5C85"
+				"5A21DD777517E41F"
+			]
+			description: ["防化装备、过滤材料与基础污染处置已经形成可持续流程。污染不会消失，但基地终于拥有控制它的能力；工业复兴可以开始。"]
+			hide_dependency_lines: false
+			icon: "kubejs:universal_filter_mesh"
+			id: "3F3FECF56728AC7E"
+			rewards: [{
+				id: "5A6C7267A1A10CAC"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					consume_items: false
+					id: "3F840EA8B74067B0"
+					item: "kubejs:universal_filter_mesh"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6081517CF241DE3D"
+					item: "supplementaries:soap"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "灰烬不再支配呼吸"
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["773024F744993D37"]
+			description: ["呼吸器可以帮助你在受污染区域生存。通过将滤材与呼吸器在工作台上合成，可以为呼吸器提供对抗对应污染的耐久度。过滤耐久耗尽时，只需要补充滤材，而不用替换呼吸器。"]
+			disable_toast: true
+			id: "5E4960989F068D3D"
+			rewards: [{
+				id: "2F90D9BAC06095DE"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "252B0B68CFE48123"
+				item: {
+					Count: 1
+					id: "adpother:iron_respirator"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "铁肺"
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5E4960989F068D3D"]
+			description: ["真空袋和真空管可以用于吸收并处理少量逸散的污染。这是一种效率很低的方案，建议尽快使用其他物品或者设备代替。"]
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "adpother:iron_vacuum_bag"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3F86E771DF7BB2D7"
+			rewards: [{
+				id: "51EA61DAE197821D"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					consume_items: false
+					id: "247B3D1A062E68F7"
+					item: {
+						Count: 1
+						id: "adpother:iron_vacuum_bag"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "51ED34C0FBE6CFE0"
+					item: {
+						Count: 1
+						id: "adpother:iron_vacuum_tube"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "吸收污染"
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【排污班基础图】在有效热源上方接烟囱并通到室外，是最容易排查的烟气路径。需要横向集中收集时，再使用通风口、管道与气体泵。"
+				"烟囱只是把烟引向出口，仍需配合过滤与净化。先用少量热源测试，再给整间工厂铺管。"
+			]
+			disable_toast: true
+			icon: "adchimneys:stone_chimney"
+			id: "31D85E4F54A250CE"
+			optional: true
+			rewards: [{
+				id: "4B83D328134C75A4"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "0D4A0EA8EEFE6072"
+				item: "adchimneys:stone_chimney"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "高级烟囱 ① · 烟源与出口"
+			x: -5.82d
+			y: -2.5d
+		}
+		{
+			description: [
+				"【通风管 Vent】是主动通风网络的吸入口/接口之一。它能够从下方区域捕捉烟气；高级烟囱的通风系统还支持把料斗接入通风管/烟道，再由气体泵把烟气和兼容污染抽走。"
+				"实用施工思路：在污染源上方或需要收集烟的位置布置通风口；需要跨墙、跨楼层时，用网络把这个入口接到泵，再把排气侧引向屋顶或室外。"
+				"若看得到机器在冒烟、但网络另一端没有排放，先检查【入口是否真的位于烟源可捕捉位置】以及【入口到泵之间是否连续】，不要先无脑加高烟囱。"
+			]
+			disable_toast: true
+			icon: "adchimneys:metal_vent"
+			id: "7DA057501574C792"
+			optional: true
+			rewards: [{
+				id: "30ADF7D15E12E4EE"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			tasks: [{
+				id: "349A6DF64144AA3F"
+				title: "高级烟囱 ② · 通风管与料斗"
+				type: "checkmark"
+			}]
+			title: "高级烟囱 ② · 通风管与料斗"
+			x: -5.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"【排污班·电气检修规程】气体泵沿用旧制电动机，需要 FE：储能上限 60,000 FE，每次作业／每秒消耗 100 FE。请给排污支线留独立电源或电容缓冲。"
+				"气体泵负责搬运烟气，不负责把污染变没。让 Vent／料斗捕捉烟源，接入连续管网，再把出口通向有效烟囱；末端搭配滤床或净化塔。"
+				"没有抽气时依次检查：储能与供电、有效烟源、管道连通、泵与出口方向、有效烟囱，以及管长和网络规模。"
+			]
+			disable_toast: true
+			icon: "adchimneys:metal_pump"
+			id: "552ABBD2E31AF26C"
+			optional: true
+			rewards: [{
+				id: "0443CDF21AD94F17"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5DE34773D4AB487D"
+				title: "高级烟囱 ③ · 气体泵与 FE 供电"
+				type: "checkmark"
+			}]
+			title: "高级烟囱 ③ · 气体泵与 FE 供电"
+			x: -5.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"【气体泵管道 Pipe】用于延伸泵与通风组件之间的连接。这个版本支持批量铺设：双手都拿管道时，一次最多连续放置多节；潜行拆除时也可连续拆多节。默认 maxPipesAtOnce = 8。"
+				"大型工厂建议做“支线收集 → 主干管 → 主泵/排放端”的树状网络，而不是让每台机器各自穿屋顶。先把高污染设备分区，每个车间设置明确吸入口，再汇入主干。"
+				"网络越复杂，越要保留可观察的测试点：先只开一台机器确认出口冒烟，再逐段接入其他支路。若某一支路接入后整体失效，优先检查该支路的断点、错误接口和泵状态。"
+				"高级烟囱官方设计本身支持“泵 + 通风管 + 管道 + 料斗”的复杂通风网络；在本整合包里它应被当作【排污网络的运输/排放层】，而不是最终污染消除设备。"
+			]
+			disable_toast: true
+			icon: "adchimneys:pipe"
+			id: "0E039F260BB6E967"
+			optional: true
+			rewards: [{
+				id: "4557D247EB862CC8"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6B4B9369A9B609A8"
+				title: "高级烟囱 ④ · 管网施工与批量铺设"
+				type: "checkmark"
+			}]
+			title: "高级烟囱 ④ · 管网施工与批量铺设"
+			x: -5.5d
+			y: 0.5d
+		}
+		{
+			description: [
+				"【维护班广播】广域垃圾清理装置启动后，提前十五秒广播，然后清理所有已加载维度的掉落物和支离破碎的灾厄尸块。"
+				"重要战利品先放进容器；它不是个人磁铁，也不会替你把地上物资送进背包。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:wide_area_waste_cleanup_device"
+			id: "34A7A089DA52BD98"
+			optional: true
+			rewards: [{
+				id: "45A1E0648457DAE5"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "37C508F8F3476F2C"
+				item: "kubejs:wide_area_waste_cleanup_device"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "清走残骸，留下通道"
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"手持 Spore 的 PCI，朝视线前方 5 格内的支援孢气左键挥动。固定据点也可交由重型阵列净化塔清理。"
+				"液氮抑制器负责孢子云方块。先分清面前是会唤来增援的实体，还是地面附近的云块。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:industrial_purification_tower"
+			id: "4414BC56EBED09B7"
+			optional: true
+			rewards: [{
+				id: "1E9A4BB5397E4337"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "64BE1A88107E29D0"
+				title: "已阅读并理解这份档案"
+				type: "checkmark"
+			}]
+			title: "支援孢气也能清除"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"复用性环境塑性器右键清除周围 16 格内的真菌感染；复用性环境灭杀器会把真菌感染替换为幽匿感染。先决定想留下哪种地表，再使用工具。"
+				"处理空气中的常规污染或孢气，请用本章的洗刷器或液氮抑制器。"
+			]
+			icon: {
+				Count: 1
+				id: "kubejs:reusable_terraformer"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5DF5D9CF0E756E06"
+			shape: "square"
+			tasks: [{
+				id: "6929C09B0DA659C7"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "治理感染地表"
+			x: 3.8000000000000007d
+			y: -5.0d
+		}
+	]
+	title: "环境污染与净化"
+}

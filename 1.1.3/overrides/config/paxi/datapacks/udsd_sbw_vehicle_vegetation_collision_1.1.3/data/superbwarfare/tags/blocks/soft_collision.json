@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:leaves",
+    "minecraft:brown_mushroom",
+    "minecraft:red_mushroom"
+  ]
+}

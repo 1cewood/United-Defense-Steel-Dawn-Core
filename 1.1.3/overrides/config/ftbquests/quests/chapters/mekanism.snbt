@@ -1,0 +1,5643 @@
+{
+	autofocus_id: "19BBA2CC0AF20D4F"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekanism"
+	group: "2C1B69DFBD56CDDD"
+	icon: "mekanism:steel_casing"
+	id: "23983F4DC524B14B"
+	order_index: 2
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0650996C7818ADB5"]
+			description: [
+				"&a冶金灌注机&f用于在整个&d通用机械&f中制作核心制作组件."
+				""
+				"这台机器通过将一种材料(中左槽位)与一个“灌注器“(最左槽位)灌注来工作."
+				""
+				"这也是你获得&a钢锭&f的方式."
+			]
+			disable_toast: true
+			id: "162CE44400A63575"
+			rewards: [
+				{
+					count: 2
+					id: "52FEA6D9C1258DA8"
+					item: "minecraft:redstone"
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "52912755CBA30A4D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "起始机器"
+			tasks: [{
+				consume_items: false
+				id: "28277BA9F319240D"
+				item: "mekanism:metallurgic_infuser"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["162CE44400A63575"]
+			description: [
+				"这台机器像粉碎机或磨粉机一样工作,会将矿石粉碎成粉尘."
+				""
+				"它将3个粗矿粉碎成4个粉尘."
+				""
+				"这是你的矿石工厂的开始.它也可以升级为工厂机器,增加使用槽位."
+			]
+			id: "08DDE018A804BFE7"
+			rewards: [{
+				id: "0C4A930404601471"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "将&a粗矿&f粉碎成粉尘"
+			tasks: [{
+				consume_items: false
+				id: "1AE233B4CCFE99F7"
+				item: "mekanism:enrichment_chamber"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["162CE44400A63575"]
+			description: [
+				"该机器可制造两种超强锭:&a强化荧石&f与&a强化黑曜石&f."
+				""
+				"通过向物品注入锇来制造更强力的金属锭."
+			]
+			id: "195729280394ABFB"
+			rewards: [{
+				id: "766BD5344C7C635A"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			subtitle: "真的只擅长两件事"
+			tasks: [{
+				consume_items: false
+				id: "6934C61AFEB0443D"
+				item: "mekanism:osmium_compressor"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -10.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6C25D42C36175BF4"]
+			description: ["此机器将矿石粉碎成“粗矿“粉形态.可将矿簇转化为粗矿粉,再经&a富集仓&f处理得到矿粉,最终熔炼成金属锭."]
+			id: "7AE502EDB73BD57A"
+			rewards: [
+				{
+					id: "0E0B58D60884D6AD"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "488C41482C5033A0"
+					table_id: 7767539114598853755L
+					type: "choice"
+				}
+			]
+			subtitle: "专司粉碎"
+			tasks: [{
+				consume_items: false
+				id: "431D7329CFCAF880"
+				item: "mekanism:crusher"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			description: [
+				"这台机器可以为你采矿!"
+				""
+				"它完全可配置,甚至可以用圆石或你提供的任何方块替换挖掘的方块!"
+			]
+			id: "7EA6B942D1294ED6"
+			rewards: [{
+				id: "1FDCEFC4E113F09C"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "一个更大的机器人朋友."
+			tasks: [{
+				consume_items: false
+				id: "36FE95268A543F7C"
+				item: "mekanism:digital_miner"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -7.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["58B125BD4876054C"]
+			description: [
+				"这个物品储存液体."
+				""
+				"它有桶模式,可以切换用于舀取液体.在初期处理熔岩时非常有用!"
+				""
+				"有升级版"
+			]
+			hide_dependency_lines: true
+			id: "6DB1AAAD926486BC"
+			rewards: [
+				{
+					id: "13F85F8598002FFE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0E14BAADC258EA77"
+					table_id: 8173622825355587868L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "它有桶模式!"
+			tasks: [{
+				consume_items: false
+				id: "54BEF9EA9F1D4374"
+				item: "mekanism:basic_fluid_tank"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.929d
+		}
+		{
+			dependencies: ["162CE44400A63575"]
+			hide_dependency_lines: true
+			id: "37D4E5ACB35D8BF1"
+			progression_mode: "linear"
+			rewards: [{
+				id: "732B6400E034ED22"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "需要氢气才能工作!"
+			tasks: [{
+				consume_items: false
+				id: "71E922FC5BBF154C"
+				item: "mekanism:jetpack"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -6.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["162CE44400A63575"]
+			description: [
+				"这个物品将基础机器升级为基本工厂机器."
+				"有升级版"
+			]
+			hide_dependency_lines: true
+			id: "07AD45DCF9EE3C2E"
+			rewards: [
+				{
+					id: "7A154DCDEA611E27"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "312728B7E84C062A"
+					table_id: 8173622825355587868L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "升级到工厂"
+			tasks: [{
+				consume_items: false
+				id: "28A769E7676E358F"
+				item: "mekanism:basic_tier_installer"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -4.964d
+			y: 3.036d
+		}
+		{
+			dependencies: ["162CE44400A63575"]
+			description: [
+				"这个物品让你实现无线传输."
+				""
+				"你可以设置由你命名的特定频道,从中传输任何你想要的东西."
+			]
+			hide_dependency_lines: true
+			id: "7CC49360D07086B8"
+			progression_mode: "linear"
+			rewards: [{
+				id: "53D51A6333FAB2C5"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "无线能量、气体、流体,一切."
+			tasks: [{
+				consume_items: false
+				id: "0526878F9506FB48"
+				item: "mekanism:quantum_entangloporter"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -7.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["162CE44400A63575"]
+			description: [
+				"这个方块储存能量,并可用于给物品充电."
+				"有升级版"
+			]
+			hide_dependency_lines: true
+			id: "09408C6DCAC90318"
+			rewards: [
+				{
+					id: "0CD8FBAF40FDD1E5"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "25FC21D218035D39"
+					table_id: 8173622825355587868L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "储存能量&7[Storing Power]&f"
+			tasks: [{
+				consume_items: false
+				id: "19C3A9D5E656FAA5"
+				item: "mekanism:basic_energy_cube"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -3.216d
+			y: 3.0d
+		}
+		{
+			dependencies: ["162CE44400A63575"]
+			description: [
+				"在&a冶金灌注机&f中将铁与红石灌注,会得到这个."
+				"还有其他方式"
+			]
+			hide_dependency_lines: true
+			id: "166971866A9234C7"
+			rewards: [{
+				id: "7A2076948F93E6D6"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			subtitle: "用于合成物品的基本合金"
+			tasks: [{
+				consume_items: false
+				id: "72CE838EFDDE6479"
+				item: "mekanism:alloy_infused"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["166971866A9234C7"]
+			id: "7940E814260C556F"
+			rewards: [{
+				id: "73EF7D1E94F0925B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			tasks: [{
+				consume_items: false
+				id: "2FE06FDA0A3A66C7"
+				item: "mekanism:alloy_reinforced"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -10.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7940E814260C556F"]
+			id: "019D5A05A2134C7E"
+			rewards: [{
+				id: "1E437DC12A456C83"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			tasks: [{
+				consume_items: false
+				id: "0DD9B2119BB50C80"
+				item: "mekanism:alloy_atomic"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -10.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["162CE44400A63575"]
+			description: [
+				"在&a冶金灌注机&f中将锇与红石灌注,会制造出这个."
+				""
+				"还有其他方式"
+			]
+			hide_dependency_lines: true
+			id: "0498A578D0EC3254"
+			rewards: [{
+				id: "36DA06D55E5BB49C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			subtitle: "基本的&a电路板&f"
+			tasks: [{
+				consume_items: false
+				id: "5E51F5B17F77573E"
+				item: "mekanism:basic_control_circuit"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: -3.32d
+		}
+		{
+			dependencies: [
+				"0498A578D0EC3254"
+				"166971866A9234C7"
+			]
+			id: "6D7CABCFB50D8B0D"
+			rewards: [{
+				id: "4C4A490E290BB38C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			tasks: [{
+				consume_items: false
+				id: "05F2EEE4DE21E2ED"
+				item: "mekanism:advanced_control_circuit"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: -4.32d
+		}
+		{
+			dependencies: [
+				"6D7CABCFB50D8B0D"
+				"7940E814260C556F"
+			]
+			description: ["还有其他方式"]
+			id: "347C16F0F7CFAACF"
+			rewards: [{
+				id: "117AA7D11A587024"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			tasks: [{
+				consume_items: false
+				id: "48AC2274973C4509"
+				item: "mekanism:elite_control_circuit"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: -5.32d
+		}
+		{
+			dependencies: [
+				"347C16F0F7CFAACF"
+				"019D5A05A2134C7E"
+			]
+			id: "4AA150A009E904DA"
+			rewards: [{
+				id: "3C70B4A824D438D9"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			tasks: [{
+				consume_items: false
+				id: "7E9FCA38BA758B41"
+				item: "mekanism:ultimate_control_circuit"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: -6.32d
+		}
+		{
+			dependencies: ["162CE44400A63575"]
+			description: [
+				"【冶金班工艺修订】铁先成为富集铁，再经过两次高碳投入，形成蜂窝状碳铁混合物并继续制钢。每段消耗三十单位碳灌注，不能沿用旧的低碳直接转钢方案。"
+				"Create 加热辊压可作替代处理，紧急烧炼只会回收富集铁。多数加工机器的耗电与储能提高，锯木机尤其需要重新核算供电。"
+			]
+			hide_dependency_lines: true
+			id: "1B6DDF50D00CBB31"
+			rewards: [{
+				id: "62B5B4DCE3CD982F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				icon: "mekanism:ingot_steel"
+				id: "6B88F1F9DF50C1E4"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/steel"
+					}
+				}
+				match_nbt: false
+				title: "任意#forge:钢锭"
+				type: "item"
+			}]
+			title: "钢&7[Steel]&f"
+			x: -2.214d
+			y: -0.446d
+		}
+		{
+			dependencies: ["1B6DDF50D00CBB31"]
+			description: ["有升级版"]
+			id: "23F165DEAD225B10"
+			rewards: [{
+				id: "65D3C338D866F6C0"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "用于传输能量"
+			tasks: [{
+				consume_items: false
+				id: "56F8A49135418FD8"
+				item: "mekanism:basic_universal_cable"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -4.857d
+			y: 1.251d
+		}
+		{
+			dependencies: ["1B6DDF50D00CBB31"]
+			description: ["有升级版"]
+			id: "2EF4DD5CC254CC80"
+			rewards: [{
+				id: "6FA14D9A12111586"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "用于传输流体"
+			tasks: [{
+				consume_items: false
+				id: "45B151086147D98D"
+				item: "mekanism:basic_mechanical_pipe"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -3.216d
+			y: 1.251d
+		}
+		{
+			dependencies: ["1B6DDF50D00CBB31"]
+			description: ["有升级版"]
+			id: "4434D7B66521D69A"
+			rewards: [{
+				id: "0C073BA4ADC6439C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "用于传输气体"
+			tasks: [{
+				consume_items: false
+				id: "685BFFC7BDA40FC3"
+				item: "mekanism:basic_pressurized_tube"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -1.574d
+			y: 1.234d
+		}
+		{
+			dependencies: ["1B6DDF50D00CBB31"]
+			description: ["有升级版"]
+			id: "5B681BC43371CC5C"
+			rewards: [{
+				id: "0E81EDFBC2D49452"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "用于传输物品"
+			tasks: [{
+				consume_items: false
+				id: "3F972BE9DFCA1EB5"
+				item: "mekanism:basic_logistical_transporter"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.031d
+			y: 1.251d
+		}
+		{
+			dependencies: ["1B6DDF50D00CBB31"]
+			description: ["有升级版"]
+			id: "531E3FF1F2865C67"
+			rewards: [{
+				id: "02D46DE414B9402B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "用于传输热量"
+			tasks: [{
+				consume_items: false
+				id: "5F4FEC0FD7C5CC33"
+				item: "mekanism:basic_thermodynamic_conductor"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 1.709d
+			y: 1.607d
+		}
+		{
+			dependencies: ["195729280394ABFB"]
+			id: "31B73D16C0199785"
+			rewards: [{
+				id: "0E6DCEACCB6074DF"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "69CEEFADCFA28675"
+				item: "mekanism:ingot_refined_obsidian"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -9.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["195729280394ABFB"]
+			id: "58445E5B3957ACC8"
+			rewards: [{
+				id: "7B3AD733695E004D"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "532EE85D4748D50D"
+				item: "mekanism:ingot_refined_glowstone"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -10.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"18D88932916C7A98"
+				"407EFAF528871014"
+			]
+			description: [
+				"这台机器“净化“我们的矿石.它将1个原矿转化为2个“块状物“,然后可以通过粉碎机转化为脏粉尘,再通过&a富集仓&f得到纯净粉尘,最后通过熔炉熔炼成锭."
+				""
+				"这会使锭产量翻倍."
+				""
+				"这台机器需要&a氧气&r才能运行,氧气通过将水泵入&e&a电解分离器&f&r来产生."
+			]
+			id: "6C25D42C36175BF4"
+			rewards: [{
+				id: "2AF72C7C24D94674"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "它制造块状物."
+			tasks: [{
+				consume_items: false
+				id: "4983AE3B954BF2FE"
+				item: "mekanism:purification_chamber"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["162CE44400A63575"]
+			description: [
+				"这台机器熔炼物品."
+				""
+				"它可以升级为熔炼工厂,增加熔炼槽总数,最多可达9个."
+			]
+			id: "488DBE69595F38F8"
+			optional: true
+			rewards: [{
+				id: "40AB668F74703AC6"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "&d通用机械&f的&a动力炉&f"
+			tasks: [{
+				consume_items: false
+				id: "5A081977DB9407EA"
+				item: "mekanism:energized_smelter"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -8.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["08DDE018A804BFE7"]
+			description: [
+				"&a电解分离器&f(花哨的名字)用于从某些液体和气体中分离化学物质."
+				""
+				"如果你计划制作一个矿石&a处理&f工厂,就需要很多台."
+				""
+				"开始时,制作一台,我们将分解最基本的流体:水."
+			]
+			id: "18D88932916C7A98"
+			rewards: [
+				{
+					id: "0C296148AF479F71"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1D6AC11FEF70F6E8"
+					table_id: 7767539114598853755L
+					type: "choice"
+				}
+			]
+			subtitle: "是时候分解了"
+			tasks: [{
+				consume_items: false
+				id: "054CC6FB5173F8A3"
+				item: "mekanism:electrolytic_separator"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["407EFAF528871014"]
+			description: [
+				"该发电机可燃烧氢气或乙烯产生电力."
+				""
+				"注意:燃烧氢气产生的电力不足以维持&a电解分离器&f的运作成本.请改用乙烯发电."
+			]
+			id: "3EC9D0DA61B45328"
+			rewards: [{
+				id: "56B7014FCB396F47"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "气体燃烧发电!"
+			tasks: [{
+				consume_items: false
+				id: "2C13E8B67BC61E34"
+				item: "mekanismgenerators:gas_burning_generator"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["263220DCCDB90E29"]
+			description: [
+				"此设备是矿石&a处理&f工厂的下一阶段.将其置于&a提纯仓&f&a左侧&f可扩展现有矿石工厂!"
+				""
+				"此设备需消耗&a氯化氢&f&r运作.制造&a氯化氢&f的方法请完成上方任务线!"
+			]
+			id: "4F1C04C0F6769825"
+			rewards: [
+				{
+					id: "2216852A9C647509"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "16D432572704BE2A"
+					table_id: 7767539114598853755L
+					type: "random"
+				}
+			]
+			subtitle: "将3份原矿转化为8份矿石碎片"
+			tasks: [{
+				consume_items: false
+				id: "443DCB7E2E45F3DD"
+				item: "mekanism:chemical_injection_chamber"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["603877AB96321F1A"]
+			description: [
+				"此设备通过混合两种气体生成新气体."
+				""
+				"需用其将氯气与氢气混合制成氯化氢,用于&a化学压射室&f."
+			]
+			id: "04E2D539E33B7B0F"
+			rewards: [
+				{
+					id: "576766449D68D6D4"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "608C40431627AD9F"
+					table_id: 7767539114598853755L
+					type: "random"
+				}
+			]
+			subtitle: "&a化学化合机&f"
+			tasks: [{
+				consume_items: false
+				id: "31D203EC92BEA66F"
+				item: "mekanism:chemical_infuser"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4F1C04C0F6769825"]
+			description: [
+				"要为机器获取&a氯化氢&f,首先需要制作&a盐水&r."
+				""
+				"这需要搭建&a热力蒸馏塔&f——一个多方块结构."
+				""
+				"先建造4x3x4且底部实心的中空结构,侧面任意位置可替换为&a控制器&f或阀门."
+				""
+				"至少需要1个控制器和2个阀门."
+				""
+				"注入水后开始收集盐水,将其泵入&a&a电解分离器&f&r即可从气体中提取&6氯气&r."
+			]
+			id: "603877AB96321F1A"
+			min_width: 300
+			rewards: [{
+				id: "2A58C351E36E9DD3"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "水转化为盐水!"
+			tasks: [
+				{
+					consume_items: false
+					id: "716D483EFC35F6F3"
+					item: "mekanism:thermal_evaporation_controller"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 37L
+					id: "33D7942176AD257D"
+					item: "mekanism:thermal_evaporation_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4BAD2AADFE32215A"
+					item: "mekanism:thermal_evaporation_valve"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "&a热力蒸馏塔&f"
+			x: -0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1112E4E2CCEB2467"]
+			description: [
+				"当前配置需新增3台设备."
+				""
+				"流程首道工序是&a化学溶解室&f."
+				""
+				"此设备需用&a硫酸&f&r将原矿分解为“矿浆“."
+				""
+				"获取&a硫酸&f需新建产线,详见上方任务说明."
+			]
+			id: "4F436770D30D8520"
+			rewards: [
+				{
+					id: "0A42ABE6D34462D5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C7DD06D2944DB90"
+					table_id: 7767539114598853755L
+					type: "random"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "1FE5AA0FF1F9BB51"
+				item: "mekanism:chemical_dissolution_chamber"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "四级矿石工厂的起点"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4F436770D30D8520"]
+			description: [
+				"制造&a硫酸&f需先制备&a水蒸气&f&r."
+				""
+				"向此设备注水即可转化为蒸汽."
+			]
+			id: "4236B9F071BE18F3"
+			rewards: [
+				{
+					id: "31A8BB8FAFD364E7"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "01BB8CD6FDB6B129"
+					table_id: 7767539114598853755L
+					type: "random"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "50D9504BFFB97A27"
+				item: "mekanism:rotary_condensentrator"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4F436770D30D8520"]
+			description: [
+				"首先制造&a二氧化硫&f."
+				""
+				"在独立&a化学压射室&f&r中用火药与&a氯化氢&f反应生成&a硫粉&f."
+				"或者其他方法获得硫粉"
+				""
+				"将&a硫粉&f送入&a化学氧化机&f&r生成&a二氧化硫&f.随后制造&a三氧化硫&f."
+				""
+				"将&a二氧化硫&f输入&a化学灌注器&f与氧气结合生成&a三氧化硫&f.再将三氧化硫输入另一台&a化学灌注器&f与&a水蒸气&f结合生成&a硫酸&f."
+				""
+				"流程较为复杂."
+			]
+			id: "2E274BEEF2B0B8C7"
+			rewards: [
+				{
+					id: "2F7DD21804D3F74C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "36C46B23255B4C54"
+					table_id: 7767539114598853755L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "21BFDF262D2A9DB3"
+					item: "mekanism:chemical_oxidizer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "38CAB179168A6735"
+					item: "mekanism:chemical_injection_chamber"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["603877AB96321F1A"]
+			description: [
+				"&a热力蒸馏塔&f多方块结构的盐水产量取决于内部温度."
+				""
+				"升温方式包括:在沙漠建厂!"
+				""
+				""
+				"&a电阻型加热器&f&r消耗RF/FE能量产热,可自定义能耗设置."
+			]
+			id: "027084AE2DF5EBA6"
+			optional: true
+			rewards: [{
+				id: "12B2CD9579419F81"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "热盐水供应中,速来领取."
+			tasks: [{
+				consume_items: false
+				id: "6E75525A5D88EF23"
+				item: "mekanism:resistive_heater"
+				match_nbt: false
+				title: "加热器"
+				type: "item"
+			}]
+			title: "提升盐水生产温度"
+			x: -0.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["162CE44400A63575"]
+			description: [
+				"建造传送门需先放置传送器方块并接通能源."
+				""
+				"以传送器为基座搭建“&a传送门框架&f“."
+				""
+				"最终形成4x3结构,中间两格方块构成传送门."
+			]
+			hide_dependency_lines: true
+			id: "7B0DFA55B4D8B16D"
+			rewards: [{
+				id: "5AA7E909795CCD11"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "极致传送体验."
+			tasks: [
+				{
+					consume_items: false
+					count: 9L
+					id: "2C1730C4F7CB8377"
+					item: "mekanism:teleporter_frame"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "68FE61A81A5C1390"
+					item: "mekanism:teleporter"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "&a自定义传送门&f!"
+			x: -9.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["166971866A9234C7"]
+			hide_dependency_lines: true
+			id: "3C8D9278B81BB37A"
+			rewards: [
+				{
+					id: "05078555F0B50C46"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6BC0B3A4A37F16A0"
+					table_id: 7767539114598853755L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "46C5C0922839BDCA"
+				item: "mekanism:upgrade_speed"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -13.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["166971866A9234C7"]
+			hide_dependency_lines: true
+			id: "0ACE573560A19309"
+			rewards: [
+				{
+					id: "0B54660C3D8B7D52"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "365A0AFECDCBD49D"
+					table_id: 7767539114598853755L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "1B5CF4B0B6D3F6F9"
+				item: "mekanism:upgrade_energy"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -12.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["166971866A9234C7"]
+			hide_dependency_lines: true
+			id: "763FB27929E053BE"
+			rewards: [
+				{
+					id: "063BFCFDD1528E5F"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2508F0E8A9899A6C"
+					table_id: 7767539114598853755L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "43E4874F23459DB1"
+				item: "mekanism:upgrade_filter"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -14.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["166971866A9234C7"]
+			hide_dependency_lines: true
+			id: "001DE8028CAF0A08"
+			rewards: [
+				{
+					id: "4D74CDF6AE6E40C3"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "00B69EE0C25DFFA9"
+					table_id: 7767539114598853755L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "嘘……太吵了……"
+			tasks: [{
+				consume_items: false
+				id: "126FB3CA8F2CCF11"
+				item: "mekanism:upgrade_muffling"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -14.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["166971866A9234C7"]
+			hide_dependency_lines: true
+			id: "09830BB2A23E94B4"
+			rewards: [
+				{
+					id: "4D45C6C905944505"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "21E19DE85145DBAB"
+					table_id: 7767539114598853755L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "70A4BDDF6392DC9D"
+				item: "mekanism:upgrade_gas"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -13.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["166971866A9234C7"]
+			hide_dependency_lines: true
+			id: "515A60B89ED5440D"
+			rewards: [
+				{
+					id: "4D2F9BA2D7981111"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7887FD7B47725780"
+					table_id: 7767539114598853755L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "0872B5A950703C8A"
+				item: "mekanism:upgrade_stone_generator"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -12.0d
+			y: -4.5d
+		}
+		{
+			description: ["此工具用于配置&d通用机械&f多项设备,如调整管道“输入/输出“模式或旋转机械方向."]
+			hide_dependency_lines: true
+			id: "5E116409DC7D30BB"
+			progression_mode: "linear"
+			rewards: [{
+				id: "0C3E0CF3D720EDC0"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "&d通用机械&f扳手"
+			tasks: [{
+				consume_items: false
+				id: "2612CACBDDF9AD1A"
+				item: "mekanism:configurator"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["18D88932916C7A98"]
+			description: [
+				"要开始分解水,我们需要一个水源.&a创造液体储罐&f提供无限水,并且可以轻松设置以泵出水."
+				""
+				"或者,你总是可以使用经典的无限水源,通过来自&d通用机械&f的泵或者管道."
+				""
+				"将水泵入你的&a电解分离器&f以将水分解为氢气和氧气."
+			]
+			id: "407EFAF528871014"
+			rewards: [{
+				id: "661BF73705DAFB31"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "全能的无限水源"
+			tasks: [{
+				consume_items: false
+				id: "400D59AEA47FE454"
+				item: "minecraft:water_bucket"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "水源"
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["58B125BD4876054C"]
+			description: [
+				"这个方块储存气体."
+				"有升级版"
+			]
+			hide_dependency_lines: true
+			id: "41EB0C570FC54F43"
+			rewards: [
+				{
+					id: "6A2363D77EC727F8"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "09C3FF8D47EE9B65"
+					table_id: 8173622825355587868L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "储存所有那些气体"
+			tasks: [{
+				consume_items: false
+				id: "665B9818855C0028"
+				item: "mekanism:basic_chemical_tank"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.214d
+			y: 4.564d
+		}
+		{
+			dependencies: ["7088161A85AFD486"]
+			description: ["利用太阳能发电!"]
+			id: "74200A48498DD7F8"
+			rewards: [{
+				id: "74FCF5135C24D033"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "22ACFEB806D68385"
+				item: "mekanismgenerators:solar_generator"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -13.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F62B5510FA881CD"]
+			description: [
+				"&a热力发电机&f有两种模式来产生能量:"
+				""
+				"&9被动:&r用熔岩源或流动方块包围发电机,通过产生热量来创建被动能量.在顶部放置一个熔岩源方块,并让它流到侧面.确保先连接管道!"
+				""
+				"&9主动:&r将可燃材料如煤或木头放入发电机中,会燃烧燃料以产生能量."
+			]
+			id: "0650996C7818ADB5"
+			rewards: [{
+				id: "6D2DD795F34A4177"
+				type: "xp"
+				xp: 10
+			}]
+			size: 1.0d
+			subtitle: "基本能量生成"
+			tasks: [{
+				consume_items: false
+				id: "7BA12BAB8271E170"
+				item: "mekanismgenerators:heat_generator"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -11.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7088161A85AFD486"]
+			description: ["这个发电机将燃烧&a生物燃料&f转化为能量."]
+			id: "6CD1720B76F47806"
+			rewards: [{
+				id: "45C7E780DC5681CF"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "36B12984060A90FD"
+				item: "mekanismgenerators:bio_generator"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -11.875d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"74200A48498DD7F8"
+				"7088161A85AFD486"
+			]
+			description: ["如果你在考虑是否值得进行这个升级,答案是否定的."]
+			id: "4EDD96EB60EF5814"
+			rewards: [{
+				id: "0736D51EE3F58FA4"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "4F0B3CA66BE1AEE1"
+				item: "mekanismgenerators:advanced_solar_generator"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -13.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7088161A85AFD486"]
+			description: [
+				"这是一个产生能量的绝佳选择."
+				""
+				"根据你所在的高度增加.&aY坐标越高,它产生的能量越多!"
+			]
+			id: "7778937DF377C1B4"
+			rewards: [{
+				id: "32DF83533E5D7416"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			size: 1.25d
+			subtitle: "从风产生能量"
+			tasks: [{
+				consume_items: false
+				id: "50624A39AD15A8A6"
+				item: "mekanismgenerators:wind_generator"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -11.875d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&a强化&f专注于将材料分解为它们的化学成分,并从你遇到的每种材料中获取最大价值."
+				""
+				"这个模组包括氢动力喷气背包、一个迷你机器人朋友、反应堆、一个&a数字型采矿机&f来自动化采矿,以及更多更多."
+				"感谢游戏测试玩家申请加入"
+			]
+			icon: {
+				Count: 1
+				id: "mekanism:creative_energy_cube"
+				tag: {
+					mekData: {
+						EnergyContainers: [{
+							Container: 0b
+							stored: "18446744073709551615.9999"
+						}]
+					}
+				}
+			}
+			id: "58B125BD4876054C"
+			rewards: [{
+				id: "1C5A7C0402C237DD"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "你自己的工厂的开始"
+			tasks: [{
+				consume_items: false
+				id: "10CE7D11B912F418"
+				item: "mekanism:configurator"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&d&d通用机械&f"
+			x: -13.0d
+			y: -1.68d
+		}
+		{
+			dependencies: ["58B125BD4876054C"]
+			id: "6F62B5510FA881CD"
+			rewards: [{
+				id: "75AA096A6B99BFA3"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "基础合成用锭"
+			tasks: [{
+				consume_items: false
+				id: "52967F83338A3AC3"
+				item: "mekanism:ingot_osmium"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "锇"
+			x: -12.0d
+			y: -1.68d
+		}
+		{
+			dependencies: ["7AE502EDB73BD57A"]
+			description: [
+				"到目前为止,为了\"加倍\"我们的锭产量,你的设置应该像这样:"
+				""
+				"原矿进入你的&a&a提纯仓&f&r,它正被来自&e&a电解分离器&f&r的&a氧气&r供给."
+				""
+				"然后它将产品输出到&a破碎机&r,它将矿块转化为“脏粉“.这个“脏粉“被送入&a&a富集仓&f&r,它将“脏粉“转化为适当的“&a矿石粉&f.“"
+				""
+				"然后&a&a富集仓&f&r输入到你选择的熔炉中.你明白了吗？"
+			]
+			id: "263220DCCDB90E29"
+			rewards: [
+				{
+					id: "12132365C99DF4EB"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F0447EF4014433E"
+					table_id: 8173622825355587868L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "&7二级矿石工厂&f"
+			tasks: [{
+				id: "46C4C1AD9FA5BEE2"
+				title: "当前设备配置"
+				type: "checkmark"
+			}]
+			x: -2.214d
+			y: -1.982d
+		}
+		{
+			dependencies: [
+				"4F1C04C0F6769825"
+				"04E2D539E33B7B0F"
+			]
+			description: [
+				"所以现在,你应该有5台机器准备好处理你的矿石.你准备好让它变得更复杂了吗？"
+				""
+				"你的工厂应该是:&a化学压射室&f > 提纯仓 > 破碎机 > &a富集仓&f > 熔炉/熔炼炉."
+				""
+				"到目前为止很简单,对吧？"
+				""
+				"好吧,系好安全带.它即将变得疯狂."
+			]
+			id: "1112E4E2CCEB2467"
+			rewards: [
+				{
+					id: "0B129E30AA37E379"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "26A9238A010C36C8"
+					table_id: 7767539114598853755L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "07FDC8AA310D7084"
+					table_id: 8173622825355587868L
+					type: "random"
+				}
+			]
+			subtitle: "三级矿石工厂"
+			tasks: [{
+				id: "57F40CFA03BD36EF"
+				title: "&a困难&f部分"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["08DDE018A804BFE7"]
+			description: [
+				"结合气体、固体物品和液体以产生一个物品和副产品."
+				""
+				"这台机器是创建终局材料和盔甲所必需的."
+			]
+			id: "587A19FC348387C5"
+			rewards: [
+				{
+					id: "6153A09A9D197270"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "084B9D26C8674DD7"
+					table_id: 7767539114598853755L
+					type: "choice"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "1C162E39F2ACA72F"
+				item: "mekanism:pressurized_reaction_chamber"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -7.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7AE502EDB73BD57A"]
+			description: ["&a磨粉机&f也可以将天然物质分解为&a生物燃料&f!"]
+			id: "3B43DB1A6B0A7B44"
+			rewards: [{
+				id: "72D588EA49839008"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "05138E2E906020F3"
+				item: "mekanism:bio_fuel"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a生物燃料&f"
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3B43DB1A6B0A7B44"]
+			description: [
+				"当&a生物燃料&f与水与氢在&a&a加压反应室&f&r中结合时,会产生基质.同时也会产生乙烯作为副产品."
+				""
+				"这些基质用于制造高密度聚乙烯丸,后者用于终局级合成,如Meka套装."
+			]
+			id: "5047792C6EF6D2AD"
+			rewards: [{
+				id: "1979E89900B74A27"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				count: 3L
+				id: "1F6A5B58DF94730B"
+				item: "mekanism:substrate"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "基质"
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5047792C6EF6D2AD"]
+			description: ["在&a&a加压反应室&f&r中结合氧气、乙烯和基质,会制造一个&a高密度聚乙烯丸&f."]
+			id: "76A38CCA5816CDAD"
+			rewards: [{
+				id: "1138396810238D01"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				count: 3L
+				id: "62E8F3CC847BBD3D"
+				item: "mekanism:hdpe_pellet"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a高密度聚乙烯丸&f"
+			x: -3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["76A38CCA5816CDAD"]
+			description: ["要获得一个&a高密度聚乙烯片&f,将3个&a高密度聚乙烯丸&f放入&a富集仓&f中."]
+			id: "47106CE1937C4340"
+			rewards: [{
+				id: "6222BDC7235A0FBC"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				consume_items: false
+				id: "6EE6F07986BAFC3B"
+				item: "mekanism:hdpe_sheet"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["162CE44400A63575"]
+			hide_dependency_lines: true
+			id: "49675EA8CBCA1388"
+			progression_mode: "linear"
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "&d通用机械&f的一体化工具"
+			tasks: [{
+				consume_items: false
+				id: "79F38A9428A0A23D"
+				item: "mekanism:atomic_disassembler"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -6.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["08DDE018A804BFE7"]
+			description: [
+				"使用&a富集仓&f,你可以富集物品,将它们转化为富集变体."
+				""
+				"这些“富集“物品在&a冶金灌注机&f中提供8倍的mb量."
+				""
+				"如果你计划制造大量钢铁,先富集你的木炭!"
+			]
+			id: "0F326EEEC2EBE4E5"
+			rewards: [{
+				id: "04127BD3A4706FE4"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "先富集你的物品!"
+			tasks: [{
+				consume_items: false
+				id: "4B60ACBCC3B46D1D"
+				item: "mekanism:enriched_carbon"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "富集物品"
+			x: -8.0d
+			y: -3.32d
+		}
+		{
+			dependencies: ["4F436770D30D8520"]
+			description: [
+				"这台机器需要水来运作,并使用水将“矿浆“清洗成“洁净矿浆“."
+				""
+				"它将是你的四级矿石&a处理&f工厂的第二部分."
+			]
+			id: "4AFF81D3D0E78255"
+			rewards: [
+				{
+					id: "18B6402C4049FD4C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "35B688F7A7CCB41D"
+					table_id: 7767539114598853755L
+					type: "random"
+				}
+			]
+			subtitle: "给矿石洗澡"
+			tasks: [{
+				consume_items: false
+				id: "1DA159AA61B37545"
+				item: "mekanism:chemical_washer"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4AFF81D3D0E78255"]
+			description: [
+				"这台机器将是你的四级矿石&a处理&f工厂的第三部分."
+				""
+				"它从&a化学清洗机&f中取出洁净矿浆,并将其转化为晶体,然后由&a化学压射室&f处理."
+			]
+			id: "3999760881C855FA"
+			rewards: [
+				{
+					id: "75C11279E936ADAA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7377499D44CC94E0"
+					table_id: 7767539114598853755L
+					type: "random"
+				}
+			]
+			subtitle: "将矿浆转化为晶体"
+			tasks: [{
+				consume_items: false
+				id: "6F2B3A4206C129B0"
+				item: "mekanism:chemical_crystallizer"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3999760881C855FA"]
+			description: [
+				""
+				""
+				"工厂的基础布局应为:"
+				""
+				"原矿进入&a化学溶解室&f > 将气体泵入&a化学清洗机&f > 再将气体泵入&a化学结晶器&f > 输出晶体至&a化学压射室&f > 输出碎片至&a提纯仓&f > 输出团块至破碎机 > 输出污浊粉末至&a富集仓&f > 输出纯净粉末至熔炉."
+			]
+			disable_toast: true
+			id: "3C49F2EEDCCAF1DF"
+			min_width: 300
+			rewards: [
+				{
+					id: "3417F669ABC16584"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "606E81916491E850"
+					table_id: 8173622825355587868L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "3B3B58C438FD4397"
+				title: "四级矿石&a处理&f工厂概要"
+				type: "checkmark"
+			}]
+			x: 3.32d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4236B9F071BE18F3"
+				"2E274BEEF2B0B8C7"
+			]
+			description: ["既然我们已经有一些使用更先进机器的经验,是时候开始制造大型多方块结构了"]
+			icon: "mekanism:reprocessed_fissile_fragment"
+			id: "7E4A95B6443F23BC"
+			rewards: [
+				{
+					id: "1E16D1CE01AD7052"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5D6916D12E3E9E02"
+					table_id: 8173622825355587868L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "&a铺路石&f 通往反应堆"
+			tasks: [{
+				id: "60BF6E0420C91050"
+				title: "&d高级&d通用机械&f&r"
+				type: "checkmark"
+			}]
+			title: "高级发电"
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2B3F2F470E06BC40"]
+			description: [
+				"在超临界移相器中消耗了数万亿能量后,我们终于可以制作&d&a反物质靶丸&f&r."
+				""
+				"将从超临界移相器得到的反物质气体送入&a化学结晶器&f,每制作1,000mb会得到1个&a反物质靶丸&f."
+			]
+			disable_toast: true
+			id: "00EFC7B327E79076"
+			rewards: [{
+				id: "6824060EEB2A50D1"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 3.0d
+			tasks: [{
+				consume_items: false
+				id: "3B83170BC4E75158"
+				item: "mekanism:pellet_antimatter"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 12.25d
+			y: -5.446d
+		}
+		{
+			dependencies: ["2331FCDD2F2B709A"]
+			id: "2B3F2F470E06BC40"
+			min_width: 350
+			progression_mode: "linear"
+			rewards: [{
+				id: "705DDFF915F23EDC"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				consume_items: false
+				id: "075949772F067ACE"
+				item: "mekanism:sps_casing"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "建造SPS!"
+			x: 14.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["068728DE3B9B13C3"]
+			description: [
+				"将&9超导线圈&r置于两个相对面的中心&a超临界移相器端口&f.通电后可将钋转化为反物质.仅需1个即可运行,但也可安装2个."
+				""
+				"每生产1mb反物质需消耗&5巨量能量&r.若尚未开始建造&c&a湮灭反应堆&f&r,现在正是最佳时机!"
+			]
+			id: "2331FCDD2F2B709A"
+			min_width: 300
+			rewards: [{
+				id: "3C4D31DF8C934DC9"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				consume_items: false
+				id: "48A70F1D73DE5E37"
+				item: "mekanism:supercharged_coil"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a增强&f线圈"
+			x: 15.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"2E9FC7DC2AC6FD8E"
+				"1FAAF8216CDC3AC6"
+			]
+			description: [
+				"&d&a超临界移相器&f&r（即超临界移相器）是另一个多块结构,用于向钋注入大量能量,制作&d反物质&r气体,可以结晶成靶丸."
+				""
+				"要建造超临界移相器,你需要总共制作72个&9&a超临界移相器外壳&f&r(60个用于建造,12个用于制作端口),3个&9&a超临界移相器端口&f&r,122个&a反应堆玻璃&f,以及另一个物品我们将在下一个任务中讨论.让我们先获取材料!"
+			]
+			id: "068728DE3B9B13C3"
+			progression_mode: "linear"
+			rewards: [{
+				id: "329BF758F9BC3AAA"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					count: 60L
+					id: "63C9D54A0F55BA9B"
+					item: "mekanism:sps_casing"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 122L
+					id: "6236D6215419A2EF"
+					item: "mekanism:structural_glass"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 3L
+					id: "769C396EE20CD89D"
+					item: "mekanism:sps_port"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "&d&a超临界移相器&f&7[Supercritical Phase Shifter]&f"
+			x: 17.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3591EAA8E397F992"]
+			description: [
+				"将&a核废料&f泵入&9&a太阳能中子活化器&f&r会得到&d钋&r."
+				""
+				"将钋通过&a加压反应室&f,加入一些&a萤石粉&f,会得到&9&a钋靶丸&f&r.你将来会需要很多这些."
+				""
+				"注意:这也会产生副产品&7废 &a核废料&f&r,需要泵入废物桶存储."
+			]
+			id: "1FAAF8216CDC3AC6"
+			rewards: [{
+				id: "316FC7C98CC22E11"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				consume_items: false
+				id: "38A344B697C93B3B"
+				item: "mekanism:pellet_polonium"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 18.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3591EAA8E397F992"]
+			description: [
+				"&8&a核废料&f&r可以送入&a同位素离心机&f制作&9钚&r."
+				""
+				"将钚送入&a加压反应室&f,加入一些水和&7&a萤石粉&f&r,会得到&9&a钚靶丸&f&r.这些用于制作终局材料!"
+				""
+				"注意:这也会产生副产品&7废 &a核废料&f&r,需要泵入废物桶存储."
+			]
+			id: "2E9FC7DC2AC6FD8E"
+			rewards: [{
+				id: "353657D187263DAA"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				consume_items: false
+				id: "6B40312EE7C8875D"
+				item: "mekanism:pellet_plutonium"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 17.429d
+			y: -3.375d
+		}
+		{
+			dependencies: ["3FFF9018DA2A2763"]
+			description: [
+				"让我们再检查一遍清单,确保在启动前一切准备就绪:"
+				""
+				"1. &a防化服&f 穿上(安全第一)"
+				"2. 水/冷却剂泵入输入端口."
+				"3. &a裂变燃料&f 泵入输入端口."
+				"4. 设置一个端口输出加热冷却剂,到垃圾桶或&a工业涡轮&f."
+				"5. 设置一个端口输出&a核废料&f,导向&a放射性废料桶&f或处理它的机器,或两者兼有!"
+				""
+				"如果你准备好了,点击那个&e激活&r按钮!你也可以调整&3燃烧率&r来产生更多&a核废料&f,但开始时慢一点."
+			]
+			icon: "mekanism:ingot_uranium"
+			id: "3591EAA8E397F992"
+			min_width: 300
+			rewards: [{
+				id: "78043FCE5BECD27D"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				id: "27709080B4B77B09"
+				title: "准备就绪!"
+				type: "checkmark"
+			}]
+			title: "启动 &a反应堆&f"
+			x: 18.891d
+			y: -2.268d
+		}
+		{
+			dependencies: ["1FAAF8216CDC3AC6"]
+			description: [
+				"您可能听人说过&c&a聚变反应堆&f&r是本整合包最强大的能源——他们说得对."
+				""
+				"正确配置后,该反应堆激活时被动最高可输出8MRF/刻.亦可通过水冷产生蒸汽,输入&9&a工业涡轮&f&r进一步发电."
+				""
+				"建造&a聚变反应堆&f需遵循简单结构模式,"
+				""
+				"顶部中心方块需替换为&a反应堆控制器&f."
+				""
+				"端口可替换侧面任意&a反应堆玻璃&f.本配置需要两个输入口分别注入&c氘&r与&e氚&r,以及一个输出能量的端口."
+			]
+			id: "0152C49AB74B9D32"
+			min_width: 500
+			progression_mode: "linear"
+			rewards: [{
+				id: "0CA6FC1816423EDE"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "最佳&a移动能源&f&a打包&f方案"
+			tasks: [
+				{
+					consume_items: false
+					id: "4005EDF7A97FD97D"
+					item: "mekanismgenerators:fusion_reactor_controller"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 36L
+					id: "6E680D259F45AF80"
+					item: "mekanismgenerators:fusion_reactor_frame"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 3L
+					id: "2369D4585A3BDCCC"
+					item: "mekanismgenerators:fusion_reactor_port"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 25L
+					id: "554C67BA24832AB4"
+					item: "mekanismgenerators:reactor_glass"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "&c&a湮灭反应堆&f&r"
+			x: 19.034d
+			y: -5.661d
+		}
+		{
+			dependencies: ["0152C49AB74B9D32"]
+			description: [
+				"&a聚变反应堆&f需要一种非常特殊的燃料:确切地说,是&d&a氘氚燃料&f&r."
+				""
+				"有两种方式为反应堆添加燃料:要么以1,000mb/t的速度直接将&a氘氚燃料&f泵入反应堆,要么以受控速率分别泵入两种燃料."
+				""
+				"作为开始,让我们分别泵入它们.我们可能还需要知道如何制造它们."
+			]
+			icon: "mekanismgenerators:fusion_fuel_bucket"
+			id: "12D271359D48210E"
+			rewards: [{
+				id: "4DE33C586B947035"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "2A6E713A062510B6"
+				title: "为反应堆添加燃料"
+				type: "checkmark"
+			}]
+			title: "为&d&a聚变反应堆&f&r添加燃料"
+			x: 20.929d
+			y: -6.732d
+		}
+		{
+			dependencies: ["12D271359D48210E"]
+			description: ["此时您应已能制造&a锂&r.将其泵入&a太阳能中子活化器&f即可生成&e氚&r."]
+			id: "57534FA0E09C4975"
+			rewards: [{
+				id: "464CDFABB1935067"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				consume_items: false
+				id: "6C40D1088C211675"
+				item: "mekanism:solar_neutron_activator"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "为&a聚变反应堆&f供能:&e氚&r"
+			x: 23.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["12D271359D48210E"]
+			description: [
+				"要为我们的&a聚变反应堆&f添加燃料,我们需要制造两种不同的气体,其中一种是&c氘&r."
+				""
+				"要制造氘,我们需要制造一些电动泵并给它们安装过滤器升级.将它们放置在水源方块上,提供电力,它们就会泵出&5&a重水&f&r."
+				""
+				"将&a重水&f泵入&a电解分离器&f以获取&c氘&r."
+			]
+			icon: "mekanism:electric_pump"
+			id: "4ABF0727AA569DD9"
+			rewards: [{
+				id: "5A40C3DB56EDA0E3"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "34228001011C4524"
+					item: "mekanism:electric_pump"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1C627F3894C50E4E"
+					item: "mekanism:upgrade_filter"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "为&a聚变反应堆&f添加燃料:&c氘&r"
+			x: 20.964d
+			y: -5.448d
+		}
+		{
+			dependencies: ["0152C49AB74B9D32"]
+			description: [
+				"要为反应堆开启创建反应,我们需要注入大量电力.&o我是说大量电力&r."
+				""
+				"这需要你设置几个&9激光器&r,所有都需要供电,然后直接向&a激光聚焦矩阵&f发射400MFE."
+				""
+				"&a激光聚焦矩阵&f放置在&a湮灭反应堆&f的一个面的中心.接下来我们将建造激光器."
+			]
+			icon: "mekanism:laser"
+			id: "79757F66DF263FA0"
+			min_width: 300
+			rewards: [{
+				id: "27476AD1A921D6BC"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				consume_items: false
+				id: "5799CEC4031D454E"
+				item: "mekanismgenerators:laser_focus_matrix"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "强力&a激光束&f"
+			x: 20.964d
+			y: -4.412d
+		}
+		{
+			dependencies: ["79757F66DF263FA0"]
+			description: [
+				""
+				"目标是将所有激光束对准&a激光增幅器&f.单台设备效率较低,因此我们需要建造多个单元."
+				""
+				"将激光器直接贴在能源立方体等能量源上可行,或者你也可以将其安装在管道或电缆上.需要在激光器与&a激光增幅器&f之间留出一格空位."
+				""
+				"&a激光增幅器&f的某个面上有红点,这个面需要朝向&a激光聚焦矩阵&f."
+				""
+				"确保关闭&a激光增幅器&f(或启用&a红石信号控制&f),等待其储存至少&c400MRF&r能量后即可就绪."
+			]
+			id: "320CC038A64A3195"
+			min_width: 400
+			rewards: [{
+				id: "7CC189A3E5809BB4"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "1F82E1E037CBDC34"
+					item: "mekanism:laser_amplifier"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 3L
+					id: "64C66199BBFDF908"
+					item: "mekanism:laser"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "启动方法:&d&a激光焦点&f阵列&r"
+			x: 22.821d
+			y: -4.625d
+		}
+		{
+			dependencies: [
+				"57534FA0E09C4975"
+				"4ABF0727AA569DD9"
+			]
+			description: ["要启动&a聚变反应堆&f,我们需要一剂D-T燃料.这是通过在&a化学灌注器&f中结合&c氘&r和&e氚&r制成的."]
+			id: "3593D955361B0C6D"
+			rewards: [{
+				id: "7D1386AB4995C1DC"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "789B4C8031BCDBDA"
+				item: "mekanismgenerators:hohlraum"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a燃料&f注入器&7[The Fuel Injector]&f"
+			x: 22.75d
+			y: -5.804d
+		}
+		{
+			dependencies: [
+				"320CC038A64A3195"
+				"3593D955361B0C6D"
+			]
+			description: [
+				"充注&a氘氚燃料&f的真空腔？&o完成!&r"
+				""
+				"氘与氚已准备就绪可泵入反应堆？&o完成!&r"
+				""
+				"备有至少400MRF能量的&a激光增幅器&f可射向&a激光聚焦矩阵&f？&o完成!&r"
+				""
+				"准备就绪后,将&5真空腔&r放入&a&a聚变反应堆控制器&f&r,注入燃料,随后启动&a激光增幅器&f."
+				""
+				"若操作正确,&n你将看到反应堆激活!&r"
+			]
+			icon: "mekanismgenerators:fusion_reactor_controller"
+			id: "54D8B9CB3F98040F"
+			min_width: 300
+			progression_mode: "linear"
+			rewards: [{
+				id: "15E82DFAE053DEEF"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 3.0d
+			tasks: [{
+				consume_items: false
+				id: "4B63979C49A34565"
+				item: "mekanismgenerators:hohlraum"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&d我认为我们'准备好了&r"
+			x: 25.643d
+			y: -5.482d
+		}
+		{
+			dependencies: ["6313B18820445882"]
+			description: [
+				"&9&a涡轮阀门&f&r用于泵入&b蒸汽&r,以及泵出涡轮产生的电力."
+				""
+				"&8&a涡轮排气口&f&r用于在使用&a&a饱和冷凝器&f&r时泵出多余的水.否则,它们有助于增加涡轮内的蒸汽总流量.排气口的总数也限制了总&a蒸汽处理&f速率.排气口也可以用在涡轮的顶面,但在这个建造中,我们只会在外表面使用它们."
+				""
+				"&a&a饱和冷凝器&f&r用于将&b蒸汽&r转化回水.这些放置在包含电磁线圈的层&a或以上&f."
+			]
+			id: "233E438357CD89F6"
+			min_width: 300
+			rewards: [{
+				id: "790EEEA0EFCD07B6"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "3E72FC25B884DFFC"
+					item: "mekanismgenerators:turbine_valve"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4D32BE4920464ED0"
+					item: "mekanismgenerators:turbine_vent"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2C56599158C13CDF"
+					item: "mekanismgenerators:saturating_condenser"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "&a端口&r&7[The Ports]&f"
+			x: 21.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6313B18820445882"]
+			description: [
+				"&9&a涡轮转子&f&r放置在涡轮的中间.对于每个&a涡轮转子&f,你需要2个&a&a涡轮叶片&f&r.对于这个涡轮,我们将使用3个转子."
+				""
+				"当看着转子时,&a右击&f使用&a&a涡轮叶片&f&r会将它们直接放置在转子上.转子越高,叶片就会越长.在这个建造中,我们总共使用6个叶片.如果你计划建造更大的涡轮,你需要根据计划使用的叶片数量增加涡轮的宽度."
+				""
+				"&9&a复杂旋钮装置&f&r必须放置在&a涡轮转子&f的顶部.然后它被&e&a分压元件&f&r包围."
+				""
+				"&a分压元件数量&f必须填满整个&a复杂旋钮装置&f所在的层."
+			]
+			id: "05D20B506213A449"
+			min_width: 300
+			rewards: [{
+				id: "5FDADDDF8428A238"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: false
+					id: "69CE83F6561383E5"
+					item: "mekanismgenerators:turbine_rotor"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2902E36FD3AC8E68"
+					item: "mekanismgenerators:rotational_complex"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1E9FDE2560C1AB7C"
+					item: "mekanism:pressure_disperser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "526F17523CE9BDF5"
+					item: "mekanismgenerators:turbine_blade"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "&a转子&r"
+			x: 21.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6313B18820445882"]
+			description: [
+				"&9电磁线圈&r直接放置在&a&a复杂旋钮装置&f&r的顶部,以将动能转化为电力."
+				""
+				"你可以使用多个,最多7个,用于使用28个叶片的涡轮.这些必须接触另一个线圈或&a复杂旋钮装置&f."
+			]
+			id: "7C61906C6C87C97D"
+			rewards: [{
+				id: "72E94C500261C410"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "4C0CC372A8597375"
+				item: "mekanismgenerators:electromagnetic_coil"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 21.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3FFF9018DA2A2763"]
+			description: [
+				"&9&a工业涡轮&f&r是用于将&c加热冷却剂&r转化为能量的大型多方块结构,最小尺寸5x5x5,最大尺寸17x17x18."
+				""
+				"建造涡轮机需要若干方块,让我们从基础开始."
+				""
+				"与多数&d通用机械&f多方块结构相同,框架需使用&e&a涡轮机外壳&f&r.但各面可使用&b&a结构玻璃&f&r或外壳方块替代&a反应堆玻璃&f."
+			]
+			disable_toast: true
+			id: "6313B18820445882"
+			min_width: 300
+			rewards: [{
+				id: "0963F21E8369E149"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			subtitle: "构建框架"
+			tasks: [
+				{
+					consume_items: false
+					id: "0C8EF4390F02EBC4"
+					item: "mekanismgenerators:turbine_casing"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3CD4768A3FCA49FF"
+					item: "mekanism:structural_glass"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "&9&a工业涡轮&f&r"
+			x: 20.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"233E438357CD89F6"
+				"7C61906C6C87C97D"
+				"05D20B506213A449"
+			]
+			description: [
+				"如果你正确建造了涡轮机,你会看到结构周围有红色粒子.&a右击&f涡轮机将打开界面."
+				""
+				"这将告诉你所有需要知道的信息,包括总&a蒸汽处理&f速率,以及涡轮机内部的蒸汽总量."
+				""
+				"在右侧,你会看到一个显示涡轮机内部存储能量的条.如果它满了,涡轮机会关闭,除非你设置为排放溢出."
+				""
+				"让我们启动它!"
+				""
+				"一旦你有一个完全运作的&a裂变反应堆&f,将&b蒸汽&r直接泵入涡轮机上的&a涡轮阀门&f.由于我们在本建造中使用&a饱和冷凝器&f,你可以从&a涡轮排气口&f泵出水回收到反应堆中,如果你想的话."
+			]
+			id: "4189BC3DFB551F4C"
+			min_width: 300
+			progression_mode: "linear"
+			rewards: [{
+				id: "5A006D93FF5DD556"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				consume_items: false
+				id: "2FFE6CDB1C5E6BA6"
+				item: "mekanismgenerators:turbine_blade"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "使用涡轮机发电!"
+			x: 23.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["16A6C47E35F3B9D0"]
+			description: [
+				"一旦我们在反应堆中开始燃烧&a裂变燃料&f,就会得到加热的&b冷却剂&r和&8&a核废料&f&r."
+				""
+				"这就是辐射开始起作用的地方.只要它&o安全地存放在某个容器或机器中&r,就不会有任何泄漏……对吧？"
+				""
+				"存储任何放射性物质的最佳方式是使用&2&a放射性废料桶&f&r.这些桶会安全地存储废物,同时缓慢&a腐烂&f气体,而不会导致辐射泄漏.你不希望&a核废料&f停留在反应堆中,因为它会导致产生更多热量,所以设置一个端口&a输出废物&r并将其运送到桶中!"
+				""
+				"&9重要提示&r:破坏&n任何&r机器、桶、管道或&o任何&r含有放射性气体的东西&c会导致辐射泄漏&r.这包括&a核废料&f的产物,如钋或钚."
+			]
+			id: "3FFF9018DA2A2763"
+			min_width: 300
+			rewards: [{
+				id: "1EEAAB174D95E4B6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				consume_items: false
+				count: 3L
+				id: "45EC7D8BA0CCFB07"
+				item: "mekanism:radioactive_waste_barrel"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "处理 &8&a核废料&f&r"
+			x: 18.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3663E93E169EF8E3"]
+			description: [
+				"一旦我们有了&9&a同位素离心机&f&r,就可以将&2&a六氟化铀&f&r放入其中,制作&3&a裂变燃料&f&r!"
+				""
+				"看,这并不难,对吧？"
+			]
+			icon: "mekanism:isotopic_centrifuge"
+			id: "16A6C47E35F3B9D0"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "04AA88C4D9B33E34"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3CA3BE93332A875E"
+					table_id: 7767539114598853755L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "3F2371FD486D4F0E"
+				item: "mekanism:isotopic_centrifuge"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&3&a裂变燃料&f&r&7[Fissile Fuel]&f"
+			x: 16.643d
+			y: -0.911d
+		}
+		{
+			dependencies: [
+				"187A3F5B41D1C923"
+				"3AF4E5D4839CEF8B"
+			]
+			description: ["使用另一个&9&a化学灌注器&f&r,我们想将&b&a氢氟酸&f&r与&e&a氧化铀&f&r结合,制作&2&a六氟化铀&f&r."]
+			id: "3663E93E169EF8E3"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "1AA24CF536807D83"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5ACADE9CD1FB537D"
+					table_id: 7767539114598853755L
+					type: "choice"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "73C5F4AC41EE5123"
+				item: "mekanism:chemical_infuser"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&2&a六氟化铀&f"
+			x: 15.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["31EEE2875595F315"]
+			description: [
+				"让我们拿出我们的&2&a硫酸&f&r,在&9&a化学溶解室&f&r中与&b萤石&r结合,制作&b&a氢氟酸&f&r."
+				""
+				"我们快完成了!"
+			]
+			id: "187A3F5B41D1C923"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "5AEF7913046DC6FB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51E569F0554F560B"
+					table_id: 7767539114598853755L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "3A5FB51FB9B65990"
+					item: "mekanism:fluorite_gem"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2091F0A297A1A3C9"
+					item: "mekanism:chemical_dissolution_chamber"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "&b&a氢氟酸&f"
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7E17AB5A4492929E"]
+			description: ["一旦我们获得了&e&a铀黄饼&f&r,我们可以将其送入&a&a化学氧化机&f&r,以产生气体&2&a氧化铀&f&r."]
+			id: "3AF4E5D4839CEF8B"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "147637FB74512198"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "135AC993FFDA5602"
+					table_id: 7767539114598853755L
+					type: "choice"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "772EA844FE7C1B74"
+				item: "mekanism:chemical_oxidizer"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&e&a氧化铀&f&7&f"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B81800EE6E77EF2"]
+			description: [
+				"每个反应堆都在某个地方使用铀作为燃料,对吧？"
+				""
+				"首先,让我们收集一些&a&a铀锭&f&r.我们需要在&9&a富集仓&f&r中处理它们,将其转化为&e&a铀黄饼&f&r."
+			]
+			icon: "mekanism:yellow_cake_uranium"
+			id: "7E17AB5A4492929E"
+			rewards: [{
+				id: "48CC9D36035B2625"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			subtitle: "当然它使用铀"
+			tasks: [
+				{
+					consume_items: false
+					id: "5641530385DCA6A7"
+					item: "mekanism:ingot_uranium"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "1C72C0C59D65B1D0"
+					item: "mekanism:yellow_cake_uranium"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "&a铀&7"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B81800EE6E77EF2"]
+			description: [
+				"你应该已经为你的四级矿石&a处理&f设施制作了&2&a硫酸&f&r,但这里是一个如何获取它的提醒."
+				""
+				"首先获取&e&a硫粉&f&r,可以通过粉碎来自&a热力&f的硫磺,或者在&a化学溶解室&f中将&b&a氯化氢&f&r与&3火药&r混合."
+				""
+				"取&a硫粉&f并通过&9&a化学氧化机&f&r运行,得到&e&a二氧化硫&f&r.在&a化学灌注器&f中将其与&b氧气&r结合,得到&e&a三氧化硫&f&r."
+				""
+				"接下来,我们将&b&a水蒸气&f&r与&a三氧化硫&f结合,制作&2&a硫酸&f&r."
+			]
+			icon: "mekanism:dust_sulfur"
+			id: "31EEE2875595F315"
+			progression_mode: "linear"
+			rewards: [{
+				id: "414A6E5BDC1A3B1E"
+				type: "xp"
+				xp: 25
+			}]
+			subtitle: "快速回顾&7[A Quick Recap]&f"
+			tasks: [{
+				consume_items: false
+				id: "22A2932D0B5628AA"
+				item: "mekanism:dust_sulfur"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&2&a硫酸&f"
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1DE8B0C9A7195720"]
+			description: [
+				"&a裂变反应堆&f需要&3&a裂变燃料&f&r来运行.如果你现在在配方查询界面中查找&a裂变燃料&f,我打赌你会被制作它所需的一切淹没.没关系,你能行的.让我们一步一步来."
+				""
+				"这一切归结为创建&e&a六氟化铀&f&r.为此,让我们专注于制作这两种气体:&b&a氢氟酸&f&r和&e&a氧化铀&f&r."
+			]
+			icon: "mekanism:reprocessed_fissile_fragment"
+			id: "3B81800EE6E77EF2"
+			rewards: [{
+				id: "30E1841A9A41D7BE"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "382818E289EC83A6"
+				title: "&3&a裂变燃料&f生产&r"
+				type: "checkmark"
+			}]
+			x: 11.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"673FCBF8685D0EEE"
+				"14D772808D1BEAE2"
+			]
+			description: [
+				"一旦你完成了第一个&9充能&a输导矩阵&f&r的建造,你会看到结构周围有红色粒子,表明它已完成."
+				""
+				"不要害怕用更高级的单元和提供者升级!需要更多空间？&a输导矩阵&f的最大尺寸是18x18x18."
+			]
+			icon: "mekanism:ultimate_induction_cell"
+			id: "07ECC87DFF2D3991"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "19F7348CFE7A14C9"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "030F069ED2A446EE"
+					table_id: 6725763652699589698L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					count: 44L
+					id: "0BF23825EE11DF6D"
+					item: "mekanism:induction_casing"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "6BADC678793385B9"
+					item: "mekanism:induction_port"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 55L
+					id: "59BC537DAD76299C"
+					item: "mekanism:structural_glass"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1F13B8408F7D7833"
+					item: "mekanism:basic_induction_cell"
+					match_nbt: false
+					title: "感应单元"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6953D5E8C8F8C624"
+					item: "mekanism:basic_induction_provider"
+					match_nbt: false
+					title: "感应供应器"
+					type: "item"
+				}
+			]
+			title: "&a完成&r &9矩阵&r&7"
+			x: 7.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0FF852DE33E41C90"]
+			description: [
+				"&a输导矩阵&f允许通过在多方块结构内部添加能源单元与供应器,自定义能量存储与传输容量."
+				""
+				"感应单元可提升能量存储总量."
+				""
+				"感应供应器能提高能量矩阵的输入输出传输速度."
+				""
+				"您可在多方块结构内自定义各组件数量,但每种至少需要一个.这些组件还有更高级的版本,可进一步提升整体存储与传输能力."
+				""
+			]
+			id: "14D772808D1BEAE2"
+			min_width: 350
+			rewards: [
+				{
+					id: "3CC428CF1A7974C7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7DF4F01948BA1B95"
+					table_id: 6725763652699589698L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: false
+					id: "4063C1B5F935A026"
+					item: "mekanism:basic_induction_cell"
+					match_nbt: false
+					title: "感应单元"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2E3FF129C3668DD8"
+					item: "mekanism:basic_induction_provider"
+					match_nbt: false
+					title: "感应供应器"
+					type: "item"
+				}
+			]
+			title: "&a自定义我们的&r&9能量限制&r"
+			x: 5.68d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0FF852DE33E41C90"]
+			description: [
+				"几乎所有&d通用机械&f多方块结构建造方式相同."
+				""
+				"需要构建长方体结构:边缘必须使用&8&a输导外壳&f&r,面层可使用外壳方块、&a&a结构玻璃&f&r或&c&a输导端口&f&r.建议设置2个端口:一个输入,一个输出,可用&e配置器&r调整."
+				""
+				"本次将建造5x5x5结构,任务要求准备精确数量的材料.需要帮助？"
+			]
+			id: "673FCBF8685D0EEE"
+			min_width: 300
+			rewards: [
+				{
+					id: "47EF9E0FC6A57445"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "17541027910E686B"
+					table_id: 6725763652699589698L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&a能量&f立方体'之父"
+			tasks: [
+				{
+					consume_items: false
+					count: 44L
+					id: "6D0EB8C587E34699"
+					item: "mekanism:induction_casing"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "6468D6A69F683E6D"
+					item: "mekanism:induction_port"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 55L
+					id: "5586FBB0561715AD"
+					item: "mekanism:structural_glass"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "建造&9&a输导矩阵&f&r"
+			x: 5.68d
+			y: -7.5d
+		}
+		{
+			dependencies: ["24174700F7FB771C"]
+			description: [
+				"如果我们想产生大量能量,我们需要一种方法来存储所有能量,而那些能量立方就不够用了."
+				""
+				"我们将创建一个可定制的多方块结构来存储大量能量,但首先,我们需要制作一些&a锂粉&f!"
+				""
+				"你应该有一些盐水正在从之前的任务中使用&a&a热力蒸馏塔&f&r制造.将&e盐水&r通过另一个&a&a热力蒸馏塔&f&r来获得锂,然后通过一个&9&a化学结晶器&f&r来获得&a&a锂粉&f&r."
+			]
+			icon: "mekanism:upgrade_energy"
+			id: "0FF852DE33E41C90"
+			min_width: 250
+			rewards: [
+				{
+					id: "6FBC38ABC17E2BFF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1BF910F8CFD8E17C"
+					table_id: 8173622825355587868L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				consume_items: false
+				id: "31A1425AA09C33F8"
+				item: "mekanism:dust_lithium"
+				match_nbt: false
+				title: "&a锂粉&f"
+				type: "item"
+			}]
+			title: "高级&a能量存储"
+			x: 4.68d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7E4A95B6443F23BC"]
+			description: [
+				"感谢测试玩家181与铃木楠的核爆为平衡性调整做出的巨大贡献"
+				"这是一个可重复任务，提交后会清理所有的辐射泄露源。如果你遇到了通用机械辐射泄露的问题，就可以来点一下。"
+				"【核安全补充】本页不清除全世界辐射。泄漏后应隔离现场、处理污染源，使用合适防护与医疗。"
+			]
+			icon: "alexscaves:siren_light"
+			id: "24174700F7FB771C"
+			min_width: 300
+			rewards: [{
+				id: "5935595DBEAD6068"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					consume_items: false
+					count: 128L
+					id: "7FDA11131B6920CA"
+					item: "immersiveengineering:ingot_lead"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 12L
+					id: "41C70AD5C098FB2D"
+					item: "minecraft:glistering_melon_slice"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "核电，轻而易举"
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["24174700F7FB771C"]
+			description: [
+				"为了开始我们进入&d通用机械&f反应堆世界的旅程,我们将从制造一个&a&a裂变反应堆&f&r开始.这些是多方块结构,通过燃烧&3&a裂变燃料&f&r产生大量热量.这个反应堆本身不产生能量,但产生的热量可用于加热&b冷却剂&r,以在&a&a工业涡轮机&f&r中发电."
+				""
+				"&a裂变反应堆&f可能非常危险,因为熔毁会导致&c爆炸&r以及&2辐射&r在数个区块半径内扩散,持续几个游戏周."
+				""
+				"但我们会为此做好准备.让我们制造一件&a防化服&f,以防万一...对吧？"
+			]
+			disable_toast: true
+			id: "36B1995B495AA674"
+			min_width: 350
+			rewards: [{
+				id: "1C389E499ECE29AD"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "橙色 = &a辐射防护&f"
+			tasks: [
+				{
+					consume_items: false
+					id: "14BF9ADCB8F43ADC"
+					item: "mekanism:hazmat_mask"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0B06DCC5BA15895E"
+					item: "mekanism:hazmat_gown"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1F43C3AE8239B716"
+					item: "mekanism:hazmat_pants"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "68B050A8CDCDCD10"
+					item: "mekanism:hazmat_boots"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "为反应堆装备"
+			x: 6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["36B1995B495AA674"]
+			description: [
+				"是时候收集建造反应堆所需的材料了."
+				""
+				"就像大多数&d通用机械&f多方块结构一样,反应堆可以根据你的需求自定义大小.它们必须是长方体,最小外部尺寸为宽3格、高4格、深3格.最大尺寸为18x18x18.&a我们将从建造一个5x5的开始&r."
+				""
+				"外壳的边缘&b必须&r由&a&a裂变反应堆外壳&f&r制成,而面可以是外壳或&b&a反应堆玻璃&f&r、&a反应堆端口&f或&a反应堆逻辑适配器&f.我们稍后会讨论这些."
+				""
+				"现在,让我们建造一个基本的5x5x5 &a裂变反应堆&f!"
+			]
+			id: "1482F2D45E8F761D"
+			min_width: 300
+			rewards: [{
+				id: "0792BEFF2D7C604C"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			subtitle: "外壳和玻璃"
+			tasks: [
+				{
+					consume_items: false
+					count: 22L
+					id: "19447D5D621A8D89"
+					item: "mekanismgenerators:fission_reactor_casing"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 20L
+					id: "0765AB709CC3C6E2"
+					item: "mekanismgenerators:reactor_glass"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "&a裂变反应堆&f 建造基础"
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1482F2D45E8F761D"]
+			description: [
+				"反应堆内部由若干&a&a裂变燃料组件&f&r构成柱状结构,每个柱顶放置一个&a&a控制棒组件&f&r.根据反应堆规模,这些柱子的高度可以是1到15个方块不等."
+				""
+				"本次建造中,我们将在多方块结构中心放置2个裂变燃料组件,然后在正上方安装&a控制棒组件&f."
+				""
+			]
+			id: "3F5010269469EBE0"
+			min_width: 250
+			rewards: [{
+				id: "6819DA9F73BA383C"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [
+				{
+					consume_items: false
+					id: "032045BB026F44B3"
+					item: "mekanismgenerators:fission_fuel_assembly"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0875D821930A348A"
+					item: "mekanismgenerators:control_rod_assembly"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "反应堆内部:燃料控制"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1482F2D45E8F761D"]
+			description: [
+				"要从&a裂变反应堆&f输入或输出物品,需要&a&a裂变反应堆端口&f&r.使用&9配置器&r可设置输入输出模式."
+				""
+				"每个&a裂变反应堆&f&a至少需要4个端口&r:"
+				""
+				"1个冷却剂输入口"
+				"1个冷却剂输出口"
+				"1个&a裂变燃料&f输入口"
+				"1个废料输出口"
+				""
+				"在这个初始构建中,让我们在每个侧面设置一个端口.请务必按照输入输出列表正确配置它们!"
+			]
+			id: "0696B725E840B996"
+			min_width: 400
+			rewards: [{
+				id: "11FABC06766669F5"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "057CDA5BC0C5F774"
+				item: "mekanismgenerators:fission_reactor_port"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "与&a裂变反应堆&f交互"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1482F2D45E8F761D"]
+			description: [
+				"害怕你的&a裂变反应堆&f爆炸并导致大规模辐射泄漏吗？别担心,我们都怕.&o*此处插入糟糕的闪回画面*&r"
+				""
+				"那么如何预防这种灾难性事故呢？通过使用&d&a裂变反应堆逻辑适配器&f&r制作红石&a&a断路器&f&r.虽然不能100%保证阻止爆炸,但绝对是值得配备的安全装置."
+				""
+				"本质上,这些适配器让我们能通过&c红石&r控制反应堆.仅需一个适配器,你就可以用拉杆启停反应堆.不过我们将用它来做损害控制."
+				""
+				"你还可以设置它们在反应堆达到特定条件时发出&a红石信号&f,例如&c&a损伤临界值&f&r或&8燃料不足&r.这对于建立断路器电路非常有用,能在上述情况发生时关闭反应堆."
+				""
+			]
+			id: "5FDB48511EC1C580"
+			min_width: 300
+			optional: true
+			rewards: [{
+				id: "2E5FE4E46429A82D"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			subtitle: "因为我们都'曾炸过反应堆"
+			tasks: [{
+				consume_items: false
+				id: "16B10EA105CCC1D3"
+				item: "mekanismgenerators:fission_reactor_logic_adapter"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "反应堆故障保险"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1DE8B0C9A7195720"]
+			description: [
+				"当燃烧燃料时,&a裂变反应堆&f会产生大量热量.为了防止反应堆变成TNT,我们需要确保它被适当冷却."
+				""
+				"最简单的方法是从储罐给反应堆提供&9水&r.&a创造流体储罐&f是一个无限水源,&o对于这种情况来说真的很棒&r."
+				""
+				"将水泵入反应堆的一个设置为&a输入&r的端口中,以用水填充反应堆.当反应堆运行时,水会被加热并转化为&b蒸汽&r,你可以用它在一个&9&a工业涡轮&f&r中产生电力."
+				""
+				"&e钠&r也可以用作更高效的冷却剂.这允许更高的燃烧速率和更低的芯部温度."
+			]
+			id: "2B76B2F18C2C47D2"
+			min_width: 300
+			progression_mode: "linear"
+			rewards: [{
+				id: "45AA259666BD6B6D"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "rsquare"
+			subtitle: "高品质水"
+			tasks: [{
+				consume_items: false
+				id: "7E8281C007094843"
+				item: "mekanism:creative_fluid_tank"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "冷却我们的反应堆&7[Cooling Our Reactor]&f"
+			x: 9.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"0696B725E840B996"
+				"3F5010269469EBE0"
+			]
+			description: [
+				"当所有必需方块放置完毕后,反应堆会散发红色粒子效果表示建造完成."
+				""
+				"&a右键点击&f反应堆任意位置将打开&a控制界面&r.这里包含正确运行反应堆所需的所有信息,以及启动和关闭反应堆的两个按钮."
+				""
+				"左侧有两个储罐:一个用于装&b冷却剂&r,另一个装&3&a裂变燃料&f&r.右侧则分别存放&8&a核废料&f&r和&b加热后的冷却剂&r(通常为&b蒸汽&r)."
+				""
+				"&c温度条&r显示反应堆的热量状态.超过特定温度后,反应堆将开始承受&4损伤&r,最终导致爆炸."
+				""
+				"要调整&a裂变燃料&f的&c燃烧速率&r并查看更多数据,请点击左侧的(I)标签页.在此可设置速率限制,控制反应堆&a每游戏刻&f消耗的燃料量."
+				""
+			]
+			icon: "mekanism:geiger_counter"
+			id: "1DE8B0C9A7195720"
+			min_width: 500
+			progression_mode: "linear"
+			rewards: [{
+				id: "04F365B091C35F26"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "square"
+			size: 1.5d
+			subtitle: "这些绝对是数字"
+			tasks: [{
+				id: "151024BDAA90EA7B"
+				title: "&a裂变反应堆&f界面"
+				type: "checkmark"
+			}]
+			x: 9.5d
+			y: -1.0d
+		}
+		{
+			description: ["这是第二级发电装置"]
+			id: "7088161A85AFD486"
+			tasks: [{
+				id: "25C6AD94662F6646"
+				title: "不建议使用"
+				type: "checkmark"
+			}]
+			title: " 整合包平衡后产能较低"
+			x: -12.75d
+			y: 1.125d
+		}
+		{
+			description: [
+				"【联合基地资料室】这份手册可以单独领取。先按自己的物资与兴趣选择研究方向，再沿章内路线组织生产。"
+				"档案开放不代表作战许可已经批准。难度限制与设备使用条件仍需按各自条例执行。"
+			]
+			hide_text_until_complete: false
+			icon: "minecraft:book"
+			id: "1E505086E1385D21"
+			optional: true
+			rewards: [{
+				id: "144AEE1E3CF5D433"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "24B3DB61E37FA305"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "通用机械 · 接收档案"
+			x: -13.5d
+			y: -6.0d
+		}
+		{
+			description: ["使用MEK的结合机处理任意铝板，生产机械动力：坦克防御的导热板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:thermal_conductive_plate"
+			id: "5CFFABCBC641767E"
+			rewards: [{
+				id: "4FD3984E9A35D2E6"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "5735042FB7564D63"
+					item: "mekanism:combiner"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2C8D67C7CF3BD672"
+					item: "create_tank_defenses:thermal_conductive_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "导热板：铝锭结合"
+			x: -8.8d
+			y: 9.2d
+		}
+		{
+			description: ["使用MEK的结合机处理任意铝板，生产机械动力：坦克防御的导热板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:thermal_conductive_plate"
+			id: "41C4D1C1342BED6F"
+			rewards: [{
+				id: "07625A93FAD30DDC"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "72ADEA8A08C64624"
+					item: "mekanism:combiner"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "11B97F6F29AB9923"
+					item: "create_tank_defenses:thermal_conductive_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "导热板：铝线结合"
+			x: -8.0d
+			y: 9.2d
+		}
+		{
+			description: ["使用工作台处理该工艺登记的原料，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:carbon_plate"
+			id: "74361B9F27A3C011"
+			rewards: [{
+				id: "4182D839EBFD0A5C"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "54055FEBF53DE0D4"
+				item: "create_tank_defenses:carbon_plate"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "碳板：富集碳压制"
+			x: -8.8d
+			y: 7.6d
+		}
+		{
+			description: ["使用MEK的结合机处理任意陶瓦，生产机械动力：坦克防御的陶瓷板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:ceramic_plate"
+			id: "13310924B79B5859"
+			rewards: [{
+				id: "75F8B04FB7EE3A31"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "79D550C997DB4A5A"
+					item: "mekanism:combiner"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3327023CAF2924D2"
+					item: "create_tank_defenses:ceramic_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "陶瓷板：结合工艺"
+			x: -8.8d
+			y: 10.0d
+		}
+		{
+			description: ["使用MEK的结合机处理精致存储的石英富集铁，生产机械动力：坦克防御的石英板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:quartz_plate"
+			id: "2FBA633F8815CC46"
+			rewards: [{
+				id: "31EBBC70E75480D4"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "24E550622C413628"
+					item: "mekanism:combiner"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "082D555083D6DF76"
+					item: "create_tank_defenses:quartz_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "石英板：富铁结合"
+			x: -8.8d
+			y: 10.8d
+		}
+		{
+			description: ["使用MEK的结合机处理精致存储的石英富集铁，生产机械动力：坦克防御的石英板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:quartz_plate"
+			id: "56E1156C8C0430AF"
+			rewards: [{
+				id: "5BD8B53226ADBD5D"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "32F734080BCDAFFE"
+					item: "mekanism:combiner"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0CB1A3BC5DE28A2D"
+					item: "create_tank_defenses:quartz_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "石英板：赛特斯富铁结合"
+			x: -8.0d
+			y: 10.8d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Minecraft的石英块，生产机械动力的磨制玫瑰石英。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:polished_rose_quartz"
+			id: "587F3E75026622C3"
+			rewards: [{
+				id: "7D5C5E878D29C948"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "2EBAFE1948771C12"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3A2640980CC3B9C9"
+					item: "create:polished_rose_quartz"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "极化石英：灌注路线"
+			x: -14.4d
+			y: 6.8d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理任意木板，生产沉浸工程的防腐木板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:treated_wood_horizontal"
+			id: "771CA0D889679364"
+			rewards: [{
+				id: "33DD687DC9E1FD12"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "07E6AECCEF868BD4"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "34E1F09071161D69"
+					item: "immersiveengineering:treated_wood_horizontal"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "处理木材：灌注路线"
+			x: -13.6d
+			y: 6.8d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理MEK的高密度聚乙烯板，生产工程塑胶板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:plate_duroplast"
+			id: "19E565F931F63DB0"
+			rewards: [{
+				id: "48ECD9815972065E"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "52FE58AF6099ED20"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "03F9159F8C00B3B0"
+					item: "immersiveengineering:plate_duroplast"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "工程塑胶板：灌注路线"
+			x: -12.8d
+			y: 6.8d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Minecraft的红砖，生产沉浸工程的焦炉砖。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:cokebrick"
+			id: "474C518B60505FA8"
+			rewards: [{
+				id: "41BE06B03BB7F240"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "35AD8F5165FE9C19"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "12599FB0C8BD679D"
+					item: "immersiveengineering:cokebrick"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "焦炉砖：灌注路线"
+			x: -14.4d
+			y: 8.4d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Minecraft的红砖，生产沉浸工程的高炉砖。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:blastbrick"
+			id: "7E40579D2A4F5687"
+			rewards: [{
+				id: "0C2FFAFB46B3630B"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "1295A077F65FAB4C"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2B4E7C4E4928CBC0"
+					item: "immersiveengineering:blastbrick"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "高炉砖：灌注路线"
+			x: -13.6d
+			y: 7.6d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理沉浸工程的高炉砖，生产沉浸工程的强化高炉砖。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:blastbrick_reinforced"
+			id: "6238399157AE997E"
+			rewards: [{
+				id: "4BF55D5E259B5AB4"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "6BF4ADD11757EF9A"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5F8C17384156A209"
+					item: "immersiveengineering:blastbrick_reinforced"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "强化高炉砖：灌注路线"
+			x: -14.4d
+			y: 7.6d
+		}
+		{
+			description: ["使用联合工业工艺处理该工艺登记的原料，生产沉浸工程的铝粉。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:dust_aluminum"
+			id: "03E4A582D371D533"
+			rewards: [{
+				id: "37C3DA791BE75ADC"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "01245B3519F0E0F9"
+				item: "immersiveengineering:dust_aluminum"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "铝：粗矿富集"
+			x: -12.0d
+			y: 9.2d
+		}
+		{
+			description: ["使用联合工业工艺处理该工艺登记的原料，生产沉浸工程的铝粉。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:dust_aluminum"
+			id: "46C4D9FAF1F720D3"
+			rewards: [{
+				id: "631FE14B194CB5B0"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "46E3A82BCAFFDD8A"
+				item: "immersiveengineering:dust_aluminum"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "铝：粗矿块富集"
+			x: -12.8d
+			y: 9.2d
+		}
+		{
+			description: ["使用联合工业工艺处理该工艺登记的原料，生产沉浸工程的铝粉。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:dust_aluminum"
+			id: "324AB9DCBB5C6565"
+			rewards: [{
+				id: "7DCC0E53FE45E7FB"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "56E123915A1BA354"
+				item: "immersiveengineering:dust_aluminum"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "铝：MEK 粉碎"
+			x: -11.2d
+			y: 9.2d
+		}
+		{
+			description: ["使用MEK的富集舱处理Minecraft的岩浆块，生产Minecraft的黑曜石。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:obsidian"
+			id: "3E58F23ACD03D138"
+			rewards: [{
+				id: "44057ADDA46A09FA"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "2681FBFCBE8FF665"
+					item: "mekanism:enrichment_chamber"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "59B53F8D1C263328"
+					item: "minecraft:obsidian"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "地幔剥夺：锇富集"
+			x: -14.4d
+			y: 9.2d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Minecraft的玄武岩，生产Minecraft的黑曜石。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:obsidian"
+			id: "7A20E4ECD91C3F41"
+			rewards: [{
+				id: "05C5BBEE0C3CFE2B"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "1C9B12BA21DD7AFB"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0288F6CA1D380A2E"
+					item: "minecraft:obsidian"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "地幔剥夺：玄武岩灌注"
+			x: -13.6d
+			y: 9.2d
+		}
+		{
+			description: ["使用MEK的结合机处理任意钢棒，生产Minecraft的烈焰棒。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:blaze_rod"
+			id: "4813DC3C5A9711E1"
+			rewards: [{
+				id: "2F00BCFBFC62BFAC"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "036A2CB2B7726089"
+					item: "mekanism:combiner"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "238125B304A39DDA"
+					item: "minecraft:blaze_rod"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "人造烈焰棒：结合路线"
+			x: -14.4d
+			y: 10.8d
+		}
+		{
+			description: ["使用MEK的结合机处理Minecraft的紫水晶碎片，生产Minecraft的回响碎片。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:echo_shard"
+			id: "12B6BD2E1DD7FC03"
+			rewards: [{
+				id: "16B6ACCAF6BA1DD6"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "1D49C429EF3F3D43"
+					item: "mekanism:combiner"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3FBC26E8EAD8E929"
+					item: "minecraft:echo_shard"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "回声碎片：结合路线"
+			x: -11.2d
+			y: 10.8d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Minecraft的圆石，生产Minecraft的苔石。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:mossy_cobblestone"
+			id: "52E59DFD1C8D44C5"
+			rewards: [{
+				id: "40B26B4625C31153"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "5733C5DDFAA3371A"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6A5FE8B5A945DB95"
+					item: "minecraft:mossy_cobblestone"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "人工绿化：苔石"
+			x: -14.4d
+			y: 10.0d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Minecraft的泥土，生产Minecraft的草方块。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:grass_block"
+			id: "65F5D610AD460184"
+			rewards: [{
+				id: "77FC825BDB0F2B40"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "72A1C74A348FF989"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7D4F27F31E6CBF78"
+					item: "minecraft:grass_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "人工绿化：草方块"
+			x: -13.6d
+			y: 10.0d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Minecraft的胡萝卜，生产Minecraft的金胡萝卜。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:golden_carrot"
+			id: "1E45BB4CDBB4B6BF"
+			rewards: [{
+				id: "419900864316E978"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "43E2B38AAC346117"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5B853148B7D08CDB"
+					item: "minecraft:golden_carrot"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "后勤配给：金胡萝卜"
+			x: -13.6d
+			y: 10.8d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Minecraft的苹果，生产Minecraft的金苹果。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:golden_apple"
+			id: "29F155AEA3223697"
+			rewards: [{
+				id: "5D8B2BBC01E99573"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "51DFDD142570895C"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "29FC6E7CC414D01B"
+					item: "minecraft:golden_apple"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "后勤配给：金苹果"
+			x: -12.8d
+			y: 10.8d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Minecraft的腐肉，生产Minecraft的皮革。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:leather"
+			id: "4119D2BCF89A7B79"
+			rewards: [{
+				id: "4882C26FCFBD2036"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3DDB798ABA0E3FED"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5275D957DC5F7994"
+					item: "minecraft:leather"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "生化皮革"
+			x: -12.8d
+			y: 10.0d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理任意树苗，生产机械动力的树木肥料。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:tree_fertilizer"
+			id: "68AEE3073EA6AA45"
+			rewards: [{
+				id: "641C423438BBC0F9"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "661458FEB558B9AD"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "78E0268FE56B17F9"
+					item: "create:tree_fertilizer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "人工肥料"
+			x: -12.0d
+			y: 10.8d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Minecraft的南瓜，生产Minecraft的菌光体。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:shroomlight"
+			id: "4E4D136A5401BBB3"
+			rewards: [{
+				id: "5144B7FC3FFE7D44"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "1076CA1B069F51F6"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1DB334291B856FAE"
+					item: "minecraft:shroomlight"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "荧光南瓜"
+			x: -11.2d
+			y: 10.0d
+		}
+		{
+			description: ["使用MEK的结合机处理任意铜板与铜锭，生产机械动力：坦克防御的导电板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:electrical_conductive_plate"
+			id: "676E36CB5D0B1AC3"
+			rewards: [{
+				id: "222CDFD859FC65E6"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "46CC7B0DF90B7CC2"
+					item: "mekanism:combiner"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2CC71857ABDEEE10"
+					item: "create_tank_defenses:electrical_conductive_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "导电板：铜锭结合"
+			x: -8.0d
+			y: 8.4d
+		}
+		{
+			description: ["使用MEK的结合机处理任意铜板与铜线，生产机械动力：坦克防御的导电板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:electrical_conductive_plate"
+			id: "2FB52CF9BD14B676"
+			rewards: [{
+				id: "57FD58D16C9B26FE"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "363709A705CD7835"
+					item: "mekanism:combiner"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7250D283A4822CB7"
+					item: "create_tank_defenses:electrical_conductive_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "导电板：铜线结合"
+			x: -8.8d
+			y: 8.4d
+		}
+		{
+			description: ["使用 MEK 的反质子核合成机处理高价值材料。该设备以反物质为代价直接改变物质组成，是联合基地允许进入常规生产表的最极端加工设备之一。"]
+			disable_toast: true
+			icon: "mekanism:antiprotonic_nucleosynthesizer"
+			id: "1C5F8442886E577A"
+			rewards: [{
+				id: "4EDFCAE5D8960E58"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "战略技术许可档案"
+			tasks: [{
+				consume_items: false
+				id: "00AF2A165CC80A5C"
+				item: "mekanism:antiprotonic_nucleosynthesizer"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "科学炼金术"
+			x: 14.5d
+			y: -4.5d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Minecraft的铁锭、Alex洞穴的渊海石、Minecraft的下界石英，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "refinedstorage:quartz_enriched_iron"
+			id: "4A37D0004BF58E9C"
+			rewards: [{
+				id: "153423A214EB77E6"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "67C41912C4F8C463"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "40F6B34F222FD358"
+					item: "refinedstorage:quartz_enriched_iron"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "渊海石：石英富集铁"
+			x: -5.6d
+			y: 10.8d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Minecraft的铁锭，生产精致存储的石英富集铁。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "refinedstorage:quartz_enriched_iron"
+			id: "745BA5C55313FDBD"
+			rewards: [{
+				id: "4C3A7DF91F8CB65E"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "2139A87BB0C023BD"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "067CE31CDE4B3925"
+					item: "refinedstorage:quartz_enriched_iron"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "纯渊海石：石英富集铁"
+			x: -6.4d
+			y: 10.8d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Alex洞穴的赤钕合金锭，生产通量网络的通量核心。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "fluxnetworks:flux_core"
+			id: "3A354A377511C76C"
+			rewards: [{
+				id: "3C756462D71758AD"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4F2CAFF586B4421E"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "069732AEB725CE04"
+					item: "fluxnetworks:flux_core"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "赤钕灌注：通量核心"
+			x: -12.0d
+			y: 10.0d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Alex洞穴的窥愿珍珠，生产MEK的传送核心。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:teleportation_core"
+			id: "7773E4535CDF6AC1"
+			rewards: [{
+				id: "7F11ED7984C7A995"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "75960D547253C770"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "183F0BD241C514E8"
+					item: "mekanism:teleportation_core"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "窥愿珍珠：传送核心"
+			x: -6.4d
+			y: 10.0d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理聚合物板，生产精致存储的处理器绑定结。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "refinedstorage:processor_binding"
+			id: "0A502FE070BD27F3"
+			rewards: [{
+				id: "69319815B5401F7A"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "768A0964922956F8"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "55540D6D37D78B0A"
+					item: "refinedstorage:processor_binding"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "聚合物：处理器绑定"
+			x: -5.6d
+			y: 7.6d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Alex洞穴的赤钕合金锭，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:alloy_infused"
+			id: "5B32694AA173F835"
+			rewards: [{
+				id: "34CE15E13F8C9DFD"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "6CD0B9940DC260EB"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "530FA335966ADE52"
+					item: "mekanism:alloy_infused"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "赤钕：灌注合金"
+			x: -6.4d
+			y: 9.2d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Alex洞穴的青钕合金锭，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:alloy_reinforced"
+			id: "59CA74D706CF9645"
+			rewards: [{
+				id: "4030132F61815C4D"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "49CAC31D86AD062F"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "44888179AE9222BD"
+					item: "mekanism:alloy_reinforced"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "青钕：强化合金"
+			x: -5.6d
+			y: 9.2d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Alex洞穴的特斯拉灯泡，生产MEK的能量板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:energy_tablet"
+			id: "44A298B3BE265D97"
+			rewards: [{
+				id: "6C1B961093BBFDEB"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "24023522F9A0491F"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "56156E5DEF0E9C86"
+					item: "mekanism:energy_tablet"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "特斯拉灯泡：能量板"
+			x: -3.2d
+			y: 9.2d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Alex洞穴的全息编码器，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:basic_control_circuit"
+			id: "131D3B9FBA05D057"
+			rewards: [{
+				id: "483716E3D8A7406A"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4539B12DEAEC420C"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7A89DD51BAB46E2B"
+					item: "mekanism:basic_control_circuit"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "全息编码器：基础电路"
+			x: -4.0d
+			y: 9.2d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Alex洞穴的全息编码器，生产MEK的精英控制电路。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:elite_control_circuit"
+			id: "6789AC88ADA29982"
+			rewards: [{
+				id: "5E742A79F37CBC52"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "6B4D56949580F8C8"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "53F574A7163CA73A"
+					item: "mekanism:elite_control_circuit"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "全息编码器：精英电路"
+			x: -4.8d
+			y: 9.2d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Alex洞穴的机铁之心，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:alloy_atomic"
+			id: "52FB194B611C467E"
+			rewards: [{
+				id: "035823E64DA02044"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "795EDD235E75C475"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0C0576BB93E3E7B1"
+					item: "mekanism:alloy_atomic"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "机铁之心：原子合金"
+			x: -2.4d
+			y: 9.2d
+		}
+		{
+			description: ["使用MEK的粉碎机处理Alex洞穴的树星，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:bio_fuel"
+			id: "01E206B03B208E77"
+			rewards: [{
+				id: "38B9939483AF8578"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "0D86EB781FA2F7EC"
+					item: "mekanism:crusher"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "21B6A888C05D8290"
+					item: "mekanism:bio_fuel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "树星：生物燃料"
+			x: 1.6d
+			y: 6.8d
+		}
+		{
+			description: ["使用MEK的粉碎机处理Alex洞穴的恐龙排，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:bio_fuel"
+			id: "391BEE1431A4624C"
+			rewards: [{
+				id: "4C98C9C4A55E2B02"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3CE04F1BCEF66121"
+					item: "mekanism:crusher"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "51C2D2B5F4F56F5D"
+					item: "mekanism:bio_fuel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "恐龙肉：生物燃料"
+			x: 2.4d
+			y: 6.8d
+		}
+		{
+			description: ["使用MEK的粉碎机处理Alex洞穴的琥珀，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:bio_fuel"
+			id: "5396561D79B6DEFA"
+			rewards: [{
+				id: "30D7E8AE448699BE"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "29B3102D070AC1F7"
+					item: "mekanism:crusher"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0E56BF72B1B7E029"
+					item: "mekanism:bio_fuel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "琥珀：生物燃料"
+			x: 0.0d
+			y: 6.8d
+		}
+		{
+			description: ["使用MEK的粉碎机处理Alex洞穴的苏铁，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:bio_fuel"
+			id: "7752F3BB71F58B24"
+			rewards: [{
+				id: "3D79540B8EECBB98"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "541FDC0B6B447FFA"
+					item: "mekanism:crusher"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0A0DBA3D2B72121F"
+					item: "mekanism:bio_fuel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "苏铁：生物燃料"
+			x: 0.8d
+			y: 6.8d
+		}
+		{
+			description: ["使用MEK的粉碎机处理Alex洞穴的卷曲蕨，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:bio_fuel"
+			id: "5E5530303BE13715"
+			rewards: [{
+				id: "52B89A170856BDB2"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "5DB5E7CBFFB61978"
+					item: "mekanism:crusher"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "099642BB34165312"
+					item: "mekanism:bio_fuel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "卷曲蕨：生物燃料"
+			x: -0.8d
+			y: 6.8d
+		}
+		{
+			description: ["使用MEK的粉碎机处理Alex洞穴的远古树叶，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:bio_fuel"
+			id: "7D3A265015876110"
+			rewards: [{
+				id: "46B196F59AE4D5FA"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "32DF77C161CABBD6"
+					item: "mekanism:crusher"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "45AAB44667121BAC"
+					item: "mekanism:bio_fuel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "远古树叶：生物燃料"
+			x: 3.2d
+			y: 6.8d
+		}
+		{
+			description: ["使用MEK的粉碎机处理Alex洞穴的捕蝇草，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:bio_fuel"
+			id: "660613DCBFA65BF0"
+			rewards: [{
+				id: "595D2AEFEB9DCBBE"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "10B59995EBA690A8"
+					item: "mekanism:crusher"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7C73D491218EAFEE"
+					item: "mekanism:bio_fuel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "捕蝇草：生物燃料"
+			x: 4.0d
+			y: 6.8d
+		}
+		{
+			description: ["使用MEK的富集舱处理Alex洞穴的韧皮，生产MEK的高密度聚乙烯颗粒。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:hdpe_pellet"
+			id: "5A439A7B239324ED"
+			rewards: [{
+				id: "2F3A477FA737C87A"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4A8E6D7B911CFFD1"
+					item: "mekanism:enrichment_chamber"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2A96CBECDE065959"
+					item: "mekanism:hdpe_pellet"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "韧皮：HDPE"
+			x: -6.4d
+			y: 6.8d
+		}
+		{
+			description: ["使用MEK的净化室处理毒膏，生产沉浸石油的沥青。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersivepetroleum:bitumen"
+			id: "30D104B937237662"
+			rewards: [{
+				id: "5D421745015C1ABC"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "25CFF1911208362D"
+					item: "mekanism:purification_chamber"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "119DC4B34A8B3875"
+					item: "immersivepetroleum:bitumen"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "毒膏：沥青净化"
+			x: -6.4d
+			y: 7.6d
+		}
+		{
+			description: ["使用MEK的结合机处理机械动力：附属电气的生物质颗粒块、鸟粪，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:guano"
+			id: "50BB1BB3EA755BE1"
+			rewards: [{
+				id: "3151197268D72854"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "39EC0675B517B5F0"
+					item: "mekanism:combiner"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7BE404585AAEAB8B"
+					item: "alexscaves:guano"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "生物质颗粒：鸟粪批量"
+			x: -5.6d
+			y: 8.4d
+		}
+		{
+			description: ["使用MEK的富集舱处理窥视粪化石，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:moth_dust"
+			id: "56DD93D91D9F932F"
+			rewards: [{
+				id: "41472755420B2C27"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "042AE9C8C0CE05A3"
+					item: "mekanism:enrichment_chamber"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "29C239DE2F7DCCED"
+					item: "alexscaves:moth_dust"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "窥视粪化石：富集取蛾尘"
+			x: -4.8d
+			y: 8.4d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理Alex洞穴的蚀牙兽之齿，生产MEK的原子合金。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:alloy_atomic"
+			id: "0AA32AACFC9A2016"
+			rewards: [{
+				id: "2B117AB2B4E847BB"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "65EE2A6879A3652C"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2FD423A5AE069779"
+					item: "mekanism:alloy_atomic"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "腐蚀者牙齿：原子合金"
+			x: -6.4d
+			y: 8.4d
+		}
+		{
+			description: ["使用MEK的冶金灌注机处理海猪，生产海雪。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:marine_snow"
+			id: "707A8D757D0AAF6E"
+			rewards: [{
+				id: "00A12FC4ED6F0A53"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "33F439CE3BD46D79"
+					item: "mekanism:metallurgic_infuser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "19FFCF038F3A5CC7"
+					item: "alexscaves:marine_snow"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "海猪：海雪灌注"
+			x: -5.6d
+			y: 10.0d
+		}
+		{
+			description: ["使用MEK的粉碎机处理Alex洞穴的乒乓球树海绵，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:glowstone_dust"
+			id: "134A3D20A766D0F2"
+			rewards: [{
+				id: "7F758431CDD81386"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "0BC76DBC7C1C2895"
+					item: "mekanism:crusher"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5EC4E169E29705C8"
+					item: "minecraft:glowstone_dust"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "乒乓海绵：封闭粉碎"
+			x: -4.8d
+			y: 10.0d
+		}
+		{
+			description: ["使用MEK的加压反应室处理该工艺登记的原料，生产Minecraft的嗅探兽蛋。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:sniffer_egg"
+			id: "45121EB9E8041C38"
+			rewards: [{
+				id: "5A26BD315B925C98"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "17DA3490962ECC27"
+					item: "mekanism:pressurized_reaction_chamber"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5382DC524C6B35F8"
+					item: "minecraft:sniffer_egg"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "琥珀奇物：嗅探兽蛋培养"
+			x: 4.8d
+			y: 6.8d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理MEK的富集红石，生产MEK的富集红石。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:redstone"
+			id: "44AC72015D7D56D0"
+			rewards: [{
+				id: "778CD2CD21307227"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "24F7144A0F173404"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1FA4502D22B6371F"
+					item: "minecraft:redstone"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "红石：富集替代"
+			x: -8.8d
+			y: 6.8d
+		}
+		{
+			description: ["使用工作台处理MEK的硫粉，生产沉浸工程的硫粉。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:dust_sulfur"
+			id: "51FBC9B065C9A82F"
+			rewards: [{
+				id: "5971DC32F1DE993C"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "013E373BAE669E99"
+				item: "immersiveengineering:dust_sulfur"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "硫：MEK → IE"
+			x: -0.8d
+			y: 7.6d
+		}
+		{
+			description: ["使用工作台处理沉浸工程的硫粉，生产MEK的硫粉。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:dust_sulfur"
+			id: "74EAA8D346F128FC"
+			rewards: [{
+				id: "4BB090C56760497D"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1B2BF7252BC8D163"
+				item: "mekanism:dust_sulfur"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "硫：沉浸工程 → MEK"
+			x: 0.0d
+			y: 7.6d
+		}
+		{
+			description: [
+				"【炸药车间】凝固硝化物可以由三硝基甲苯及对应化学流程制备。Mekanism PRC、IE 与 Create 的介质、耗水和产率不同，原生基础路线也有额外用水要求。"
+				"用 JEI 当前登记的工艺选择投料，不要将旧岩浆膏描述直接套入新的三硝基甲苯生产线。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "createbigcannons:congealed_nitro"
+			id: "281402458CAD8198"
+			rewards: [{
+				id: "2AEE32ECBAF763BD"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4ABF3EFD194E691D"
+					item: "mekanism:chemical_injection_chamber"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "03797424BE9D8438"
+					item: "createbigcannons:congealed_nitro"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "凝硝：化学注入"
+			x: -0.8d
+			y: 8.4d
+		}
+		{
+			description: ["使用联合工业工艺处理该工艺登记的原料，生产Minecraft的冰。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:snowball"
+			id: "180A3657C9366D92"
+			rewards: [{
+				id: "09C2F57C84B6510F"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "395EA94C9794C61C"
+				item: "minecraft:snowball"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "低温工业：加压制冰"
+			x: -0.5d
+			y: 10.5d
+		}
+		{
+			description: ["使用MEK的结合机处理MEK的锇粉，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:blue_ice"
+			id: "4F6CCDA95138DE08"
+			rewards: [{
+				id: "1A29492AD1B1EA3A"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "409E648F303D89FF"
+					item: "mekanism:combiner"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5BF854BC0F714913"
+					item: "minecraft:blue_ice"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "低温工业：蓝冰强化"
+			x: -0.4d
+			y: 9.6d
+		}
+		{
+			description: [
+				"工作台中央放精致存储的机器外壳，左右放安山合金，上方放红石粉，下方放高级电子元件或精密构件，底部两角各放铁锭。"
+				"接入基地电网后即可部署。高阶升级均消耗前一级炮塔。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism_turrets:basic_laser_turret"
+			id: "66CF94A824B5BD5A"
+			rewards: [{
+				id: "79972CA57BDB5B56"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "145B1917FBFA0445"
+				item: "mekanism_turrets:basic_laser_turret"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "MEK：基础激光炮塔"
+			x: -8.0d
+			y: -4.4d
+		}
+		{
+			dependencies: ["66CF94A824B5BD5A"]
+			description: ["这一级的旧配方已替换。在工作台无序合成 1 座基础激光炮塔、1 个能量板和 1 份灌注合金，得到升级后的炮塔。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism_turrets:advanced_laser_turret"
+			id: "507757F33CADC089"
+			rewards: [{
+				id: "738B5B977BFAD86C"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1FD5DB075D46BB3F"
+				item: "mekanism_turrets:advanced_laser_turret"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "MEK：高级激光炮塔"
+			x: -7.2d
+			y: -4.4d
+		}
+		{
+			dependencies: ["507757F33CADC089"]
+			description: ["这一级的旧配方已替换。在工作台无序合成 1 座高级激光炮塔、1 个能量板和 1 份强化合金，得到升级后的炮塔。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism_turrets:elite_laser_turret"
+			id: "4FBF549E6B36DCC6"
+			rewards: [{
+				id: "6F1814C90F3A1DA5"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0F8A75AF8000CC63"
+				item: "mekanism_turrets:elite_laser_turret"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "MEK：精英激光炮塔"
+			x: -6.3999999999999995d
+			y: -4.4d
+		}
+		{
+			dependencies: ["4FBF549E6B36DCC6"]
+			description: ["这一级的旧配方已替换。在工作台无序合成 1 座精英激光炮塔、1 个能量板和 1 份原子合金，得到升级后的炮塔。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism_turrets:ultimate_laser_turret"
+			id: "5DB7D72030BBFC26"
+			rewards: [{
+				id: "4FB2A9D32F42F60E"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "3233E9BDC81F320B"
+				item: "mekanism_turrets:ultimate_laser_turret"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "MEK：终极激光炮塔"
+			x: -5.6000000000000005d
+			y: -4.4d
+		}
+		{
+			description: ["【机械动力附属：充电工艺】聚合矿浆接受电化学充能，进入最终还原前的高能状态。这里以充能后的凝胶作为工艺验收物。"]
+			disable_toast: true
+			icon: "kubejs:electrolyzed_iron_mineral_gel"
+			id: "2A54885FE40F7F28"
+			rewards: [{
+				id: "13A1629DD67B8E12"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "34DDB17F82DEC77A"
+				item: "kubejs:electrolyzed_iron_mineral_gel"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "铁：电势灌注"
+			x: 1.5d
+			y: 10.5d
+		}
+		{
+			description: ["创造级储罐只接受联合基地登记过的合法流体。异常流体记录会被安全协议拒绝，防止最高级物流设备绕过整个资源与化工体系。"]
+			icon: "mekanism:creative_fluid_tank"
+			id: "753BA5F182A0A2C7"
+			rewards: [{
+				id: "02578D02333883F4"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "0AC349B5B27FCE8C"
+				type: "checkmark"
+			}]
+			title: "最高权限也有边界"
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"旋转冷凝机只负责把沉浸科技的蒸汽在流体与 IT 蒸汽（气态）之间按 1∶1 转相。"
+				"要与通用机械蒸汽互转，按加压反应室对应工单投料。通用机械蒸汽与 IT 蒸汽的换算为 800∶5，供汽前先确认机器接受哪一种。"
+			]
+			icon: "mekanism:rotary_condensentrator"
+			id: "233B8E2EFFEFBEC5"
+			shape: "square"
+			tasks: [{
+				id: "48FDBCA588813D45"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "IT 蒸汽如何接入通用机械"
+			x: 6.5d
+			y: 0.5d
+		}
+		{
+			description: ["工业扩张首先撞上的不是材料，而是电力。早期供能允许多种路线并存；关键是让主电网有稳定基荷，而不是依赖一台临时发电机维持整座工厂。"]
+			hide_dependency_lines: false
+			icon: "mekanismgenerators:gas_burning_generator"
+			id: "20016A968DC7663C"
+			rewards: [{
+				id: "2205C5A0424D795B"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "3AFC34107F9A7D79"
+				title: "确认工艺记录"
+				type: "checkmark"
+			}]
+			title: "级别一：能源危机"
+			x: 3.3d
+			y: 3.0d
+		}
+		{
+			dependencies: ["20016A968DC7663C"]
+			description: [
+				"【能源调度令】生物柴油依旧可再生，但单位燃料的发电与供热收益已经压低。建设油田、锅炉和燃气轮机时，必须重新核算耗油速度。"
+				"石油柴油、汽油、乙醇等燃料各有适用设备。硝化改质可生产高十六烷值柴油；从生物柴油改质的路线则有明显体积损失。"
+			]
+			hide_dependency_lines: false
+			icon: "mekanism:bio_fuel"
+			id: "0D4DF6F6B303A1D4"
+			rewards: [{
+				id: "0C4D23C00668A6A6"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "522C1DFE102BA6BE"
+				item: "mekanism:bio_fuel"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "燃烧生命"
+			x: 1.7999999999999998d
+			y: 5.0d
+		}
+		{
+			description: ["乙烯把农业产物进一步推入气体能源体系。它需要水、气体处理与稳定自动化，但能够承担早中期工业负荷。"]
+			hide_dependency_lines: false
+			icon: "mekanismgenerators:gas_burning_generator"
+			id: "3B46488931100773"
+			rewards: [{
+				id: "2CF8D460C0228698"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "76CACB51429493C3"
+				title: "确认工艺记录"
+				type: "checkmark"
+			}]
+			title: "幽蓝之火"
+			x: 3.3d
+			y: 5.0d
+		}
+		{
+			dependencies: ["20016A968DC7663C"]
+			description: [
+				"石油工业产生的沥青并非终点。进一步焦化可以得到高热值石油焦，使油井副产物重新进入钢铁与材料工业。"
+				"IE 大型搅拌机可用 50 mB 石脑油调和 1 份石油焦，直接产出 150 mB 纯杂酚油。"
+			]
+			hide_dependency_lines: false
+			icon: "immersivepetroleum:petcoke"
+			id: "3D0F0BA3B058654D"
+			rewards: [{
+				id: "20E736D8E3346AFD"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "12953B17D82D2EB5"
+				item: "immersivepetroleum:petcoke"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "二次热解"
+			x: 4.8d
+			y: 5.0d
+		}
+		{
+			id: "625DA3BA50E684B8"
+			rewards: [
+				{
+					id: "5199A363C07AED86"
+					item: "mekanism:portable_qio_dashboard"
+					type: "item"
+				}
+				{
+					id: "5F7B8B4EB20C4177"
+					item: "mekanism:qio_drive_array"
+					type: "item"
+				}
+			]
+			subtitle: "既然有钱了，尽早吧那些物流管道给换了吧"
+			tasks: [{
+				advancement: "mekanism:qio_dashboard"
+				criterion: ""
+				id: "3AD8016C4DC37B62"
+				type: "advancement"
+			}]
+			title: "QIO不需要核科技了"
+			x: -9.5d
+			y: 2.0d
+		}
+	]
+	title: "通用机械"
+}

@@ -1,0 +1,282 @@
+{
+	autofocus_id: "61B9F6D62B11933F"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "front_13"
+	group: "76C0695A2A955845"
+	hide_quest_until_deps_complete: true
+	icon: "udsd_sporefield:sporefield_airdrop_voucher"
+	id: "09176F935C0D3A5B"
+	order_index: 2
+	progression_mode: "linear"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["07F495230091BBC8"]
+			description: [
+				"封锁线后有感染工厂、研究站和军用设施。按想带回的物资选目标，出发前带上回程凭证。"
+				"在主世界主手右键沦陷区空投部署凭证进场。返场支援凭证可从主世界重返部署区。正式袭击集结或交战时暂停出战区。"
+				"{\"text\": \"查阅《沦陷区远征与撤离》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 3DC530FDDA3B422F\"}}"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "udsd_sporefield:sporefield_airdrop_voucher"
+			id: "61B9F6D62B11933F"
+			rewards: [{
+				id: "745B832ED6BE078C"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "4250AFCD8813479A"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "封锁线后的沦陷区"
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["61B9F6D62B11933F"]
+			description: [
+				"带着战利品到撤离点，或用富尔顿回收装置先送走装货的原版木桶。富尔顿需要已加载且有空间的目的地；载具要另外安排。"
+				"远征撤离优先返回本人主世界专用空投坐标，其次是定居点、出生点。紧急撤离信标有独立的绑定要求。"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "kubejs:fulton_recovery_device"
+			id: "5DE51F06223F3C1C"
+			optional: true
+			rewards: [{
+				id: "710890CEB46D69A7"
+				item: "minecraft:lead"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "13009D1B5E31C117"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "把战利品送回家"
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["61B9F6D62B11933F"]
+			description: [
+				"潜行右键队友绑定，普通右键赶往队友上空。出发前确认对方在线，并留意落点。"
+				"{\"text\": \"查阅《沦陷区远征与撤离》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 3DC530FDDA3B422F\"}}"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "udsd_sporefield:ally_expedition_support_voucher"
+			id: "38A41EC66360804D"
+			optional: true
+			rewards: [{
+				id: "436B278EDA1AE73C"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "02AA2A9F0FB30E65"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "盟友远征支援凭证"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["61B9F6D62B11933F"]
+			description: [
+				"在沦陷区右键取得撤离坐标。进入指定区块后连续守住 15 秒，注意看广播里的剩余时间。"
+				"{\"text\": \"查阅《沦陷区远征与撤离》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 3DC530FDDA3B422F\"}}"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "udsd_sporefield:personal_expedition_evacuation_voucher"
+			id: "48CC0502DE6B3D44"
+			optional: true
+			rewards: [{
+				id: "115B35A8AAA31966"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "75A46F62D814C4F5"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "个人远征撤离凭证"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["61B9F6D62B11933F"]
+			description: [
+				"出发前潜行右键绑定队员，最多八人。从主世界启动，把队伍投送到沦陷区。"
+				"{\"text\": \"查阅《沦陷区远征与撤离》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 3DC530FDDA3B422F\"}}"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "udsd_sporefield:team_expedition_airdrop_voucher"
+			id: "4C88BDDDD8242E7F"
+			optional: true
+			rewards: [{
+				id: "1B630D023BB148F7"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "0D7803B7ADDA014B"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "团队远征空投凭证"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["61B9F6D62B11933F"]
+			description: [
+				"在沦陷区启动时，附近 32 格的存活玩家会登记。至少一名登记队员在指定区块连续守住 60 秒，全队一起撤离。"
+				"{\"text\": \"查阅《沦陷区远征与撤离》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 3DC530FDDA3B422F\"}}"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "udsd_sporefield:team_expedition_evacuation_voucher"
+			id: "7D2236E9B2DEDDA9"
+			optional: true
+			rewards: [{
+				id: "34C4CE8296129915"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "20C24B285CBD4E43"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "团队远征撤离凭证"
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["61B9F6D62B11933F"]
+			description: [
+				"原地撤离凭证就在当前区块呼叫接应，守 15 秒；期间会有进化体增援。"
+				"在沦陷区每停留满 10 分钟，有 40% 概率遭遇哨戒体围猎。准备久留时先确认退路。"
+				"{\"text\": \"查阅《沦陷区远征与撤离》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 3DC530FDDA3B422F\"}}"
+			]
+			hide_dependency_lines: false
+			icon: "udsd_sporefield:onsite_expedition_evacuation_voucher"
+			id: "455EB9EF6CEF5BF1"
+			rewards: [{
+				id: "20234D2F2D2D058B"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "18F8C2C688BDF9FE"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "原地撤离与哨戒体围猎"
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["61B9F6D62B11933F"]
+			description: [
+				"卓越前线的武器蓝图与研究芯片来自军械师、相应的袭击补给及集装箱。普通期可先储存，专家许可开放蓝图研究台后再投入研究。"
+				"工程师蓝图袋可从每日行动、坠机或干员回收等奖励抽到。五类袋为单兵武器、重武器、机械工业、电子工业、防御科技。主手右键鉴定，带图到工程师工作台。力场投影仪查防御科技袋；武器模组工程师蓝图找五级军械师。"
+				"真菌文件可作研究燃料，也可修复、注墨、经验检索。打开完成修复的文件袋，等概率进入 IE 工业袋或 SBW 蓝图战利品表，后者含本包追加物资。"
+				"{\"text\": \"查阅《卓越前线与龙之崛起》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 64D46D94DC36B38C\"}}"
+				"{\"text\": \"查阅《沉浸工业》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 7AD777D80106E5E1\"}}"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:unidentified_blueprint_bag_defense"
+			id: "4B74686C3FB73E6D"
+			rewards: [{
+				count: 2
+				id: "550C8581D55F837E"
+				item: "minecraft:ink_sac"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "76F1165CC6B133E4"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "这张蓝图交给谁"
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5DE51F06223F3C1C"]
+			description: ["备好富尔顿回收装置即可登记装备；主线阅读和撤离凭证均可独立使用。"]
+			icon: "kubejs:fulton_recovery_device"
+			id: "5DFE3218F5B52C21"
+			optional: true
+			rewards: [{
+				id: "3C5503CE3583E637"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "square"
+			subtitle: "选做 · 持有物品"
+			tasks: [{
+				consume_items: false
+				id: "2E4EBCBF9991A3DC"
+				item: "kubejs:fulton_recovery_device"
+				type: "item"
+			}]
+			title: "回收班交接记录"
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5DFE3218F5B52C21"]
+			dependency_requirement: "one_completed"
+			description: [
+				"【撤离班】单人可使用便宜的个人远征撤离凭证，前往指定区块守候 15 秒；团队凭证登记附近队员，由至少一人守候 60 秒后全队撤离。两者的目的地按本人空投坐标 → 定居点 → 世界出生点选择，抵达上空并获得缓降。完整规则见《沦陷区远征与撤离》。"
+				"【紧急航线】旧紧急撤离信标仍需事先绑定有效专用空投坐标，可主动右键及符合条件的倒地触发；它没有新凭证的“定居点／世界出生点回退”。"
+				"【富尔顿回收】可回收符合条件的生物和原版木桶，也可由队友对另一名玩家操作，持有者不能对自己启动。目的地取操作者登记的定居点／专用空投点，目标须存活、当前生命不超过一千、解除骑乘，且目的地区块已加载并有空间；不能搬运 SBW／龙之崛起载具。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:fulton_recovery_device"
+			id: "3632B957BF6878B8"
+			optional: true
+			rewards: [{
+				id: "4A0E1FB77005D722"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "31EB7AD42E9A51FF"
+				title: "已阅读并理解这份档案"
+				type: "checkmark"
+			}]
+			title: "撤离与回收不是同一件事"
+			x: 7.0d
+			y: -5.0d
+		}
+	]
+	title: "1.3 越过封锁线"
+}

@@ -1,0 +1,92 @@
+{
+	autofocus_id: "4457D23F7485FB71"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "front_21"
+	group: "16ABF279A264D88A"
+	hide_quest_until_deps_complete: true
+	icon: "superbwarfare:blueprint_research_table"
+	id: "77B2348437CAB336"
+	order_index: 0
+	progression_mode: "linear"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["07F495230091BBC8"]
+			description: [
+				"联合基地把登记点改列为一般防线。正式袭击升至最多 4 波，坏新闻的基础威胁增量从 10 提到 20。普通期的部分定居点空中拦截援护随之撤走。"
+				"新增人质保护、失联干员回收等每日行动。接警后先读目标，救援需要把人护到接驳。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:recovery_compass"
+			id: "4457D23F7485FB71"
+			rewards: [{
+				id: "55A867D75791FD53"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "0D31C84B60F86A3C"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "专家防区 · 一般防线"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4457D23F7485FB71"]
+			description: [
+				"困难难度会解锁mek和sbw的更多工作方块和设备。以及IE的大型多方块结构。弹药或火力吃紧，可以启用蓝图研究台、S 炮塔的维修站与研究台。采掘跟不上可选斗轮或数字采矿机，供能不足再考虑裂变。许可按关键设备生效，普通期收集的材料现在可以用上。"
+				"按产物查《按产物找工艺》。沉浸工业、通用机械、机械动力、AE2 与 RS 各有独立章节，可以只读自己正在用的路线。"
+				"{\"text\": \"查阅《按产物找工艺》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 7702A2F2D68FCE64\"}}"
+			]
+			hide_dependency_lines: false
+			icon: "superbwarfare:blueprint_research_table"
+			id: "169352A4AC416EA5"
+			rewards: [{
+				id: "6B21592557983C41"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "32FE1E3AABECEE14"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "有了许可，先补哪处缺口"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4457D23F7485FB71"]
+			description: [
+				"先看前线缺什么。以载具修复泡沫胶囊为例，机械动力可混合自固化金属泡沫再灌装；通用机械可结合树液和聚合物板；沉浸工业可用电弧炉批量生产。"
+				"炮塔升级也可选用任一条电子元件路线。把产物送进现有工厂即可，单个工单所需的专属材料仍须备齐。"
+				"{\"text\": \"查阅《按产物找工艺》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 7702A2F2D68FCE64\"}}"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:anvil"
+			id: "75F0D244599E78C7"
+			rewards: [{
+				id: "7B1132C49C7D7319"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "5153D5F588EE3AFB"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "三条道路，一座工厂"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "2.1 一般防线"
+}

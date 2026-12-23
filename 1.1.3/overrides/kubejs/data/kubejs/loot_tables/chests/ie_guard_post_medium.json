@@ -1,0 +1,193 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "unidentified_blueprint_bag",
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:unidentified_blueprint_bag_vehicle",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:unidentified_blueprint_bag_electronics",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:unidentified_blueprint_bag_defense",
+          "weight": 1
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.5
+        }
+      ]
+    },
+    {
+      "name": "gun_blueprint",
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:glock_17_blueprint",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:mp_443_blueprint",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:m_1911_blueprint",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:marlin_blueprint",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:ak_47_blueprint",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:sks_blueprint",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:m_870_blueprint",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:mp_5_blueprint",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "name": "finished_weapon",
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:glock_17",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:mp_443",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:m_1911",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:marlin",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:ak_47",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:sks",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:m_870",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:mp_5",
+          "weight": 1
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    },
+    {
+      "name": "boxed_ammo",
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:handgun_ammo_box",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:rifle_ammo_box",
+          "weight": 40
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:shotgun_ammo_box",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:sniper_ammo_box",
+          "weight": 10
+        }
+      ]
+    },
+    {
+      "name": "bonus_boxed_ammo",
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:handgun_ammo_box",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:rifle_ammo_box",
+          "weight": 40
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:shotgun_ammo_box",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "superbwarfare:sniper_ammo_box",
+          "weight": 10
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.25
+        }
+      ]
+    }
+  ]
+}

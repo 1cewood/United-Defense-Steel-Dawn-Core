@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "spore:chests/document_chest"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "udsd_sporefield:udsd_sporefield"
+          }
+        },
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.04
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:munitions_factory_token",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:ammo_assembly_line_token",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:small_medium_ammo_factory_token",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:large_ammo_factory_token",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:infantry_demolition_factory_token",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:landmine_factory_token",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

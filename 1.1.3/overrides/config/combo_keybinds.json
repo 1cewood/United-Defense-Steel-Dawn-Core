@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "combos": [
+    {
+      "mappingName": "key.mekanism.chest_mode",
+      "action": "胸甲模式切换",
+      "category": "constants.mekanism.mod_name",
+      "firstKey": "key.keyboard.left.shift",
+      "secondKey": "key.keyboard.g",
+      "updatedAt": "2026-09-06T12:07:19.984670500"
+    },
+    {
+      "mappingName": "key.mekanism.feet_mode",
+      "action": "足部模式切换",
+      "category": "constants.mekanism.mod_name",
+      "firstKey": "key.keyboard.left.shift",
+      "secondKey": "key.keyboard.b",
+      "updatedAt": "2026-09-06T12:07:17.512452100"
+    },
+    {
+      "mappingName": "key.mekanism.head_mode",
+      "action": "头部模式切换",
+      "category": "constants.mekanism.mod_name",
+      "firstKey": "key.keyboard.left.shift",
+      "secondKey": "key.keyboard.v",
+      "updatedAt": "2026-09-06T12:07:09.553375500"
+    },
+    {
+      "mappingName": "key.mekanism.key_hud",
+      "action": "显示HUD",
+      "category": "constants.mekanism.mod_name",
+      "firstKey": "key.keyboard.left.shift",
+      "secondKey": "key.keyboard.h",
+      "updatedAt": "2026-09-06T12:07:12.959752700"
+    },
+    {
+      "mappingName": "key.ae2.wireless_terminal",
+      "action": "打开无线终端",
+      "category": "key.ae2.category",
+      "firstKey": "key.keyboard.left.control",
+      "secondKey": "key.keyboard.t",
+      "updatedAt": "2026-09-06T12:01:41.498334500"
+    },
+    {
+      "mappingName": "key.refinedstorageaddons.openWirelessCraftingGrid",
+      "action": "打开无线合成终端",
+      "category": "Refined Storage Addons",
+      "firstKey": "key.keyboard.left.control",
+      "secondKey": "key.keyboard.g",
+      "updatedAt": "2026-09-06T12:03:12.664354"
+    },
+    {
+      "mappingName": "key.mekanism.legs_mode",
+      "action": "腿部模式切换",
+      "category": "constants.mekanism.mod_name",
+      "firstKey": "key.keyboard.left.shift",
+      "secondKey": "key.keyboard.j",
+      "updatedAt": "2026-09-06T12:27:52.184598"
+    }
+  ]
+}

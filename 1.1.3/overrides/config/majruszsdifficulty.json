@@ -1,0 +1,3094 @@
+{
+  "game_stages": {
+    "is_per_player_difficulty_enabled": true,
+    "list": [
+      {
+        "id": "normal",
+        "format": [
+          "WHITE"
+        ],
+        "triggers": {
+          "dimensions": [],
+          "entities": []
+        },
+        "messages": []
+      },
+      {
+        "id": "expert",
+        "format": [
+          "RED",
+          "BOLD"
+        ],
+        "triggers": {
+          "dimensions": [],
+          "entities": []
+        },
+        "messages": [
+          {
+            "id": "majruszsdifficulty.stages.expert.started",
+            "format": [
+              "RED",
+              "BOLD"
+            ]
+          },
+          {
+            "id": "majruszsdifficulty.undead_army.on_expert",
+            "format": [
+              "DARK_PURPLE"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "master",
+        "format": [
+          "DARK_PURPLE",
+          "BOLD"
+        ],
+        "triggers": {
+          "dimensions": [],
+          "entities": []
+        },
+        "messages": [
+          {
+            "id": "majruszsdifficulty.stages.master.started",
+            "format": [
+              "DARK_PURPLE",
+              "BOLD"
+            ]
+          },
+          {
+            "id": "majruszsdifficulty.undead_army.on_master",
+            "format": [
+              "DARK_PURPLE"
+            ]
+          }
+        ]
+      }
+    ],
+    "crd_penalty": {
+      "__default": 0.0,
+      "expert": 0.15,
+      "master": 0.3
+    }
+  },
+  "features": {
+    "block_illusioner_from_joining_raids": {
+      "is_enabled": false,
+      "required_game_stage": "normal"
+    },
+    "creeper_chain_reaction": {
+      "is_enabled": false,
+      "required_game_stage": "expert"
+    },
+    "creeper_explode_behind_wall": {
+      "is_enabled": true,
+      "required_game_stage": "expert",
+      "chance": 1.0,
+      "is_scaled_by_crd": false
+    },
+    "creeper_explosion_immunity": {
+      "is_enabled": false,
+      "required_game_stage": "expert",
+      "damage_multiplier": 0.2
+    },
+    "creeper_spawn_charged": {
+      "is_enabled": true,
+      "required_game_stage": "expert",
+      "chance": 0.125,
+      "is_scaled_by_crd": true
+    },
+    "creeper_spawn_debuffed": {
+      "is_enabled": true,
+      "required_game_stage": "normal",
+      "chance": 0.5,
+      "is_scaled_by_crd": true,
+      "effects": [
+        {
+          "id": "minecraft:weakness",
+          "amplifier": 0,
+          "duration": 60.0
+        },
+        {
+          "id": "minecraft:slowness",
+          "amplifier": 0,
+          "duration": 60.0
+        },
+        {
+          "id": "minecraft:mining_fatigue",
+          "amplifier": 0,
+          "duration": 60.0
+        },
+        {
+          "id": "minecraft:saturation",
+          "amplifier": 0,
+          "duration": 60.0
+        }
+      ]
+    },
+    "creeper_split_into_creeperlings": {
+      "is_enabled": false,
+      "count": {
+        "__default": 1,
+        "expert": 1,
+        "master": 2
+      },
+      "chance": 0.1,
+      "is_scaled_by_crd": true
+    },
+    "deadlier_explosions": {
+      "is_enabled": true,
+      "required_game_stage": "normal",
+      "radius_multiplier": 1.2,
+      "fire_chance": 0.25,
+      "is_scaled_by_crd": false
+    },
+    "double_loot": {
+      "is_enabled": false,
+      "chance": {
+        "__default": 0.0,
+        "expert": 0.05,
+        "master": 0.1
+      },
+      "blacklisted_items": [
+        "minecraft:nether_star",
+        "minecraft:totem_of_undying"
+      ]
+    },
+    "drowned_lightning_bolt": {
+      "is_enabled": true,
+      "required_game_stage": "normal",
+      "chance": 0.05,
+      "is_scaled_by_crd": false
+    },
+    "enderman_teleport_attack": {
+      "is_enabled": false,
+      "required_game_stage": "expert",
+      "chance": 0.5,
+      "is_scaled_by_crd": true
+    },
+    "evoker_with_totem": {
+      "is_enabled": true,
+      "required_game_stage": "normal",
+      "chance": 1.0,
+      "is_scaled_by_crd": true
+    },
+    "experience_bonus": {
+      "is_enabled": true,
+      "extra_multiplier": {
+        "__default": 0.0,
+        "expert": 0.4,
+        "master": 0.8
+      }
+    },
+    "jockey_spawn": {
+      "is_enabled": true,
+      "required_game_stage": "normal",
+      "chance": 0.125,
+      "is_scaled_by_crd": true
+    },
+    "mob_groups": {
+      "brute_squad_expert": {
+        "required_game_stage": "expert",
+        "chance": 0.4,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:brute",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 2
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:spitter",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          },
+          {
+            "type": "spore:braiomil",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ]
+      },
+      "brute_squad_master": {
+        "required_game_stage": "master",
+        "chance": 0.8,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:brute",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 2
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:spitter",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          },
+          {
+            "type": "spore:braiomil",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ]
+      },
+      "brute_squad_normal": {
+        "required_game_stage": "normal",
+        "chance": 0.05,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:brute",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 2
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:spitter",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "spore:braiomil",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ]
+      },
+      "conductor_squad_expert": {
+        "required_game_stage": "expert",
+        "chance": 0.4,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:conductor",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 2
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:chemist",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ]
+      },
+      "conductor_squad_master": {
+        "required_game_stage": "master",
+        "chance": 0.8,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:conductor",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 2
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:chemist",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ]
+      },
+      "conductor_squad_normal": {
+        "required_game_stage": "normal",
+        "chance": 0.05,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:conductor",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 2
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:chemist",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ]
+      },
+      "hexen_squad_expert": {
+        "required_game_stage": "expert",
+        "chance": 0.4,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:hvindicator",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          },
+          {
+            "type": "spore:hevoker",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 5
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:slasher",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          },
+          {
+            "type": "spore:spitter",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          },
+          {
+            "type": "spore:stalker",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          },
+          {
+            "type": "spore:volatile",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          },
+          {
+            "type": "spore:mephitic",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          },
+          {
+            "type": "spore:gorgon",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          },
+          {
+            "type": "spore:leaper",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ]
+      },
+      "hexen_squad_master": {
+        "required_game_stage": "master",
+        "chance": 0.8,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:hvindicator",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          },
+          {
+            "type": "spore:hevoker",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 5
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:slasher",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          },
+          {
+            "type": "spore:spitter",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          },
+          {
+            "type": "spore:stalker",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          },
+          {
+            "type": "spore:volatile",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          },
+          {
+            "type": "spore:mephitic",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          },
+          {
+            "type": "spore:gorgon",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          },
+          {
+            "type": "spore:leaper",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ]
+      },
+      "hexen_squad_normal": {
+        "required_game_stage": "normal",
+        "chance": 0.05,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:hvindicator",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "spore:hevoker",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 5
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:slasher",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "spore:spitter",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "spore:stalker",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "spore:volatile",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "spore:mephitic",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "spore:gorgon",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "spore:leaper",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ]
+      },
+      "howler_squad_expert": {
+        "required_game_stage": "expert",
+        "chance": 0.4,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:howler",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:saugling",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          }
+        ]
+      },
+      "howler_squad_master": {
+        "required_game_stage": "master",
+        "chance": 0.8,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:howler",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:saugling",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          }
+        ]
+      },
+      "howler_squad_normal": {
+        "required_game_stage": "normal",
+        "chance": 0.05,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:howler",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:saugling",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          }
+        ]
+      },
+      "leaper_squad_expert": {
+        "required_game_stage": "expert",
+        "chance": 0.4,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:leaper",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:spitter",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          },
+          {
+            "type": "spore:braiomil",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ]
+      },
+      "leaper_squad_master": {
+        "required_game_stage": "master",
+        "chance": 0.8,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:leaper",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:spitter",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          },
+          {
+            "type": "spore:braiomil",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ]
+      },
+      "leaper_squad_normal": {
+        "required_game_stage": "normal",
+        "chance": 0.05,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:leaper",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:spitter",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "spore:braiomil",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ]
+      },
+      "nuclea_squad_expert": {
+        "required_game_stage": "expert",
+        "chance": 0.4,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:nuclea",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:protector",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ]
+      },
+      "nuclea_squad_master": {
+        "required_game_stage": "master",
+        "chance": 0.8,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:nuclea",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:protector",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ]
+      },
+      "nuclea_squad_normal": {
+        "required_game_stage": "normal",
+        "chance": 0.05,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:nuclea",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:protector",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ]
+      },
+      "ogre_squad_expert": {
+        "required_game_stage": "expert",
+        "chance": 0.4,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:ogre",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 4
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:inebriater",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          },
+          {
+            "type": "spore:mephitic",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ]
+      },
+      "ogre_squad_master": {
+        "required_game_stage": "master",
+        "chance": 0.8,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:ogre",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 4
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:inebriater",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          },
+          {
+            "type": "spore:mephitic",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ]
+      },
+      "ogre_squad_normal": {
+        "required_game_stage": "normal",
+        "chance": 0.05,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:ogre",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 4
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:inebriater",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "spore:mephitic",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ]
+      },
+      "piglins_expert": {
+        "required_game_stage": "expert",
+        "chance": 0.4,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "minecraft:piglin",
+            "equipment": "majruszsdifficulty:mob_groups/piglin_leader"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "minecraft:piglin",
+            "equipment": "majruszsdifficulty:mob_groups/piglin_sidekick"
+          }
+        ]
+      },
+      "piglins_master": {
+        "required_game_stage": "master",
+        "chance": 0.8,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "minecraft:piglin",
+            "equipment": "majruszsdifficulty:mob_groups/piglin_leader"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "minecraft:piglin",
+            "equipment": "majruszsdifficulty:mob_groups/piglin_sidekick"
+          }
+        ]
+      },
+      "piglins_normal": {
+        "required_game_stage": "normal",
+        "chance": 0.05,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "minecraft:piglin",
+            "equipment": "majruszsdifficulty:mob_groups/piglin_leader"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "minecraft:piglin",
+            "equipment": "majruszsdifficulty:mob_groups/piglin_sidekick"
+          }
+        ]
+      },
+      "protector_squad_expert": {
+        "required_game_stage": "expert",
+        "chance": 0.4,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:protector",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 4
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:inf_player",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          },
+          {
+            "type": "spore:inf_pillager",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ]
+      },
+      "protector_squad_master": {
+        "required_game_stage": "master",
+        "chance": 0.8,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:protector",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 4
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:inf_player",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          },
+          {
+            "type": "spore:inf_pillager",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ]
+      },
+      "protector_squad_normal": {
+        "required_game_stage": "normal",
+        "chance": 0.05,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:protector",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 4
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:inf_player",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "spore:inf_pillager",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ]
+      },
+      "saugling_squad_expert": {
+        "required_game_stage": "expert",
+        "chance": 0.4,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:saugling",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 6
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:bairn",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ]
+      },
+      "saugling_squad_master": {
+        "required_game_stage": "master",
+        "chance": 0.8,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:saugling",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 6
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:bairn",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ]
+      },
+      "saugling_squad_normal": {
+        "required_game_stage": "normal",
+        "chance": 0.05,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:saugling",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 6
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:bairn",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ]
+      },
+      "skeletons_expert": {
+        "required_game_stage": "expert",
+        "chance": 0.4,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "minecraft:skeleton",
+            "equipment": "majruszsdifficulty:mob_groups/skeleton_leader"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "minecraft:skeleton",
+            "equipment": "majruszsdifficulty:mob_groups/skeleton_sidekick"
+          },
+          {
+            "type": "minecraft:wither_skeleton",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ]
+      },
+      "skeletons_master": {
+        "required_game_stage": "master",
+        "chance": 0.8,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "minecraft:skeleton",
+            "equipment": "majruszsdifficulty:mob_groups/skeleton_leader"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "minecraft:skeleton",
+            "equipment": "majruszsdifficulty:mob_groups/skeleton_sidekick"
+          },
+          {
+            "type": "minecraft:wither_skeleton",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ]
+      },
+      "skeletons_normal": {
+        "required_game_stage": "normal",
+        "chance": 0.05,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "minecraft:skeleton",
+            "equipment": "majruszsdifficulty:mob_groups/skeleton_leader"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "minecraft:skeleton",
+            "equipment": "majruszsdifficulty:mob_groups/skeleton_sidekick"
+          },
+          {
+            "type": "minecraft:wither_skeleton",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ]
+      },
+      "undead_expert": {
+        "required_game_stage": "expert",
+        "chance": 0.4,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "minecraft:stray",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_skeleton"
+          },
+          {
+            "type": "minecraft:zombie",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "minecraft:husk",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 2,
+          "max": 4
+        },
+        "sidekick_types": [
+          {
+            "type": "minecraft:skeleton",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          },
+          {
+            "type": "minecraft:stray",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          },
+          {
+            "type": "minecraft:zombie",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          },
+          {
+            "type": "minecraft:husk",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          }
+        ]
+      },
+      "undead_master": {
+        "required_game_stage": "master",
+        "chance": 0.8,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "minecraft:stray",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_skeleton"
+          },
+          {
+            "type": "minecraft:zombie",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "minecraft:husk",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 2,
+          "max": 4
+        },
+        "sidekick_types": [
+          {
+            "type": "minecraft:skeleton",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          },
+          {
+            "type": "minecraft:stray",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          },
+          {
+            "type": "minecraft:zombie",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          },
+          {
+            "type": "minecraft:husk",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          }
+        ]
+      },
+      "undead_normal": {
+        "required_game_stage": "normal",
+        "chance": 0.05,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "minecraft:stray",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_skeleton"
+          },
+          {
+            "type": "minecraft:zombie",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "minecraft:husk",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 2,
+          "max": 4
+        },
+        "sidekick_types": [
+          {
+            "type": "minecraft:skeleton",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          },
+          {
+            "type": "minecraft:stray",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          },
+          {
+            "type": "minecraft:zombie",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          },
+          {
+            "type": "minecraft:husk",
+            "equipment": "majruszsdifficulty:undead_army/wave_2_mob"
+          }
+        ]
+      },
+      "vanguard_squad_expert": {
+        "required_game_stage": "expert",
+        "chance": 0.4,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:vanguard",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 5,
+          "max": 5
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:reaper",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          },
+          {
+            "type": "spore:specter",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          },
+          {
+            "type": "spore:hvindicator",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ]
+      },
+      "vanguard_squad_master": {
+        "required_game_stage": "master",
+        "chance": 0.8,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:vanguard",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 5,
+          "max": 5
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:reaper",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          },
+          {
+            "type": "spore:specter",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          },
+          {
+            "type": "spore:hvindicator",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ]
+      },
+      "vanguard_squad_normal": {
+        "required_game_stage": "normal",
+        "chance": 0.05,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:vanguard",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 5,
+          "max": 5
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:reaper",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "spore:specter",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "spore:hvindicator",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ]
+      },
+      "wendigo_squad_expert": {
+        "required_game_stage": "expert",
+        "chance": 0.4,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:wendigo",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:stalker",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          },
+          {
+            "type": "spore:howler",
+            "equipment": "majruszsdifficulty:undead_army/wave_4_mob"
+          }
+        ]
+      },
+      "wendigo_squad_master": {
+        "required_game_stage": "master",
+        "chance": 0.8,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:wendigo",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:stalker",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          },
+          {
+            "type": "spore:howler",
+            "equipment": "majruszsdifficulty:undead_army/wave_5_mob"
+          }
+        ]
+      },
+      "wendigo_squad_normal": {
+        "required_game_stage": "normal",
+        "chance": 0.05,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "spore:wendigo",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "spore:stalker",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          },
+          {
+            "type": "spore:howler",
+            "equipment": "majruszsdifficulty:undead_army/wave_3_mob"
+          }
+        ]
+      },
+      "zombie_miners_expert": {
+        "required_game_stage": "expert",
+        "chance": 0.4,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "minecraft:zombie",
+            "equipment": "majruszsdifficulty:mob_groups/zombie_leader"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "minecraft:zombie",
+            "equipment": "majruszsdifficulty:mob_groups/zombie_sidekick"
+          }
+        ]
+      },
+      "zombie_miners_master": {
+        "required_game_stage": "master",
+        "chance": 0.8,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "minecraft:zombie",
+            "equipment": "majruszsdifficulty:mob_groups/zombie_leader"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "minecraft:zombie",
+            "equipment": "majruszsdifficulty:mob_groups/zombie_sidekick"
+          }
+        ]
+      },
+      "zombie_miners_normal": {
+        "required_game_stage": "normal",
+        "chance": 0.05,
+        "is_scaled_by_crd": false,
+        "leader_types": [
+          {
+            "type": "minecraft:zombie",
+            "equipment": "majruszsdifficulty:mob_groups/zombie_leader"
+          }
+        ],
+        "sidekicks_count": {
+          "min": 1,
+          "max": 3
+        },
+        "sidekick_types": [
+          {
+            "type": "minecraft:zombie",
+            "equipment": "majruszsdifficulty:mob_groups/zombie_sidekick"
+          }
+        ]
+      }
+    },
+    "mobs_apply_effects": [
+      {
+        "required_game_stage": "expert",
+        "chance": 0.25,
+        "is_scaled_by_crd": true,
+        "entity_type": "minecraft:spider",
+        "effect": {
+          "id": "minecraft:poison",
+          "amplifier": 0,
+          "duration": 7.0
+        }
+      },
+      {
+        "required_game_stage": "expert",
+        "chance": 0.5,
+        "is_scaled_by_crd": true,
+        "entity_type": "minecraft:slime",
+        "effect": {
+          "id": "minecraft:slowness",
+          "amplifier": 0,
+          "duration": 7.0
+        }
+      },
+      {
+        "required_game_stage": "master",
+        "chance": 0.5,
+        "is_scaled_by_crd": true,
+        "entity_type": "minecraft:shulker",
+        "effect": {
+          "id": "minecraft:blindness",
+          "amplifier": 0,
+          "duration": 7.0
+        }
+      },
+      {
+        "required_game_stage": "master",
+        "chance": 0.75,
+        "is_scaled_by_crd": true,
+        "entity_type": "minecraft:phantom",
+        "effect": {
+          "id": "minecraft:levitation",
+          "amplifier": 0,
+          "duration": 7.0
+        }
+      }
+    ],
+    "mobs_spawn_stronger": {
+      "is_enabled": false,
+      "health_bonus": {
+        "__default": 0.0,
+        "expert": 0.15,
+        "master": 0.3
+      },
+      "damage_bonus": {
+        "__default": 0.0,
+        "expert": 0.0,
+        "master": 0.0
+      },
+      "excluded_mobs": []
+    },
+    "pillager_with_fireworks": {
+      "is_enabled": true,
+      "required_game_stage": "normal",
+      "chance": 0.6,
+      "is_scaled_by_crd": false,
+      "crossbow_multishot_chance": 0.75,
+      "firework_drop_chance": 0.75,
+      "firework_count": 8
+    },
+    "spawn_blocker": {
+      "forbidden_entities": {
+        "__default": [
+          "majruszsdifficulty:illusioner",
+          "majruszsdifficulty:tank",
+          "majruszsdifficulty:cerberus"
+        ],
+        "expert": [
+          "majruszsdifficulty:cerberus"
+        ],
+        "master": []
+      }
+    },
+    "spawn_killer_bunny": {
+      "is_enabled": true,
+      "required_game_stage": "normal",
+      "chance": 0.1,
+      "is_scaled_by_crd": true
+    },
+    "spawn_player_zombie": {
+      "is_enabled": false,
+      "required_game_stage": "expert",
+      "chance": 1.0,
+      "is_scaled_by_crd": false,
+      "head_chance": 1.0,
+      "head_drop_chance": 1.0
+    },
+    "spawn_rate_increaser": {
+      "is_enabled": true,
+      "multiplier": {
+        "__default": 1.0,
+        "expert": 1.0,
+        "master": 1.2
+      }
+    }
+  },
+  "blood_moon": {
+    "is_enabled": false,
+    "night_trigger_chance": 0.05,
+    "spawn_rate_multiplier": 2.0,
+    "crd_penalty": 0.5
+  },
+  "undead_army": {
+    "is_enabled": true,
+    "reset_all_participants_kills": true,
+    "wave_duration": 2400.0,
+    "preparing_duration": 10.0,
+    "highlight_delay": 2300.0,
+    "extra_size_ratio_per_player": 0.0,
+    "area_radius": 96,
+    "kill_requirement": 0,
+    "kill_requirement_first": 1000,
+    "kill_requirement_warning": 10,
+    "waves": [
+      {
+        "mobs": [
+          {
+            "type": "minecraft:creeper",
+            "count": 8
+          },
+          {
+            "type": "spore:inf_pillager",
+            "count": 8
+          },
+          {
+            "type": "spore:inf_husk",
+            "count": 6
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 8
+          },
+          {
+            "type": "minecraft:creeper",
+            "count": 8
+          },
+          {
+            "type": "spore:inf_pillager",
+            "count": 6
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:inf_witch",
+            "count": 6
+          },
+          {
+            "type": "spore:reaper",
+            "count": 2
+          },
+          {
+            "type": "spore:inf_evoker",
+            "count": 4
+          },
+          {
+            "type": "spore:inf_vindicator",
+            "count": 8
+          },
+          {
+            "type": "spore:gorgon",
+            "count": 4
+          },
+          {
+            "type": "spore:hevoker",
+            "count": 2
+          },
+          {
+            "type": "spore:inf_wanderer",
+            "count": 2
+          },
+          {
+            "type": "spore:brot",
+            "count": 4
+          },
+          {
+            "type": "spore:biobloob",
+            "count": 4
+          }
+        ],
+        "boss": {
+          "type": "spore:vanguard",
+          "count": 1
+        },
+        "game_stage": "normal",
+        "exp": 60
+      },
+      {
+        "mobs": [
+          {
+            "type": "spore:protector",
+            "count": 6
+          },
+          {
+            "type": "spore:griefer",
+            "count": 5
+          },
+          {
+            "type": "spore:knight",
+            "count": 5
+          },
+          {
+            "type": "spore:slasher",
+            "count": 5
+          },
+          {
+            "type": "spore:brute",
+            "count": 4
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 4
+          },
+          {
+            "type": "spore:spitter",
+            "count": 6
+          },
+          {
+            "type": "spore:biobloob",
+            "count": 3
+          },
+          {
+            "type": "spore:sieger",
+            "count": 1
+          },
+          {
+            "type": "spore:protector",
+            "count": 6
+          },
+          {
+            "type": "spore:griefer",
+            "count": 5
+          },
+          {
+            "type": "spore:knight",
+            "count": 5
+          },
+          {
+            "type": "spore:slasher",
+            "count": 5
+          },
+          {
+            "type": "spore:brute",
+            "count": 4
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 4
+          },
+          {
+            "type": "spore:leaper",
+            "count": 6
+          },
+          {
+            "type": "spore:volatile",
+            "count": 6
+          },
+          {
+            "type": "spore:bloater",
+            "count": 5
+          },
+          {
+            "type": "spore:busser",
+            "count": 4
+          },
+          {
+            "type": "spore:gargoyle",
+            "count": 5
+          },
+          {
+            "type": "spore:spitter",
+            "count": 6
+          },
+          {
+            "type": "spore:biobloob",
+            "count": 3
+          },
+          {
+            "type": "spore:scavenger",
+            "count": 4
+          },
+          {
+            "type": "spore:brot",
+            "count": 2
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 5
+          },
+          {
+            "type": "spore:hvindicator",
+            "count": 1
+          }
+        ],
+        "boss": {
+          "type": "spore:verfall",
+          "count": 1
+        },
+        "game_stage": "expert",
+        "exp": 200
+      },
+      {
+        "mobs": [
+          {
+            "type": "spore:protector",
+            "count": 7
+          },
+          {
+            "type": "spore:griefer",
+            "count": 6
+          },
+          {
+            "type": "spore:knight",
+            "count": 6
+          },
+          {
+            "type": "spore:spitter",
+            "count": 7
+          },
+          {
+            "type": "spore:sieger",
+            "count": 1
+          },
+          {
+            "type": "spore:slasher",
+            "count": 6
+          },
+          {
+            "type": "spore:brute",
+            "count": 5
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 5
+          },
+          {
+            "type": "spore:biobloob",
+            "count": 4
+          },
+          {
+            "type": "spore:leaper",
+            "count": 4
+          },
+          {
+            "type": "minecraft:pig",
+            "count": 6
+          },
+          {
+            "type": "spore:protector",
+            "count": 7
+          },
+          {
+            "type": "spore:griefer",
+            "count": 6
+          },
+          {
+            "type": "spore:knight",
+            "count": 6
+          },
+          {
+            "type": "spore:spitter",
+            "count": 7
+          },
+          {
+            "type": "spore:volatile",
+            "count": 4
+          },
+          {
+            "type": "spore:bloater",
+            "count": 3
+          },
+          {
+            "type": "spore:busser",
+            "count": 3
+          },
+          {
+            "type": "spore:howitzer",
+            "count": 1
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 8
+          },
+          {
+            "type": "spore:slasher",
+            "count": 6
+          },
+          {
+            "type": "spore:brute",
+            "count": 5
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 5
+          },
+          {
+            "type": "spore:biobloob",
+            "count": 4
+          },
+          {
+            "type": "spore:leaper",
+            "count": 4
+          },
+          {
+            "type": "spore:volatile",
+            "count": 4
+          },
+          {
+            "type": "spore:bloater",
+            "count": 3
+          },
+          {
+            "type": "spore:busser",
+            "count": 3
+          },
+          {
+            "type": "spore:scavenger",
+            "count": 4
+          },
+          {
+            "type": "spore:brot",
+            "count": 2
+          },
+          {
+            "type": "spore:hvindicator",
+            "count": 4
+          },
+          {
+            "type": "spore:gargoyle",
+            "count": 5
+          },
+          {
+            "type": "spore:reaper",
+            "count": 2
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 1
+          }
+        ],
+        "boss": {
+          "type": "spore:stahl",
+          "count": 1
+        },
+        "game_stage": "expert",
+        "exp": 250
+      },
+      {
+        "mobs": [
+          {
+            "type": "spore:protector",
+            "count": 8
+          },
+          {
+            "type": "spore:griefer",
+            "count": 7
+          },
+          {
+            "type": "spore:spitter",
+            "count": 8
+          },
+          {
+            "type": "spore:hindenburg",
+            "count": 2
+          },
+          {
+            "type": "spore:knight",
+            "count": 7
+          },
+          {
+            "type": "spore:slasher",
+            "count": 7
+          },
+          {
+            "type": "spore:biobloob",
+            "count": 5
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 6
+          },
+          {
+            "type": "spore:stahl",
+            "count": 1
+          },
+          {
+            "type": "spore:protector",
+            "count": 8
+          },
+          {
+            "type": "spore:brute",
+            "count": 6
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 6
+          },
+          {
+            "type": "spore:spitter",
+            "count": 8
+          },
+          {
+            "type": "spore:hindenburg",
+            "count": 2
+          },
+          {
+            "type": "spore:hvindicator",
+            "count": 6
+          },
+          {
+            "type": "spore:hindenburg",
+            "count": 3
+          },
+          {
+            "type": "spore:griefer",
+            "count": 7
+          },
+          {
+            "type": "spore:knight",
+            "count": 7
+          },
+          {
+            "type": "spore:slasher",
+            "count": 7
+          },
+          {
+            "type": "spore:biobloob",
+            "count": 5
+          },
+          {
+            "type": "spore:scavenger",
+            "count": 3
+          },
+          {
+            "type": "spore:howitzer",
+            "count": 1
+          },
+          {
+            "type": "minecraft:pig",
+            "count": 6
+          },
+          {
+            "type": "spore:brute",
+            "count": 6
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 6
+          },
+          {
+            "type": "spore:leaper",
+            "count": 5
+          },
+          {
+            "type": "spore:verfall",
+            "count": 1
+          },
+          {
+            "type": "spore:leaper",
+            "count": 5
+          },
+          {
+            "type": "spore:volatile",
+            "count": 8
+          },
+          {
+            "type": "spore:bloater",
+            "count": 6
+          },
+          {
+            "type": "spore:busser",
+            "count": 6
+          },
+          {
+            "type": "spore:gargoyle",
+            "count": 5
+          },
+          {
+            "type": "spore:scavenger",
+            "count": 2
+          },
+          {
+            "type": "spore:brot",
+            "count": 3
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 6
+          },
+          {
+            "type": "spore:wendigo",
+            "count": 2
+          },
+          {
+            "type": "spore:hevoker",
+            "count": 1
+          }
+        ],
+        "boss": {
+          "type": "spore:leviathan",
+          "count": 1
+        },
+        "game_stage": "expert",
+        "exp": 300
+      },
+      {
+        "mobs": [
+          {
+            "type": "spore:protector",
+            "count": 8
+          },
+          {
+            "type": "spore:griefer",
+            "count": 8
+          },
+          {
+            "type": "spore:protector",
+            "count": 8
+          },
+          {
+            "type": "spore:knight",
+            "count": 8
+          },
+          {
+            "type": "spore:protector",
+            "count": 2
+          },
+          {
+            "type": "spore:griefer",
+            "count": 8
+          },
+          {
+            "type": "spore:knight",
+            "count": 8
+          },
+          {
+            "type": "spore:sieger",
+            "count": 1
+          },
+          {
+            "type": "spore:gazenbreacher",
+            "count": 1
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:gorgon",
+            "count": 8
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:gorgon",
+            "count": 8
+          },
+          {
+            "type": "spore:conductor",
+            "count": 4
+          },
+          {
+            "type": "spore:gorgon",
+            "count": 4
+          },
+          {
+            "type": "spore:hindenburg",
+            "count": 3
+          },
+          {
+            "type": "spore:slasher",
+            "count": 8
+          },
+          {
+            "type": "spore:brute",
+            "count": 8
+          },
+          {
+            "type": "spore:slasher",
+            "count": 8
+          },
+          {
+            "type": "spore:stahl",
+            "count": 2
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 8
+          },
+          {
+            "type": "spore:knight",
+            "count": 2
+          },
+          {
+            "type": "spore:slasher",
+            "count": 2
+          },
+          {
+            "type": "spore:brute",
+            "count": 8
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 6
+          },
+          {
+            "type": "spore:howitzer",
+            "count": 1
+          },
+          {
+            "type": "spore:stahl",
+            "count": 1
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 8
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 8
+          },
+          {
+            "type": "spore:ogre",
+            "count": 8
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 6
+          },
+          {
+            "type": "spore:conductor",
+            "count": 2
+          },
+          {
+            "type": "spore:sieger",
+            "count": 1
+          },
+          {
+            "type": "spore:kraken",
+            "count": 1
+          },
+          {
+            "type": "spore:grober",
+            "count": 8
+          },
+          {
+            "type": "spore:leaper",
+            "count": 8
+          },
+          {
+            "type": "spore:volatile",
+            "count": 8
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 2
+          },
+          {
+            "type": "spore:leaper",
+            "count": 4
+          },
+          {
+            "type": "spore:volatile",
+            "count": 4
+          },
+          {
+            "type": "spore:bloater",
+            "count": 8
+          },
+          {
+            "type": "spore:busser",
+            "count": 8
+          },
+          {
+            "type": "spore:gargoyle",
+            "count": 8
+          },
+          {
+            "type": "spore:verfall",
+            "count": 2
+          },
+          {
+            "type": "spore:brot",
+            "count": 6
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:grober",
+            "count": 8
+          },
+          {
+            "type": "spore:hvindicator",
+            "count": 8
+          },
+          {
+            "type": "spore:conductor",
+            "count": 2
+          },
+          {
+            "type": "spore:gorgon",
+            "count": 8
+          },
+          {
+            "type": "spore:grober",
+            "count": 4
+          },
+          {
+            "type": "spore:braiomil",
+            "count": 4
+          },
+          {
+            "type": "spore:sieger",
+            "count": 2
+          },
+          {
+            "type": "spore:ogre",
+            "count": 8
+          },
+          {
+            "type": "spore:hvindicator",
+            "count": 2
+          },
+          {
+            "type": "spore:inf_contruct",
+            "count": 4
+          },
+          {
+            "type": "spore:brot",
+            "count": 3
+          },
+          {
+            "type": "spore:howitzer",
+            "count": 1
+          },
+          {
+            "type": "spore:leviathan",
+            "count": 1
+          }
+        ],
+        "boss": {
+          "type": "spore:hivetumor",
+          "count": 1
+        },
+        "game_stage": "master",
+        "exp": 400
+      },
+      {
+        "mobs": [
+          {
+            "type": "spore:protector",
+            "count": 8
+          },
+          {
+            "type": "spore:griefer",
+            "count": 8
+          },
+          {
+            "type": "spore:knight",
+            "count": 8
+          },
+          {
+            "type": "spore:protector",
+            "count": 8
+          },
+          {
+            "type": "spore:griefer",
+            "count": 8
+          },
+          {
+            "type": "spore:knight",
+            "count": 8
+          },
+          {
+            "type": "spore:protector",
+            "count": 4
+          },
+          {
+            "type": "spore:griefer",
+            "count": 2
+          },
+          {
+            "type": "spore:knight",
+            "count": 2
+          },
+          {
+            "type": "spore:sieger",
+            "count": 1
+          },
+          {
+            "type": "spore:stahl",
+            "count": 1
+          },
+          {
+            "type": "spore:howitzer",
+            "count": 1
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:gorgon",
+            "count": 8
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:gorgon",
+            "count": 8
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:grober",
+            "count": 8
+          },
+          {
+            "type": "spore:hindenburg",
+            "count": 2
+          },
+          {
+            "type": "spore:verfall",
+            "count": 1
+          },
+          {
+            "type": "spore:slasher",
+            "count": 8
+          },
+          {
+            "type": "spore:brute",
+            "count": 8
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 8
+          },
+          {
+            "type": "spore:slasher",
+            "count": 8
+          },
+          {
+            "type": "spore:brute",
+            "count": 8
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 8
+          },
+          {
+            "type": "spore:slasher",
+            "count": 2
+          },
+          {
+            "type": "spore:brute",
+            "count": 2
+          },
+          {
+            "type": "spore:stahl",
+            "count": 2
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 2
+          },
+          {
+            "type": "spore:howitzer",
+            "count": 1
+          },
+          {
+            "type": "spore:gazenbreacher",
+            "count": 1
+          },
+          {
+            "type": "spore:grober",
+            "count": 8
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:gorgon",
+            "count": 8
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:gorgon",
+            "count": 8
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:grober",
+            "count": 8
+          },
+          {
+            "type": "spore:sieger",
+            "count": 2
+          },
+          {
+            "type": "spore:leaper",
+            "count": 8
+          },
+          {
+            "type": "spore:volatile",
+            "count": 8
+          },
+          {
+            "type": "spore:bloater",
+            "count": 8
+          },
+          {
+            "type": "spore:busser",
+            "count": 8
+          },
+          {
+            "type": "spore:leaper",
+            "count": 6
+          },
+          {
+            "type": "spore:volatile",
+            "count": 6
+          },
+          {
+            "type": "spore:bloater",
+            "count": 1
+          },
+          {
+            "type": "spore:busser",
+            "count": 1
+          },
+          {
+            "type": "spore:hohlfresser",
+            "count": 1
+          },
+          {
+            "type": "spore:kraken",
+            "count": 1
+          },
+          {
+            "type": "spore:brot",
+            "count": 6
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 8
+          },
+          {
+            "type": "spore:ogre",
+            "count": 8
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 8
+          },
+          {
+            "type": "spore:gargoyle",
+            "count": 8
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 8
+          },
+          {
+            "type": "spore:ogre",
+            "count": 8
+          },
+          {
+            "type": "spore:gargoyle",
+            "count": 1
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 2
+          },
+          {
+            "type": "spore:ogre",
+            "count": 4
+          },
+          {
+            "type": "spore:hindenburg",
+            "count": 3
+          },
+          {
+            "type": "spore:verfall",
+            "count": 1
+          },
+          {
+            "type": "spore:hvindicator",
+            "count": 8
+          },
+          {
+            "type": "spore:inf_contruct",
+            "count": 8
+          },
+          {
+            "type": "spore:sieger",
+            "count": 2
+          },
+          {
+            "type": "spore:hvindicator",
+            "count": 4
+          },
+          {
+            "type": "spore:brot",
+            "count": 4
+          },
+          {
+            "type": "spore:wendigo",
+            "count": 4
+          },
+          {
+            "type": "spore:hevoker",
+            "count": 2
+          },
+          {
+            "type": "spore:braiomil",
+            "count": 6
+          },
+          {
+            "type": "spore:howitzer",
+            "count": 1
+          },
+          {
+            "type": "spore:leviathan",
+            "count": 1
+          }
+        ],
+        "boss": {
+          "type": "spore:hivetumor",
+          "count": 1
+        },
+        "game_stage": "master",
+        "exp": 600
+      },
+      {
+        "mobs": [
+          {
+            "type": "spore:protector",
+            "count": 8
+          },
+          {
+            "type": "spore:griefer",
+            "count": 8
+          },
+          {
+            "type": "spore:knight",
+            "count": 8
+          },
+          {
+            "type": "spore:protector",
+            "count": 8
+          },
+          {
+            "type": "spore:griefer",
+            "count": 8
+          },
+          {
+            "type": "spore:knight",
+            "count": 8
+          },
+          {
+            "type": "spore:protector",
+            "count": 6
+          },
+          {
+            "type": "spore:griefer",
+            "count": 4
+          },
+          {
+            "type": "spore:knight",
+            "count": 4
+          },
+          {
+            "type": "spore:sieger",
+            "count": 1
+          },
+          {
+            "type": "spore:stahl",
+            "count": 1
+          },
+          {
+            "type": "spore:howitzer",
+            "count": 1
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:gorgon",
+            "count": 8
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:gorgon",
+            "count": 8
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:grober",
+            "count": 8
+          },
+          {
+            "type": "spore:conductor",
+            "count": 4
+          },
+          {
+            "type": "spore:gorgon",
+            "count": 2
+          },
+          {
+            "type": "spore:grober",
+            "count": 2
+          },
+          {
+            "type": "spore:hindenburg",
+            "count": 2
+          },
+          {
+            "type": "spore:verfall",
+            "count": 1
+          },
+          {
+            "type": "spore:slasher",
+            "count": 8
+          },
+          {
+            "type": "spore:brute",
+            "count": 8
+          },
+          {
+            "type": "spore:stahl",
+            "count": 2
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 8
+          },
+          {
+            "type": "spore:slasher",
+            "count": 8
+          },
+          {
+            "type": "spore:brute",
+            "count": 8
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 8
+          },
+          {
+            "type": "spore:slasher",
+            "count": 4
+          },
+          {
+            "type": "spore:brute",
+            "count": 4
+          },
+          {
+            "type": "spore:lacerator",
+            "count": 4
+          },
+          {
+            "type": "spore:howitzer",
+            "count": 1
+          },
+          {
+            "type": "spore:gazenbreacher",
+            "count": 1
+          },
+          {
+            "type": "spore:brot",
+            "count": 6
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:gorgon",
+            "count": 8
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:gorgon",
+            "count": 8
+          },
+          {
+            "type": "spore:conductor",
+            "count": 8
+          },
+          {
+            "type": "spore:grober",
+            "count": 8
+          },
+          {
+            "type": "spore:conductor",
+            "count": 4
+          },
+          {
+            "type": "spore:gorgon",
+            "count": 2
+          },
+          {
+            "type": "spore:grober",
+            "count": 2
+          },
+          {
+            "type": "spore:sieger",
+            "count": 1
+          },
+          {
+            "type": "spore:stahl",
+            "count": 1
+          },
+          {
+            "type": "spore:leaper",
+            "count": 8
+          },
+          {
+            "type": "spore:volatile",
+            "count": 8
+          },
+          {
+            "type": "spore:bloater",
+            "count": 8
+          },
+          {
+            "type": "spore:leaper",
+            "count": 8
+          },
+          {
+            "type": "spore:volatile",
+            "count": 8
+          },
+          {
+            "type": "spore:bloater",
+            "count": 2
+          },
+          {
+            "type": "spore:hindenburg",
+            "count": 3
+          },
+          {
+            "type": "spore:verfall",
+            "count": 1
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 8
+          },
+          {
+            "type": "spore:busser",
+            "count": 8
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 8
+          },
+          {
+            "type": "spore:busser",
+            "count": 2
+          },
+          {
+            "type": "spore:sieger",
+            "count": 2
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 8
+          },
+          {
+            "type": "spore:gargoyle",
+            "count": 6
+          },
+          {
+            "type": "spore:inquisitor",
+            "count": 6
+          },
+          {
+            "type": "spore:hohlfresser",
+            "count": 1
+          },
+          {
+            "type": "spore:kraken",
+            "count": 1
+          },
+          {
+            "type": "spore:ogre",
+            "count": 8
+          },
+          {
+            "type": "spore:hvindicator",
+            "count": 8
+          },
+          {
+            "type": "spore:ogre",
+            "count": 8
+          },
+          {
+            "type": "spore:gargoyle",
+            "count": 4
+          },
+          {
+            "type": "spore:ogre",
+            "count": 8
+          },
+          {
+            "type": "spore:hvindicator",
+            "count": 8
+          },
+          {
+            "type": "spore:ogre",
+            "count": 2
+          },
+          {
+            "type": "spore:howitzer",
+            "count": 1
+          },
+          {
+            "type": "spore:sieger",
+            "count": 1
+          },
+          {
+            "type": "spore:leviathan",
+            "count": 1
+          },
+          {
+            "type": "spore:grober",
+            "count": 8
+          },
+          {
+            "type": "spore:inf_contruct",
+            "count": 8
+          },
+          {
+            "type": "spore:brot",
+            "count": 5
+          },
+          {
+            "type": "spore:inf_contruct",
+            "count": 2
+          },
+          {
+            "type": "spore:wendigo",
+            "count": 5
+          },
+          {
+            "type": "spore:hevoker",
+            "count": 4
+          },
+          {
+            "type": "minecraft:pig",
+            "count": 4
+          },
+          {
+            "type": "spore:braiomil",
+            "count": 8
+          },
+          {
+            "type": "spore:hindenburg",
+            "count": 3
+          },
+          {
+            "type": "spore:verfall",
+            "count": 1
+          }
+        ],
+        "boss": {
+          "type": "spore:proto",
+          "count": 1
+        },
+        "game_stage": "master",
+        "exp": 1000
+      }
+    ]
+  },
+  "mobs": {
+    "cursed_armor": {
+      "item_drop_chance": 0.2,
+      "custom_name_chance": 0.025,
+      "custom_names": [
+        "Freshah"
+      ],
+      "locations": [
+        {
+          "loot": "majruszsdifficulty:gameplay/cursed_armor_dungeon",
+          "chests": [
+            "minecraft:chests/simple_dungeon"
+          ],
+          "chance": 0.5
+        },
+        {
+          "loot": "majruszsdifficulty:gameplay/cursed_armor_stronghold",
+          "chests": [
+            "minecraft:chests/stronghold_corridor",
+            "minecraft:chests/stronghold_crossing",
+            "minecraft:chests/stronghold_library"
+          ],
+          "chance": 0.4
+        },
+        {
+          "loot": "majruszsdifficulty:gameplay/cursed_armor_portal",
+          "chests": [
+            "minecraft:chests/ruined_portal"
+          ],
+          "chance": 1.0
+        },
+        {
+          "loot": "majruszsdifficulty:gameplay/cursed_armor_nether",
+          "chests": [
+            "minecraft:chests/bastion_bridge",
+            "minecraft:chests/bastion_hoglin_stable",
+            "minecraft:chests/bastion_other",
+            "minecraft:chests/bastion_treasure",
+            "minecraft:chests/nether_bridge"
+          ],
+          "chance": 0.25
+        },
+        {
+          "loot": "majruszsdifficulty:gameplay/cursed_armor_end",
+          "chests": [
+            "minecraft:chests/end_city_treasure"
+          ],
+          "chance": 0.5
+        }
+      ]
+    }
+  },
+  "items": {
+    "bandage": {
+      "normal_effects": [
+        {
+          "id": "majruszsdifficulty:glass_regeneration",
+          "amplifier": 0,
+          "duration": 20.0
+        }
+      ],
+      "golden_effects": [
+        {
+          "id": "majruszsdifficulty:glass_regeneration",
+          "amplifier": 1,
+          "duration": 20.0
+        },
+        {
+          "id": "majruszsdifficulty:bleeding_immunity",
+          "amplifier": 0,
+          "duration": 90.0
+        }
+      ]
+    },
+    "evoker_fang_scroll": {
+      "attack_damage": 12,
+      "attack_range": {
+        "min": 8,
+        "max": 20
+      }
+    },
+    "sonic_boom_scroll": {
+      "attack_damage": 14,
+      "attack_range": {
+        "min": 12,
+        "max": 30
+      }
+    },
+    "wither_sword": {
+      "effect": {
+        "id": "minecraft:wither",
+        "amplifier": 1,
+        "duration": 6.0
+      }
+    }
+  },
+  "bleeding": {
+    "chance_multiplier_base": 0.09,
+    "chance_multiplier_per_armor": 0.03,
+    "chance_multiplier_per_armor_toughness": 0.03,
+    "is_enabled": true,
+    "can_be_cured_with_golden_apples": true,
+    "is_applicable_to_animals": true,
+    "is_applicable_to_pillagers": true,
+    "other_applicable_mobs": [
+      "minecraft:player",
+      "minecraft:villager"
+    ],
+    "immune_mobs": [
+      "minecraft:zombie_horse",
+      "minecraft:skeleton_horse"
+    ],
+    "effect": {
+      "__default": {
+        "amplifier": 0,
+        "duration": 24.0
+      },
+      "expert": {
+        "amplifier": 1,
+        "duration": 24.0
+      },
+      "master": {
+        "amplifier": 2,
+        "duration": 24.0
+      }
+    },
+    "sources": {
+      "arrows": {
+        "is_enabled": true,
+        "chance": 0.333
+      },
+      "bite": {
+        "is_enabled": true,
+        "chance": 0.5,
+        "blacklisted_animals": [
+          "minecraft:llama"
+        ]
+      },
+      "cactus": {
+        "is_enabled": true,
+        "chance": 0.5
+      },
+      "tools": {
+        "is_enabled": true,
+        "list": [
+          {
+            "id": "minecraft:trident",
+            "chance": 0.3,
+            "enchantments": [
+              {
+                "id": "minecraft:impaling",
+                "extra_chance_per_level": 0.04
+              }
+            ]
+          },
+          {
+            "id": "{regex}.*_sword",
+            "chance": 0.3,
+            "enchantments": [
+              {
+                "id": "minecraft:sharpness",
+                "extra_chance_per_level": 0.04
+              },
+              {
+                "id": "{regex}(minecraft:smite)|(minecraft:bane_of_arthropods)|(majruszsenchantments:misanthropy)",
+                "extra_chance_per_level": 0.02
+              }
+            ]
+          },
+          {
+            "id": "{regex}.*_axe",
+            "chance": 0.26,
+            "enchantments": [
+              {
+                "id": "minecraft:sharpness",
+                "extra_chance_per_level": 0.04
+              },
+              {
+                "id": "{regex}(minecraft:smite)|(minecraft:bane_of_arthropods)|(majruszsenchantments:misanthropy)",
+                "extra_chance_per_level": 0.02
+              }
+            ]
+          },
+          {
+            "id": "{regex}(.*_pickaxe)|minecraft:shears",
+            "chance": 0.22,
+            "enchantments": []
+          },
+          {
+            "id": "{regex}.*_shovel",
+            "chance": 0.18,
+            "enchantments": []
+          },
+          {
+            "id": "{regex}.*_hoe",
+            "chance": 0.14,
+            "enchantments": []
+          }
+        ]
+      }
+    }
+  }
+}

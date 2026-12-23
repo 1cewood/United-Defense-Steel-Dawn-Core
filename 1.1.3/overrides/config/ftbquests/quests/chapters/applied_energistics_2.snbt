@@ -1,0 +1,2051 @@
+{
+	autofocus_id: "0A99DFC2E029CF99"
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "applied_energistics_2"
+	group: "2C1B69DFBD56CDDD"
+	icon: "ae2:controller"
+	id: "07210DDF872160BA"
+	order_index: 9
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"要做应用通量的红石晶体，在压印器上槽放陨石粉，中槽放红石块，下槽放福鲁伊克斯粉。"
+				"已有电弧炉时可直接生产充能红石水晶。主槽放一个福鲁伊克斯块，辅料用 4 个红石块和 4 份陨石或陨石粉，一炉得到 4 个。"
+			]
+			icon: "ae2:logic_processor"
+			id: "0A99DFC2E029CF99"
+			shape: "square"
+			tasks: [{
+				id: "53833F3AB058E603"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "本包工艺 · 应用能源2"
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			description: [
+				"&l欢迎来到&b应用能源2&f!\\n\\n应用能源2（即应用能源2）是一款功能强大的数字化存储模组,能够提供极其高效的存储能力以及各种自动化能力, 从你的游戏早期一直到游戏的最终阶段都能起到很大的增强作用.\\n\\n为了开始发展应用能源2,您将需要应用能源2中非常重要的资源:&b赛特斯石英&f\\n\\n有关本章节之外的应用能源2的更多信息,请查阅官方文档"
+				"&o&b更多细节可查阅应用能源2官方文档。&f&r"
+			]
+			icon: "ae2:certus_quartz_crystal"
+			id: "2893F483C10293E6"
+			rewards: [{
+				id: "04731B877AA067A3"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "虚拟存储系统&7[虚拟存储系统]&f"
+			tasks: [
+				{
+					consume_items: false
+					id: "43FD619EF9A41E76"
+					item: "ae2:certus_quartz_dust"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7B9519E1AF53A9A3"
+					item: "ae2:certus_quartz_crystal"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "应用能源2&7[应用能源2]&f"
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2893F483C10293E6"]
+			description: ["在应用能源2中,您需要做的第一件事就是制作&b充能器&f和&b压印器&f.\\n\\n&b充能器&f在供电后将接收&e赛特斯石英水晶&r并为其充能.然后,这些&e充能赛特斯石英水晶&r可用于&e福鲁伊克斯水晶&f的生产,这是模组中的另一个重要资源.它也可以用来为任何储存电力的物品充电.\\n\\n&b压印器&f可用于将应用能源2中的各种石英水晶转化为粉末形式,但更重要的是用于制造特殊的&e压印模板&f和&e处理器&f,这在下一个任务中将变得更清楚."]
+			id: "68B0B3DAF1145191"
+			rewards: [
+				{
+					id: "230CB9AC06A29B7A"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0CE7F0CA32B30892"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			subtitle: "一些基础机器&7[一些基础机器]&f"
+			tasks: [
+				{
+					consume_items: false
+					id: "29C4195E8366DBDD"
+					item: "ae2:charger"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1F40760C2108BA36"
+					item: "ae2:inscriber"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "第一件事&7[第一件事]&f"
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["68B0B3DAF1145191"]
+			description: [
+				"【资料回收处·AE2 档案】四种压印模板仍是处理器产线的关键资料，取得后继续按本章的压印机路线推进。具体获取途径请核对当前物品配方与实际交易，不必把所有希望押在一处陨石坐标上。"
+				"寻找失守的 AE2 核心、前哨或 AE2 飞艇时，应前往沦陷区；这些设施已列入封锁线回收名册。先按主线《封锁线后的沦陷区》准备部署与撤离物资。这里说的是感染设施的航线，地下矿床与陨石勘探另按各自地图处理。"
+			]
+			icon: "ae2:calculation_processor_press"
+			id: "51236544BFEF487B"
+			rewards: [{
+				id: "53D03CFF7586058B"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "寻找陨石&7[寻找陨石]&f"
+			tasks: [{
+				advancement: "ae2:main/presses"
+				criterion: ""
+				id: "4D25BF3C4F05025D"
+				type: "advancement"
+			}]
+			title: "寻找陨石&7[寻找陨石]&f"
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["68B0B3DAF1145191"]
+			description: ["虽然压印器和充能器将接受RF/FE,但是ME网络的绝大多数机器都使用自己的专有能源,称为AE.\\n\\nRF/FE 可以以2:1的比例转换为AE,可以直接通过ME控制器,也可以通过&b能源接收器&f来转换,后者可以连接到网络的任何地方."]
+			id: "00611844AFD5C31E"
+			rewards: [
+				{
+					id: "241ED08CDD530739"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "158B78ADABF22CFB"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			subtitle: "插入&7[插入]&f"
+			tasks: [{
+				consume_items: false
+				id: "5B4DDF66C36AF356"
+				item: "ae2:energy_acceptor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "能源接收&7[能源接收]&f"
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["00611844AFD5C31E"]
+			description: ["默认情况下,没有ME控制器的ME网络本身只有800AE的内部缓冲区,每个控制器额外增加8kAE.对于大型网络,这可能是不够的.\\n\\n&b能源元件&f允许ME网络容纳更多的能量,每个普通的能源元件可以增加200kAE,每个&b致密能源元件增加1.6MAE.它们也可以放置在网络中的任何位置,以提供增加的能量缓冲."]
+			id: "037488EF1F3581CE"
+			rewards: [
+				{
+					id: "20DA7014A7644F65"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F4A73D0AB5687B5"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "19CE95EDCB04AA89"
+					item: "ae2:energy_cell"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3606A3CEDFF76F77"
+					item: "ae2:dense_energy_cell"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "能源元件&7[能源元件]&f"
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["037488EF1F3581CE"]
+			description: ["&b能量卡&f可以应用于大多数可充电设备,如无线终端(稍后介绍),以增加&o它们的&r能量缓存."]
+			id: "6D54B45CDA70FEAB"
+			rewards: [
+				{
+					id: "198B5EB3662F4C18"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1FC3ED8818DAE868"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "42C1EB9094F67B62"
+				item: "ae2:energy_card"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "能量卡&7[能量卡]&f"
+			x: 7.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["51236544BFEF487B"]
+			description: ["一旦您获得了一整套所需的&e压印模板&r,就可以开始制作一些&e处理器&f.这些是用于制造大多数ME设备的重要材料."]
+			id: "15564C11744D6AA0"
+			rewards: [
+				{
+					id: "6F428D141799FF83"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5AB7012633BA80A7"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "2B6D34E0CD1999C9"
+					item: "ae2:logic_processor"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "54C120660252682A"
+					item: "ae2:calculation_processor"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "41282D3DCFEB5136"
+					item: "ae2:engineering_processor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "处理器&7[处理器]&f"
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["68B0B3DAF1145191"]
+			description: ["可以说,您接下来需要的最重要的资源是&e福鲁伊克斯水晶&f,它被绝大多数应用能源2设备使用,并作为ME网络所有布线的基础.\\n\\n你可能想要大规模生产这些,而做到这一点的方法是通过将&e下界石英&f、&e&o充能&r&e赛特斯石英水晶&r和&e红石&f一起扔进水里,你可以在压印器中把它变成粉末."]
+			icon: "ae2:fluix_crystal"
+			id: "4BF0BB763BFFACF0"
+			rewards: [{
+				id: "34AA471D42A56F02"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "0FC1380E32E02533"
+					item: "ae2:fluix_dust"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4498692EC5F9E09B"
+					item: "ae2:fluix_crystal"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "福鲁伊克斯水晶&7[福鲁伊克斯水晶]&f"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4BF0BB763BFFACF0"]
+			description: ["要将大多数ME网络连接在一起,您将需要一些线缆.&eME玻璃线缆&f是第一种也是最基本的线缆,作为制作其他类型线缆的第一步,你现在要开始制作它.\\n\\n玻璃线缆可以传递8个频道.与玻璃线不同,包层线缆随后可以制作成&e致密&f线缆,能传递多达32个频道.然而,大多数“多部件”设备（如网络总线和网络终端）不能直接连接到致密线缆上,而是需要正常宽度的线缆来连接.\\n\\n所有线缆也可以用染料制作以使其着色.未着色 (“福鲁伊克斯色”)线缆可以连接到任何其他颜色的线缆,但不同颜色的线缆无法相互连接."]
+			id: "5C22E3103544B120"
+			min_width: 300
+			rewards: [{
+				id: "453C2EA44E234EEE"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "40A7CC56DACC2623"
+				item: "ae2:fluix_glass_cable"
+				match_nbt: false
+				title: "玻璃线缆"
+				type: "item"
+			}]
+			title: "基础线缆&7[基础线缆]&f"
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5C22E3103544B120"]
+			description: ["&bME智能线缆&f和&b致密线缆&f在传递的频道数量上和包层的线缆相同,但是它们会用彩色线条来展示频道的使用情况"]
+			id: "5233A447BAA4593C"
+			rewards: [{
+				id: "7F6B396987F63DB7"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			subtitle: "'智能线缆'&7['S.M.R.T.']&f"
+			tasks: [
+				{
+					consume_items: false
+					id: "7FC3DAA1BD5016A0"
+					item: "ae2:fluix_smart_cable"
+					match_nbt: false
+					title: "智能线缆"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "38E290AC5E011888"
+					item: "ae2:fluix_covered_cable"
+					match_nbt: false
+					title: "密集智能线缆"
+					type: "item"
+				}
+			]
+			title: "高级线缆&7[高级线缆]&f"
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["15564C11744D6AA0"]
+			description: ["&e终端&f提供对ME网络的访问.标准的&eME终端&f只是将网络中的所有内容列出,可以从中存取物品,类似于单个库存.\\n\\n&eME合成终端&f是ME终端的扩展,它还提供了一个内置的工作台,允许使用网络中包含的和通过终端屏幕可见的任何物品(包括玩家物品栏)方便地进行制作."]
+			id: "22C4318523A43B49"
+			rewards: [
+				{
+					id: "7B32D21CD627FB4A"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4415FA1212EF4088"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "6C7282A058006A21"
+					item: "ae2:terminal"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2CFD7CA282DFB2FF"
+					item: "ae2:crafting_terminal"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "终端&7[终端]&f"
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"22C4318523A43B49"
+				"2F16B6A173525277"
+			]
+			description: ["可以说,应用能源2最重要的方面是其存储系统,利用数字化存储组件.这些组件可以通过&eME箱子&r(单组件)或&eME驱动器&r(多组件)访问.\\n\\n&bME箱子&f一次保存一个存储组件,然后可以从同一网络上的任何其他终端读取和写入该组件.\\n\\n&bME驱动器&f可以在单个频道上容纳多达10个不同的存储组件.但是,它不提供自己的终端屏幕,需要网络上其他地方的一些外部终端进行存储访问."]
+			disable_toast: true
+			id: "4E8A05C3BFA80540"
+			rewards: [
+				{
+					id: "5D0CC7AC4BD78134"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "20DCA368CAA42478"
+					table_id: 1725200357724293558L
+					type: "choice"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "作为一个文件系统&7[作为一个文件系统]&f"
+			tasks: [
+				{
+					consume_items: false
+					id: "74AA3FA06B3574A8"
+					item: "ae2:chest"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "58C4DF6CFBDF8577"
+					item: "ae2:drive"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "存储&7[存储]&f"
+			x: 11.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["22C4318523A43B49"]
+			description: ["为了让生活变得更加轻松,应用能源2提供了一整套用于操作ME数据的设备,即将存储的物品移动到世界各地.\\n\\n&bME接口&f 就是这些设备之一.作为输入设备,接口允许任何物品/流体/等从外部通过管道传输,然后自动存储在接口连接的ME网络中.\\n\\n作为输出设备,接口可以配置为保持一定数量的存储物品的库存,从ME网络到其自己的内部库存.这允许从一些外部源(如另一个玩家或某些管道)接收物品."]
+			disable_toast: true
+			icon: "ae2:interface"
+			id: "74FC0DDDB91DB172"
+			rewards: [
+				{
+					id: "341F5229D281635E"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B4D6317746046BA"
+					table_id: 8776799107351546644L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "喂,喂,喂!&7[OI, OI, OI!]&f"
+			tasks: [{
+				consume_items: false
+				id: "7241918F270CA402"
+				item: "ae2:interface"
+				match_nbt: false
+				title: "&aME接口&f"
+				type: "item"
+			}]
+			title: "输入输出&7[输入输出]&f"
+			x: 24.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["22C4318523A43B49"]
+			description: ["存储固然很好,但是如果存储系统被需要制作和加工成某种东西的原材料堵住,而您仍然不得不手动进行操作,那么存储系统又有什么用呢？\\n\\nAE2 的&e自动合成&f系统从&bME样板供应器&f开始.样板供应器包含某些称为&b样板&f(在下一个任务中介绍)的东西,这些样板被编程为保存一些将输入项目转换为特定输出的配方.一个样板供应器最多可以储存 9 个样板.\\n\\n您经常会使用分散在各个地方的样板供应器,这就是为什么拥有&b样板管理终端&f来远程访问ME网络上任何地方的样板供应器的原因."]
+			disable_toast: true
+			icon: "ae2:pattern_provider"
+			id: "51DE3157DE3E57B8"
+			rewards: [
+				{
+					id: "12405240582D9D1A"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1E58649B89CE7DB3"
+					table_id: 8776799107351546644L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "订购&7[订购]&f"
+			tasks: [
+				{
+					consume_items: false
+					id: "338A6DA0D711B7DC"
+					item: "ae2:pattern_provider"
+					match_nbt: false
+					title: "ME样板供应器"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "299121F0AFF40604"
+					item: "ae2:pattern_access_terminal"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "自动合成&7[自动合成]&f"
+			x: 13.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"22C4318523A43B49"
+				"78311531069807DE"
+			]
+			description: ["对于任何大型ME网络来说,最后一块拼图是&bME控制器&f.\\n\\n控制器为ME网络提供的频道数量远远多于8个,从控制器的每个面提供32个频道,总共216个频道.\\n\\n然而,这还只是单个ME控制器,ME控制器实际上是一个多方块结构.控制器的大小可以达到7x7x7,并且可以在该最大尺寸内采用任何自由形式排列.然后,只要没有一个控制器被同一平面的其他四个控制器包围(十字形摆放),每个单独的控制器都可以提供自己的独立频道.\\n\\n无论什么时候,ME网络只能包含一个方块控制器.尝试在网络的不同部分连接多个控制器将导致冲突,从而关闭整个网络."]
+			id: "2F16B6A173525277"
+			rewards: [
+				{
+					id: "6593BF772EE96538"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1FEC8692DE77376E"
+					table_id: 8776799107351546644L
+					type: "choice"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "6C80AA2FD67BD192"
+				item: "ae2:controller"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "ME控制器&7[ME控制器]&f"
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2893F483C10293E6"]
+			description: [
+				"&b石英扳手&f可以做常规扳手都会做的事情.使用它右键单击可以旋转方块和设备,潜行右键可以拆除设备.\\n\\nAE2的扳手有赛特斯石英扳手和下界石英扳手两种."
+				""
+				""
+				"&7[石英扳手可以做常规扳手都会做的事情.使用它右键单击可以旋转方块和设备,潜行右键可以拆除设备.\\n\\nAE2的扳手有赛特斯石英扳手和下界石英扳手两种.]&f"
+			]
+			hide_dependent_lines: true
+			id: "1B686954D34A0F23"
+			rewards: [{
+				id: "579C5151B0DB7498"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "circle"
+			subtitle: "完全符合您的期望."
+			tasks: [{
+				consume_items: false
+				id: "1076BC82EECB73F5"
+				item: "ae2:certus_quartz_wrench"
+				match_nbt: false
+				title: "石英扳手"
+				type: "item"
+			}]
+			title: "石英扳手"
+			x: 1.32d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"22C4318523A43B49"
+				"1B686954D34A0F23"
+			]
+			description: ["&b网络工具&f是贯穿应用能源2的重要工具,用于在屏幕上显示网络的各种详细信息,例如整体功耗和存储.\\n\\n作为额外的奖励,它还提供了自己的小型库存,用于存放&e升级卡&f,在查看任何可升级设备的屏幕时都可以访问这些库存,以便于快捷添加.但是,它不能像普通扳手那样旋转设备,只能在潜行时拆卸它们."]
+			id: "6431A384DDFBF439"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2278183F964D2390"
+				table_id: 1725200357724293558L
+				type: "choice"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "7BDCDEB679A9969C"
+				item: "ae2:network_tool"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "网络工具&7[网络工具]&f"
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4E8A05C3BFA80540"]
+			description: ["每个单独的存储元件都具有一定的容量,该容量由构建元件时所使用的&e存储组件&f决定.\\n\\n第一个组件是 &b1k ME存储组件&f,为给定元件提供 &e1024&f “字节的存储.稍后会详细介绍."]
+			id: "2FB231069D2E4E77"
+			rewards: [
+				{
+					id: "7878EA4ADE367154"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7F60B84705AA1183"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "1k字节.&7[1k字节.]&f"
+			tasks: [{
+				consume_items: false
+				id: "64CCF1FB42AA41CE"
+				item: "ae2:cell_component_1k"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "制作你的第一个存储组件&7[制作你的第一个存储组件]&f"
+			x: 14.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2FB231069D2E4E77"]
+			description: ["第二层存储组件,提供 &e4096&f 字节的存储."]
+			id: "3B42CCC19D23EC6D"
+			rewards: [
+				{
+					id: "4D1AC818C4203ADC"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0BDAF8AB03E7F330"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "4倍&7[4倍]&f"
+			tasks: [{
+				consume_items: false
+				id: "066F1BBF3D0863C5"
+				item: "ae2:cell_component_4k"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "4k存储组件&7[4k存储组件]&f"
+			x: 15.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3B42CCC19D23EC6D"]
+			description: ["第三层存储组件,提供 &e16384&f 字节的存储."]
+			id: "219932CB19258C16"
+			rewards: [
+				{
+					id: "42CEB9C64CCDCFEC"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "01149B10B3A31081"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "4倍的平方&7[4倍的平方]&f"
+			tasks: [{
+				consume_items: false
+				id: "076237ECA6D5DE58"
+				item: "ae2:cell_component_16k"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "16k存储组件&7[16k存储组件]&f"
+			x: 13.86d
+			y: 3.0d
+		}
+		{
+			dependencies: ["219932CB19258C16"]
+			description: ["第四层存储组件,提供 &e65536&f 字节的存储."]
+			id: "523853C1C4E688BA"
+			rewards: [
+				{
+					id: "16FC3AB2ACBFF4B3"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "31672D324C552E37"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "4倍的三次方&7[4倍的三次方]&f"
+			tasks: [{
+				consume_items: false
+				id: "32FFC36DEEA7792D"
+				item: "ae2:cell_component_64k"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "64k存储组件&7[64k存储组件]&f"
+			x: 15.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["523853C1C4E688BA"]
+			description: ["第五层也是最后一层应用能源2标准存储组件,提供 &e262144&f 字节的存储."]
+			id: "5F56892CD904C40F"
+			rewards: [
+				{
+					id: "4DE1354173902859"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "07ACDD3BF3BE072A"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "4倍的四次方&7[4倍的四次方]&f"
+			tasks: [{
+				consume_items: false
+				id: "2C4616CD2EBB58C6"
+				item: "ae2:cell_component_256k"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "256k存储组件&7[256k存储组件]&f"
+			x: 16.14d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2FB231069D2E4E77"]
+			description: ["使用1k存储组件,您现在可以制作一个 1k ME 物品存储元件来开启您的数字物品存储系统.您很可能希望大部分存储空间用于存放物品,因此您可能希望制作一些 &bME 物品存储元件&f.\\n\\nME物品存储元件每个可容纳多达63种不同类型的物品.添加到元件的每种新类型的物品都将占用存储元件总容量(以字节为单位)的一定比例.对于已存在的每种类型,1 个“字节表示同一类型的8个物品.\\n\\n例如,一个仅包含圆石的1k物品存储元件最多可容纳 8128 块圆石(8*1024b- 8b/类型*1种).\\n\\n如果一个元件是空的,可以通过将其拆卸成各自的组件和外壳中来重新利用它.做法是将元件拿在手里对着空气shift+右键."]
+			id: "361CCBD353D6FF34"
+			rewards: [{
+				id: "318D3CF0DD1E3A58"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: false
+				id: "52521FCD58B2FEF0"
+				item: "ae2:item_storage_cell_1k"
+				match_nbt: false
+				title: "ME物品&a存储单元&f"
+				type: "item"
+			}]
+			title: "物品存储&7[物品存储]&f"
+			x: 16.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["361CCBD353D6FF34"]
+			description: ["物品并不是唯一可以存储在ME存储元件中的东西.&bME流体存储元件&f可以储存液体,如水、熔岩和任何种类的油和燃料,仅举几个例子.\\n\\n请注意,所有存储单元,无论它们设计用于存储什么,都只是在外壳方面有所不同；物品和液体单元都使用相同类型的存储组件来制作.\\n\\n对于流体,1个字节等于8桶 ."]
+			id: "5E24012A3D9B72A1"
+			rewards: [
+				{
+					id: "687E190D01E7344A"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "185CEBD330948791"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: false
+				id: "61D93B13D496547D"
+				item: "ae2:fluid_storage_cell_1k"
+				match_nbt: false
+				title: "ME流体&a存储单元&f"
+				type: "item"
+			}]
+			title: "流体存储&7[流体存储]&f"
+			x: 18.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4E8A05C3BFA80540"]
+			description: ["&b元件工作台&f允许对单元格进行“分区以保存特定项目,即为它提供一个白名单过滤器.它还允许使用某些升级卡(例如反相卡)升级,该卡会将白名单设置为黑名单.\\n\\n还可以通过工作台为组件赋予更高或更低的“优先级,即允许组件先接收某件物品直到满为止,或者让组件等待其他优先级较高的组件先填满."]
+			id: "2F556E7919582D2D"
+			rewards: [
+				{
+					id: "4956E92D2FDA5190"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6469B5D0CC7D30BF"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: false
+				id: "19F84B1451F7D602"
+				item: "ae2:cell_workbench"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "元件工作台&7[元件工作台]&f"
+			x: 12.32d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4E8A05C3BFA80540"]
+			description: ["&bME IO端口&f允许在不同的存储介质之间快速重新排列ME网络存储的内容,例如ME存储组件和连接到存储总线的外部容器."]
+			id: "7B7D1F0CB326B28F"
+			rewards: [
+				{
+					id: "4531F48DEB750518"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3BAD556247DAECFC"
+					table_id: 1725200357724293558L
+					type: "choice"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "碎片整理&7[碎片整理]&f"
+			tasks: [{
+				consume_items: false
+				id: "23261340EF9D48AF"
+				item: "ae2:io_port"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "ME输入输出端口&7[ME IO端口]&f"
+			x: 12.32d
+			y: 0.5d
+		}
+		{
+			dependencies: ["74FC0DDDB91DB172"]
+			description: ["&bME输入总线&f定期从总线连接的任何外部存储中吸取物品.可以选择性地对其进行过滤,仅接收过滤的某些物品."]
+			id: "5E7E35CCAF1C88EE"
+			rewards: [
+				{
+					id: "462A0C71B591C11F"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C97BF4E28A8F609"
+					table_id: 8776799107351546644L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "输入&7[输入]&f"
+			tasks: [{
+				consume_items: false
+				id: "060BD30C77262BDA"
+				item: "ae2:import_bus"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "ME输入总线&7[ME输入总线]&f"
+			x: 22.68d
+			y: 0.5d
+		}
+		{
+			dependencies: ["74FC0DDDB91DB172"]
+			description: ["&bME输出总线&f会定期将其白名单过滤器中的项目输出到总线连接任何外部存储中.与输入总线不同,输出总线在未经过滤的情况下无法工作."]
+			id: "083D458032F0325C"
+			rewards: [
+				{
+					id: "311337C7850C46F1"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4727F03F0832C57E"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "输出&7[输出]&f"
+			tasks: [{
+				consume_items: false
+				id: "6D6E070CB7998FA1"
+				item: "ae2:export_bus"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "ME输出总线&7[ME输出总线]&f"
+			x: 25.32d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5E7E35CCAF1C88EE"]
+			description: [
+				"&bME破坏面板&f可用于自动破坏其前面的任何方块,并将方块掉落的任何物品直接返回到ME网络.\\n\\n破坏面板仍可使用精准采集、效率和耐久等适用附魔。出于平衡考虑，时运附魔仍可附加和保留，但不会改变破坏面板产生的方块掉落。"
+				"【自动采集条例】破坏面板／破坏器禁用时运增产，精准采集仍可使用。把时运塞进设备不会提高矿物产率。"
+			]
+			id: "140DE53DC0FCD9F4"
+			rewards: [
+				{
+					id: "43B0C50B9F25E213"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5154430C62FCE663"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "进入&7[进去]&f"
+			tasks: [{
+				consume_items: false
+				id: "3F715007AD9C0D58"
+				item: "ae2:annihilation_plane"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "ME破坏面板&7[ME破坏面板]&f"
+			x: 23.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["083D458032F0325C"]
+			description: ["&bME成型面板&f的作用类似于存储总线,但将世界本身视为其存储介质.换句话说,它会将过滤器中的任何方块直接放在自己前面.\\n\\n这对于只需放置方块并使用特定工具处理方块的情况非常有用."]
+			id: "525F25F4ADE45B50"
+			rewards: [
+				{
+					id: "4DA3D1592D0E57DA"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "79BFBECCF1345B51"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "输出&7[出去]&f"
+			tasks: [{
+				consume_items: false
+				id: "0BEBC087F970093E"
+				item: "ae2:formation_plane"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "ME成型面板&7[ME成型面板]&f"
+			x: 25.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["74FC0DDDB91DB172"]
+			description: ["&bP2P&f(点对点)是应用能源2内部的一个强大系统,允许转移物品、流体等,而无需任何中介ME存储.\\n\\nP2P隧道必须使用&e内存卡&f相互链接,在下一个任务中将详细介绍."]
+			id: "1710B3D05215A71E"
+			rewards: [{
+				id: "44EA8841428EE737"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "rsquare"
+			subtitle: "无中介&7[没有中间商]&f"
+			tasks: [{
+				consume_items: false
+				id: "36A7C775D94798EE"
+				item: "ae2:me_p2p_tunnel"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "P2P通道&7[P2P通道]&f"
+			x: 26.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["74FC0DDDB91DB172"]
+			description: ["&bME存储总线&f当面对一些外部存储容器时,将允许容器像它是ME网络的一部分一样使用,允许物品从容器中取出或通过ME将物品放入.\\n\\n可以对存储总线进行过滤并赋予特定的优先级,以便特定物品首先尝试进入连接的容器,但是它不会追溯性地将任何过滤的项目从网络中的其他任何地方移动到其连接的容器中."]
+			id: "7EFBAF3E281D2EBE"
+			rewards: [
+				{
+					id: "74C059194CC4F45D"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0EE6B7CD01455A58"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "备用箱子&7[备用箱子]&f"
+			tasks: [{
+				consume_items: false
+				id: "294FA6663BE38B7C"
+				item: "ae2:storage_bus"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "ME存储总线&7[ME存储总线]&f"
+			x: 24.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1710B3D05215A71E"]
+			description: ["&b内存卡&f是一个具有两种不同功能的工具.两者中最简单的是保存各种设备的配置(例如白名单过滤器),以便复制到另一台同类设备上.\\n\\n存储卡的第二个功能是将&eP2P通道&f连接在一起.执行此操作时,链接中的P2P通道将被分配一个唯一的ID,该ID存储在内存卡上以供进一步链接."]
+			id: "55186B8602689B66"
+			rewards: [{
+				id: "146DC8AFB8886C01"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "2D19A4EF2E4B7A55"
+				item: "ae2:memory_card"
+				match_nbt: false
+				title: "&a内存卡&f"
+				type: "item"
+			}]
+			title: "内存卡&7[内存卡]&f"
+			x: 26.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2F556E7919582D2D"]
+			description: ["&b均分卡&f会根据自身分区将元件分为均等大小的扇区,可避免某种物品将元件填满."]
+			id: "3195A7AA874163CD"
+			rewards: [
+				{
+					id: "7425BEBDF51C1684"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3644D7CA2CB5C7EF"
+					table_id: 8776799107351546644L
+					type: "choice"
+				}
+			]
+			shape: "circle"
+			subtitle: "ME存储&m元件&r抽屉&7[ME存储元件抽屉]&f"
+			tasks: [{
+				consume_items: false
+				id: "5E1E2F6E86A3E0F3"
+				item: "ae2:equal_distribution_card"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "均分卡&7[均分卡]&f"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2F556E7919582D2D"]
+			description: ["类似于功能性存储模组中的虚空升级,会在元件已满时销毁输入物品."]
+			id: "33ADE41526C39AFD"
+			rewards: [
+				{
+					id: "48C92D1EB16C0CA2"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2AE4CC4A13B930D0"
+					table_id: 8776799107351546644L
+					type: "choice"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "2D72E699C4D506CE"
+				item: "ae2:void_card"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "溢出销毁卡&7[溢出销毁卡]&f"
+			x: 13.0d
+			y: 4.1d
+		}
+		{
+			dependencies: ["361CCBD353D6FF34"]
+			description: ["&b便携存储元件&f的功能与普通存储元件相同,它们都可以插入ME箱子或驱动器中并相应地填充.\\n\\n然而,与普通元件不同的是,它所存的内容也可以通过存储元件本身独立访问,有点像ME风格的背包."]
+			id: "77C9EE701F72586D"
+			rewards: [
+				{
+					id: "3280EFC4446DD684"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "785DC919191894EA"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "65C439FD14C5EEB9"
+				item: "ae2:portable_item_cell_1k"
+				match_nbt: false
+				title: "ME &a便携元件&f"
+				type: "item"
+			}]
+			title: "便携存储&7[便携存储]&f"
+			x: 17.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7EFBAF3E281D2EBE"]
+			description: ["&b容量卡&f可以增加存储总线、输入输出总线、成型面板的过滤槽数.使用容量卡升级的输入和输出总线可以从仅支持一个过滤槽变为最多9个过滤槽,而存储总线将从18个槽位变为最多63个槽位."]
+			id: "371A382CF1DDF2B2"
+			rewards: [
+				{
+					id: "45FEE3C549C049B0"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "201055F13BC5D16A"
+					table_id: 8776799107351546644L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "6DC55B5EA1534444"
+				item: "ae2:capacity_card"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "容量卡&7[容量卡]&f"
+			x: 24.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["74FC0DDDB91DB172"]
+			description: ["应用能源2中的一个重要概念是一种称为“&e子网划分&f的技术,其中独立的ME网络(一个&e子网络&f)与主网络一起执行一些专门的功能.\\n\\n将子网与完全分离的独立网络区分开来的通常是使用&b石英纤维&f作为线缆部分.当放置在两根原本未连接的线缆之间时,石英纤维不会在两者之间传输任何数据或频道,而只传输电力.\\n\\n因此,石英纤维另一侧的子网可以完全由主网络的电源供电,而无需任何额外的专用电源."]
+			id: "2077D64428E9C067"
+			rewards: [
+				{
+					id: "3337CC6EF03730C7"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1AC486305DB3FDEA"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "这在制作线缆之外还有别的用途.&7[这在制作线缆之外还有别的用途.]&f"
+			tasks: [{
+				consume_items: false
+				id: "05A8DD006B623032"
+				item: "ae2:quartz_fiber"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "石英纤维&7[石英纤维]&f"
+			x: 25.32d
+			y: 2.5d
+		}
+		{
+			dependencies: ["51DE3157DE3E57B8"]
+			description: ["&b样板&f是样板供应器所需要的东西.要将配方编码到样板上,必须使用&bME样板编码终端&f.\\n\\n样板可以设置为包含常规的&e工作台&f配方,这需要在其样板供应器上使用&e分子装配室&f,或者更通用的'&e处理&f'配方,其中任何输入项都可以由样板供应器发送到其他机器块或专门的加工厂."]
+			icon: "ae2:blank_pattern"
+			id: "2C04B3BA507D5673"
+			rewards: [{
+				id: "20EB24D02799A27D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [
+				{
+					consume_items: false
+					id: "58BF9A4EAD7C88E6"
+					item: "ae2:pattern_encoding_terminal"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "08D08A1400F7348F"
+					item: "ae2:blank_pattern"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "样板&7[样板]&f"
+			x: 14.32d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2C04B3BA507D5673"]
+			description: ["&b分子装配室&f相当于应用能源2的自动工作台,完成所有&e工作台&f样板的工作.\\n\\n分子装配室能够将电和频道传输到连接到它的其他ME设备,但其自身不会占用频道.最多可以将6个分子装配室连接到一个样板供应器(如果使用),来并行完成合成.\\n\\n每个分子装配室都有自己的界面,用于单一的制作模式,允许它们在通电时独立合成."]
+			id: "4597D3B3BDC2BED5"
+			rewards: [
+				{
+					id: "59D9A5E482B1D2A6"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "27E4854E8722D7D4"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: false
+				id: "5639418C0364E5A1"
+				item: "ae2:molecular_assembler"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "分子装配室&7[分子装配室]&f"
+			x: 16.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["51DE3157DE3E57B8"]
+			description: ["&bME标准发信器&f在配置了要响应的特定物品和数量时,将发出红石信号,具体取决于存储在网络中的物品是低于、高于还是等于给定数量.\\n\\n例如,这可以用来自动打开某些带有红石的机器,以便在某物品低于给定的最低数量时自动制作."]
+			id: "3DDB0DDA7571B2C1"
+			rewards: [
+				{
+					id: "2465F9C03BFFB3B8"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "09FF0F4F6FC9D81C"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: false
+				id: "3E4BDC8D3B7F727C"
+				item: "ae2:level_emitter"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "ME标准发信器&7[ME标准发信器]&f"
+			x: 15.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3DDB0DDA7571B2C1"]
+			description: ["也可以配置单个ME设备以响应红石信号.当使用&b红石卡进行升级时,可以将设备配置为仅在有红石信号时才能工作."]
+			id: "1AAF0B31B47AF23D"
+			rewards: [
+				{
+					id: "11376476D428D86A"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "236C009932B015D7"
+					table_id: 8776799107351546644L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "4D92DB15F45D3F10"
+					item: "ae2:redstone_card"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "651CCE50554D6ABC"
+					item: "ae2:toggle_bus"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "红石控制的ME&7[红石控制的ME]&f"
+			x: 17.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1AAF0B31B47AF23D"]
+			description: ["当作为升级应用于任何受支持的设备(如输入或输出总线)时,&b合成卡&f允许相关设备自动发送自己的必需的(过滤)物品的制作请求.合成CPU可以设置为仅响应这些请求,以防止占用用于玩家特定请求的CPU."]
+			id: "5E6585F7627247E3"
+			rewards: [
+				{
+					id: "09DCAA3326CEE78F"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "065A716F2C3C923D"
+					table_id: 8776799107351546644L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "升级形式的自动化!&7[升级形式的自动化!]&f"
+			tasks: [{
+				consume_items: false
+				id: "356C06E894DC659B"
+				item: "ae2:crafting_card"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "合成卡&7[合成卡]&f"
+			x: 19.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["51DE3157DE3E57B8"]
+			description: ["当然,应用能源2提供了自己的方式来显著加速晶体生长.\\n\\n把它们放在你的赛特斯石英芽周围,给它们一些电,然后看着你的石英水晶成长!"]
+			id: "5AA3E5DFECB4AC4D"
+			rewards: [
+				{
+					id: "67FE782D7A821701"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "63293C80B4727F2C"
+					table_id: 1725200357724293558L
+					type: "random"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "3837D36BE3CC29A6"
+				item: "ae2:growth_accelerator"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "催生器&7[催生器]&f"
+			x: 11.68d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4597D3B3BDC2BED5"]
+			description: ["&b加速卡&f将提高设备的运行速度或允许设备一次性执行更多操作.\\n\\n在&e分子装配室&f中,使用5张加速卡将使合成时间由1秒减少到1刻."]
+			id: "1F7DFA5AA65F2812"
+			rewards: [
+				{
+					id: "394DBCEAD38760C0"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1957F4D5839C47BC"
+					table_id: 8776799107351546644L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "495253F1301A8070"
+				item: "ae2:speed_card"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "加速卡&7[加速卡]&f"
+			x: 18.0d
+			y: -3.5d
+		}
+		{
+			description: ["除了存储物品和液体外,应用能源2还提供了一种在存储元件内存储整个&e结构&f的原生方式,与压缩机器模组没有太大区别.\\n\\n&b空间IO端口&f允许在专门设计的存储单元内捕获包含在&b封闭空间&f中的结构,并通过红石信号激活.\\n\\n如果一个生物或玩家在空间被捕获时碰巧站在空间存储单元内部,他们也会被传送到空间的其余部分,即在一个独立的维度中.只要确保你有办法退出和进来,如果你是被抓的人."]
+			disable_toast: true
+			id: "01F3F0C25BA72BDA"
+			rewards: [{
+				id: "38DBCD4CE644EB72"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "0EFC322997906572"
+				item: "ae2:spatial_io_port"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "空间IO&7[空间IO]&f"
+			x: 16.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["01F3F0C25BA72BDA"]
+			description: ["封闭空间由一座&b空间塔&f构成,该塔形成的笼状结构覆盖您希望在空间IO单元中封闭的区域.\\n\\n空间塔段至少需要两格长度才能正常工作"]
+			id: "18DFB25DC48D8BF7"
+			rewards: [{
+				id: "3AF7BD4AFB8E80E5"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "4E0C5E3A98293C08"
+				item: "ae2:spatial_pylon"
+				match_nbt: false
+				title: "空间元件组件"
+				type: "item"
+			}]
+			title: "空间塔&7[空间塔]&f"
+			x: 18.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["18DFB25DC48D8BF7"]
+			description: ["&b空间存储元件&f用于存储物理空间中的特定区域,提供三种容量规格,最大可容纳2x2x2、16x16x16和128x128x128的空间.\\n\\n空间元件使用后无法重置、重新格式化或调整尺寸,如需更改定义区域范围,应制作新元件."]
+			id: "6F3D0A248B5A9CA2"
+			rewards: [{
+				id: "0CB125E5654F810B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "75924053D6F5B242"
+				item: "ae2:spatial_cell_component_2"
+				match_nbt: false
+				title: "空间&a存储单元&f"
+				type: "item"
+			}]
+			title: "空间存储元件&7[空间存储元件]&f"
+			x: 19.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["51DE3157DE3E57B8"]
+			description: ["执行自动合成前,您需要设备来存储合成请求及多步骤合成中的临时物品.该设备称为&e合成CPU&f.\\n\\n合成CPU为多方块结构,至少需包含一个&b合成存储器&f.该结构可为任意尺寸,但必须呈实心长方体才能生效."]
+			id: "30E853CE699E669B"
+			rewards: [
+				{
+					id: "57230DB26A88BF90"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2EFFB6C6BE6DBFDC"
+					table_id: 8776799107351546644L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "扩展内存容量&7[获得更多内存]&f"
+			tasks: [{
+				consume_items: false
+				id: "08DA73B1AC17E5F5"
+				item: "ae2:1k_crafting_storage"
+				match_nbt: false
+				title: "合成存储器"
+				type: "item"
+			}]
+			title: "合成存储器&7[合成存储器]&f"
+			x: 14.32d
+			y: -1.5d
+		}
+		{
+			dependencies: ["30E853CE699E669B"]
+			description: ["&b并行处理单元&f通过加速样板供应器向连接设备输送物品的速度,或同步制作中间材料来提升合成效率.\\n\\n基础单元提供“1线程&f处理能力,"]
+			id: "69B7DE2283B4EE6C"
+			rewards: [
+				{
+					id: "33A5EAC376E2828C"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5CA4E3BA51EC5C16"
+					table_id: 8776799107351546644L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "增加CPU核心&7[获得更多CPU核心]&f"
+			tasks: [{
+				consume_items: false
+				id: "5EC8D891031E34EF"
+				item: "ae2:crafting_accelerator"
+				match_nbt: false
+				title: "合成协处理器"
+				type: "item"
+			}]
+			title: "并行处理&7[并行处理]&f"
+			x: 16.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["69B7DE2283B4EE6C"]
+			description: ["&b合成监控器&f显示当前合成物品及其剩余待合成数量.\\n\\n"]
+			id: "1348995F64A94396"
+			rewards: [
+				{
+					id: "77A6ACEA6F5542AF"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6C7FC7DAFB05AAF8"
+					table_id: 8776799107351546644L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "提升显存容量&7[获得更多显存]&f"
+			tasks: [{
+				consume_items: false
+				id: "2D386EFC23C45581"
+				item: "ae2:crafting_monitor"
+				match_nbt: false
+				title: "合成监控器"
+				type: "item"
+			}]
+			title: "合成监控器&7[合成监控器]&f"
+			x: 18.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5C22E3103544B120"]
+			description: ["&b石英切割刀&f(含下界石英/赛特斯石英变种)是实用制作工具,功能类似扳手.\\n\\n通过在导线间安装&b线缆锚&f(无需染色)可分离线缆,此刀可制作50次后损毁.\\n\\n线缆锚还可制作&b线缆伪装板&f,用任意方块表面覆盖线缆实现墙体隐藏.虽配方查询界面隐藏配方,仍可通过工作台用4个线缆锚环绕常规方块合成.\\n\\n切割刀另有用途:右键开启界面制作&b名称压印模板&f."]
+			icon: "ae2:cable_anchor"
+			id: "6144202A97C6CD1C"
+			min_width: 300
+			rewards: [{
+				id: "70C072B26CDE7692"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "切割刀应用&7[在切割刀下]&f"
+			tasks: [
+				{
+					consume_items: false
+					id: "23D186249A999B8C"
+					item: {
+						Count: 1
+						id: "ae2:nether_quartz_cutting_knife"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: false
+					title: "&a石英切割刀&f"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2B8EC37AF863F9A6"
+					item: "ae2:cable_anchor"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1FFAB0FE9A2D46F2"
+					item: "ae2:name_press"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "线缆锚&7[线缆锚]&f"
+			x: 3.86d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"3B42CCC19D23EC6D"
+				"2FB231069D2E4E77"
+				"5C22E3103544B120"
+			]
+			description: ["&b染色器&f是可充电工具,专用于线缆染色.其本质是装载原版染料的特殊&e存储单元&f,亦可用&e雪球&f清除染色恢复福鲁伊克斯色."]
+			id: "03E6FA4DCB71162E"
+			rewards: [{
+				id: "4DF39E7B8D6EAB02"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "6691176371563341"
+				item: {
+					Count: 1
+					id: "ae2:color_applicator"
+					tag: { }
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "染色器&7[染色器]&f"
+			x: 6.14d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"22C4318523A43B49"
+				"2FB231069D2E4E77"
+			]
+			description: ["最后三件物品是应用能源2提供的特色工具.\\n\\n&b充能手杖&f可造成3点心伤害,每次消耗300AE能量,采用1.9前战斗机制支持连续攻击.\\n\\n&b熵变机械臂&f可加热/冷却物体(如沙→玻璃,熔岩→黑曜石).\\n\\n&b物质炮&f作为专用元件,可装载“弹药&f(物质球/铁锭/金锭),发射后对生物造成伤害或破坏方块."]
+			hide_dependency_lines: true
+			id: "5CD8D169181C7339"
+			rewards: [
+				{
+					id: "79695D39F0DA9907"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "44A2397DA87125E5"
+					table_id: 8776799107351546644L
+					type: "random"
+				}
+			]
+			shape: "square"
+			subtitle: "超越ATF的热度&7[对于ATF来说太热了]&f"
+			tasks: [
+				{
+					consume_items: false
+					id: "3AC5F84892DC0717"
+					item: "ae2:charged_staff"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "68BE70918BD7F81B"
+					item: "ae2:entropy_manipulator"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3B720F63D105F7DF"
+					item: "ae2:matter_cannon"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "这...武器？&7[这...武器？]&f"
+			x: 15.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2F16B6A173525277"]
+			description: ["接下来制作&bME无线访问点&f.该设备配合&e无线终端&f实现网络无线访问,其覆盖范围由接入点内&b无线信号增幅器&f的数量决定."]
+			hide_dependency_lines: true
+			id: "2B31E6C1707D8195"
+			rewards: [
+				{
+					id: "7C6512C24B5A19A3"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "67639328C448EFD3"
+					table_id: 8776799107351546644L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					consume_items: false
+					id: "3DF8F1A72EBCD73F"
+					item: "ae2:wireless_access_point"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "60F10069FD956D54"
+					item: "ae2:wireless_booster"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "ME无线访问点&7[ME无线访问点]&f"
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2F16B6A173525277"]
+			description: ["扩展ME网络的第一步较为特殊.\\n\\n&b物质聚合器&f是应用能源2的垃圾桶变体,可销毁放入物品.配备&e存储组件&f时,能利用销毁物品残余能量,当能量足够时可制作两种特殊物品.\\n\\n首件物品&b物质球&f需至少1k存储组件及256件物品生成."]
+			hide_dependency_lines: true
+			id: "5BB887411B8B38FA"
+			rewards: [
+				{
+					id: "0F9CCE69ADAF459C"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "303B9B870E5E8F48"
+					table_id: 8776799107351546644L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					consume_items: false
+					id: "184FBC2F91C37271"
+					item: "ae2:condenser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "167B710CB84B12C1"
+					item: "ae2:matter_ball"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "物质聚合&7[物质聚合]&f"
+			x: 7.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2B31E6C1707D8195"]
+			description: ["&b无线终端&f功能与标准终端相同,但采用无线连接.\\n\\n使用前需放入ME无线访问点右上角槽位(带无线终端图标及向下箭头).若未连接网络、超出范围或电力不足则无法运作.\\n\\n可安装&e能量卡&f升级以扩充内部电量."]
+			id: "16299B9AE87257DC"
+			rewards: [
+				{
+					id: "3A1C068ABC13E7EE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1C8F3217A31533A1"
+					table_id: 8776799107351546644L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "核心目标设备&7[这就是你来这里的目的]&f"
+			tasks: [
+				{
+					consume_items: false
+					id: "195B7DC4D7815D29"
+					item: "ae2:wireless_terminal"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "384594EA34F0985B"
+					item: "ae2:wireless_crafting_terminal"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "无线终端&7[无线终端]&f"
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5BB887411B8B38FA"]
+			description: ["使用64k及以上存储组件时,物质聚合器可生成&b奇点&f.单个奇点需消耗256,000件物品(即&o4000组&r!).\\n\\n将&e末影粉&f与奇点投掷地面会引发爆炸,应用能源2提供&b迷你TNT&f以控制破坏范围."]
+			icon: "ae2:singularity"
+			id: "3E3DF8E967D95DB0"
+			rewards: [{
+				id: "6C2DAC14419B90E4"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			subtitle: "非典型反物质&7[不完全是反物质]&f"
+			tasks: [{
+				consume_items: false
+				id: "3458474D44BD443F"
+				item: "ae2:singularity"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "奇点&7[奇点]&f"
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["371A382CF1DDF2B2"]
+			description: ["&b模糊卡&f使可过滤设备支持按耐久度或忽略NBT数据(如损伤值/附魔)过滤,&b反相卡&f则将总线过滤模式从白名单切换为黑名单."]
+			id: "6E15447FC3D678E0"
+			rewards: [
+				{
+					id: "27958B72A4A4CD9E"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "739D446B02663645"
+					table_id: 8776799107351546644L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "剩余两类IO卡&7[剩下的两个IO卡]&f"
+			tasks: [
+				{
+					consume_items: false
+					id: "79E894E41241B6A2"
+					item: "ae2:fuzzy_card"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6AAE42DF0347D1F4"
+					item: "ae2:inverter_card"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "模糊卡与反相卡&7[模糊卡与反相卡]&f"
+			x: 26.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3E3DF8E967D95DB0"]
+			description: ["完成前置任务后,奇点将转化为一对&b量子纠缠奇点&f.这些奇点用于连接名为&e量子桥&f的环状装置.\\n\\n当两个独立环通过量子纠缠奇点连接并注入AE能量(如使用能量电池)后,ME网络即可跨越长距离甚至维度实现无线扩展."]
+			id: "0B218DD73FE8D985"
+			rewards: [
+				{
+					id: "25C4692C8D47D950"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "55DDDEB93E9A2CFF"
+					table_id: 8776799107351546644L
+					type: "choice"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "7D869E1310E92BED"
+					item: "ae2:quantum_ring"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "20AA67ECEA653B99"
+					item: "ae2:quantum_link"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "6590872EF147B7DF"
+					item: "ae2:quantum_entangled_singularity"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "量子网桥&7[量子网桥]&f"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5C22E3103544B120"]
+			description: ["在应用能源2中,每个ME网络拥有固定数量的可用&e频道&f,决定网络可容纳的联网设备总量.\\n\\n通常涉及ME数据操作(存储/输入输出)的设备均占用频道.仅关联网络能源存储的组件(如&e能源元件&f和&e压印器&f)不占用频道.\\n\\n无&bME控制器&f的网络称为“临时网络&f,最多支持8个频道."]
+			id: "78311531069807DE"
+			rewards: [{
+				id: "77C7A42E0C87F3B6"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7E0D9E6342295AB0"
+				type: "checkmark"
+			}]
+			title: "向着频道前进&7[向着频道前进]&f"
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["16299B9AE87257DC"]
+			description: ["要使无线终端获得无限范围,您需要量子桥卡.先建造量子环,将量子桥卡插入无线终端,并在量子环与终端内各放置一个奇点."]
+			id: "2E2DE0CF0D929143"
+			rewards: [{
+				id: "32BD011EEC20629B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				consume_items: false
+				id: "692776AD5DD644A6"
+				item: "ae2wtlib:quantum_bridge_card"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 13.5d
+			y: 6.0d
+		}
+		{
+			description: ["可以用 ME网络供电了"]
+			id: "20A210F7BD9B29F0"
+			rewards: [{
+				id: "10162DCC334D1F24"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "470D392735A5738A"
+				item: "appflux:flux_accessor"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			description: ["可以节约点线缆了"]
+			id: "66A95C557A2FA023"
+			tasks: [{
+				consume_items: false
+				id: "07A0447E006F55AE"
+				item: "appflux:fe_cell_housing"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			description: [
+				"【联合基地资料室】这份手册可以单独领取。先按自己的物资与兴趣选择研究方向，再沿章内路线组织生产。"
+				"档案开放不代表作战许可已经批准。难度限制与设备使用条件仍需按各自条例执行。"
+			]
+			hide_text_until_complete: false
+			icon: "minecraft:book"
+			id: "45A941057F3C3163"
+			optional: true
+			rewards: [{
+				id: "487F8CF0BDAF6CB5"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7A7F62EBAB81E19A"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "应用能源2[应用能源2] · 接收档案"
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理任意可烧制为玻璃的材料，生产应用能源2的硅。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "ae2:silicon"
+			id: "68E0B401AE3F3402"
+			rewards: [{
+				id: "08777AF157EDE97C"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "45E54425FD1C126C"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "41B2C99615BBEB9B"
+					item: "ae2:silicon"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "数字元件：AE2 硅"
+			x: 0.0d
+			y: 1.6d
+		}
+	]
+	title: "应用能源2&7[应用能源2]&f"
+}

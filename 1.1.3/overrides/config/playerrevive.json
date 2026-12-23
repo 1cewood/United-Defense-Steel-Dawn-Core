@@ -1,0 +1,98 @@
+{
+  "banPlayerAfterDeath": false,
+  "bleeding": {
+    "bleedTime": 600,
+    "triggerForCreative": true,
+    "bleedingMessage": true,
+    "bleedingMessageTrackingOnly": true,
+    "shouldGlow": false,
+    "bleedingEffects": [
+      {
+        "effect": "minecraft:slowness",
+        "amplifier": 4,
+        "duration": 10,
+        "hideParticles": true
+      },
+      {
+        "effect": "minecraft:blindness",
+        "amplifier": 0,
+        "duration": 10,
+        "hideParticles": true
+      },
+      {
+        "effect": "minecraft:mining_fatigue",
+        "amplifier": 9,
+        "duration": 10,
+        "hideParticles": true
+      }
+    ],
+    "affectHunger": false,
+    "remainingHunger": 6,
+    "initialDamageCooldown": 10,
+    "bleedingHealth": 20,
+    "disableMobDamage": false,
+    "disablePlayerDamage": false,
+    "disableOtherDamage": false,
+    "hasShaderEffect": true,
+    "changePermissionLevel": false,
+    "permissionLevel": 0,
+    "canBePushed": true,
+    "disableAllGUIAccess": true,
+    "disableInventoryAccess": true,
+    "disableChatAccess": false,
+    "disableServerCommands": false
+  },
+  "revive": {
+    "requiredReviveProgress": 100.0,
+    "progressPerPlayer": 1.0,
+    "exhaustion": 0.5,
+    "haltBleedTime": true,
+    "abortOnDamage": false,
+    "resetProgress": true,
+    "revivedEffects": [
+      {
+        "effect": "minecraft:slowness",
+        "amplifier": 2,
+        "duration": 1,
+        "hideParticles": true
+      },
+      {
+        "effect": "minecraft:blindness",
+        "amplifier": 0,
+        "duration": 1,
+        "hideParticles": true
+      },
+      {
+        "effect": "minecraft:mining_fatigue",
+        "amplifier": 9,
+        "duration": 1,
+        "hideParticles": true
+      }
+    ],
+    "reviveItem": "{id:\"item\",item:\"minecraft:paper\"}",
+    "needReviveItem": false,
+    "consumeReviveItem": false,
+    "maxDistance": 3,
+    "healthAfter": 2
+  },
+  "sounds": {
+    "death": {
+      "sound": "playerrevive:death",
+      "volume": 1.0,
+      "pitch": 1.0
+    },
+    "revived": {
+      "sound": "playerrevive:revived",
+      "volume": 1.0,
+      "pitch": 1.0
+    }
+  },
+  "bypassDamageSources": [
+    "gorgon",
+    "death.attack.sgcraft:transient",
+    "death.attack.sgcraft:iris",
+    "vampirism_dbno",
+    "hordes:infection"
+  ],
+  "bleedInSingleplayer": true
+}

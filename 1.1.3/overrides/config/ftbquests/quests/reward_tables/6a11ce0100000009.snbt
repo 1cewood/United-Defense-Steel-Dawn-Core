@@ -1,0 +1,13 @@
+{
+	id: "6A11CE0100000009"
+	loot_size: 1
+	order_index: 24
+	rewards: [
+		{ count: 2, item: "alexscaves:cooked_mussel" }
+		{ count: 2, item: "alexscaves:cooked_lanternfish" }
+		{ item: "alexscaves:cooked_trilocaris_tail" }
+		{ count: 2, item: "minecraft:cooked_cod" }
+		{ count: 2, item: "minecraft:cooked_salmon" }
+	]
+	title: "洞穴口粮"
+}

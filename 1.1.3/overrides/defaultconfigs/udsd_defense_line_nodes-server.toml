@@ -1,0 +1,51 @@
+[civil_charging_node]
+	#Maximum FE transferred to each entity per game tick.
+	#The node follows SBW charging-station timing and transfers up to this value x 20 once per second.
+	#Range: 1 ~ 100000000
+	transfer_speed = 40000
+	#Internal FE buffer capacity.
+	#Range: > 0
+	energy_capacity = 400000
+	#Charging radius in blocks.
+	#Range: 0 ~ 128
+	charge_radius = 8
+
+[industrial_charging_node]
+	#Range: 1 ~ 100000000
+	transfer_speed = 40000
+	#Range: > 0
+	energy_capacity = 800000
+	#Range: 0 ~ 128
+	charge_radius = 8
+
+[military_charging_node]
+	#Range: 1 ~ 100000000
+	transfer_speed = 80000
+	#Range: > 0
+	energy_capacity = 400000
+	#Range: 0 ~ 128
+	charge_radius = 4
+
+[experimental_charging_node]
+	#Range: 1 ~ 100000000
+	transfer_speed = 160000
+	#Range: > 0
+	energy_capacity = 3200000
+	#Range: 0 ~ 128
+	charge_radius = 8
+
+[rapid_capacitor_charging_node]
+	#Range: 1 ~ 100000000
+	transfer_speed = 160000
+	#Range: > 0
+	energy_capacity = 400000
+	#Range: 0 ~ 128
+	charge_radius = 8
+
+[superconducting_charging_node]
+	#Range: 1 ~ 100000000
+	transfer_speed = 640000
+	#Range: > 0
+	energy_capacity = 12800000
+	#Range: 0 ~ 128
+	charge_radius = 8

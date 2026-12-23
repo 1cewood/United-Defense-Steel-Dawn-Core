@@ -1,0 +1,388 @@
+
+# Created by Ruins mod Ingame Parser
+# authoring Player: nick_1cewood
+
+# TEMPLATE PARAMETER SETTINGS:
+#
+# criterion expression specifying mod ids required to load template
+# may include plus (AND), minus (AND NOT), comma (OR), and parentheses
+# all required mods listed must be present; no prohibited mods can be
+requiredMods=
+#
+# likelihood this template will be chosen relative to all others
+# e.g., a weight=6 template is chosen 3X as often as one with weight=2
+weight=0.000
+#
+# list of dimensions in which this template may spawn, even if generic
+# one or more dimension names, separated by commas (blank = all)
+dimensionsToSpawnIn=
+#
+# list of other biomes in which this template may spawn
+# biome corresponding to directory is always assumed, listed or not
+# generic templates should leave this list empty
+biomesToSpawnIn=
+#
+# criterion expression specifying types of biome where template spawns
+# this is in addition to those explicitly listed as biomesToSpawnIn
+# generic templates should leave this list empty
+biomeTypesToSpawnIn=
+#
+# list of biomes in which this template may not spawn
+# takes precedence over biomeTypesToSpawnIn, but NOT biomesToSpawnIn
+# should be empty if biomeTypesToSpawnIn is empty
+biomesToNotSpawnIn=
+#
+# depth template is pushed down into the surface when built
+# offset is min/max range of random additional bury depth
+embed_into_distance=1
+random_height_offset=0,0
+#
+# whitelist/blacklist of block states on which template may be built
+# specify one, not both; leave the other empty (both empty = allow all)
+# CAUTION: THE DEFAULTS ONLY APPLY TO NON-FLOWING LAVA AND WATER VARIANTS)
+acceptable_target_blocks=
+unacceptable_target_blocks={Name:"minecraft:water",Properties:{level:"0"}},{Name:"minecraft:lava",Properties:{level:"0"}}
+#
+# size of template (#layers, #rows per layer, #blocks per row)
+dimensions=6,29,27
+#
+# max number of missing blocks allowed in surface beneath template
+allowable_overhang=9999
+#
+# depth/height limit affected by terrain leveling
+# also maximum bumpiness tolerated in surface beneath template
+max_leveling=32
+#
+# padding applied to all sides of template horizontal footprint
+# expands area affected by terrain leveling (-1 = no leveling)
+leveling_buffer=-1
+#
+# do not rotate template randomly when built (1 = no rotation)
+preventRotation=0
+#
+# treat water/lava blocks as air and protect them from rule0 (1 = yes)
+preserve_water=0
+preserve_lava=0
+#
+# minimum distance this template must have from instances of itself
+uniqueMinDistance=0
+#
+# min/max distances this template can be from world spawn (0 = no limit)
+# only applies to overworld--i.e., dimension 0
+spawnMinDistance=0
+spawnMaxDistance=0
+#
+# other template built nearby whenever this one is
+# syntax: <name>;<relativeX>;<maxYdifference>;<relativeZ>[;<chance>]
+# may be used more than once to specify multiple neighbors
+adjoining_template=
+
+rule1={Name:"create_tank_defenses:washed_steel_armor_block"}
+rule2={Name:"supplementaries:deepslate_lamp"}
+rule3={Name:"create_tank_defenses:steel_composite_reactive_armor_block"}
+rule4={Name:"minecraft:yellow_concrete"}
+rule5={Name:"create_tank_defenses:steel_armor_block"}
+rule6={Name:"minecraft:sea_lantern"}
+rule7={Name:"superbwarfare:barbed_wire",Properties:{facing:"west",waterlogged:"false"}}
+rule8={Name:"create_tank_defenses:sandbag",Properties:{facing:"south"}}
+rule9={Name:"create_tank_defenses:sandbag",Properties:{facing:"west"}}
+rule10={Name:"create_tank_defenses:sandbag",Properties:{facing:"north"}}
+rule11={Name:"create_tank_defenses:steel_cage_armor",Properties:{east:"true",north:"false",south:"true",waterlogged:"false",west:"false"}}
+rule12={Name:"create_tank_defenses:steel_cage_armor",Properties:{east:"false",north:"true",south:"true",waterlogged:"false",west:"false"}}
+rule13={Name:"create_tank_defenses:steel_cage_armor",Properties:{east:"true",north:"true",south:"false",waterlogged:"false",west:"false"}}
+rule14={Name:"create_tank_defenses:steel_cage_armor",Properties:{east:"false",north:"true",south:"false",waterlogged:"false",west:"true"}}
+rule15={Name:"minecraft:polished_deepslate_stairs",Properties:{facing:"east",half:"top",shape:"straight",waterlogged:"false"}}
+rule16={Name:"create_tank_defenses:steel_cage_armor",Properties:{east:"false",north:"false",south:"true",waterlogged:"false",west:"true"}}
+rule17={Name:"create_tank_defenses:steel_cage_armor",Properties:{east:"true",north:"false",south:"false",waterlogged:"false",west:"true"}}
+rule18={Name:"minecraft:smooth_quartz"}
+rule19={Name:"minecraft:diorite_wall",Properties:{east:"none",north:"tall",south:"none",up:"true",waterlogged:"false",west:"none"}}
+rule20={Name:"minecraft:diorite_wall",Properties:{east:"none",north:"none",south:"tall",up:"true",waterlogged:"false",west:"none"}}
+rule21={Name:"create_tank_defenses:sandbag",Properties:{facing:"east"}}
+rule22={Name:"superbwarfare:barbed_wire",Properties:{facing:"north",waterlogged:"false"}}
+rule23={Name:"minecraft:polished_deepslate_stairs",Properties:{facing:"south",half:"top",shape:"straight",waterlogged:"false"}}
+rule24={Name:"createadditionallogistics:lazy_cogwheel",Properties:{axis:"y",negative:"false",positive:"false",waterlogged:"false"},Ruins:{entity:{Connected:[L;],ForgeCaps:{},Speed:0.0f}}}
+rule25={Name:"minecraft:polished_deepslate_stairs",Properties:{facing:"north",half:"top",shape:"straight",waterlogged:"false"}}
+rule26={Name:"superbwarfare:barbed_wire",Properties:{facing:"south",waterlogged:"false"}}
+rule27={Name:"minecraft:diorite_wall",Properties:{east:"none",north:"none",south:"none",up:"true",waterlogged:"false",west:"tall"}}
+rule28={Name:"createadditionallogistics:lazy_large_cogwheel",Properties:{axis:"y",negative:"false",positive:"true",waterlogged:"false"},Ruins:{entity:{Connected:[L;274877902849L],ForgeCaps:{},Speed:0.0f}}}
+rule29={Name:"createadditionallogistics:flexible_shaft",Properties:{active:"false",down:"false",east:"false",north:"false",south:"true",up:"true",waterlogged:"false",west:"false"}}
+rule30={Name:"createadditionallogistics:lazy_shaft",Properties:{axis:"z",negative:"true",positive:"true",waterlogged:"false"}}
+rule31={Name:"createadditionallogistics:lazy_cogwheel",Properties:{axis:"z",negative:"true",positive:"false",waterlogged:"false"},Ruins:{entity:{Connected:[L;274877898753L],ForgeCaps:{},Speed:0.0f}}}
+rule32={Name:"create:andesite_door",Properties:{facing:"north",half:"lower",hinge:"right",open:"false",powered:"false",visible:"true"},Ruins:{entity:{ForgeCaps:{}}}}
+rule33={Name:"minecraft:diorite_wall",Properties:{east:"tall",north:"none",south:"none",up:"true",waterlogged:"false",west:"none"}}
+rule34={Name:"minecraft:polished_deepslate_stairs",Properties:{facing:"west",half:"top",shape:"straight",waterlogged:"false"}}
+rule35={Name:"superbwarfare:barbed_wire",Properties:{facing:"east",waterlogged:"false"}}
+rule36={Name:"create_tank_defenses:steel_reinforced_armor_block"}
+rule37={Name:"minecraft:diorite_wall",Properties:{east:"tall",north:"tall",south:"tall",up:"true",waterlogged:"false",west:"none"}}
+rule38={Name:"minecraft:red_sandstone_wall",Properties:{east:"tall",north:"tall",south:"tall",up:"false",waterlogged:"false",west:"tall"}}
+rule39={Name:"minecraft:smooth_quartz_slab",Properties:{type:"top",waterlogged:"false"}}
+rule40={Name:"minecraft:smooth_quartz_stairs",Properties:{facing:"south",half:"top",shape:"straight",waterlogged:"false"}}
+rule41={Name:"minecraft:diorite_wall",Properties:{east:"none",north:"low",south:"low",up:"true",waterlogged:"false",west:"low"}}
+rule42={Name:"minecraft:smooth_quartz_stairs",Properties:{facing:"north",half:"top",shape:"straight",waterlogged:"false"}}
+rule43={Name:"minecraft:orange_concrete"}
+rule44={Name:"minecraft:smooth_quartz_stairs",Properties:{facing:"east",half:"top",shape:"straight",waterlogged:"false"}}
+rule45={Name:"create:hand_crank",Properties:{facing:"up",waterlogged:"false"},Ruins:{entity:{Backwards:0b,ForgeCaps:{},InUse:0,Speed:0.0f}}}
+rule46={Name:"minecraft:diorite_wall",Properties:{east:"tall",north:"none",south:"tall",up:"true",waterlogged:"false",west:"tall"}}
+rule47={Name:"minecraft:diorite_wall",Properties:{east:"low",north:"low",south:"none",up:"true",waterlogged:"false",west:"low"}}
+rule48={Name:"createadditionallogistics:lazy_cogwheel",Properties:{axis:"z",negative:"false",positive:"true",waterlogged:"false"},Ruins:{entity:{Connected:[L;8191L],ForgeCaps:{},Speed:0.0f}}}
+rule49={Name:"createadditionallogistics:flexible_shaft",Properties:{active:"false",down:"true",east:"false",north:"true",south:"false",up:"false",waterlogged:"false",west:"false"}}
+rule50={Name:"createadditionallogistics:lazy_large_cogwheel",Properties:{axis:"y",negative:"false",positive:"false",waterlogged:"false"},Ruins:{entity:{Connected:[L;],ForgeCaps:{},Speed:0.0f}}}
+rule51={Name:"minecraft:diorite_wall",Properties:{east:"none",north:"none",south:"low",up:"true",waterlogged:"false",west:"low"}}
+rule52={Name:"minecraft:diorite_wall",Properties:{east:"none",north:"tall",south:"none",up:"true",waterlogged:"false",west:"tall"}}
+rule53={Name:"createadditionallogistics:lazy_cogwheel",Properties:{axis:"y",negative:"true",positive:"false",waterlogged:"false"},Ruins:{entity:{Connected:[L;12287L],ForgeCaps:{},Speed:0.0f}}}
+rule54={Name:"create:andesite_door",Properties:{facing:"north",half:"upper",hinge:"right",open:"false",powered:"false",visible:"true"}}
+rule55={Name:"createadditionallogistics:lazy_large_cogwheel",Properties:{axis:"z",negative:"false",positive:"false",waterlogged:"false"},Ruins:{entity:{Connected:[L;],ForgeCaps:{},Speed:0.0f}}}
+rule56={Name:"create:hand_crank",Properties:{facing:"south",waterlogged:"false"},Ruins:{entity:{Backwards:0b,ForgeCaps:{},InUse:0,Speed:0.0f}}}
+rule57={Name:"minecraft:diorite_wall",Properties:{east:"low",north:"none",south:"low",up:"true",waterlogged:"false",west:"none"}}
+rule58={Name:"minecraft:diorite_wall",Properties:{east:"tall",north:"tall",south:"none",up:"true",waterlogged:"false",west:"none"}}
+rule59={Name:"minecraft:smooth_quartz_stairs",Properties:{facing:"west",half:"top",shape:"straight",waterlogged:"false"}}
+rule60={Name:"minecraft:diorite_wall",Properties:{east:"low",north:"low",south:"low",up:"true",waterlogged:"false",west:"none"}}
+rule61={Name:"minecraft:diorite_wall",Properties:{east:"none",north:"tall",south:"tall",up:"true",waterlogged:"false",west:"tall"}}
+rule62={Name:"minecraft:anvil",Properties:{facing:"west"}}
+rule63={Name:"minecraft:anvil",Properties:{facing:"east"}}
+rule64={Name:"minecraft:polished_deepslate_wall",Properties:{east:"low",north:"none",south:"low",up:"true",waterlogged:"false",west:"tall"}}
+rule65={Name:"minecraft:red_sandstone_wall",Properties:{east:"tall",north:"tall",south:"tall",up:"true",waterlogged:"false",west:"none"}}
+rule66={Name:"minecraft:polished_deepslate_wall",Properties:{east:"low",north:"low",south:"none",up:"true",waterlogged:"false",west:"tall"}}
+rule67={Name:"minecraft:smooth_stone_slab",Properties:{type:"bottom",waterlogged:"false"}}
+rule68={Name:"minecraft:iron_trapdoor",Properties:{facing:"south",half:"top",open:"false",powered:"false",waterlogged:"false"}}
+rule69={Name:"minecraft:red_sandstone_wall",Properties:{east:"none",north:"none",south:"none",up:"true",waterlogged:"false",west:"tall"}}
+rule70={Name:"minecraft:iron_trapdoor",Properties:{facing:"west",half:"bottom",open:"false",powered:"false",waterlogged:"false"}}
+rule71={Name:"minecraft:cauldron"}
+rule72={Name:"minecraft:iron_trapdoor",Properties:{facing:"south",half:"bottom",open:"false",powered:"false",waterlogged:"false"}}
+rule73={Name:"minecraft:anvil",Properties:{facing:"south"}}
+rule74={Name:"createadditionallogistics:lazy_large_cogwheel",Properties:{axis:"z",negative:"false",positive:"true",waterlogged:"false"},Ruins:{entity:{Connected:[L;8192L],ForgeCaps:{},Speed:0.0f}}}
+rule75={Name:"createadditionallogistics:flexible_shaft",Properties:{active:"true",down:"false",east:"false",north:"true",south:"false",up:"false",waterlogged:"false",west:"false"},Ruins:{entity:{Connected:[L;274877898752L],ForgeCaps:{},Sides:[B;0B,0B,0B,0B,0B,1B],Speed:0.0f}}}
+rule76={Name:"minecraft:polished_deepslate_wall",Properties:{east:"low",north:"tall",south:"low",up:"true",waterlogged:"false",west:"none"}}
+rule77={Name:"minecraft:iron_trapdoor",Properties:{facing:"west",half:"top",open:"false",powered:"false",waterlogged:"false"}}
+rule78={Name:"minecraft:lever",Properties:{face:"wall",facing:"north",powered:"false"}}
+rule79={Name:"createbigcannons:cannon_mount",Properties:{assembly_powered:"false",facing:"north",fire_powered:"false",vertical_direction:"down"},Ruins:{entity:{CannonPitch:0.0f,CannonYaw:180.0f,ForgeCaps:{},PitchInterface:{ForgeCaps:{},Speed:0.0f},Running:0b,Speed:0.0f,YawInterface:{ForgeCaps:{},Speed:0.0f}}}}
+rule80={Name:"minecraft:lever",Properties:{face:"wall",facing:"south",powered:"false"}}
+rule81={Name:"minecraft:iron_trapdoor",Properties:{facing:"east",half:"top",open:"false",powered:"false",waterlogged:"false"}}
+rule82={Name:"minecraft:polished_deepslate_wall",Properties:{east:"low",north:"low",south:"tall",up:"true",waterlogged:"false",west:"none"}}
+rule83={Name:"minecraft:red_sandstone_wall",Properties:{east:"tall",north:"none",south:"tall",up:"true",waterlogged:"false",west:"tall"}}
+rule84={Name:"minecraft:red_sandstone_wall",Properties:{east:"none",north:"tall",south:"none",up:"true",waterlogged:"false",west:"none"}}
+rule85={Name:"createadditionallogistics:lazy_shaft",Properties:{axis:"x",negative:"false",positive:"false",waterlogged:"false"},Ruins:{entity:{Connected:[L;],ForgeCaps:{},Speed:0.0f}}}
+rule86={Name:"minecraft:red_sandstone_wall",Properties:{east:"none",north:"none",south:"tall",up:"true",waterlogged:"false",west:"none"}}
+rule87={Name:"minecraft:red_sandstone_wall",Properties:{east:"tall",north:"tall",south:"none",up:"true",waterlogged:"false",west:"tall"}}
+rule88={Name:"minecraft:polished_deepslate_wall",Properties:{east:"none",north:"tall",south:"low",up:"true",waterlogged:"false",west:"low"}}
+rule89={Name:"minecraft:polished_deepslate_wall",Properties:{east:"none",north:"low",south:"tall",up:"true",waterlogged:"false",west:"low"}}
+rule90={Name:"minecraft:anvil",Properties:{facing:"north"}}
+rule91={Name:"minecraft:iron_trapdoor",Properties:{facing:"north",half:"bottom",open:"false",powered:"false",waterlogged:"false"}}
+rule92={Name:"minecraft:iron_trapdoor",Properties:{facing:"east",half:"bottom",open:"false",powered:"false",waterlogged:"false"}}
+rule93={Name:"minecraft:iron_trapdoor",Properties:{facing:"north",half:"top",open:"false",powered:"false",waterlogged:"false"}}
+rule94={Name:"minecraft:red_sandstone_wall",Properties:{east:"tall",north:"none",south:"none",up:"true",waterlogged:"false",west:"none"}}
+rule95={Name:"minecraft:polished_deepslate_wall",Properties:{east:"tall",north:"none",south:"low",up:"true",waterlogged:"false",west:"low"}}
+rule96={Name:"minecraft:red_sandstone_wall",Properties:{east:"none",north:"tall",south:"tall",up:"true",waterlogged:"false",west:"tall"}}
+rule97={Name:"minecraft:polished_deepslate_wall",Properties:{east:"tall",north:"low",south:"none",up:"true",waterlogged:"false",west:"low"}}
+rule98={Name:"minecraft:polished_deepslate_wall",Properties:{east:"low",north:"none",south:"none",up:"true",waterlogged:"false",west:"none"}}
+rule99={Name:"minecraft:polished_deepslate_wall",Properties:{east:"none",north:"none",south:"none",up:"true",waterlogged:"false",west:"low"}}
+rule100={Name:"minecraft:polished_deepslate_stairs",Properties:{facing:"east",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule101={Name:"minecraft:grindstone",Properties:{face:"floor",facing:"west"}}
+rule102={Name:"minecraft:red_sandstone_wall",Properties:{east:"low",north:"none",south:"none",up:"false",waterlogged:"false",west:"low"}}
+rule103={Name:"minecraft:polished_deepslate_stairs",Properties:{facing:"west",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule104={Name:"minecraft:smooth_stone_slab",Properties:{type:"top",waterlogged:"false"}}
+rule105={Name:"minecraft:polished_deepslate_wall",Properties:{east:"none",north:"none",south:"low",up:"true",waterlogged:"false",west:"none"}}
+rule106={Name:"minecraft:polished_deepslate_wall",Properties:{east:"none",north:"low",south:"none",up:"true",waterlogged:"false",west:"none"}}
+rule107={Name:"minecraft:grindstone",Properties:{face:"floor",facing:"north"}}
+rule108={Name:"minecraft:grindstone",Properties:{face:"floor",facing:"south"}}
+rule109={Name:"minecraft:polished_deepslate_stairs",Properties:{facing:"south",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule110={Name:"minecraft:red_sandstone_wall",Properties:{east:"none",north:"low",south:"low",up:"false",waterlogged:"false",west:"none"}}
+rule111={Name:"minecraft:polished_deepslate_stairs",Properties:{facing:"north",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule112={Name:"minecraft:barrel",Properties:{facing:"up",open:"false"},Ruins:{entity:{ForgeCaps:{},Items:[{Count:4b,Slot:0b,id:"createbigcannons:drop_mortar_shell",tag:{}},{Count:4b,Slot:1b,id:"createbigcannons:ap_shot",tag:{}},{Count:4b,Slot:2b,id:"createbigcannons:bag_of_grapeshot"},{Count:4b,Slot:3b,id:"createbigcannons:he_shell",tag:{}},{Count:4b,Slot:4b,id:"createbigcannons:ap_shell",tag:{}},{Count:4b,Slot:5b,id:"createbigcannons:shrapnel_shell",tag:{}},{Count:32b,Slot:6b,id:"createbigcannons:powder_charge",tag:{}},{Count:1b,Slot:9b,id:"createbigcannons:cannon_welder",tag:{Damage:0}},{Count:1b,Slot:10b,id:"createbigcannons:ram_rod"},{Count:1b,Slot:11b,id:"createbigcannons:worm"}]}}}
+rule113={Name:"minecraft:grindstone",Properties:{face:"floor",facing:"east"}}
+rule114={Name:"createbigcannons:steel_cannon_chamber",Properties:{facing:"south"},Ruins:{entity:{Connections:["south"],Facing:"south",ForgeCaps:{},Welds:[]}}}
+rule115={Name:"createbigcannons:steel_cannon_chamber",Properties:{facing:"south"},Ruins:{entity:{Connections:["north","south"],Facing:"south",ForgeCaps:{},Welds:[]}}}
+rule116={Name:"createbigcannons:steel_quickfiring_breech",Properties:{axis_along_first:"true",facing:"north"},Ruins:{entity:{Connections:["north"],Facing:"north",ForgeCaps:{},InPonder:0b,LoadingCooldown:0,OpenDirection:0,OpenProgress:0,Welds:[]}}}
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,1,2,1,1,1,2,1,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,1,3,4,3,4,3,1,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,1,5,5,5,5,5,1,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,1,1,1,1,1,5,5,5,5,5,1,1,1,1,1,0,0,0,0,0,0
+0,0,0,0,0,1,1,5,5,5,1,5,5,5,5,5,1,5,5,5,1,1,0,0,0,0,0
+0,0,0,0,1,1,5,5,5,5,1,1,1,1,1,1,1,5,5,5,5,1,1,0,0,0,0
+0,0,0,0,1,5,5,5,1,1,1,3,1,1,1,3,1,1,1,5,5,5,1,0,0,0,0
+0,0,0,0,1,5,5,1,1,3,3,3,1,6,1,3,3,3,1,1,5,5,1,0,0,0,0
+0,0,0,0,1,5,5,1,3,3,3,3,1,1,1,3,3,3,3,1,5,5,1,0,0,0,0
+1,1,1,1,1,1,1,1,3,3,3,3,3,3,3,3,3,3,3,1,1,1,1,1,1,1,1
+1,2,3,5,5,5,1,3,3,3,3,3,3,3,3,3,3,3,3,3,1,5,5,5,3,2,1
+1,1,4,5,5,5,1,1,1,1,3,3,3,3,3,3,3,1,1,1,1,5,5,5,4,1,1
+0,1,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,1,6,1,1,5,5,5,3,1,0
+1,1,4,5,5,5,1,1,1,1,3,3,3,3,3,3,3,1,1,1,1,5,5,5,4,1,1
+1,2,3,5,5,5,1,3,3,3,3,3,3,3,3,3,3,3,3,3,1,5,5,5,3,2,1
+1,1,1,1,1,1,1,1,3,3,3,3,3,3,3,3,3,3,3,1,1,1,1,1,1,1,1
+0,0,0,0,1,5,5,1,3,3,3,3,1,1,1,3,3,3,3,1,5,5,1,0,0,0,0
+0,0,0,0,1,5,5,1,1,3,3,3,1,6,1,3,3,3,1,1,5,5,1,0,0,0,0
+0,0,0,0,1,5,5,5,1,1,1,3,1,1,1,3,1,1,1,5,5,5,1,0,0,0,0
+0,0,0,0,1,1,5,5,5,5,1,1,1,1,1,1,1,5,5,5,5,1,1,0,0,0,0
+0,0,0,0,0,1,1,5,5,5,1,5,5,5,5,5,1,5,5,5,1,1,0,0,0,0,0
+0,0,0,0,0,0,1,1,1,1,1,5,5,5,5,5,1,1,1,1,1,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,1,5,5,5,5,5,1,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,1,3,4,3,4,3,1,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,1,2,1,1,1,2,1,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,7,7,7,7,7,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,8,0,10,10,9,0,8,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,13,12,12,12,8,0,0,0,0,0,9,12,12,12,11,0,0,0,0,0,0
+0,0,0,0,0,13,16,0,0,0,0,15,0,0,0,15,0,0,0,0,14,11,0,0,0,0,0
+0,0,0,0,13,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,14,11,0,0,0,0
+0,0,0,0,17,0,0,0,0,0,0,3,0,0,0,3,0,0,0,0,0,0,17,0,0,0,0
+0,0,0,0,17,0,0,0,0,3,3,18,20,0,19,18,3,3,0,0,0,0,17,0,0,0,0
+0,0,0,0,17,0,0,0,3,0,0,18,0,0,0,18,0,0,3,0,0,0,17,0,0,0,0
+0,0,0,21,21,0,0,0,3,0,0,3,3,3,3,3,0,0,3,0,0,0,9,21,0,0,0
+0,0,26,0,0,25,0,3,18,18,3,0,0,24,0,0,3,18,18,3,0,23,0,0,22,0,0
+0,0,26,0,0,0,0,0,27,0,3,0,0,0,28,0,3,0,27,0,0,0,0,21,22,0,0
+0,0,26,0,0,0,0,0,0,0,32,0,31,30,29,0,3,0,0,0,0,0,0,21,22,0,0
+0,0,26,0,0,0,0,0,33,0,3,0,0,0,0,0,3,0,33,0,0,0,0,10,22,0,0
+0,0,26,0,0,25,0,3,18,18,3,0,0,0,0,0,3,18,18,3,0,23,0,0,22,0,0
+0,0,0,21,21,0,0,0,3,0,0,3,3,3,3,3,0,0,3,0,0,0,10,10,0,0,0
+0,0,0,0,17,0,0,0,3,0,0,18,0,0,0,18,0,0,3,0,0,0,17,0,0,0,0
+0,0,0,0,17,0,0,0,0,3,3,18,20,0,19,18,3,3,0,0,0,0,17,0,0,0,0
+0,0,0,0,17,0,0,0,0,0,0,3,0,0,0,3,0,0,0,0,0,0,17,0,0,0,0
+0,0,0,0,14,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,16,0,0,0,0
+0,0,0,0,0,14,11,0,0,0,0,34,0,0,0,34,0,0,0,0,13,16,0,0,0,0,0
+0,0,0,0,0,0,14,12,12,12,10,0,0,0,0,0,10,12,12,12,16,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,10,0,21,8,21,0,10,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,35,35,35,35,35,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,36,15,0,15,36,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,18,37,38,37,18,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,39,42,18,41,36,41,18,40,39,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,39,43,43,18,0,0,0,18,43,43,39,0,0,0,0,0,0,0,0
+0,0,0,0,21,0,0,0,44,43,0,3,3,3,3,3,0,43,44,0,0,0,10,0,0,0,0
+0,0,0,0,0,36,0,18,18,18,3,0,0,45,0,0,3,18,18,18,0,36,0,0,0,0,0
+0,0,0,0,0,25,0,52,51,0,3,0,0,50,49,48,3,0,47,46,0,23,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,54,0,0,0,53,0,3,0,36,38,23,0,0,0,0,0,0
+0,0,0,0,0,25,0,58,57,0,3,56,55,50,0,0,3,0,47,46,0,23,0,0,0,0,0
+0,0,0,0,0,36,0,18,18,18,3,0,0,0,0,0,3,18,18,18,0,36,0,0,0,0,0
+0,0,0,0,21,0,0,0,59,43,0,3,3,3,3,3,0,43,59,0,0,0,10,0,0,0,0
+0,0,0,0,0,0,0,0,39,43,43,18,0,0,0,18,43,43,39,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,39,42,18,60,36,60,18,40,39,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,18,61,38,61,18,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,34,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,36,34,0,34,36,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,10,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,63,36,0,36,62,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,66,65,64,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,36,36,36,36,36,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,67,67,36,68,69,68,36,67,67,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,67,72,18,36,71,71,71,36,18,70,67,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,67,18,18,36,3,3,3,36,18,18,67,0,0,0,0,0,0,0,0
+0,0,0,0,0,73,0,36,36,36,36,0,0,75,30,74,36,36,36,36,0,73,0,0,0,0,0
+0,0,0,0,0,36,82,36,81,71,3,0,80,79,78,0,3,71,77,36,76,36,0,0,0,0,0
+0,0,0,0,0,0,87,36,86,71,3,0,0,85,0,0,3,71,84,36,83,0,0,0,0,0,0
+0,0,0,0,0,36,89,36,81,71,3,0,80,79,78,0,3,71,77,36,88,36,0,0,0,0,0
+0,0,0,0,0,90,0,36,36,36,36,0,0,0,0,0,36,36,36,36,0,90,0,0,0,0,0
+0,0,0,0,0,0,0,0,67,18,18,36,3,3,3,36,18,18,67,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,67,92,18,36,71,71,71,36,18,91,67,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,67,67,36,93,94,93,36,67,67,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,36,36,36,36,36,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,97,96,95,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,63,36,0,36,62,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,98,0,98,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,99,100,99,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,101,102,101,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,103,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,104,104,104,104,104,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,104,104,0,0,0,104,104,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,106,105,108,0,0,104,0,0,0,0,0,104,0,0,107,106,105,0,0,0,0,0
+0,0,0,0,0,0,111,110,109,112,104,0,0,0,0,0,104,0,111,110,109,0,0,0,0,0,0
+0,0,0,0,0,106,105,108,0,0,104,0,0,0,0,0,104,0,0,107,106,105,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,104,104,0,0,0,104,104,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,104,104,104,104,104,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,100,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,113,102,113,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,98,103,98,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,99,0,99,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,116,115,114,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,116,115,114,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+

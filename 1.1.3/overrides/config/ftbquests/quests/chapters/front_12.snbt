@@ -1,0 +1,194 @@
+{
+	autofocus_id: "430E593802DC0EC6"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "front_12"
+	group: "76C0695A2A955845"
+	hide_quest_until_deps_complete: true
+	icon: "mffs:projector"
+	id: "1F7E3C2F4FAD1CF7"
+	order_index: 1
+	progression_mode: "linear"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["07F495230091BBC8"]
+			description: [
+				"守入口可以从一座 S炮塔起步。电力充足时可加卓越前线能源塔；有队员值守时，龙之崛起的阵地枪能补射界。"
+				"左侧选火力，中间看防护，右侧查看联合基地今天派什么活。"
+			]
+			hide_dependency_lines: false
+			icon: "superbwarfare:laser_unit"
+			id: "430E593802DC0EC6"
+			rewards: [{
+				id: "4198AABC3BEB8C2B"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "03546FE840AF1849"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "防线不是单一制式"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["430E593802DC0EC6"]
+			description: [
+				"S炮塔已取消核心升级台、杂货铺，以及计数器、超级计数器的合成。想升级炮塔，先做驱动、酸蚀或下界核心，再把同系旧核心投入下一阶工单。"
+				"要插件，右键防御工业券并准备应付截击。多余插件拆成炮塔科技回收件，拿去炮塔售货机（安全交易终端）换交易币。普通防区能用终端；维修站、研究台和实验室需要专家许可。"
+				"{\"text\": \"查阅《火炮与炮塔》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 2DD307815671C58C\"}}"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:st_turret_recovery_scrap"
+			id: "1E32C20018865D9F"
+			rewards: [{
+				id: "48A906E8C6AE63E0"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6C32DB862AF4A1A0"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "S 炮塔从哪里来"
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["430E593802DC0EC6"]
+			description: [
+				"激光防御塔和波能塔都用 FE 射击，布防前先接好充电站并检查塔内储能。激光防御塔满电 50 万 FE，每发 5 万；波能塔满电 1,000 万 FE，每发 500 万。"
+				"空载满电时两者分别只够射击 10 次和 2 次。先把供能接稳，再让它们担当持续防御。"
+				"{\"text\": \"查阅《卓越前线与龙之崛起》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 64D46D94DC36B38C\"}}"
+			]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: "superbwarfare:laser_unit"
+			id: "46D14D72E7E59137"
+			rewards: [{
+				id: "072BC53CE321F04E"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "1E27A5700058F125"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "激光防御塔与波能塔的供电"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["430E593802DC0EC6"]
+			description: [
+				"龙之崛起的固定工事在卓越前线载具装配台的防御分类组装。入门可选 M2，备好 16 钢板、8 铁板、4 坚固板、1 普通材料包和 1 挺 M2HB。部署后进入射手席操作。"
+				"同页可找到 MK19、ZU23、HJ8、9M133、QJZ89、DShK 与护盾的工单。反装甲阵地还要预备火控核心。详见卓越前线章节。"
+				"{\"text\": \"查阅《卓越前线与龙之崛起》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 64D46D94DC36B38C\"}}"
+			]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: "dragonrise_reforge:m2"
+			id: "60B75A5C193D551E"
+			rewards: [{
+				id: "44356DFB574C5E3C"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "4EAA15541DF9906A"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "把重机枪钉在地上"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["430E593802DC0EC6"]
+			description: [
+				"给机房隔出小块区域。在附近摆下质能转换器、力场电容器和力场投影仪，给转换器接 FE，把设备设成同频并用红石激活，再装立方体模式。"
+				"本包已重做投影仪与电池的制造。基础屏障从普通防区就能规划；缴械、反生成、反友好生物模块已撤去配方。材料和通行权限见《力场护盾》。"
+				"{\"text\": \"查阅《力场护盾》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 6559B62E2003B917\"}}"
+			]
+			hide_dependency_lines: false
+			icon: "mffs:projector"
+			id: "34B766A45F3040DD"
+			rewards: [{
+				count: 5
+				id: "767E4B943F9D5F52"
+				item: "minecraft:glass"
+				type: "item"
+			}]
+			tasks: [{
+				id: "217A23F9519B914C"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "力场防御"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["430E593802DC0EC6"]
+			description: [
+				"登记后留意联合基地广播。物资求援按清单交货，武装逃犯要前往目标点，坠机回收要带回资产。战地回收车接收目录内的托盘与包装流体，装车前先看报价。"
+				"每日任务调度信标可以开关接单。关闭会立即清除完成记录，回收车按已交货物结算。物资回收请求器召来的车独立结算，不计入每日任务完成记录。"
+				"{\"text\": \"查阅《防区行动与联合基地后勤》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 62E3FB1D55B1559B\"}}"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:paper"
+			id: "76A09686E16BDC78"
+			rewards: [{
+				id: "7C3B9DA6CB65EE4F"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "7797C67E312B9AA7"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "联合基地仍然在派活"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["76A09686E16BDC78"]
+			description: [
+				"关闭接单会清退当前任务并立即记为未完成。回收车照常结算，手动叫车不能恢复资格。重新开启后需完成新派发的每日任务。"
+				"{\"text\": \"查阅《防区行动与联合基地后勤》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 62E3FB1D55B1559B\"}}"
+			]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: "kubejs:dailyjob_toggle_token"
+			id: "584117D882B04522"
+			rewards: [{
+				id: "0BBE8A226ECB8C07"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "2F7BFB8AE861F579"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "每日任务调度信标"
+			x: 5.0d
+			y: 0.0d
+		}
+	]
+	title: "1.2 让防线自己值夜班"
+}

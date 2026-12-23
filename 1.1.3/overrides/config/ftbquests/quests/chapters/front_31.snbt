@@ -1,0 +1,89 @@
+{
+	autofocus_id: "121C65030CC79216"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "front_31"
+	group: "2AF23576FE725D53"
+	hide_quest_until_deps_complete: true
+	icon: "kubejs:area_denial_device"
+	id: "3C2E6E158A25A479"
+	order_index: 0
+	progression_mode: "linear"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["07F495230091BBC8"]
+			description: [
+				"这里是防线突出部。正式袭击最高 7 波，每日行动新增灾厄处决。联合基地会接手低于你评级的先锋波：实际清剿约一成后，余敌由援军处理。"
+				"将重火力与备件留给主力波；先锋援助提前结束的波次不投放里程碑奖励箱。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:master_token"
+			id: "121C65030CC79216"
+			rewards: [{
+				id: "447E92010EB8379E"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "octagon"
+			tasks: [{
+				id: "2A2CF706DFEB9E78"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "防线突出部"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["121C65030CC79216"]
+			description: [
+				"最高许可开放聚变、SPS、机械虫道和终局之战启动信标。是否建设对应产线由防区需要决定。"
+				"袭击最高七波，保留一处能运送弹药和修车的掩体。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:master_token"
+			id: "4E5148EF733AC53D"
+			rewards: [{
+				id: "1323BED7B6C274EE"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "2D0D1EBF422272DE"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "许可已经变成军令"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["121C65030CC79216"]
+			description: [
+				"大师许可开放区域拒止装置、非战斗人员屏障、机械虫道与终局之战启动信标。区域拒止装置用于所在区块的低阶威胁，屏障用于保护近处的村民和商人。"
+				"真菌炮兵会把兼容载具纳入目标。把维修位、人员掩体和指挥点分开布置；给防线留出能顶着炮火补给的路线。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:area_denial_device"
+			id: "5C79A8AF8540E660"
+			rewards: [{
+				id: "0A92DF1D10A1E728"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6A411F1FE4A8FA97"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "给指挥中枢留条活路"
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+	title: "3.1 防线突出部"
+}

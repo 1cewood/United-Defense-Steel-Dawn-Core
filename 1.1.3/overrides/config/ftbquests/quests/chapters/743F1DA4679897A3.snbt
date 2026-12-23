@@ -1,0 +1,249 @@
+{
+	autofocus_id: "266FAE65817956DB"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "743F1DA4679897A3"
+	group: "2C1B69DFBD56CDDD"
+	icon: "fluxnetworks:flux_controller"
+	id: "743F1DA4679897A3"
+	order_index: 5
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"可能是这个包最核心的mod之一。"
+				"无限传电！虽然区块加载功能被ban了，但是依然可以帮助你建立纵深阵地，或者只是简单的扩大工厂。"
+			]
+			id: "2EB193A4221F80A6"
+			rewards: [{
+				id: "7A0E9E5C7C1BF8A0"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5377E47FD96CE217"
+				title: "通量网络"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Y+3   黑曜石"
+				""
+				"Y+2  掉落物品形式的红石"
+				""
+				"Y+1  通量方块"
+				""
+				"然后右键黑曜石"
+			]
+			id: "48D066173D712B7E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4FC599CA645AF488"
+				table_id: 8420886361333995035L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "163BF91093E88DA3"
+				item: "fluxnetworks:flux_dust"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D51A433DC621022"]
+			description: ["通量网络的控制器，建立属于自己的无线电网。可以节约大量线缆"]
+			id: "62D9CDF6BA80D9EA"
+			rewards: [{
+				id: "5A1277570344A7F0"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "281F6DAA31651014"
+				item: "fluxnetworks:flux_controller"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			description: ["通量网络的存电设备"]
+			id: "7D2E0837CB0A3603"
+			rewards: [
+				{
+					icon: "fluxnetworks:gargantuan_flux_storage"
+					id: "4D4E3F997A2958B4"
+					table_id: 1158944490518526509L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "43971AD280BB10FF"
+					table_id: 8420886361333995035L
+					type: "random"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "5B42A5EBBB4B8E6F"
+				item: "fluxnetworks:basic_flux_storage"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6D51A433DC621022"]
+			id: "4B325B97BFC91D2E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6BEA11C8D6248325"
+				table_id: 8420886361333995035L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "2E6AE5CEF5BDDA57"
+				item: "fluxnetworks:flux_plug"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6D51A433DC621022"]
+			id: "58862071AA6A656F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21E78A23CC85E7A6"
+				table_id: 8420886361333995035L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "17DF403A5D109A7E"
+				item: "fluxnetworks:flux_point"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			id: "6D51A433DC621022"
+			rewards: [{
+				id: "54B87D193994695A"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "5988A14166A0421E"
+				item: "fluxnetworks:flux_block"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["48D066173D712B7E"]
+			description: ["通量网络的基础合成物"]
+			id: "0957FD84E79F36C3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "77C72BD1EE4ECF38"
+				table_id: 8420886361333995035L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "62B0258F5E4987C8"
+				item: "fluxnetworks:flux_core"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【联合基地资料室】这份手册可以单独领取。先按自己的物资与兴趣选择研究方向，再沿章内路线组织生产。"
+				"档案开放不代表作战许可已经批准。难度限制与设备使用条件仍需按各自条例执行。"
+			]
+			hide_text_until_complete: false
+			icon: "minecraft:book"
+			id: "266FAE65817956DB"
+			optional: true
+			rewards: [{
+				id: "212B745EF2C57269"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "057BAC1EDE4E16E1"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "通量网络 · 接收档案"
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			icon: "alexscaves:scarlet_neodymium_ingot"
+			id: "1963944196280B59"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "561D25234BCF533A"
+					table_id: 8776799107351546644L
+					type: "all_table"
+				}
+				{
+					id: "1BF79B2A2CDC1743"
+					item: "kubejs:pallet_scarlet_neodymium_block"
+					type: "item"
+				}
+				{
+					id: "36E90B5D940AB736"
+					item: "kubejs:pallet_azure_neodymium_block"
+					type: "item"
+				}
+			]
+			subtitle: "你为何不用红钕合金来制作通量呢"
+			tasks: [
+				{
+					id: "04ACAEFA3803D796"
+					type: "checkmark"
+				}
+				{
+					id: "007C1B32A1E12535"
+					item: "alexscaves:block_of_azure_neodymium"
+					type: "item"
+				}
+				{
+					id: "1F224FAEDCA4361C"
+					item: "alexscaves:block_of_scarlet_neodymium"
+					type: "item"
+				}
+			]
+			title: "默认配方不是唯一解"
+			x: 2.5d
+			y: 1.0d
+		}
+	]
+	title: "通量网络"
+}

@@ -1,0 +1,13 @@
+{
+	id: "6A11CE0100000004"
+	loot_size: 1
+	order_index: 19
+	rewards: [
+		{ count: 3, item: "minecraft:redstone" }
+		{ count: 2, item: "mekanism:raw_osmium" }
+		{ count: 3, item: "minecraft:coal" }
+		{ count: 2, item: "minecraft:copper_ingot" }
+		{ item: "minecraft:iron_ingot" }
+	]
+	title: "通用机械基础原料"
+}

@@ -1,0 +1,14 @@
+{
+	id: "6A11CE0100000001"
+	loot_size: 1
+	order_index: 16
+	rewards: [
+		{ count: 2, item: "minecraft:cooked_cod" }
+		{ count: 2, item: "minecraft:bread" }
+		{ count: 3, item: "minecraft:baked_potato" }
+		{ count: 6, item: "minecraft:torch" }
+		{ item: "majruszsdifficulty:bandage" }
+		{ item: "supplementaries:soap" }
+	]
+	title: "前线消耗品"
+}

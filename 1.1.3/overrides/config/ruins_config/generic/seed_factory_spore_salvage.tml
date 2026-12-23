@@ -1,0 +1,246 @@
+
+# Created by Ruins mod Ingame Parser
+# authoring Player: nick_1cewood
+
+# TEMPLATE PARAMETER SETTINGS:
+#
+# criterion expression specifying mod ids required to load template
+# may include plus (AND), minus (AND NOT), comma (OR), and parentheses
+# all required mods listed must be present; no prohibited mods can be
+requiredMods=
+#
+# likelihood this template will be chosen relative to all others
+# e.g., a weight=6 template is chosen 3X as often as one with weight=2
+weight=2.3
+#
+# list of dimensions in which this template may spawn, even if generic
+# one or more dimension names, separated by commas (blank = all)
+dimensionsToSpawnIn=udsd_sporefield
+#
+# list of other biomes in which this template may spawn
+# biome corresponding to directory is always assumed, listed or not
+# generic templates should leave this list empty
+biomesToSpawnIn=
+#
+# criterion expression specifying types of biome where template spawns
+# this is in addition to those explicitly listed as biomesToSpawnIn
+# generic templates should leave this list empty
+biomeTypesToSpawnIn=
+#
+# list of biomes in which this template may not spawn
+# takes precedence over biomeTypesToSpawnIn, but NOT biomesToSpawnIn
+# should be empty if biomeTypesToSpawnIn is empty
+biomesToNotSpawnIn=deep_frozen_ocean,deep_ocean,ocean,warm_ocean,lukewarm_ocean,deep_lukewarm_ocean,cold_ocean,deep_cold_ocean,frozen_ocean,alexscaves:abyssal_chasm
+#
+# depth template is pushed down into the surface when built
+# offset is min/max range of random additional bury depth
+embed_into_distance=1
+random_height_offset=0,0
+#
+# whitelist/blacklist of block states on which template may be built
+# specify one, not both; leave the other empty (both empty = allow all)
+# CAUTION: THE DEFAULTS ONLY APPLY TO NON-FLOWING LAVA AND WATER VARIANTS)
+acceptable_target_blocks=
+unacceptable_target_blocks={Name:"minecraft:water",Properties:{level:"0"}},{Name:"minecraft:lava",Properties:{level:"0"}}
+#
+# size of template (#layers, #rows per layer, #blocks per row)
+dimensions=7,10,7
+#
+# max number of missing blocks allowed in surface beneath template
+allowable_overhang=9999
+#
+# depth/height limit affected by terrain leveling
+# also maximum bumpiness tolerated in surface beneath template
+max_leveling=32
+#
+# padding applied to all sides of template horizontal footprint
+# expands area affected by terrain leveling (-1 = no leveling)
+leveling_buffer=-1
+#
+# do not rotate template randomly when built (1 = no rotation)
+preventRotation=0
+#
+# treat water/lava blocks as air and protect them from rule0 (1 = yes)
+preserve_water=0
+preserve_lava=0
+#
+# minimum distance this template must have from instances of itself
+uniqueMinDistance=512
+#
+# min/max distances this template can be from world spawn (0 = no limit)
+# only applies to overworld--i.e., dimension 0
+spawnMinDistance=64
+spawnMaxDistance=0
+#
+# other template built nearby whenever this one is
+# syntax: <name>;<relativeX>;<maxYdifference>;<relativeZ>[;<chance>]
+# may be used more than once to specify multiple neighbors
+adjoining_template=
+
+rule1={Name:"minecraft:smooth_stone"}
+rule2={Name:"spore:growths_small",Properties:{waterlogged:"false"}}
+rule3={Name:"alexscaves:hazmat_block",Properties:{axis:"y"}}
+rule4={Name:"spore:gastric_biomass_block"}
+rule5={Name:"spore:sicken_biomass_block"}
+rule6={Name:"spore:calcified_biomass_block"}
+rule7={Name:"create:copper_casing"}
+rule8={Name:"create:encased_fluid_pipe",Properties:{down:"false",east:"true",north:"false",south:"true",up:"true",west:"false"},Ruins:{entity:{east:{},south:{},up:{}}}}
+rule9={Name:"create:encased_fluid_pipe",Properties:{down:"false",east:"true",north:"true",south:"true",up:"false",west:"false"},Ruins:{entity:{east:{},north:{},south:{}}}}
+rule10={Name:"create:encased_fluid_pipe",Properties:{down:"false",east:"true",north:"true",south:"false",up:"true",west:"false"},Ruins:{entity:{east:{},north:{},up:{}}}}
+rule11={Name:"create:encased_fluid_pipe",Properties:{down:"false",east:"true",north:"false",south:"true",up:"true",west:"true"},Ruins:{entity:{east:{},south:{},up:{},west:{}}}}
+rule12={Name:"create:encased_fluid_pipe",Properties:{down:"false",east:"true",north:"true",south:"true",up:"false",west:"true"},Ruins:{entity:{east:{},north:{},south:{},west:{}}}}
+rule13={Name:"create:encased_fluid_pipe",Properties:{down:"false",east:"true",north:"true",south:"false",up:"true",west:"true"},Ruins:{entity:{east:{},north:{},up:{},west:{}}}}
+rule14={Name:"spore:blomfung",Properties:{hanging:"false",waterlogged:"false"}}
+rule15={Name:"create:encased_fluid_pipe",Properties:{down:"false",east:"false",north:"false",south:"false",up:"true",west:"true"},Ruins:{entity:{up:{},west:{}}}}
+rule16={Name:"create:mechanical_pump",Properties:{facing:"east",waterlogged:"false"},Ruins:{entity:{Speed:0.0f,east:{},west:{}}}}
+rule17={Name:"spore:bloomfung2",Properties:{hanging:"false",persistent:"true",waterlogged:"false"}}
+rule18={Name:"create:fluid_tank",Properties:{bottom:"true",shape:"plain",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:1b,Whistles:0},Height:4,LastKnownPos:{X:-2012,Y:94,Z:2627},Luminosity:0,Size:3,TankContent:{Amount:288000,FluidName:"createaddition:seed_oil"},Window:1b}}}
+rule19={Name:"create:fluid_tank",Properties:{bottom:"true",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2012,Y:94,Z:2628},Luminosity:0}}}
+rule20={Name:"create:fluid_tank",Properties:{bottom:"true",shape:"plain",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2012,Y:94,Z:2629},Luminosity:0}}}
+rule21={Name:"create:fluid_tank",Properties:{bottom:"true",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:1b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2011,Y:94,Z:2627},Luminosity:0}}}
+rule22={Name:"create:fluid_tank",Properties:{bottom:"true",shape:"plain",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2011,Y:94,Z:2628},Luminosity:0}}}
+rule23={Name:"create:fluid_tank",Properties:{bottom:"true",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2011,Y:94,Z:2629},Luminosity:0}}}
+rule24={Name:"create:fluid_tank",Properties:{bottom:"true",shape:"plain",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2010,Y:94,Z:2627},Luminosity:0}}}
+rule25={Name:"create:fluid_tank",Properties:{bottom:"true",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2010,Y:94,Z:2628},Luminosity:0}}}
+rule26={Name:"create:fluid_tank",Properties:{bottom:"true",shape:"plain",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2010,Y:94,Z:2629},Luminosity:0}}}
+rule27={Name:"create:gearbox",Properties:{axis:"z"},Ruins:{entity:{Speed:0.0f}}}
+rule28={Name:"minecraft:spawner",Ruins:{entity:{Limit:0,Delay:0s,MaxNearbyEntities:5s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:32s,SpawnCount:5s,SpawnData:{entity:{id:"spore:inf_villager"}},SpawnPotentials:[],SpawnRange:4s}}}
+rule29={Name:"create:basin",Properties:{facing:"down"},Ruins:{entity:{DisabledSpoutput:[],Filter:{Count:1b,id:"minecraft:air"},FilterAmount:64,FluidOverflow:[],InputItems:{Items:[{Count:64b,Slot:0,id:"minecraft:wheat_seeds"}],Size:9},InputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],OutputItems:{Items:[],Size:9},OutputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],Overflow:[],UpTo:1b}}}
+rule30={Name:"create:andesite_encased_shaft",Properties:{axis:"x"},Ruins:{entity:{Speed:0.0f}}}
+rule31={Name:"create:basin",Properties:{facing:"down"},Ruins:{entity:{DisabledSpoutput:[],Filter:{Count:1b,id:"minecraft:air"},FilterAmount:64,FluidOverflow:[],InputItems:{Items:[{Count:17b,Slot:0,id:"immersiveengineering:seed"}],Size:9},InputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],OutputItems:{Items:[],Size:9},OutputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],Overflow:[],UpTo:1b}}}
+rule32={Name:"create:basin",Properties:{facing:"down"},Ruins:{entity:{DisabledSpoutput:[],Filter:{Count:1b,id:"minecraft:air"},FilterAmount:64,FluidOverflow:[],InputItems:{Items:[{Count:18b,Slot:0,id:"minecraft:melon_seeds"}],Size:9},InputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],OutputItems:{Items:[],Size:9},OutputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],Overflow:[],UpTo:1b}}}
+rule33={Name:"create:basin",Properties:{facing:"down"},Ruins:{entity:{DisabledSpoutput:[],Filter:{Count:1b,id:"minecraft:air"},FilterAmount:64,FluidOverflow:[],InputItems:{Items:[{Count:48b,Slot:0,id:"supplementaries:flax_seeds"}],Size:9},InputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],OutputItems:{Items:[],Size:9},OutputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],Overflow:[],UpTo:1b}}}
+rule34={Name:"create:basin",Properties:{facing:"down"},Ruins:{entity:{DisabledSpoutput:[],Filter:{Count:1b,id:"minecraft:air",tag:{}},FilterAmount:64,FluidOverflow:[],InputItems:{Items:[{Count:37b,Slot:0,id:"minecraft:pumpkin_seeds"}],Size:9},InputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],OutputItems:{Items:[],Size:9},OutputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],Overflow:[],UpTo:1b}}}
+rule35={Name:"create:andesite_encased_cogwheel",Properties:{axis:"x",bottom_shaft:"true",top_shaft:"false"},Ruins:{entity:{Speed:0.0f}}}
+rule36={Name:"create:basin",Properties:{facing:"down"},Ruins:{entity:{DisabledSpoutput:[],Filter:{Count:1b,id:"minecraft:air",tag:{}},FilterAmount:64,FluidOverflow:[],InputItems:{Items:[{Count:29b,Slot:0,id:"minecraft:beetroot_seeds"}],Size:9},InputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],OutputItems:{Items:[],Size:9},OutputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],Overflow:[],UpTo:1b}}}
+rule37={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"plain",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:1b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2012,Y:95,Z:2627},Luminosity:0}}}
+rule38={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2012,Y:95,Z:2628},Luminosity:0}}}
+rule39={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"plain",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2012,Y:95,Z:2629},Luminosity:0}}}
+rule40={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2011,Y:95,Z:2627},Luminosity:0}}}
+rule41={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"plain",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2011,Y:95,Z:2628},Luminosity:0}}}
+rule42={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2011,Y:95,Z:2629},Luminosity:0}}}
+rule43={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"plain",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2010,Y:95,Z:2627},Luminosity:0}}}
+rule44={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2010,Y:95,Z:2628},Luminosity:0}}}
+rule45={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"plain",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2010,Y:95,Z:2629},Luminosity:0}}}
+rule46={Name:"spore:bloomfung2",Properties:{hanging:"true",persistent:"true",waterlogged:"false"}}
+rule47={Name:"create:andesite_encased_shaft",Properties:{axis:"y"},Ruins:{entity:{Speed:0.0f}}}
+rule48={Name:"create:brass_funnel",Properties:{extracting:"true",facing:"north",powered:"false",waterlogged:"false"},Ruins:{entity:{Filter:{Count:0b,id:"minecraft:air",tag:{}},FilterAmount:10,TransferCooldown:0,UpTo:1b}}}
+rule49={Name:"create:item_vault",Properties:{axis:"x",large:"false"},Ruins:{entity:{Inventory:{Items:[],Size:20},LastKnownPos:{X:-2015,Y:96,Z:2628},Length:3,Size:1,StorageType:"CombinedInv"}}}
+rule50={Name:"create:brass_funnel",Properties:{extracting:"true",facing:"south",powered:"false",waterlogged:"false"},Ruins:{entity:{Filter:{Count:0b,id:"minecraft:air",tag:{}},FilterAmount:10,TransferCooldown:0,UpTo:1b}}}
+rule51={Name:"create:item_vault",Properties:{axis:"x",large:"false"},Ruins:{entity:{Controller:{X:-2015,Y:96,Z:2628},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2014,Y:96,Z:2628},StorageType:"CombinedInv"}}}
+rule52={Name:"create:item_vault",Properties:{axis:"x",large:"false"},Ruins:{entity:{Controller:{X:-2015,Y:96,Z:2628},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2013,Y:96,Z:2628},StorageType:"CombinedInv"}}}
+rule53={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"plain",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:1b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2012,Y:96,Z:2627},Luminosity:0}}}
+rule54={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2012,Y:96,Z:2628},Luminosity:0}}}
+rule55={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"plain",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2012,Y:96,Z:2629},Luminosity:0}}}
+rule56={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2011,Y:96,Z:2627},Luminosity:0}}}
+rule57={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"plain",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2011,Y:96,Z:2628},Luminosity:0}}}
+rule58={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2011,Y:96,Z:2629},Luminosity:0}}}
+rule59={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"plain",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2010,Y:96,Z:2627},Luminosity:0}}}
+rule60={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2010,Y:96,Z:2628},Luminosity:0}}}
+rule61={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"plain",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2010,Y:96,Z:2629},Luminosity:0}}}
+rule62={Name:"spore:bloomfung2",Properties:{hanging:"true",persistent:"false",waterlogged:"false"}}
+rule63={Name:"create:gearbox",Properties:{axis:"y"},Ruins:{entity:{Speed:0.0f}}}
+rule64={Name:"create:gearbox",Properties:{axis:"x"},Ruins:{entity:{Speed:0.0f}}}
+rule65={Name:"create:mechanical_press",Properties:{facing:"east"},Ruins:{entity:{Finished:0b,Mode:0,NeedsUpdate:0b,Running:0b,Speed:0.0f,Ticks:0}}}
+rule66={Name:"create:mechanical_press",Properties:{facing:"west"},Ruins:{entity:{Finished:0b,Mode:0,NeedsUpdate:0b,Running:0b,Speed:0.0f,Ticks:0}}}
+rule67={Name:"create:packager",Properties:{facing:"up",linked:"false",powered:"false"},Ruins:{entity:{Active:0b,AnimationInward:0b,AnimationTicks:0,ComputerAddress:"",HasAttachedComputer:0b,HasComputerAddress:0b,HeldBox:{Count:0b,id:"minecraft:air"},InsertedBox:{Count:1b,id:"minecraft:air",tag:{}},QueuedExitingPackages:[],SignAddress:""}}}
+rule68={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"plain",top:"true"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:1b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2012,Y:97,Z:2627},Luminosity:0}}}
+rule69={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"true"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2012,Y:97,Z:2628},Luminosity:0}}}
+rule70={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"plain",top:"true"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2012,Y:97,Z:2629},Luminosity:0}}}
+rule71={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"true"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2011,Y:97,Z:2627},Luminosity:0}}}
+rule72={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"plain",top:"true"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2011,Y:97,Z:2628},Luminosity:0}}}
+rule73={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"true"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2011,Y:97,Z:2629},Luminosity:0}}}
+rule74={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"plain",top:"true"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2010,Y:97,Z:2627},Luminosity:0}}}
+rule75={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"true"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2010,Y:97,Z:2628},Luminosity:0}}}
+rule76={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"plain",top:"true"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:-2012,Y:94,Z:2627},LastKnownPos:{X:-2010,Y:97,Z:2629},Luminosity:0}}}
+rule77={Name:"spore:hanging_fungal_stem",Properties:{waterlogged:"false"}}
+rule78={Name:"alexscaves:hazmat_block",Properties:{axis:"z"}}
+rule79={Name:"alexscaves:hazmat_block",Properties:{axis:"x"}}
+rule80={Name:"minecraft:spawner",Ruins:{entity:{Limit:0,Delay:191s,MaxNearbyEntities:5s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:32s,SpawnCount:5s,SpawnData:{entity:{id:"spore:inf_diseased_villager"}},SpawnPotentials:[],SpawnRange:4s}}}
+rule81={Name:"create:package_frogport",Ruins:{entity:{AcceptsPackages:0b,AddressFilter:"",HasAttachedComputer:0b,Inventory:{Items:[],Size:18},PlacedYaw:0.0f}}}
+rule82={Name:"alexscaves:hazmat_warning_block",Properties:{axis:"y"}}
+rule83={Name:"minecraft:barrel",Properties:{facing:"up",open:"false"},Ruins:{entity:{Items:[{Count:6b,Slot:0b,id:"minecraft:coal"},{Count:9b,Slot:4b,id:"minecraft:iron_nugget"},{Count:4b,Slot:8b,id:"minecraft:redstone"},{Count:2b,Slot:12b,id:"minecraft:string"}]}}}
+layer
+1,1,1,1,1,1,1
+1,1,1,1,1,1,1
+1,1,1,1,1,1,1
+1,1,1,1,1,1,1
+1,1,1,1,1,1,1
+1,1,1,1,1,1,1
+1,1,1,1,1,1,1
+1,1,1,1,1,1,1
+1,1,1,1,1,1,1
+1,1,1,1,1,1,1
+endlayer
+layer
+2,2,0,2,2,2,2
+2,3,4,5,4,3,0
+0,5,7,7,7,6,2
+2,4,10,9,8,6,2
+2,4,13,12,11,4,0
+0,5,15,16,15,6,14
+2,4,20,19,18,17,17
+17,2,23,22,21,2,2
+0,4,26,25,24,4,2
+17,3,0,17,17,3,2
+endlayer
+layer
+0,0,0,0,0,0,0
+0,3,2,2,17,3,0
+0,2,7,27,7,17,0
+0,2,31,30,29,83,0
+0,0,33,30,32,2,0
+0,2,36,35,34,4,0
+0,2,39,38,37,0,0
+0,0,42,41,40,4,0
+0,2,45,44,43,6,0
+0,3,0,0,0,3,0
+endlayer
+layer
+0,0,0,0,0,0,0
+0,3,5,46,0,3,0
+0,46,7,47,7,0,0
+0,0,50,49,48,46,0
+0,0,50,51,48,0,0
+0,46,50,52,48,2,0
+0,46,55,54,53,0,0
+0,0,58,57,56,2,0
+0,4,61,60,59,4,0
+0,3,62,0,0,3,0
+endlayer
+layer
+0,0,0,0,0,0,0
+0,3,4,4,4,3,0
+0,4,63,64,63,4,0
+0,4,65,7,65,4,0
+0,46,66,7,65,46,0
+0,5,66,67,66,46,0
+0,4,70,69,68,6,0
+0,5,73,72,71,6,0
+0,5,76,75,74,4,0
+0,3,77,46,46,3,0
+endlayer
+layer
+0,0,0,0,0,0,0
+0,3,78,78,78,3,0
+0,79,80,5,5,79,0
+0,79,6,6,0,79,0
+0,79,0,5,5,79,0
+0,79,0,81,0,79,0
+0,79,5,0,0,79,0
+0,79,0,0,5,79,0
+0,79,6,5,6,79,0
+0,3,78,78,78,3,0
+endlayer
+layer
+0,0,0,0,0,0,0
+0,82,0,2,2,82,0
+0,0,0,0,0,0,0
+0,2,0,2,0,2,0
+0,0,0,0,2,0,0
+0,0,0,0,0,2,0
+0,0,2,0,0,2,0
+0,2,0,0,2,0,0
+0,0,0,0,2,0,0
+0,82,2,0,0,82,0
+endlayer

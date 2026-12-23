@@ -1,0 +1,23 @@
+SBW 载具植被撞击破坏配置（1.20.1 / SBW 0.8.9）
+
+生效内容：
+- 树叶、红蘑菇、棕色蘑菇：归入 soft_collision（柔软方块）。
+- 原木/木头（包含去皮变种）、巨型蘑菇块和蘑菇柄：归入 normal_collision（普通方块）。
+- 原木从 hard_collision 移除，避免必须开启“坚硬方块破坏”才能撞树。
+- 木板、玻璃和冰仍保持 hard_collision，默认不会被载具撞坏。
+
+主开关：
+config/defaultconfigs/superbwarfare-server.toml 中：
+  [vehicle.collision]
+  collision_destroy_soft_blocks = true
+  collision_destroy_normal_blocks = true
+  collision_destroy_hard_blocks = false
+  collision_destroy_blocks_beastly = false
+
+方块列表：
+- data/superbwarfare/tags/blocks/soft_collision.json
+- data/superbwarfare/tags/blocks/normal_collision.json
+- data/superbwarfare/tags/blocks/hard_collision.json
+
+修改 JSON 后，重启游戏/服务器，或在世界内执行 /reload。
+已存在的存档会使用 saves/<存档>/serverconfig/superbwarfare-server.toml；若该文件存在，也要保持上述两个开关为 true。

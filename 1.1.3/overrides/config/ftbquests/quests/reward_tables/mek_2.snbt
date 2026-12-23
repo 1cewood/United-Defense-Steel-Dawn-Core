@@ -1,0 +1,12 @@
+{
+	id: "0DD01703E7D9616F"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{ count: 2, item: "minecraft:iron_ingot" }
+		{ count: 3, item: "minecraft:redstone" }
+		{ count: 2, item: "minecraft:coal" }
+		{ count: 5, item: "immersiveengineering:ingot_silver" }
+	]
+	title: "合金工坊原料"
+}

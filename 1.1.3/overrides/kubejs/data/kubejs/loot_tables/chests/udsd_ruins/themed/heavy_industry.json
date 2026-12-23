@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "minecraft:chests/ancient_city"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "udsd_sporefield:udsd_sporefield"
+          }
+        },
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.04
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:armored_hall_48_token",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:oil_refinery_plant_token",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:diesel_generator_plant_token",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:ie_ore_plant_full_token",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:arc_steel_plant_token",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

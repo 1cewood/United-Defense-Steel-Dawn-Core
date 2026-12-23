@@ -1,0 +1,8 @@
+{
+	chapter_groups: [
+		{ id: "76C0695A2A955845", title: "普通防区" }
+		{ id: "16ABF279A264D88A", title: "专家防区" }
+		{ id: "2AF23576FE725D53", title: "大师防区" }
+		{ id: "2C1B69DFBD56CDDD", title: "模组教程与引导" }
+	]
+}

@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "minecraft:chests/abandoned_mineshaft"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "udsd_sporefield:udsd_sporefield"
+          }
+        },
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.02
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:thermoelectric_plant_token",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:gas_turbine_plant_token",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:diesel_generator_plant_token",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:turbine_power_center_token",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:arc_steel_plant_token",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

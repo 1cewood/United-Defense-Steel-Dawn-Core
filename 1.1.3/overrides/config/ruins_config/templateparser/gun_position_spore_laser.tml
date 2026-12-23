@@ -1,0 +1,148 @@
+
+# Created by Ruins mod Ingame Parser
+# authoring Player: nick_1cewood
+
+# TEMPLATE PARAMETER SETTINGS:
+#
+# criterion expression specifying mod ids required to load template
+# may include plus (AND), minus (AND NOT), comma (OR), and parentheses
+# all required mods listed must be present; no prohibited mods can be
+requiredMods=
+#
+# likelihood this template will be chosen relative to all others
+# e.g., a weight=6 template is chosen 3X as often as one with weight=2
+weight=2.140
+#
+# list of dimensions in which this template may spawn, even if generic
+# one or more dimension names, separated by commas (blank = all)
+dimensionsToSpawnIn=udsd_sporefield
+#
+# list of other biomes in which this template may spawn
+# biome corresponding to directory is always assumed, listed or not
+# generic templates should leave this list empty
+biomesToSpawnIn=
+#
+# criterion expression specifying types of biome where template spawns
+# this is in addition to those explicitly listed as biomesToSpawnIn
+# generic templates should leave this list empty
+biomeTypesToSpawnIn=
+#
+# list of biomes in which this template may not spawn
+# takes precedence over biomeTypesToSpawnIn, but NOT biomesToSpawnIn
+# should be empty if biomeTypesToSpawnIn is empty
+biomesToNotSpawnIn=deep_frozen_ocean,deep_ocean,ocean,warm_ocean,lukewarm_ocean,deep_lukewarm_ocean,cold_ocean,deep_cold_ocean,frozen_ocean,alexscaves:abyssal_chasm
+#
+# depth template is pushed down into the surface when built
+# offset is min/max range of random additional bury depth
+embed_into_distance=1
+random_height_offset=0,0
+#
+# whitelist/blacklist of block states on which template may be built
+# specify one, not both; leave the other empty (both empty = allow all)
+# CAUTION: THE DEFAULTS ONLY APPLY TO NON-FLOWING LAVA AND WATER VARIANTS)
+acceptable_target_blocks=
+unacceptable_target_blocks={Name:"minecraft:water",Properties:{level:"0"}},{Name:"minecraft:lava",Properties:{level:"0"}}
+#
+# size of template (#layers, #rows per layer, #blocks per row)
+dimensions=4,7,7
+#
+# max number of missing blocks allowed in surface beneath template
+allowable_overhang=9999
+#
+# depth/height limit affected by terrain leveling
+# also maximum bumpiness tolerated in surface beneath template
+max_leveling=2
+#
+# padding applied to all sides of template horizontal footprint
+# expands area affected by terrain leveling (-1 = no leveling)
+leveling_buffer=-1
+#
+# do not rotate template randomly when built (1 = no rotation)
+preventRotation=0
+#
+# treat water/lava blocks as air and protect them from rule0 (1 = yes)
+preserve_water=0
+preserve_lava=0
+#
+# minimum distance this template must have from instances of itself
+uniqueMinDistance=256
+#
+# min/max distances this template can be from world spawn (0 = no limit)
+# only applies to overworld--i.e., dimension 0
+spawnMinDistance=64
+spawnMaxDistance=0
+#
+# other template built nearby whenever this one is
+# syntax: <name>;<relativeX>;<maxYdifference>;<relativeZ>[;<chance>]
+# may be used more than once to specify multiple neighbors
+adjoining_template=
+
+rule1={Name:"minecraft:grass_block",Properties:{snowy:"false"}}
+rule2={Name:"minecraft:dirt"}
+rule3={Name:"minecraft:mycelium",Properties:{snowy:"false"}}
+rule4={Name:"spore:growths_small",Properties:{waterlogged:"false"}}
+rule5={Name:"superbwarfare:barbed_wire",Properties:{facing:"west",waterlogged:"false"}}
+rule6={Name:"create_tank_defenses:sandbag",Properties:{facing:"west"}}
+rule7={Name:"create_tank_defenses:sandbag",Properties:{facing:"south"}}
+rule8={Name:"superbwarfare:barbed_wire",Properties:{facing:"south",waterlogged:"false"}}
+rule9={Name:"create_tank_defenses:sandbag",Properties:{facing:"north"}}
+rule10={Name:"create:white_seat",Properties:{waterlogged:"false"}}
+rule11={Name:"superbwarfare:barbed_wire",Properties:{facing:"north",waterlogged:"false"}}
+rule12={Name:"minecraft:lever",Properties:{face:"wall",facing:"west",powered:"false"}}
+rule13={Name:"createbigcannons:cannon_mount",Properties:{assembly_powered:"false",facing:"east",fire_powered:"true",vertical_direction:"down"},Ruins:{entity:{CannonPitch:0.0f,CannonYaw:270.0f,PitchInterface:{Speed:0.0f},Running:0b,Speed:0.0f,YawInterface:{Speed:0.0f}}}}
+rule14={Name:"minecraft:barrel",Properties:{facing:"up",open:"false"},Ruins:{entity:{Items:[{Count:2b,Slot:2b,id:"superbwarfare:rifle_ammo_box"},{Count:1b,Slot:3b,id:"superbwarfare:handgun_ammo_box"},{Count:1b,Slot:5b,id:"superbwarfare:sniper_ammo_box"},{Count:1b,Slot:0b,id:"createbigcannons:autocannon_ammo_container",tag:{}},{Count:1b,Slot:1b,id:"createbigcannons:recoil_spring"},{Count:64b,Slot:4b,id:"createbigcannons:empty_machine_gun_round"},{Count:2b,Slot:6b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:50b,Slot:8b,id:"createbigcannons:empty_machine_gun_round"},{Count:64b,Slot:11b,id:"createbigcannons:empty_autocannon_cartridge"},{Count:1b,Slot:12b,id:"create:wrench"},{Count:1b,Slot:14b,id:"createbigcannons:recoil_spring"},{Count:42b,Slot:16b,id:"createbigcannons:empty_autocannon_cartridge"},{Count:64b,Slot:19b,id:"createbigcannons:empty_machine_gun_round"},{Count:64b,Slot:22b,id:"createbigcannons:empty_autocannon_cartridge"},{Count:1b,Slot:24b,id:"createbigcannons:autocannon_ammo_container",tag:{}},{Count:64b,Slot:26b,id:"createbigcannons:machine_gun_round",tag:{}}]}}}
+rule15={Name:"create_tank_defenses:sandbag",Properties:{facing:"east"}}
+rule16={Name:"minecraft:lever",Properties:{face:"wall",facing:"east",powered:"true"}}
+rule17={Name:"spore:remains"}
+rule18={Name:"superbwarfare:barbed_wire",Properties:{facing:"east",waterlogged:"false"}}
+rule19={Name:"spore:blomfung",Properties:{hanging:"false",waterlogged:"false"}}
+rule20={Name:"spore:bloomfung2",Properties:{hanging:"false",persistent:"true",waterlogged:"false"}}
+rule21={Name:"spore:wall_growths",Properties:{facing:"east",waterlogged:"false"}}
+rule22={Name:"createbigcannons:steel_autocannon_breech",Properties:{facing:"east",handle:"true",waterlogged:"false"},Ruins:{entity:{AnimateTicks:5,Connections:["east"],ContainedStack:{Count:4b,id:"minecraft:air",tag:{}},Cooldown:0,Facing:"east",FiringRate:15,Welds:[]}}}
+rule23={Name:"createbigcannons:steel_autocannon_recoil_spring",Properties:{facing:"east",waterlogged:"false"},Ruins:{entity:{AnimateTicks:5,Connections:["west","east"],ContainedStack:{Count:4b,id:"minecraft:air",tag:{}},Facing:"east",RenderedBlocks:[],Welds:[]}}}
+rule24={Name:"createbigcannons:steel_autocannon_barrel",Properties:{assembled:"false",end:"nothing",facing:"east",waterlogged:"false"},Ruins:{entity:{Connections:["west","east"],ContainedStack:{Count:4b,id:"minecraft:air",tag:{}},Facing:"east",Welds:[]}}}
+rule25={Name:"createbigcannons:steel_autocannon_barrel",Properties:{assembled:"false",end:"nothing",facing:"east",waterlogged:"false"},Ruins:{entity:{Connections:["west"],ContainedStack:{Count:1b,id:"minecraft:air",tag:{}},Facing:"east",Welds:[]}}}
+rule26={Name:"minecraft:spawner",Ruins:{entity:{Limit:0,Delay:0s,MaxNearbyEntities:5s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:32s,SpawnCount:5s,SpawnData:{entity:{id:"spore:inf_pillager"}},SpawnPotentials:[],SpawnRange:4s}}}
+rule27={Name:"minecraft:spawner",Ruins:{entity:{Limit:0,Delay:0s,MaxNearbyEntities:5s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:32s,SpawnCount:5s,SpawnData:{entity:{id:"spore:inf_vindicator"}},SpawnPotentials:[],SpawnRange:4s}}}
+rule28={Name:"superbwarfare:container",Properties:{facing:"south",opened:"false"},Ruins:{entity:{EntityType:"superbwarfare:laser_tower",ForgeCaps:{},Tick:0}}}
+
+layer
+0,0,0,0,0,0,0
+0,0,0,0,0,0,0
+0,0,0,0,0,0,0
+0,0,0,0,0,0,0
+0,0,0,0,0,0,0
+0,0,0,0,0,0,0
+0,0,0,0,0,0,0
+endlayer
+
+layer
+8,7,6,6,6,5,4
+8,7,6,10,9,9,0
+7,6,4,12,0,9,11
+15,14,0,13,0,9,9
+15,17,0,16,0,15,9
+18,15,19,17,15,15,18
+0,18,15,15,18,18,0
+endlayer
+
+layer
+0,0,7,7,7,0,0
+0,4,7,27,19,6,0
+20,15,0,0,0,6,0
+7,21,0,28,0,19,6
+9,26,0,0,0,6,19
+0,9,0,0,0,6,0
+0,0,9,0,0,0,0
+endlayer
+
+layer
+0,0,0,4,0,0,0
+0,0,4,0,0,0,0
+0,0,0,22,0,0,0
+0,0,0,23,0,0,0
+20,0,0,24,0,19,0
+0,0,0,25,0,0,0
+0,0,0,0,0,0,0
+endlayer
+

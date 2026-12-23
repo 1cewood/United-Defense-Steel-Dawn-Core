@@ -1,0 +1,1721 @@
+{
+	id: "1B7628D1E34C819D"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			item: {
+				Count: 1
+				id: "minecraft:red_shulker_box"
+				tag: {
+					BlockEntityTag: {
+						Items: [
+							{
+								Count: 1b
+								Slot: 0b
+								id: "kubejs:settlement_scanner"
+							}
+							{
+								Count: 1b
+								Slot: 1b
+								id: "superbwarfare:hunting_rifle"
+								tag: {
+									Attachments: { }
+									GeckoLibID: 7L
+									GunData: {
+										Ammo: 1
+										UUID: [I;
+											857258541
+											1860454806
+											-1167888127
+											-2079725304
+										]
+									}
+									Perks: { }
+								}
+							}
+							{
+								Count: 3b
+								Slot: 2b
+								id: "superbwarfare:sniper_ammo_box"
+							}
+							{
+								Count: 1b
+								Slot: 3b
+								id: "dragonrise_reforge:aljin_helmet"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 4b
+								id: "dragonrise_reforge:gorka3"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 5b
+								id: "dragonrise_reforge:gorka3_leggings"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 6b
+								id: "alexscaves:hazmat_boots"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 16b
+								Slot: 7b
+								id: "create:builders_tea"
+							}
+							{
+								Count: 8b
+								Slot: 8b
+								id: "spore:milky_sack"
+							}
+							{
+								Count: 1b
+								Slot: 9b
+								id: "mffs:projector"
+							}
+							{
+								Count: 1b
+								Slot: 10b
+								id: "mffs:coercion_deriver"
+							}
+							{
+								Count: 1b
+								Slot: 11b
+								id: "mekanismgenerators:advanced_solar_generator"
+							}
+							{
+								Count: 1b
+								Slot: 12b
+								id: "superbwarfare:military_shovel"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 13b
+								id: "mekanismtools:gold_paxel"
+								tag: {
+									Damage: 0
+									Enchantments: [
+										{
+											id: "minecraft:mending"
+											lvl: 1s
+										}
+										{
+											id: "minecraft:unbreaking"
+											lvl: 3s
+										}
+										{
+											id: "minecraft:efficiency"
+											lvl: 5s
+										}
+									]
+									RepairCost: 7
+								}
+							}
+							{
+								Count: 16b
+								Slot: 14b
+								id: "majruszsdifficulty:bandage"
+							}
+							{
+								Count: 64b
+								Slot: 15b
+								id: "immersiveengineering:razor_wire"
+							}
+							{
+								Count: 64b
+								Slot: 16b
+								id: "immersiveengineering:razor_wire"
+							}
+							{
+								Count: 1b
+								Slot: 17b
+								id: "immersiveengineering:wirecutter"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 18b
+								id: "kubejs:tactical_foundation_generator_cinder_block"
+							}
+							{
+								Count: 1b
+								Slot: 19b
+								id: "kubejs:tactical_foundation_generator_cinder_block"
+							}
+							{
+								Count: 1b
+								Slot: 20b
+								id: "kubejs:tactical_foundation_generator_cinder_block"
+							}
+							{
+								Count: 1b
+								Slot: 21b
+								id: "kubejs:tactical_foundation_generator_cinder_block"
+							}
+							{
+								Count: 1b
+								Slot: 22b
+								id: "kubejs:tactical_foundation_generator_cinder_block"
+							}
+							{
+								Count: 1b
+								Slot: 23b
+								id: "kubejs:tactical_foundation_generator_cinder_block"
+							}
+							{
+								Count: 1b
+								Slot: 24b
+								id: "kubejs:tactical_foundation_generator_cinder_block"
+							}
+							{
+								Count: 1b
+								Slot: 25b
+								id: "kubejs:tactical_foundation_generator_cinder_block"
+							}
+							{
+								Count: 1b
+								Slot: 26b
+								id: "kubejs:tactical_foundation_generator_cinder_block"
+							}
+						]
+						id: "minecraft:shulker_box"
+					}
+					display: {
+						Name: "{\"text\":\"地基加固配给\",\"italic\":false}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:light_blue_shulker_box"
+				tag: {
+					BlockEntityTag: {
+						Items: [
+							{
+								Count: 1b
+								Slot: 0b
+								id: "kubejs:settlement_scanner"
+							}
+							{
+								Count: 1b
+								Slot: 1b
+								id: "superbwarfare:glock_18"
+								tag: {
+									Attachments: { }
+									GeckoLibID: 5L
+									GunData: {
+										Ammo: 17
+										UUID: [I;
+											-67743237
+											1015825111
+											-2098687551
+											-1817515598
+										]
+									}
+									Perks: { }
+								}
+							}
+							{
+								Count: 12b
+								Slot: 2b
+								id: "superbwarfare:handgun_ammo_box"
+							}
+							{
+								Count: 1b
+								Slot: 3b
+								id: "superbwarfare:thermal_imaging_goggles"
+							}
+							{
+								Count: 1b
+								Slot: 4b
+								id: "dragonrise_reforge:cnfast"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 5b
+								id: "dragonrise_reforge:msv_chest"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 6b
+								id: "mekanism:free_runners"
+								tag: {
+									mekData: {
+										EnergyContainers: [{
+											Container: 0b
+											stored: "64000"
+										}]
+									}
+								}
+							}
+							{
+								Count: 32b
+								Slot: 7b
+								id: "minecraft:sweet_berries"
+							}
+							{
+								Count: 8b
+								Slot: 8b
+								id: "spore:milky_sack"
+							}
+							{
+								Count: 1b
+								Slot: 9b
+								id: "kubejs:rapid_autocannon_token"
+							}
+							{
+								Count: 16b
+								Slot: 10b
+								id: "majruszsdifficulty:bandage"
+							}
+							{
+								Count: 1b
+								Slot: 11b
+								id: "dragonrise_reforge:shield"
+							}
+							{
+								Count: 1b
+								Slot: 12b
+								id: "superbwarfare:electric_baton"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 13b
+								id: "ae2:fluix_pickaxe"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 14b
+								id: "ae2:fluix_axe"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 15b
+								id: "ae2:fluix_shovel"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 8b
+								Slot: 16b
+								id: "superbwarfare:claymore_mine"
+							}
+							{
+								Count: 6b
+								Slot: 17b
+								id: "superbwarfare:hand_grenade"
+							}
+							{
+								Count: 1b
+								Slot: 18b
+								id: "dragonrise_reforge:m2"
+								tag: { }
+							}
+							{
+								Count: 64b
+								Slot: 19b
+								id: "superbwarfare:heavy_ammo"
+							}
+							{
+								Count: 64b
+								Slot: 20b
+								id: "superbwarfare:heavy_ammo"
+							}
+							{
+								Count: 64b
+								Slot: 21b
+								id: "superbwarfare:heavy_ammo"
+							}
+							{
+								Count: 8b
+								Slot: 22b
+								id: "superbwarfare:medical_kit"
+							}
+							{
+								Count: 2b
+								Slot: 23b
+								id: "superbwarfare:lunge_mine"
+							}
+							{
+								Count: 1b
+								Slot: 24b
+								id: "superbwarfare:drone"
+							}
+							{
+								Count: 1b
+								Slot: 25b
+								id: "superbwarfare:monitor"
+								tag: { }
+							}
+							{
+								Count: 1b
+								Slot: 26b
+								id: "superbwarfare:parachute"
+								tag: {
+									Damage: 0
+								}
+							}
+						]
+						id: "minecraft:shulker_box"
+					}
+					display: {
+						Name: "{\"text\":\"阵地增强配给\",\"italic\":false}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:orange_shulker_box"
+				tag: {
+					BlockEntityTag: {
+						Items: [
+							{
+								Count: 1b
+								Slot: 0b
+								id: "kubejs:settlement_scanner"
+							}
+							{
+								Count: 1b
+								Slot: 1b
+								id: "superbwarfare:glock_17"
+								tag: {
+									Attachments: { }
+									GeckoLibID: 1L
+									GunData: {
+										Ammo: 17
+										UUID: [I;
+											-2062219126
+											1090800177
+											-1803369165
+											-1370504688
+										]
+									}
+									Perks: { }
+								}
+							}
+							{
+								Count: 6b
+								Slot: 2b
+								id: "superbwarfare:handgun_ammo_box"
+							}
+							{
+								Count: 1b
+								Slot: 3b
+								id: "minecraft:chainmail_helmet"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 4b
+								id: "minecraft:chainmail_chestplate"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 5b
+								id: "minecraft:chainmail_leggings"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 6b
+								id: "minecraft:chainmail_boots"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 24b
+								Slot: 7b
+								id: "minecraft:potato"
+							}
+							{
+								Count: 8b
+								Slot: 8b
+								id: "spore:milky_sack"
+							}
+							{
+								Count: 1b
+								Slot: 9b
+								id: "kubejs:early_create_workshop_token"
+							}
+							{
+								Count: 1b
+								Slot: 10b
+								id: "mekanism:metallurgic_infuser"
+							}
+							{
+								Count: 1b
+								ForgeCaps: {
+									Parent: {
+										Items: [ ]
+										Size: 0
+									}
+								}
+								Slot: 11b
+								id: "immersivepetroleum:projector"
+							}
+							{
+								Count: 1b
+								Slot: 12b
+								id: "ae2:fluix_sword"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 13b
+								id: "mekanismtools:steel_paxel"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 14b
+								id: "constructionwand:infinity_wand"
+								tag: {
+									wand_options: { }
+								}
+							}
+							{
+								Count: 1b
+								Slot: 15b
+								id: "createaddition:tesla_coil"
+							}
+							{
+								Count: 1b
+								Slot: 16b
+								id: "mekanism:basic_energy_cube"
+								tag: {
+									mekData: {
+										EnergyContainers: [{
+											Container: 0b
+											stored: "4000000"
+										}]
+									}
+								}
+							}
+							{
+								Count: 2b
+								Slot: 17b
+								id: "kubejs:unidentified_blueprint_bag_electronics"
+							}
+							{
+								Count: 1b
+								Slot: 18b
+								id: "create:wrench"
+							}
+							{
+								Count: 1b
+								Slot: 19b
+								id: "create:goggles"
+							}
+							{
+								Count: 1b
+								Slot: 20b
+								id: "mekanism:configurator"
+							}
+							{
+								Count: 1b
+								Slot: 21b
+								id: "immersiveengineering:hammer"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 22b
+								id: "immersiveengineering:wirecutter"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 32b
+								Slot: 23b
+								id: "immersiveengineering:razor_wire"
+							}
+							{
+								Count: 64b
+								Slot: 24b
+								id: "alexscaves:cinder_block"
+							}
+							{
+								Count: 64b
+								Slot: 25b
+								id: "alexscaves:cinder_block"
+							}
+							{
+								Count: 2b
+								Slot: 26b
+								id: "kubejs:unidentified_blueprint_bag_vehicle"
+							}
+						]
+						id: "minecraft:shulker_box"
+					}
+					display: {
+						Name: "{\"text\":\"工程增强配给\",\"italic\":false}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:yellow_shulker_box"
+				tag: {
+					BlockEntityTag: {
+						Items: [
+							{
+								Count: 1b
+								Slot: 0b
+								id: "kubejs:settlement_scanner"
+							}
+							{
+								Count: 1b
+								Slot: 1b
+								id: "superbwarfare:homemade_shotgun"
+								tag: {
+									Attachments: { }
+									GeckoLibID: 20L
+									GunData: {
+										Ammo: 2
+										UUID: [I;
+											-1687829583
+											-619623532
+											-1581149884
+											-453557922
+										]
+									}
+									Perks: { }
+								}
+							}
+							{
+								Count: 6b
+								Slot: 2b
+								id: "superbwarfare:shotgun_ammo_box"
+							}
+							{
+								Count: 1b
+								Slot: 3b
+								id: "immersiveengineering:armor_faraday_helmet"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 4b
+								id: "immersiveengineering:armor_faraday_chestplate"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 5b
+								id: "immersiveengineering:armor_faraday_leggings"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 6b
+								id: "immersiveengineering:armor_faraday_boots"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 12b
+								Slot: 7b
+								id: "minecraft:cooked_beef"
+							}
+							{
+								Count: 8b
+								Slot: 8b
+								id: "spore:milky_sack"
+							}
+							{
+								Count: 1b
+								Slot: 9b
+								id: "kubejs:advanced_fortress_token"
+							}
+							{
+								Count: 1b
+								Slot: 10b
+								id: "immersiveengineering:wirecutter"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 11b
+								id: "immersiveengineering:hammer"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 12b
+								id: "ae2:fluix_sword"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 13b
+								id: "ae2:fluix_pickaxe"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 14b
+								id: "ae2:fluix_axe"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 15b
+								id: "ae2:fluix_shovel"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 16b
+								id: "fluxnetworks:flux_controller"
+							}
+							{
+								Count: 1b
+								Slot: 17b
+								id: "fluxnetworks:flux_point"
+							}
+							{
+								Count: 1b
+								Slot: 18b
+								id: "immersivepetroleum:diesel_bucket"
+							}
+							{
+								Count: 1b
+								Slot: 19b
+								id: "immersivepetroleum:diesel_bucket"
+							}
+							{
+								Count: 1b
+								Slot: 20b
+								id: "immersivepetroleum:gasoline_bucket"
+							}
+							{
+								Count: 1b
+								Slot: 21b
+								id: "immersivepetroleum:gasoline_bucket"
+							}
+							{
+								Count: 1b
+								Slot: 22b
+								id: "immersivepetroleum:gas_generator"
+							}
+							{
+								Count: 4b
+								Slot: 23b
+								id: "create:large_water_wheel"
+							}
+							{
+								Count: 1b
+								Slot: 24b
+								id: "createaddition:alternator"
+							}
+							{
+								Count: 1b
+								Slot: 25b
+								id: "mekanismgenerators:bio_generator"
+							}
+							{
+								Count: 1b
+								Slot: 26b
+								id: "fluxnetworks:flux_plug"
+							}
+						]
+						id: "minecraft:shulker_box"
+					}
+					display: {
+						Name: "{\"text\":\"能源增强配给\",\"italic\":false}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:lime_shulker_box"
+				tag: {
+					BlockEntityTag: {
+						Items: [
+							{
+								Count: 1b
+								Slot: 0b
+								id: "kubejs:settlement_scanner"
+							}
+							{
+								Count: 1b
+								Slot: 1b
+								id: "superbwarfare:mp_5"
+								tag: {
+									Attachments: { }
+									GeckoLibID: 1L
+									GunData: {
+										Ammo: 30
+										UUID: [I;
+											-2053314100
+											-311079225
+											-1468691429
+											997857709
+										]
+									}
+									Perks: { }
+								}
+							}
+							{
+								Count: 8b
+								Slot: 2b
+								id: "superbwarfare:handgun_ammo_box"
+							}
+							{
+								Count: 1b
+								Slot: 3b
+								id: "immersiveengineering:armor_steel_helmet"
+								tag: {
+									Damage: 0
+									Enchantments: [
+										{
+											id: "minecraft:unbreaking"
+											lvl: 2s
+										}
+										{
+											id: "minecraft:binding_curse"
+											lvl: 1s
+										}
+									]
+									RepairCost: 3
+								}
+							}
+							{
+								Count: 1b
+								Slot: 4b
+								id: "immersiveengineering:armor_steel_chestplate"
+								tag: {
+									Damage: 0
+									Enchantments: [
+										{
+											id: "minecraft:unbreaking"
+											lvl: 2s
+										}
+										{
+											id: "minecraft:binding_curse"
+											lvl: 1s
+										}
+									]
+									RepairCost: 3
+								}
+							}
+							{
+								Count: 1b
+								Slot: 5b
+								id: "immersiveengineering:armor_steel_leggings"
+								tag: {
+									Damage: 0
+									Enchantments: [
+										{
+											id: "minecraft:unbreaking"
+											lvl: 2s
+										}
+										{
+											id: "minecraft:binding_curse"
+											lvl: 1s
+										}
+									]
+									RepairCost: 3
+								}
+							}
+							{
+								Count: 1b
+								Slot: 6b
+								id: "immersiveengineering:armor_steel_boots"
+								tag: {
+									Damage: 0
+									Enchantments: [
+										{
+											id: "minecraft:unbreaking"
+											lvl: 2s
+										}
+										{
+											id: "minecraft:binding_curse"
+											lvl: 1s
+										}
+									]
+									RepairCost: 3
+								}
+							}
+							{
+								Count: 24b
+								Slot: 7b
+								id: "minecraft:bread"
+							}
+							{
+								Count: 8b
+								Slot: 8b
+								id: "spore:milky_sack"
+							}
+							{
+								Count: 1b
+								Slot: 9b
+								id: "kubejs:rapid_autocannon_token"
+							}
+							{
+								Count: 16b
+								Slot: 10b
+								id: "majruszsdifficulty:bandage"
+							}
+							{
+								Count: 1b
+								Slot: 11b
+								id: "torchmaster:megatorch"
+							}
+							{
+								Count: 1b
+								Slot: 12b
+								id: "superbwarfare:electric_baton"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 13b
+								id: "ae2:fluix_pickaxe"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 14b
+								id: "ae2:fluix_axe"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 15b
+								id: "ae2:fluix_shovel"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 8b
+								Slot: 16b
+								id: "superbwarfare:edd"
+							}
+							{
+								Count: 1b
+								Slot: 17b
+								id: "torchmaster:feral_flare_lantern"
+							}
+							{
+								Count: 64b
+								Slot: 18b
+								id: "create_tank_defenses:steel_forest_armor_block"
+							}
+							{
+								Count: 64b
+								Slot: 19b
+								id: "superbwarfare:barbed_wire"
+							}
+							{
+								Count: 1b
+								Slot: 20b
+								id: "spore:cdu"
+								tag: { }
+							}
+							{
+								Count: 2b
+								Slot: 21b
+								id: "spore:ice_canister"
+							}
+							{
+								Count: 1b
+								Slot: 22b
+								id: "superbwarfare:container"
+								tag: {
+									BlockEntityTag: {
+										EntityType: "superbwarfare:sodayo_pick_up"
+										id: "superbwarfare:container"
+									}
+								}
+							}
+							{
+								Count: 1b
+								Slot: 23b
+								id: "superbwarfare:crowbar"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 24b
+								id: "superbwarfare:charging_station"
+							}
+							{
+								Count: 1b
+								Slot: 25b
+								id: "mekanism_turrets:advanced_laser_turret"
+							}
+							{
+								Count: 1b
+								Slot: 26b
+								id: "mekanism:advanced_energy_cube"
+								tag: {
+									mekData: {
+										EnergyContainers: [{
+											Container: 0b
+											stored: "16000000"
+										}]
+									}
+								}
+							}
+						]
+						id: "minecraft:shulker_box"
+					}
+					display: {
+						Name: "{\"text\":\"生存增强配给\",\"italic\":false}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:brown_shulker_box"
+				tag: {
+					BlockEntityTag: {
+						Items: [
+							{
+								Count: 1b
+								Slot: 0b
+								id: "kubejs:settlement_scanner"
+							}
+							{
+								Count: 1b
+								Slot: 1b
+								id: "silence_s_defense_tower:welding_torch_2"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 2b
+								id: "superbwarfare:repair_tool"
+								tag: {
+									Attachments: { }
+									Energy: 100000
+									GeckoLibID: 4L
+									GunData: {
+										UUID: [I;
+											725623391
+											-377403480
+											-1563539672
+											-601098539
+										]
+									}
+									Perks: { }
+								}
+							}
+							{
+								Count: 1b
+								Slot: 3b
+								id: "create:cardboard_helmet"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 4b
+								id: "create:cardboard_chestplate"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 5b
+								id: "create:cardboard_leggings"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 6b
+								id: "create:cardboard_boots"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 16b
+								Slot: 7b
+								id: "silence_s_defense_tower:candy_0"
+							}
+							{
+								Count: 8b
+								Slot: 8b
+								id: "spore:milky_sack"
+							}
+							{
+								Count: 1b
+								Slot: 9b
+								id: "kubejs:advanced_fortress_token"
+							}
+							{
+								Count: 3b
+								Slot: 10b
+								id: "superbwarfare:mortar_deployer"
+							}
+							{
+								Count: 1b
+								Slot: 11b
+								id: "superbwarfare:monitor"
+								tag: { }
+							}
+							{
+								Count: 1b
+								Slot: 12b
+								id: "superbwarfare:artillery_indicator"
+							}
+							{
+								Count: 8b
+								Slot: 13b
+								id: "superbwarfare:potion_mortar_shell"
+								tag: {
+									Potion: "minecraft:long_slowness"
+								}
+							}
+							{
+								Count: 32b
+								Slot: 14b
+								id: "mekanism_turrets:electric_fence"
+							}
+							{
+								Count: 1b
+								ForgeCaps: {
+									Parent: {
+										Items: [ ]
+										Size: 18
+									}
+								}
+								Slot: 15b
+								id: "silence_s_defense_tower:gloves"
+							}
+							{
+								Count: 1b
+								Slot: 16b
+								id: "silence_s_defense_tower:maintenance_station0"
+							}
+							{
+								Count: 1b
+								Slot: 17b
+								id: "silence_s_defense_tower:bow_robot_factory_p"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 18b
+								id: "mekanismgenerators:advanced_solar_generator"
+							}
+							{
+								Count: 1b
+								Slot: 19b
+								id: "mekanism_turrets:elite_laser_turret"
+							}
+							{
+								Count: 1b
+								Slot: 20b
+								id: "mekanism:advanced_energy_cube"
+								tag: {
+									mekData: {
+										EnergyContainers: [{
+											Container: 0b
+											stored: "16000000"
+										}]
+									}
+								}
+							}
+							{
+								Count: 1b
+								Slot: 21b
+								id: "superbwarfare:charging_station"
+							}
+							{
+								Count: 1b
+								Slot: 22b
+								id: "superbwarfare:container"
+								tag: {
+									BlockEntityTag: {
+										EntityType: "superbwarfare:laser_tower"
+										id: "superbwarfare:container"
+									}
+								}
+							}
+							{
+								Count: 1b
+								Slot: 23b
+								id: "superbwarfare:crowbar"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 24b
+								id: "silence_s_defense_tower:candy_turret_level2_p"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 25b
+								id: "silence_s_defense_tower:hellraiser_level_3_p"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 26b
+								id: "silence_s_defense_tower:healing_pylon_level3_p"
+								tag: {
+									Damage: 0
+								}
+							}
+						]
+						id: "minecraft:shulker_box"
+					}
+					display: {
+						Name: "{\"text\":\"塔防增强配给\",\"italic\":false}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:pink_shulker_box"
+				tag: {
+					BlockEntityTag: {
+						Items: [
+							{
+								Count: 1b
+								Slot: 0b
+								id: "kubejs:settlement_scanner"
+							}
+							{
+								Count: 1b
+								Slot: 1b
+								id: "superbwarfare:m_1911"
+								tag: {
+									Attachments: { }
+									GeckoLibID: 2L
+									GunData: {
+										Ammo: 7
+										UUID: [I;
+											-1360097828
+											1349471885
+											-1554465415
+											666006554
+										]
+									}
+									Perks: { }
+								}
+							}
+							{
+								Count: 6b
+								Slot: 2b
+								id: "superbwarfare:handgun_ammo_box"
+							}
+							{
+								Count: 1b
+								Slot: 3b
+								id: "alexscaves:gingerbread_helmet"
+								tag: {
+									Damage: 0
+									Enchantments: [{
+										id: "minecraft:binding_curse"
+										lvl: 1s
+									}]
+									RepairCost: 1
+								}
+							}
+							{
+								Count: 1b
+								Slot: 4b
+								id: "alexscaves:gingerbread_chestplate"
+								tag: {
+									Damage: 0
+									Enchantments: [{
+										id: "minecraft:binding_curse"
+										lvl: 1s
+									}]
+									RepairCost: 1
+								}
+							}
+							{
+								Count: 1b
+								Slot: 5b
+								id: "alexscaves:gingerbread_leggings"
+								tag: {
+									Damage: 0
+									Enchantments: [{
+										id: "minecraft:binding_curse"
+										lvl: 1s
+									}]
+									RepairCost: 1
+								}
+							}
+							{
+								Count: 1b
+								Slot: 6b
+								id: "alexscaves:gingerbread_boots"
+								tag: {
+									Damage: 0
+									Enchantments: [{
+										id: "minecraft:binding_curse"
+										lvl: 1s
+									}]
+									RepairCost: 1
+								}
+							}
+							{
+								Count: 32b
+								Slot: 7b
+								id: "supplementaries:candy"
+							}
+							{
+								Count: 8b
+								Slot: 8b
+								id: "spore:milky_sack"
+							}
+							{
+								Count: 1b
+								Slot: 9b
+								id: "touhou_little_maid:smart_slab_init"
+							}
+							{
+								Count: 1b
+								Slot: 10b
+								id: "dragonrise_reforge:un_helmet"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 11b
+								id: "minecraft:leather_chestplate"
+								tag: {
+									Damage: 0
+									RepairCost: 0
+									display: {
+										Name: "{\"text\":\"UN胸甲（真的吗\",\"italic\":false}"
+										color: 3847130
+									}
+								}
+							}
+							{
+								Count: 1b
+								Slot: 12b
+								id: "alexscaves:gingerbread_helmet"
+								tag: {
+									Damage: 0
+									Enchantments: [{
+										id: "minecraft:binding_curse"
+										lvl: 1s
+									}]
+									RepairCost: 1
+								}
+							}
+							{
+								Count: 1b
+								Slot: 13b
+								id: "alexscaves:gingerbread_chestplate"
+								tag: {
+									Damage: 0
+									Enchantments: [{
+										id: "minecraft:binding_curse"
+										lvl: 1s
+									}]
+									RepairCost: 1
+								}
+							}
+							{
+								Count: 1b
+								Slot: 14b
+								id: "alexscaves:gingerbread_leggings"
+								tag: {
+									Damage: 0
+									Enchantments: [{
+										id: "minecraft:binding_curse"
+										lvl: 1s
+									}]
+									RepairCost: 1
+								}
+							}
+							{
+								Count: 1b
+								Slot: 15b
+								id: "alexscaves:gingerbread_boots"
+								tag: {
+									Damage: 0
+									Enchantments: [{
+										id: "minecraft:binding_curse"
+										lvl: 1s
+									}]
+									RepairCost: 1
+								}
+							}
+							{
+								Count: 1b
+								Slot: 16b
+								id: "ae2:fluix_sword"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 17b
+								id: "mekanismtools:iron_paxel"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 18b
+								id: "touhou_little_maid:hakurei_gohei"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 19b
+								id: "touhou_little_maid:sanae_gohei"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 20b
+								id: "touhou_little_maid:camera"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 21b
+								id: "touhou_little_maid:picnic_basket"
+							}
+							{
+								Count: 2b
+								Slot: 22b
+								id: "kubejs:industrial_antibacterial_sweet_meal"
+							}
+							{
+								Count: 1b
+								Slot: 23b
+								id: "touhou_little_maid:maid_backpack_middle"
+							}
+							{
+								Count: 1b
+								Slot: 24b
+								id: "touhou_little_maid:maid_backpack_middle"
+							}
+							{
+								Count: 1b
+								Slot: 25b
+								id: "touhou_little_maid:maid_bed"
+							}
+							{
+								Count: 1b
+								Slot: 26b
+								id: "touhou_little_maid:maid_bed"
+							}
+						]
+						id: "minecraft:shulker_box"
+					}
+					display: {
+						Name: "{\"text\":\"伙伴增强配给\",\"italic\":false}"
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:light_gray_shulker_box"
+				tag: {
+					BlockEntityTag: {
+						Items: [
+							{
+								Count: 1b
+								Slot: 0b
+								id: "kubejs:settlement_scanner"
+							}
+							{
+								Count: 1b
+								Slot: 1b
+								id: "superbwarfare:mp_443"
+								tag: {
+									Attachments: { }
+									GeckoLibID: 2L
+									GunData: {
+										Ammo: 17
+										UUID: [I;
+											-716587100
+											-1609019423
+											-1794463013
+											-1551942742
+										]
+									}
+									Perks: { }
+								}
+							}
+							{
+								Count: 6b
+								Slot: 2b
+								id: "superbwarfare:handgun_ammo_box"
+							}
+							{
+								Count: 1b
+								Slot: 3b
+								id: "create:cardboard_helmet"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 4b
+								id: "create:cardboard_chestplate"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 5b
+								id: "create:cardboard_leggings"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 6b
+								id: "create:cardboard_boots"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 16b
+								Slot: 7b
+								id: "minecraft:carrot"
+							}
+							{
+								Count: 8b
+								Slot: 8b
+								id: "spore:milky_sack"
+							}
+							{
+								Count: 1b
+								Slot: 9b
+								id: "kubejs:floating_industrial_platform_token"
+							}
+							{
+								Count: 1b
+								Slot: 10b
+								id: "mekanismgenerators:heat_generator"
+							}
+							{
+								Count: 1b
+								Slot: 11b
+								id: "mekanismgenerators:heat_generator"
+							}
+							{
+								Count: 1b
+								Slot: 12b
+								id: "adpother:diamond_respirator"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 13b
+								id: "adpother:diamond_vacuum_bag"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 14b
+								id: "adpother:diamond_vacuum_tube"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								Slot: 15b
+								id: "adpother:aerometer"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 16b
+								Slot: 16b
+								id: "kubejs:activated_carbon"
+							}
+							{
+								Count: 8b
+								Slot: 17b
+								id: "adchimneys:metal_pump"
+							}
+							{
+								Count: 32b
+								Slot: 18b
+								id: "minecraft:coal"
+							}
+							{
+								Count: 1b
+								Slot: 19b
+								id: "spore:cdu"
+								tag: { }
+							}
+							{
+								Count: 3b
+								Slot: 20b
+								id: "spore:ice_canister"
+							}
+							{
+								Count: 1b
+								Slot: 21b
+								id: "kubejs:industrial_purification_tower"
+							}
+							{
+								Count: 8b
+								Slot: 22b
+								id: "kubejs:electrostatic_filter_bed_scarlet"
+							}
+							{
+								Count: 8b
+								Slot: 23b
+								id: "kubejs:electrostatic_filter_bed_azure"
+							}
+							{
+								Count: 8b
+								Slot: 24b
+								id: "kubejs:universal_filter_mesh"
+							}
+							{
+								Count: 8b
+								Slot: 25b
+								id: "immersiveengineering:seed"
+							}
+							{
+								Count: 1b
+								Slot: 26b
+								id: "kubejs:pollution_visual_filter"
+							}
+						]
+						id: "minecraft:shulker_box"
+					}
+					display: {
+						Name: "{\"text\":\"污染防护配给\",\"italic\":false}"
+					}
+				}
+			}
+		}
+	]
+	title: "初始配给"
+}

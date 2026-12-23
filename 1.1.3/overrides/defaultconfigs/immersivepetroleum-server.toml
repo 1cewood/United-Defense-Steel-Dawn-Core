@@ -1,0 +1,66 @@
+
+[Extraction]
+	#The Flux the Pumpjack requires each tick to pump
+	#Default: 1024
+	pumpjack_consumption = 8192
+	#The amount of mB of oil a Pumpjack extracts per tick
+	#Default: 15
+	# 1.1.3 balance: 300 mB/t (6000 mB/s), doubled from the pack's previous 150 mB/t.
+	pumpjack_speed = 300
+	#The Flux the Derrick requires each tick to operate
+	#Default: 512
+	derrick_consumption = 512
+
+[Refining]
+	#A modifier to apply to the energy costs of every Distillation Tower recipe
+	#Default: 1.0
+	distillationTower_energyModifier = 1.0
+	#A modifier to apply to the time of every Distillation recipe. Can't be lower than 1
+	#Default: 1.0
+	distillationTower_timeModifier = 1.0
+	#A modifier to apply to the energy costs of every Coker Tower recipe
+	#Default: 1.0
+	cokerUnit_energyModifier = 1.0
+	#A modifier to apply to the time of every Coker recipe. Can't be lower than 1
+	#Default: 1.0
+	cokerUnit_timeModifier = 1.0
+	#A modifier to apply to the energy costs of every High-Pressure Refinery Unit recipe
+	#Default: 1.0
+	hydrotreater_energyModifier = 1.0
+	#A modifier to apply to the time of every High-Pressure Refinery Unit recipe. Can't be lower than 1
+	#Default: 1.0
+	hydrotreater_timeModifier = 1.0
+
+[Generation]
+	# Portable Generator fuels. Format: fluid_name, mB_used_per_second, IF_produced_per_tick
+	# Portable Generator output values are intentionally doubled for this pack, except biodiesel which is kept at 96 IF/t for balance.
+	generator_fuels = [
+		"immersivepetroleum:naphtha, 9, 320",
+		"immersivepetroleum:gasoline, 6, 512",
+		"immersivepetroleum:benzol, 6, 384",
+		"immersiveengineering:biodiesel, 5, 96",
+		"immersivepetroleum:diesel, 5, 256",
+		"immersivepetroleum:kerosene, 6, 288",
+		"immersivepetroleum:diesel_sulfur, 7, 224",
+		"mekanismgenerators:bioethanol, 7, 192",
+		"createaddition:bioethanol, 7, 192",
+		
+		"immersiveengineering:acetaldehyde, 10, 160",
+		"immersiveengineering:plantoil, 12, 96",
+		"createaddition:seed_oil, 12, 96",
+		"mekanism:nutritional_paste, 15, 62",
+		
+		"mekanism:ethene, 2, 320",
+		
+		"spore:bile, 20, 512"
+	]
+
+[Miscellaneous]
+	#List of Motorboat fuels. Format: fluid_name, mb_used_per_tick
+	boat_fuels = ["immersivepetroleum:gasoline, 1", "immersivepetroleum:naphtha, 2", "immersivepetroleum:benzol, 2"]
+	#Automatically unlock IP recipes for new players
+	#Default: true
+	autounlock_recipes = true
+	#Set to false to disable the asphalt block boosting player speed
+	#Default: true
+	asphalt_speed = true

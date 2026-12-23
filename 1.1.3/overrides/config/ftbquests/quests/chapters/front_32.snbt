@@ -1,0 +1,143 @@
+{
+	autofocus_id: "2F85CCBE8A9088C8"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "front_32"
+	group: "2AF23576FE725D53"
+	hide_quest_until_deps_complete: true
+	icon: "kubejs:endgame_activator"
+	id: "0335B35C8BDFB711"
+	order_index: 1
+	progression_mode: "linear"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["121C65030CC79216"]
+			description: [
+				"最后一次发报由你决定。取得大师许可后备好终局之战启动信标，在主世界选一处能持续供弹、修车和保护人员的地方。"
+				"使用后指挥中枢出现在启动处。预先给中枢修掩体，给队友留出通道。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:endgame_activator"
+			id: "2F85CCBE8A9088C8"
+			rewards: [{
+				id: "1D16B7E91C95BDFA"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "4C3F9565A2287F4F"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "没有人替你按下这个按钮"
+			x: 0.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["2F85CCBE8A9088C8"]
+			description: [
+				"“我们也走到了这里。”“我没有建议。我们失败了。”"
+				"守住拥有 100 点最大生命的指挥中枢，按阶段广播清除目标、交付战时物资或破坏外围节点。中枢周围 16 格禁止新生真菌类器官。中枢阵亡或累计三次阶段任务失败，本场终局结束。"
+				"任务超时会累计一次失败并重新开始当前阶段，不会跳过该阶段。每个阶段开始时，战区所在主世界都会转为雷暴天气。第 1 至 16 阶段进行中，联合基地每阶段有 50% 概率对在场联合心智实施一次空袭支援。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:fungal_battle_standard"
+			id: "350B0C265029F995"
+			rewards: [{
+				id: "3FBD0BCA1392BD77"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "63C444FD00CF1978"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "终局之战"
+			x: 0.0d
+			y: 8.8d
+		}
+		{
+			dependencies: ["350B0C265029F995"]
+			description: [
+				"成功通过阶段后到战区中心领战利品。第 1 至 16 阶段的奇数阶段各掉落 1 枚「1CEWOOD的最高敬意」，偶数阶段各掉落 1 枚终局阶段完成凭证。"
+				"完整完成第 16 阶段时正好取得两种奖励各 8 枚，并额外获得最高统御之证。战斗随后继续进入第 17 阶段。"
+				"第 17 阶段起，每次成功完成阶段都会同时掉落 1 枚「1CEWOOD的最高敬意」和 1 枚终局阶段完成凭证；联合基地不再提供随机空袭支援。常规阶段战利品继续发放。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:endgame_token"
+			id: "2F271DA45A294DFE"
+			rewards: [{
+				id: "0CD00585F6D744D1"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "1A53C13777EDD163"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "兑现人类的审判"
+			x: 0.0d
+			y: 11.3d
+		}
+		{
+			dependencies: ["2F271DA45A294DFE"]
+			description: [
+				"黎明没有宣布战争结束。它只是证明昨夜没有把我们全部带走。"
+				"联合基地记录工程师的日志到此中断。剩下的土地、工厂和炮火属于仍然活着的人。"
+				"收好「1CEWOOD的最高敬意」。在工作台用八枚围住一件主题材料，就能制成另一件纪念道具；例如中央放玻璃瓶可制成「FENG的酒」。成品拆解返还一枚敬意。"
+				"勾选这页战报，打开《纪念道具》查看全部二十种配方。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:supreme_domination_certificate"
+			id: "50329F8BF8C13075"
+			rewards: [{
+				id: "347CC0290E4D17DD"
+				item: "minecraft:white_banner"
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "548F8C0FB1197E5F"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "钢铁晨曦"
+			x: 0.0d
+			y: 14.3d
+		}
+		{
+			dependencies: ["2F271DA45A294DFE"]
+			description: ["持有最高统御之证后可登记实物。阅读战报、打开纪念档案均可直接勾选。"]
+			icon: "kubejs:supreme_domination_certificate"
+			id: "07543FC25A9346EF"
+			optional: true
+			rewards: [{
+				id: "60EFD8B288ACCD65"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "square"
+			subtitle: "选做 · 持有物品"
+			tasks: [{
+				consume_items: false
+				id: "14257653872F26F6"
+				item: "kubejs:supreme_domination_certificate"
+				type: "item"
+			}]
+			title: "存档 · 最高统御之证"
+			x: 3.0d
+			y: 14.3d
+		}
+	]
+	title: "3.2 钢铁晨曦"
+}

@@ -1,0 +1,5 @@
+# 64-bit Java 21. Adjust the heap for your server.
+-Xms1G
+-Xmx5G
+-XX:+UseG1GC
+-Dfile.encoding=UTF-8

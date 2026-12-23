@@ -1,0 +1,5447 @@
+{
+	autofocus_id: "115F79EB8030CC20"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "59E67AC4A458FE15"
+	group: "2C1B69DFBD56CDDD"
+	icon: {
+		Count: 1
+		id: "immersiveengineering:hammer"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "7AD777D80106E5E1"
+	images: [
+		{
+			height: 3.0d
+			image: "immersiveengineering:textures/gui/recycle.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 26.0d
+			y: 0.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_steel_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 24.0d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_steel_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 24.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_steel_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 25.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_steel_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 25.0d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_steel_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 26.0d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_steel_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 26.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_steel_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 27.0d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_steel_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 27.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_steel_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 28.0d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_steel_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 23.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_steel_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 28.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 23.0d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 29.0d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_cast_iron_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 24.0d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_cast_iron_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 24.5d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_cast_iron_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 25.0d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_cast_iron_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 25.5d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_cast_iron_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 26.0d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_cast_iron_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 26.5d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_cast_iron_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 27.0d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_cast_iron_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 27.5d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_cast_iron_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 28.0d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_cast_iron_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 28.5d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 29.0d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			image: "createbigcannons:fluid/molten_cast_iron_flow"
+			rotation: 0.0d
+			width: 1.0d
+			x: 23.5d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 23.0d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 29.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 29.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 29.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 29.0d
+			y: 0.5d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 29.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 29.0d
+			y: 1.5d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 29.0d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 23.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 23.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 23.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 23.0d
+			y: 0.5d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 23.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 23.0d
+			y: 1.5d
+		}
+		{
+			height: 1.0d
+			image: "immersiveengineering:block/stone_decoration/blastbrick"
+			rotation: 0.0d
+			width: 1.0d
+			x: 23.0d
+			y: 2.0d
+		}
+	]
+	order_index: 7
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["电弧炉用玻璃瓶、4 份树液与 4 块聚合物板制成 2 枚胶囊。载具核心分类的工程师蓝图另有节材料配方，查询相应工作台。"]
+			icon: "immersiveengineering:blueprint"
+			id: "785595F711491A3A"
+			shape: "square"
+			tasks: [{
+				id: "0DCF2DAB5A58A25C"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "维修胶囊 · 电弧与工程师蓝图"
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			description: ["本章保留模组基础教程。先查下方本包配方与替代材料，再用 JEI 确认机器、输入和产出。《按产物找工艺》提供跨模组入口。"]
+			icon: "immersiveengineering:blueprint"
+			id: "0740D3CB70CF78A7"
+			shape: "square"
+			tasks: [{
+				id: "6A420F94870261C9"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "本包工艺 · 沉浸工业"
+			x: 6.9d
+			y: -1.0d
+		}
+		{
+			description: [
+				"玩家打掉草时有概率获得工业大麻种子，该种子需种在耕地里，对亮度需求高，可被骨粉催熟，完全成熟时会长到两格高。成熟后被打掉会掉落作为材料用的工业大麻纤维和工业大麻种子。"
+				""
+				"第一格的工业大麻生长速度较慢，第二格则较快。因此推荐只打掉第二格的工业大麻。"
+			]
+			id: "7F084503E9C02973"
+			tasks: [{
+				consume_items: false
+				id: "7A3ABCC5644720A6"
+				item: "immersiveengineering:seed"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -8.5d
+			y: -4.0d
+		}
+		{
+			description: ["首先，我们需要工程师手册、工程师锤和工程师剪线钳。手册可供玩家查询模组所有物品工具和设备的制造及用法，锤和钳具有合成物品、建造和调整设备等重要功能。"]
+			id: "19218DF445FCECE8"
+			rewards: [{
+				id: "66F4D805084B03F1"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "070CA1ECD38EFAD5"
+					item: {
+						Count: 1
+						id: "immersiveengineering:hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6D5A81FD2909FB45"
+					item: {
+						Count: 1
+						id: "immersiveengineering:wirecutter"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "36BE1B3BF391F299"
+					item: "immersiveengineering:manual"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "必须工具"
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"我们需要建设第一个多方块结构设备：焦炉。"
+				""
+				"焦炉可以把煤炭变成焦煤，使其热值翻倍，即可烧制物品数量翻倍。"
+				""
+				"焦炉要用27个焦炉砖搭建出3×3×3正方体，然后用工程师锤右键该结构的一侧中心方块（上下侧不可）以完成建造。"
+				"{@pagebreak}"
+				"分页说明"
+				"右键打开焦炉界面，可放入煤炭（块）进行炼焦，一段时间后变成焦煤（块），同时生成杂酚油。原木也可以炼焦成木炭，但速度很慢（非必要不推荐）。若杂酚油满了，焦炉就会停止工作，但玩家可以放入空桶（容器）盛出杂酚油。"
+			]
+			id: "5B8A8CE683DDBF03"
+			rewards: [{
+				id: "72DA72067DB4E75B"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "436543D8FD54D691"
+				item: "immersiveengineering:cokebrick"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -5.5d
+			y: -4.0d
+		}
+		{
+			description: [
+				"粗制高炉可以炼钢，制造科技后续发展的必要材料。"
+				""
+				"粗制高炉用27个高炉砖按上述建造焦炉的方法建造。"
+				"{@pagebreak}"
+				"分页说明"
+				"打开高炉界面，放入焦煤（或木炭）作为燃料，再放入铁锭进行炼钢，炼钢完成后会得钢锭和矿渣（渣滓）。钢是非常重要的材料，后续发展会经常用到"
+			]
+			id: "56038CC7E4E9AAEB"
+			tasks: [{
+				consume_items: false
+				id: "23FFDDE7F910285C"
+				item: "immersiveengineering:blastbrick_reinforced"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			description: ["杂酚油加8个任意木板合成"]
+			id: "01D62696519ABD96"
+			rewards: [{
+				id: "613F3C7278960B76"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "48388071DBD6EC84"
+				item: "immersiveengineering:treated_wood_horizontal"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -5.5d
+			y: -5.5d
+		}
+		{
+			description: ["工程师工作台是原版工作台的加强版本，能额外储存物品，同时放在合成面板里的物品不会因玩家退出界面而脱离。"]
+			id: "4EEE6E4B1F64438D"
+			tasks: [{
+				consume_items: false
+				id: "2C29AAE736685BF3"
+				item: "immersiveengineering:craftingtable"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -4.0d
+			y: -5.5d
+		}
+		{
+			description: [
+				"工程师装配台可以根据蓝图合成相应物品，并且耗材更少（如金属矿物），亦可放入模组的工具进行改装。"
+				""
+				"之后的发展离不开组件的参与，而在装配台上制作组件能减少很多材料的消耗，因此强烈推荐制作装配台和制作组件的蓝图。"
+			]
+			id: "4D4B352BE6079B1B"
+			rewards: [
+				{
+					id: "1BB7219C9E668636"
+					table_id: 7643116546314731523L
+					type: "random"
+				}
+				{
+					id: "5EAF507B60371EDE"
+					item: "kubejs:completed_repaired_document_bag"
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "28FA8FABC7ACAE81"
+				item: "immersiveengineering:workbench"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			description: [
+				"合金窑可以将两种不同的金属变成合金，所制造的合金在科技中后期会使用到&9（前期可以弄出来吃灰）&r。此外合金窑还可以用于制作特殊玻璃。"
+				""
+				"合金窑是用8个窑砖建出2×2×2正方体，然后用工程师锤右键该结构一侧右上角方块建成。"
+				""
+				"打开合金窑界面，放入任意燃料，再放入指定金属，可以制得合金。"
+			]
+			id: "2E74CC0E22AA3175"
+			rewards: [{
+				id: "362C848F85A64CCB"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "6C8CCC290DA41C35"
+				item: "immersiveengineering:alloybrick"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -5.5d
+			y: -2.5d
+		}
+		{
+			description: [
+				"强化版高炉，可以更快炼钢，但需要配合高炉鼓风机使用。强化高炉有了矿渣和钢的输出端，出口放箱子就可以让它自动排出。顶部可以放个漏斗，用于输入铁和煤炭。两侧则是鼓风机的吹风入口。"
+				"高炉鼓风机是提高炼钢速率的机器。原本炼钢效率是60秒1个。在一个鼓风机辅助时，效率提升至30秒1个，而两个鼓风机辅助时，效率升至20秒1个。当然，鼓风机只加速炼钢过程，并不节约燃料的消耗。"
+			]
+			id: "4F7F2D124BB6F1EC"
+			rewards: [
+				{
+					id: "49B4089FF59EA536"
+					table_id: 7643116546314731523L
+					type: "random"
+				}
+				{
+					id: "08C9B96DA29CFF95"
+					item: "immersiveengineering:blastfurnace_preheater"
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "5C53FC47D6348462"
+				item: "immersiveengineering:blastfurnace_preheater"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["18933F25A120E8FE"]
+			description: ["一个能自动生产作物的机器。需要供电和供水，同时放入作物和作物所需的方块（一般作物需要泥土，甘蔗需要沙子，紫颂花需要末地石产紫颂果），之后就开始产相应果实出来，但一般不会产出种子（工业大麻会产生种子）。我们还可以放入骨粉做肥料，提高作物生长的速率。"]
+			id: "0BC546D02F473F74"
+			rewards: [{
+				id: "6F205591E9EE3853"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "1C24276F4A437523"
+				item: "immersiveengineering:cloche"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			description: [
+				"取出的杂酚油自然需要有地方储存，以备后用。沉浸工程的木桶是一个不错的选择，但之前需要制作防腐木板来合成。"
+				""
+				""
+				"（沉浸工程版）木桶作为流体容器，可以储存12桶流体。木桶被拆掉后可以保留其中的液体。常用于储存杂酚油，参与合成设备。不过由于是木制的，不能存储高温流体。"
+				""
+				""
+				"此外木桶顶端和底部分别有输入口（端）和输出口（端），分别能自动接收流体的进入和输出流体，可被工程师锤调整."
+			]
+			id: "6B200DED525C55F9"
+			rewards: [{
+				id: "46D2729070008BBC"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "7A1A6A1B0EA4CDCE"
+				item: "immersiveengineering:creosote_bucket"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -7.0d
+			y: -2.5d
+		}
+		{
+			description: [
+				"前期的发电方式有两种：风力发电和水力发电。它们都需要配合动能发电机来发电，因此先制造出动能发电机。"
+				""
+				"制造好动能发电机后，就需要视自己的情况选择发电方式了。"
+			]
+			id: "3D3C8001A7961761"
+			rewards: [{
+				id: "2F08D983B9212397"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "4B285325E19F860D"
+					title: "发电方式"
+					type: "checkmark"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "2C6DC98847CE7156"
+					item: "immersiveengineering:wirecoil_copper"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3D3C8001A7961761"]
+			description: ["两者各有优劣，水力发电在只用一个发电机的情况下，其发电效率比风力发电的大（即使安装了改良风车叶片），但占用场地大，风力发电反之。但综合性能下来，更推荐玩家前期以水力发电为主。"]
+			id: "37BA889BFAFEA70C"
+			rewards: [{
+				id: "59859B92BBF2AD5C"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "0CFABD6694AF7174"
+				item: "immersiveengineering:dynamo"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["37BA889BFAFEA70C"]
+			description: [
+				"风车接入动能发电机将风能变成电能的过程。每个发电机只能接入一个风车。可以通过给风车安装改良风车叶片来提升发电量。"
+				""
+				"此外风车在地势低、空间狭小的地方还会停止发电。"
+			]
+			id: "65C572701C1C9CF2"
+			rewards: [{
+				id: "53935A8A00758921"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6D0E21AAA5D3CAD4"
+				item: "immersiveengineering:windmill_blade"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -0.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["65C572701C1C9CF2"]
+			id: "6FFF74B5C4B43708"
+			rewards: [{
+				id: "5BDDA4628CA90828"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "2948913CF959A9CB"
+				item: "immersiveengineering:windmill_sail"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			description: ["水车接入动能发电机将水能变成电能的过程。每个发电机最多受三个水车驱动。水车被越多的水推动，发电量就越大。"]
+			id: "176D33BB78E173C0"
+			rewards: [{
+				id: "53F6EF585B892341"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "341AC90240FE6BF4"
+				item: "immersiveengineering:waterwheel_segment"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["18933F25A120E8FE"]
+			description: [
+				"粉碎机能粉碎被投入的物品，实现增加产量或形态的转变；也能伤害进入里面的生物。产物或掉落物会从底部的输出端出现（可以用箱子接），但不能粉碎的物品会留在粉碎机里。可粉碎的有矿石、圆石等物品"
+				""
+				"粉碎机对矿物的增产：矿石双倍产出，粗矿则是又三分之一的概率，粗矿块能稳定多得3个金属粉末。部分物品被粉碎时还有概率有产出副产物（详情可在配方查询界面查看）。"
+				""
+				"对物品形态的转变：矿物（矿石、粗矿、金属锭）被粉碎后会变成相应的金属粉末，而金属粉末可以烧炼成金属锭。"
+				""
+				"此外，用漏斗连接粉碎机的九个方块区域（即原本的九个漏斗），即可以通过漏斗向粉碎机强制输入物品。粉碎机一般只接收投掷的一两组物品，而对于漏斗输入的物品，则可接收54组物品（等同九个漏斗）！"
+			]
+			id: "0488E74AE7CDC9B2"
+			rewards: [{
+				id: "52709C1692CE759B"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_crusher"
+				criterion: ""
+				id: "52E5C66CE47EDA79"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			description: [
+				"油罐"
+				"更高级的桶，能装10桶液体（包括岩浆）！不过它不能收回倒在地上的液体。我们可以把它丢进焦炉里，等它自动盛满再取出妈妈再也不用担心我盛杂酚油到手断了。油罐内的液体可以直接用于相应合成（如围一圈木板，中间放存有杂酚油的油罐，就可以合成防腐木）。"
+			]
+			id: "08A021018D0371C8"
+			rewards: [{
+				id: "5FE3BF893CD52739"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0A52669F44788DA4"
+				title: "工具"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: -6.5d
+		}
+		{
+			description: ["便携小箱子，常用来储存沉浸工程的工具、电线和绝缘子。右键它会打开界面。潜行键键+右键可以把箱子以实体形式放地上，收回同理。"]
+			id: "406D94108F03C93F"
+			rewards: [{
+				id: "1657ACF0965EF0A9"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				id: "256BB067EF5CF0BF"
+				title: "工程师工具箱"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["18933F25A120E8FE"]
+			description: [
+				"一个多方块结构的机器，能根据压板下的模具自动将通过的物品压成相应产物，能节约材料的消耗（锤、钳），特定制成品还会双倍产出，如金属线。灯物品，我们可以在输入传送带侧放置朝向传送带的漏斗，再丢入要处理的物品。这样就不用为制作工程师锤和剪线钳而烦恼了，当然若想快一点，还是手动用这些工具。"
+				"{@pagebreak}"
+				"分页说明"
+				"常用是“板材”和“线缆”的模具，制作金属板和金属线很方便，特别是“线缆”模具，能让一个金属锭经冲压后变成两根金属线，减少了很多金属的消耗。若想替换冲压机已配备有一个模具，则手持新模具直接对准旧模具右键进行替换即可。"
+			]
+			id: "52E4CA7753CAE7CB"
+			rewards: [{
+				id: "2B7BA6DC215FC69F"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_metalpress"
+				criterion: ""
+				id: "1717D4A4F6D99630"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["18933F25A120E8FE"]
+			description: [
+				"工业发酵机"
+				""
+				"多方块结构，能将农作物发酵成乙醇的设备，如处理马铃薯、西瓜片、苹果、甘蔗、甜菜根等农作物，而乙醇用于合成生物柴油用。"
+				"联合工艺还允许发酵机处理工业废料：4 份沉浸工程木屑产出 25 mB 不纯杂酚油，8 份孢子生物质产出 75 mB 不纯杂酚油。木屑配方不接受其它模组的同名材料。"
+			]
+			id: "5E3A43991AAB5D98"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3CEB0E8747FCD942"
+				table_id: 7947331869298061682L
+				type: "choice"
+			}]
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_fermenter"
+				criterion: ""
+				id: "7C91B00378089F6E"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["18933F25A120E8FE"]
+			description: [
+				"工业挤压机"
+				"多方块结构，能将种子处理成植物油的设备，如处理工业大麻种子、小麦种子、西瓜种子、南瓜种子、甜菜种子等种子，植物油也用于合成生物柴油用。"
+				"它也能拆解 Alex 洞穴的聚合物板：9 块聚合物板回收为 3 块复合板和 25 mB 酚醛树脂。这是有明显损耗的废料回收，不是树脂量产线。"
+				""
+				"需要6个钢脚手架、4个（沉浸工程的）木桶、3个钢栅栏、2个轻型工程块和流体管道、1个活塞和1个红石工程块。"
+			]
+			id: "067565D5E93CF001"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "425EAF34D43AAB13"
+				table_id: 7947331869298061682L
+				type: "choice"
+			}]
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_squeezer"
+				criterion: ""
+				id: "58803E7E805C8591"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["18933F25A120E8FE"]
+			description: [
+				"精炼厂"
+				"生产生物柴油的多方块结构，通过对两侧的输入端口分别输入乙醇和植物油，再使用硝酸盐粉作为催化剂，加工之后从中间的输出端口会输出生物柴油。"
+				"需要16个钢板金属、8个钢脚手架、5个流体管道、2个轻型工程块和重型工程块、1个红石工程块。"
+			]
+			id: "165EA90BBBF57C0B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4156D41CFCC79648"
+				table_id: 7947331869298061682L
+				type: "choice"
+			}]
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_refinery"
+				criterion: ""
+				id: "551F3D7102F6198E"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["18933F25A120E8FE"]
+			description: [
+				"柴油发电机"
+				""
+				"一个多方块结构，也是沉浸工程里最高级的发电机器，通过消耗生物柴油产出大量的电能。输出电能时，电能输出会平摊到电能输出端的接线器上（实际输出电能受限于接线器最大输出电能）。若所有输出端的接线器所属部分没有用电需求，则发电机会停止发电。"
+				""
+				"制作需求：13个重型工程块、9个散热器模块，6个钢脚手架、5个流体管道、4个发电机模块。1个红石工程块。"
+			]
+			id: "63F5831FEB22A6BA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "69A67F83CF34AF11"
+				table_id: 7947331869298061682L
+				type: "choice"
+			}]
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_dieselgen"
+				criterion: ""
+				id: "0E1601B0D393EB05"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["18933F25A120E8FE"]
+			description: [
+				"斗轮式挖掘机"
+				""
+				"一个能大量凭空产出矿物的多方块结构机器。需要4096Flux/t的电能运作，同时要在有矿脉的地方摆放才能产出相应矿物，并确保其底下有方块支撑。"
+				""
+				"斗轮式挖掘机分成两部分来建造，第一部分（机身）材料需要：16个钢板金属、6个钢脚手架、3个散热器模块、9个轻型工程块、4个重型工程块、1个红石工程块。"
+				"斗轮）需要20个钢脚手架和9个钢块"
+			]
+			id: "7A3E3DED6D51715F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "37A41E9BD86E2CE1"
+				table_id: 7947331869298061682L
+				type: "choice"
+			}]
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_excavator"
+				criterion: ""
+				id: "2C4E614FE7B1687C"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["18933F25A120E8FE"]
+			description: [
+				"矿物探测器能探索一个地方里的矿脉种类，如果不符合你的需要，可以离远点再探测新矿脉。矿脉种类可在工程师手册里查找。"
+				""
+				""
+				"探测到需要的矿脉后，我们需要对矿脉的纯度进行探测，以保证最高的产量。因此我们需要一个东西来确保数据准确。"
+				""
+				""
+				"一个能探测当前位置有无矿脉的机器，连通电源后右键使其运作（一般在其旁边放个蓄电池）。钻取完成后再右键一下，获得当前位置的矿脉数据——岩芯样本。"
+			]
+			id: "136BAF87B0F29BE5"
+			rewards: [{
+				id: "4BEBDF3D99A715B6"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "32AE5789C7CCB03E"
+				item: {
+					Count: 1
+					id: "immersiveengineering:survey_tools"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["18933F25A120E8FE"]
+			description: [
+				"电弧炉"
+				""
+				"一个集烧炼矿物实现矿物双倍产出、炼钢炼合金、将装备工具还原成部分原料等功能的多方块结构。它的耗电量会随着同时处理物品的数量增多而增多。每处理一个物品就需要512Flux/t的电量，但烧炼金属粉末成金属锭会降到256Flux/t，"
+				""
+				"搭建需要：27个强化高炉砖、14个钢板金属台阶、10个轻型工程块、8个钢板金属、6个钢块、5个钢脚手架、5个重型工程块、1个炼药锅、1个红石工程块。"
+				""
+				"右键打开电弧炉工作界面后可以知道，左侧是主料栏、右侧是辅料栏、上侧是石墨电极放置栏、下侧是产出与废物暂存栏（矿渣会产生在最右下角一格）"
+			]
+			disable_toast: true
+			id: "2DC44C01FF1787BA"
+			rewards: [
+				{
+					id: "58724E4BA54AE3E8"
+					table_id: 7643116546314731523L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "5B01E61B84E0F6A1"
+					item: {
+						Count: 1
+						id: "immersiveengineering:graphite_electrode"
+						tag: {
+							graphDmg: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+				criterion: ""
+				id: "1EDCA5722928A07C"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5B8A8CE683DDBF03"]
+			id: "18933F25A120E8FE"
+			rewards: [{
+				id: "7B4DA117E75DA14F"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "69FE8A36CAE01543"
+				item: "immersiveengineering:ingot_steel"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			description: ["如果你真的吧油都抽了个干净。去看看JEI吧，我们拥有不用挪窝的手段。"]
+			id: "1C98E007E613E868"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5B7AAD53C2B8B9B1"
+					table_id: 7947331869298061682L
+					type: "choice"
+				}
+				{
+					count: 20
+					id: "2BAEE33D26104CA2"
+					item: "immersiveengineering:buckshot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "immersivepetroleum:main/mb_pumpjack"
+				criterion: ""
+				id: "05A3840F2675E20F"
+				type: "advancement"
+			}]
+			x: -2.5d
+			y: 0.5d
+		}
+		{
+			id: "6838F9E46EE9006D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7398CC5E21A17E42"
+					table_id: 7947331869298061682L
+					type: "choice"
+				}
+				{
+					id: "45CFCD02ED0FEFB9"
+					item: "functionalstorage:diamond_upgrade"
+					type: "item"
+				}
+			]
+			subtitle: "我们提高了流体储层的最高储量。在你迈入后期前，能使用很久"
+			tasks: [{
+				advancement: "immersivepetroleum:main/mb_derrick"
+				criterion: ""
+				id: "7DD9328D4651D8E8"
+				type: "advancement"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			description: [
+				"【联合基地资料室】这份手册可以单独领取。先按自己的物资与兴趣选择研究方向，再沿章内路线组织生产。"
+				"档案开放不代表作战许可已经批准。难度限制与设备使用条件仍需按各自条例执行。"
+			]
+			hide_text_until_complete: false
+			icon: "minecraft:book"
+			id: "0B30D8E4001E1A82"
+			optional: true
+			rewards: [{
+				id: "1C3181AD572E5389"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2C80340E34222A08"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "沉浸工业 · 接收档案"
+			x: -9.75d
+			y: -6.75d
+		}
+		{
+			description: ["使用沉浸工程的金属冲压机处理任意铝块，生产机械动力：坦克防御的导热板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:thermal_conductive_plate"
+			id: "1DFD129AC8AEA556"
+			rewards: [{
+				id: "686B1246A154C1DD"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_metalpress"
+					criterion: ""
+					id: "3BB69C8BD431CB4E"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "43717A472D9FD8EC"
+					item: "create_tank_defenses:thermal_conductive_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "导热板：工业冲压"
+			x: 21.6d
+			y: 6.0d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理任意铝块、任意铝棒、任意红石粉，生产机械动力：坦克防御的导热板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:thermal_conductive_plate"
+			id: "5146AE3E1A42D565"
+			rewards: [{
+				id: "4409A34D9B35CBB8"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "09DD4CCE13ECDEA3"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "7C478F1CE541E8A8"
+					item: "create_tank_defenses:thermal_conductive_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "导热板：电弧批量"
+			x: 21.6d
+			y: 6.8d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理任意煤炭块、任意煤炭或木炭，生产机械动力：坦克防御的碳板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:carbon_plate"
+			id: "73E1083B3B2A0703"
+			rewards: [{
+				id: "38D3D4DCFDB8C3CC"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "4F9BAC1A86EAAF49"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "59EF2CD292B4EA74"
+					item: "create_tank_defenses:carbon_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "碳板：电弧煤炭路线"
+			x: 23.2d
+			y: 6.8d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理任意煤炭块、任意木炭粉，生产机械动力：坦克防御的碳板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:carbon_plate"
+			id: "4965F014562702F3"
+			rewards: [{
+				id: "6B391DC3D85290BA"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "7E9C1C8EC9B7A1B4"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "79BFE1520D55310C"
+					item: "create_tank_defenses:carbon_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "碳板：电弧木炭路线"
+			x: 23.2d
+			y: 6.0d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理任意黏土块、任意红砖材料、任意下界砖材料，生产机械动力：坦克防御的陶瓷板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:ceramic_plate"
+			id: "63019428768967DD"
+			rewards: [{
+				id: "4098E99BAC29F3D3"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "2DB6FAB5FB04AA63"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "16F28877DE8689B9"
+					item: "create_tank_defenses:ceramic_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "陶瓷板：电弧批量烧结"
+			x: 20.8d
+			y: 6.0d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理精致存储的石英富集铁、任意石英粉、任意赛特斯石英粉，生产机械动力：坦克防御的石英板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:quartz_plate"
+			id: "1A832E21BB53C6B8"
+			rewards: [{
+				id: "160BE8E4D2BB358F"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "4CCFDBB121E35889"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "68EF6EF1FA8E8075"
+					item: "create_tank_defenses:quartz_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "石英板：电弧基础烧结"
+			x: 20.0d
+			y: 6.8d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理精致存储的石英富集铁、任意石英粉、任意赛特斯石英粉、任意硝石粉，生产机械动力：坦克防御的石英板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:quartz_plate"
+			id: "53ECBC4106151EBA"
+			rewards: [{
+				id: "3DEF368F9617FCAA"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "5C74FA6A9028EFB6"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "16557352DBD2ED3C"
+					item: "create_tank_defenses:quartz_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "石英板：电弧助剂烧结"
+			x: 20.0d
+			y: 6.0d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理Minecraft的圆石、Minecraft的岩浆块，生产Minecraft的黑曜石。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:obsidian"
+			id: "44F3ABA7FB90C489"
+			rewards: [{
+				id: "03CD5F7EBDB43DF8"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "763D79CE43244B17"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "0316914A2056DDB0"
+					item: "minecraft:obsidian"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "黑曜石：电弧路线"
+			x: 20.0d
+			y: 7.6d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理任意铁棒、Alex洞穴的辐射石，生产Minecraft的烈焰棒。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:blaze_rod"
+			id: "5D08756EF8508E21"
+			rewards: [{
+				id: "42FDED330DC7CF40"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "587A175C002DEABB"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "316BD88405073B8F"
+					item: "minecraft:blaze_rod"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "人造烈焰棒：电弧路线"
+			x: 20.0d
+			y: 9.2d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理红石、任意铜锭、任意锌锭，生产机械动力的黄铜锭。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:brass_ingot"
+			id: "2B9D9338DD81759D"
+			rewards: [{
+				id: "61E2AAFCD50328B6"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "3741E24267F46372"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "458A0F568F4FCB61"
+					item: "create:brass_ingot"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "黄铜：电弧批量"
+			x: 20.0d
+			y: 8.4d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理任意原木、机械动力的安山合金，生产机械动力的安山机壳。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:andesite_casing"
+			id: "509A041E725175FF"
+			rewards: [{
+				id: "3AFEBE4B88842224"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "391CA26BF061284B"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "7365908988D0CA62"
+					item: "create:andesite_casing"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "机械外壳：安山机壳批量"
+			x: 20.0d
+			y: 11.6d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理任意原木、任意黄铜锭，生产机械动力的黄铜机壳。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:brass_casing"
+			id: "410409AA9BEEE39E"
+			rewards: [{
+				id: "77C4B37CE6AF1D97"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "7259D779EF3B1EB3"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "196741CE37838EFC"
+					item: "create:brass_casing"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "机械外壳：黄铜机壳批量"
+			x: 20.0d
+			y: 10.8d
+		}
+		{
+			description: ["使用沉浸工程的金属冲压机处理任意铜锭，生产机械动力的蒸汽机。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:steam_engine"
+			id: "563B4E4D60474625"
+			rewards: [{
+				id: "017A313DAF339106"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_metalpress"
+					criterion: ""
+					id: "39BB9D5B4E90308C"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "4FC3BE98863BCA6A"
+					item: "create:steam_engine"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "蒸汽机：工业冲压"
+			x: 20.0d
+			y: 10.0d
+		}
+		{
+			description: ["使用沉浸工程的金属冲压机处理任意铜块，生产机械动力：坦克防御的导电板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:electrical_conductive_plate"
+			id: "25F7E99088E8C46F"
+			rewards: [{
+				id: "7EFE572D52BAF54E"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_metalpress"
+					criterion: ""
+					id: "6F456F8298A07229"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "0591AC4D0B644F8E"
+					item: "create_tank_defenses:electrical_conductive_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "导电板：工业冲压"
+			x: 22.4d
+			y: 6.8d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理铜块、铜线与红石粉，批量生产机械动力：坦克防御的导电板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:electrical_conductive_plate"
+			id: "5B1267DBC7DEE3C4"
+			rewards: [{
+				id: "23BAA24325E2C15C"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "453501CB851E5B6F"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "0FDD3A35059D0D30"
+					item: "create_tank_defenses:electrical_conductive_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "导电板：电弧批量"
+			x: 22.4d
+			y: 6.0d
+		}
+		{
+			description: [
+				"【车间备件表】应急电极、合金导电电极与后续生物电极承担不同耐久档位。电极不是完成一次任务后永久免维护的设备。"
+				"锯木机也有钨钢、强化合金与生物锯片路线。部分生物耗材可用合适生肉修复，按 JEI 与物品说明准备备件。"
+			]
+			hide_text_until_complete: false
+			icon: {
+				Count: 1
+				id: "icewoods_ie_enhancement:emergency_electrode"
+				tag: {
+					graphDmg: 0
+				}
+			}
+			id: "1D800229EA0A898C"
+			optional: true
+			rewards: [{
+				id: "561EF4DE91861A3D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "5DE869E2DF2E9688"
+				item: {
+					Count: 1
+					id: "icewoods_ie_enhancement:emergency_electrode"
+					tag: {
+						graphDmg: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "电弧炉也需要耗材"
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			description: ["此处记载的异常资源层与龙蛋、反物质嬗变配方逻辑相同。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:coresample"
+			id: "4E89D55F27F7B9CF"
+			rewards: [{
+				id: "422EF7AC0E709148"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "11014F801E9720CA"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2697530876682757"
+					item: "kubejs:transmutation_dust"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "重构地层：斗轮兼容"
+			x: -11.6d
+			y: 3.2d
+		}
+		{
+			description: ["使用沉浸工程的工业破碎机处理窥视粪化石，生产Alex洞穴的蛾鳞粉，并获得火药粒。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:moth_dust"
+			id: "12D873BB3A1E998E"
+			rewards: [{
+				id: "5AB8EF54DD6F0AB6"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_crusher"
+					criterion: ""
+					id: "323A17EF99D882DE"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "779A58D252CDEB41"
+					item: "alexscaves:moth_dust"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "窥视粪化石：工业破碎"
+			x: 25.2d
+			y: 6.0d
+		}
+		{
+			description: ["使用沉浸工程的工业破碎机处理Alex洞穴的乒乓球树海绵，生产Minecraft的荧石粉。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:glowstone_dust"
+			id: "289C26A03EB95DEE"
+			rewards: [{
+				id: "0EDEBC4C478140BF"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_crusher"
+					criterion: ""
+					id: "310B1BF4DC636860"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "23E562253B445467"
+					item: "minecraft:glowstone_dust"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "乒乓海绵：工业破碎"
+			x: 24.4d
+			y: 6.0d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理Alex洞穴的琥珀珍品、Minecraft的苔藓块、Minecraft的骨粉、Minecraft的冰，生产Minecraft的嗅探兽蛋。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:sniffer_egg"
+			id: "5A6D3B8C8D7A3768"
+			rewards: [{
+				id: "6D9B3E57FB43B0D0"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "30EBCFFCE882E649"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "7323507151A696FE"
+					item: "minecraft:sniffer_egg"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "琥珀奇物：电弧培养"
+			x: 26.0d
+			y: 6.0d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理Minecraft的鸡蛋、焦糖、机械动力的面团、Minecraft的丁香，生产姜饼碎屑。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:gingerbread_crumbs"
+			id: "37C5BF84F696D426"
+			rewards: [{
+				id: "102C9564DF1E1175"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "46A58ACB8F7F0859"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "0BE30777566F1D7C"
+					item: "alexscaves:gingerbread_crumbs"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "姜饼碎屑：电弧批量"
+			x: 6.1d
+			y: 70.6d
+		}
+		{
+			description: [
+				"火药与高能炸药不是一条单线科技。硫、碳源、硝石、基片、石油馏分和凝硝材料都能从不同工业部门汇入同一个军需体系。"
+				"每一条路线会明确标出使用的机器；替代路线可以并行存在，不要求全部完成。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:gunpowder"
+			id: "306A0A57194C9AD7"
+			rewards: [{
+				id: "40C7340E0646B4A3"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				consume_items: false
+				id: "210D4DF6531F9E6E"
+				item: "minecraft:gunpowder"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "灰烬、硫与一个坏主意"
+			x: -4.0d
+			y: -0.8d
+		}
+		{
+			description: ["当 AE2 与 RS 开始吞噬大量处理器时，逐片手工制造已经无法满足基地需求。电弧炉与既有化工设备可以把数字元件当成真正的工业批次处理。"]
+			hide_dependency_lines: false
+			icon: "refinedstorage:advanced_processor"
+			id: "727955D376482858"
+			rewards: [{
+				id: "70BD917F8B139447"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+				criterion: ""
+				id: "074955DB0E6B7D94"
+				type: "advancement"
+			}]
+			title: "数字元件重工业"
+			x: 8.0d
+			y: -4.2d
+		}
+		{
+			description: [
+				"【军工配给】IE 基础火药路线的产量收紧为两份，不再按旧的六份安排生产。硝石改进、木粉与弹药废料回收可作补充。"
+				"在 JEI 中核对当前配比，提前准备硫和硝石；一条持续供料的普通产线比临时手搓更可靠。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:gunpowder"
+			id: "059055ACEBB7D0E2"
+			rewards: [{
+				id: "321A980AD8A01F06"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "351E8C1E0B436995"
+				item: "minecraft:gunpowder"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "火药：灰烬与硫"
+			x: 8.4d
+			y: 1.2d
+		}
+		{
+			description: ["使用工作台处理任意硫粉、锦致装饰的灰烬、沉浸工程的硝石粉，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:gunpowder"
+			id: "035C90FB9227929E"
+			rewards: [{
+				id: "7F069C21CC90A88A"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "031D71333374B4C0"
+				item: "minecraft:gunpowder"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "火药：硝石改进配方"
+			x: 9.2d
+			y: 1.2d
+		}
+		{
+			description: ["使用工作台处理机械动力：火炮的硝化火药，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:high_energy_explosives"
+			id: "028FF1CD429E33BD"
+			rewards: [{
+				id: "2DC045BCAB93A845"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "210E91A5F4DD2927"
+				item: "superbwarfare:high_energy_explosives"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "高能炸药：凝固汽油路线"
+			x: 8.4d
+			y: 2.0d
+		}
+		{
+			description: [
+				"【军工车间批次单】高能炸药保留不同配料选择。新的硝化火药粉与旧焦炭保底路线产率不同，凝固汽油、氧气或钠化工也会改变工业产率。"
+				"本页验收成品，投料请从成品打开 JEI 并核对具体机器；不同配方是备选，不要求全部建设。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:high_energy_explosives"
+			id: "7DF0E62524D37E4F"
+			rewards: [{
+				id: "205AB74FE9F4E5B4"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "58DFEBA011C00BEC"
+				item: "superbwarfare:high_energy_explosives"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "高能炸药：凝硝配方Ⅰ"
+			x: 9.2d
+			y: 2.0d
+		}
+		{
+			description: [
+				"【军工车间批次单】高能炸药保留不同配料选择。新的硝化火药粉与旧焦炭保底路线产率不同，凝固汽油、氧气或钠化工也会改变工业产率。"
+				"本页验收成品，投料请从成品打开 JEI 并核对具体机器；不同配方是备选，不要求全部建设。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:high_energy_explosives"
+			id: "1CD3058FF77B9EEC"
+			rewards: [{
+				id: "6C7A74430A139D6D"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "26EBED2F5922D319"
+				item: "superbwarfare:high_energy_explosives"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "高能炸药：凝硝配方Ⅱ"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"【军工车间批次单】高能炸药保留不同配料选择。新的硝化火药粉与旧焦炭保底路线产率不同，凝固汽油、氧气或钠化工也会改变工业产率。"
+				"本页验收成品，投料请从成品打开 JEI 并核对具体机器；不同配方是备选，不要求全部建设。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:high_energy_explosives"
+			id: "71B193FF6C72CBC9"
+			rewards: [{
+				id: "4796967629F62BA5"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "00A1FCAB622DDBDA"
+				item: "superbwarfare:high_energy_explosives"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "高能炸药：凝硝配方Ⅲ"
+			x: 10.8d
+			y: 2.0d
+		}
+		{
+			description: ["使用工作台处理该工艺登记的原料，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:component_electronic"
+			id: "0D41675BD41115EF"
+			rewards: [{
+				id: "4E60DEE33D8D3376"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0F2727792E6BB94D"
+				item: "immersiveengineering:component_electronic"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "电子元件：战时标准"
+			x: 9.5d
+			y: -5.2d
+		}
+		{
+			description: [
+				"【军工车间批次单】高能炸药保留不同配料选择。新的硝化火药粉与旧焦炭保底路线产率不同，凝固汽油、氧气或钠化工也会改变工业产率。"
+				"本页验收成品，投料请从成品打开 JEI 并核对具体机器；不同配方是备选，不要求全部建设。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:high_energy_explosives"
+			id: "0765E58ED82CB10E"
+			rewards: [{
+				id: "4190689CF443D0AC"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4776A189E68CBA43"
+				item: "superbwarfare:high_energy_explosives"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "高能炸药：凝硝配方Ⅳ"
+			x: 8.4d
+			y: 2.8d
+		}
+		{
+			description: [
+				"【军工车间批次单】高能炸药保留不同配料选择。新的硝化火药粉与旧焦炭保底路线产率不同，凝固汽油、氧气或钠化工也会改变工业产率。"
+				"本页验收成品，投料请从成品打开 JEI 并核对具体机器；不同配方是备选，不要求全部建设。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:high_energy_explosives"
+			id: "257230F5FE3C5C69"
+			rewards: [{
+				id: "00274DABE8B29CB4"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "7B089F74B67B168D"
+				item: "superbwarfare:high_energy_explosives"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "高能炸药：凝硝配方Ⅴ"
+			x: 9.2d
+			y: 2.8d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理任意硅材料、Minecraft的铁锭、红石，生产精致存储的基础处理器。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "refinedstorage:basic_processor"
+			id: "0B6D04938B213C53"
+			rewards: [{
+				id: "7F0EDC1F72FAD97A"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "0183016F188426BD"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "2EA09138E2E38F9F"
+					item: "refinedstorage:basic_processor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "数字元件：基础处理器"
+			x: 9.5d
+			y: -4.2d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理任意硅材料、Minecraft的金锭、红石，生产精致存储的改良处理器。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "refinedstorage:improved_processor"
+			id: "00B909D8F5B81275"
+			rewards: [{
+				id: "2E2620D63E83CB03"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "3306AA986C1C0BA4"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "31455AEC9FF97AA1"
+					item: "refinedstorage:improved_processor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "数字元件：改进处理器"
+			x: 11.0d
+			y: -4.2d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理任意硅材料、Minecraft的钻石、红石，生产精致存储的高级处理器。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "refinedstorage:advanced_processor"
+			id: "72B6B1E077A38333"
+			rewards: [{
+				id: "1D460DF6F32B8B3A"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "28C9318FD03625A3"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "312AAF9636297B8F"
+					item: "refinedstorage:advanced_processor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "数字元件：高级处理器"
+			x: 12.5d
+			y: -4.2d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理红石、Minecraft的金锭、任意硅材料，生产应用能源2的逻辑处理器。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "ae2:logic_processor"
+			id: "1409DE09DCAA9AC6"
+			rewards: [{
+				id: "6FACFFCAF58997D1"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "7184F2ED236179EB"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "52477D867232CEB8"
+					item: "ae2:logic_processor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "数字元件：逻辑处理器"
+			x: 12.5d
+			y: -3.2d
+		}
+		{
+			description: ["使用工作台处理任意木炭粉，生产火药。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:gunpowder"
+			id: "30CF94428A6DBFCC"
+			rewards: [{
+				id: "167E1E5EA086AAFD"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "178CBD605426F8C4"
+				item: "minecraft:gunpowder"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "火药：基片与木炭"
+			x: 8.4d
+			y: 3.6d
+		}
+		{
+			description: ["使用工作台处理任意煤粉，生产火药。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:gunpowder"
+			id: "6A2651F4BD2F5875"
+			rewards: [{
+				id: "119FB09EE17B7D95"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "3FE66AA4F502C9D4"
+				item: "minecraft:gunpowder"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "火药：基片与煤粉"
+			x: 9.2d
+			y: 3.6d
+		}
+		{
+			description: ["使用工作台处理任意硫粉、任意木炭粉，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:gunpowder"
+			id: "29F930DFE5542CB9"
+			rewards: [{
+				id: "50A3FEBEE503C172"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "7E0A586118AAA8D7"
+				item: "minecraft:gunpowder"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "火药：基片·硫·木炭"
+			x: 10.0d
+			y: 3.6d
+		}
+		{
+			description: ["使用工作台处理任意硫粉、任意煤粉，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:gunpowder"
+			id: "1316B61742565A0D"
+			rewards: [{
+				id: "360680976FB6239B"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "5EBC207DD8AFB0FC"
+				item: "minecraft:gunpowder"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "火药：基片·硫·煤粉"
+			x: 10.8d
+			y: 3.6d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理红石、应用能源2的赛特斯石英水晶、任意硅材料，生产应用能源2的运算处理器。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "ae2:calculation_processor"
+			id: "4C9CED4F1526A36B"
+			rewards: [{
+				id: "6410DF66E0E7A395"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "66DA585F05D4BD86"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "7C2495D92F13A984"
+					item: "ae2:calculation_processor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "数字元件：运算处理器"
+			x: 9.5d
+			y: -3.2d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理红石、Minecraft的钻石、任意硅材料，生产应用能源2的工程处理器。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "ae2:engineering_processor"
+			id: "6EFBD257DB862887"
+			rewards: [{
+				id: "579843D7FAEF671B"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "0DE871321CC2F58E"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "043BF5C9BE4B72D4"
+					item: "ae2:engineering_processor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "数字元件：工程处理器"
+			x: 11.0d
+			y: -3.2d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理任意玻璃、任意钢锭、任意锇锭，生产MEK的钢制机壳。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:steel_casing"
+			id: "6F9C5E20D50396E4"
+			rewards: [{
+				id: "4F3CB23A202D971E"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "2F8B36279A04C2E0"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "5D2A38560052565E"
+					item: "mekanism:steel_casing"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "钢制机壳：电弧批量"
+			x: 4.4d
+			y: 4.4d
+		}
+		{
+			description: ["使用沉浸工程的装瓶机处理机械动力：火炮的硝化火药，生产卓越前线的高能炸药。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:high_energy_explosives"
+			id: "64A2ABE0725B496E"
+			rewards: [{
+				id: "0838D693BDFC3E57"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "518D055233B9F0B4"
+				item: "superbwarfare:high_energy_explosives"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "高能炸药：工业装填"
+			x: 10.0d
+			y: 2.8d
+		}
+		{
+			description: ["使用联合工业工艺处理该工艺登记的原料，生产机械动力：火炮的凝固硝化物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "createbigcannons:congealed_nitro"
+			id: "64C21E6475B3279A"
+			rewards: [{
+				id: "73823898EE569EF7"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "6DA696E19109A65C"
+				item: "createbigcannons:congealed_nitro"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "凝硝：高能批量"
+			x: 8.4d
+			y: 4.4d
+		}
+		{
+			description: ["使用联合工业工艺处理机械动力：火炮的硝化火药，生产MEK的锂粉。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:dust_lithium"
+			id: "210F3248313F62A5"
+			rewards: [{
+				id: "1912FE97F6A2ACB2"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "25161CE8E81228D1"
+				item: "mekanism:dust_lithium"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "锂：凝硝灵魂处理"
+			x: 9.2d
+			y: 4.4d
+		}
+		{
+			description: ["使用沉浸工程的挤压机处理任意 Alex洞穴生肉，生产MEK的生物燃料。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:bio_fuel"
+			id: "6254F93ABD03FE91"
+			rewards: [{
+				id: "3F296821538201F2"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_squeezer"
+					criterion: ""
+					id: "194D427DD0C76E47"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "18A96B743047187A"
+					item: "mekanism:bio_fuel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "压榨生命：鲜肉"
+			x: 4.4d
+			y: 2.8d
+		}
+		{
+			description: ["使用沉浸工程的挤压机处理Minecraft的腐肉，生产MEK的生物燃料。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:bio_fuel"
+			id: "6AAE1E21053094FD"
+			rewards: [{
+				id: "24BAD11166850512"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_squeezer"
+					criterion: ""
+					id: "098C2833D9EA306A"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "7983ECB6427CF790"
+					item: "mekanism:bio_fuel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "压榨生命：腐肉"
+			x: 5.2d
+			y: 2.8d
+		}
+		{
+			description: ["使用沉浸工程的挤压机处理Minecraft的毒马铃薯，生产MEK的生物燃料。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:bio_fuel"
+			id: "23FC2D19E173BFC6"
+			rewards: [{
+				id: "7476B1902561028B"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_squeezer"
+					criterion: ""
+					id: "4B65D0FCD4E65C85"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "60103B7EB44DA093"
+					item: "mekanism:bio_fuel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "压榨生命：毒马铃薯"
+			x: 6.0d
+			y: 2.8d
+		}
+		{
+			description: ["使用工作台处理卓越前线的高能炸药，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:gunpowder"
+			id: "50C33C2C04A0528E"
+			rewards: [{
+				id: "1615A2228B20E202"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "5D6DDC670A1F104B"
+				item: "minecraft:gunpowder"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "火药：弹药废料回收"
+			x: 11.6d
+			y: 3.6d
+		}
+		{
+			description: ["使用沉浸工程的金属冲压机处理Minecraft的雪块，生产Minecraft的冰。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:ice"
+			id: "3F51924E38AE60E5"
+			rewards: [{
+				id: "3D5F02EA2C8663D7"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_metalpress"
+					criterion: ""
+					id: "25038A381B9A39B9"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "67AC38FE61649CAE"
+					item: "minecraft:ice"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "低温工业：雪块压冰"
+			x: 4.4d
+			y: 3.6d
+		}
+		{
+			description: ["使用沉浸工程的装瓶机处理Minecraft的雪块，生产Minecraft的冰。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:ice"
+			id: "318BE14E2654F6C4"
+			rewards: [{
+				id: "67E1CE6087BCF21A"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "2C462E45413D7432"
+				item: "minecraft:ice"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "工业制冰"
+			x: 5.2d
+			y: 3.6d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理Minecraft的冰、Minecraft的雪球，生产Minecraft的蓝冰。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:blue_ice"
+			id: "3CA2CE50D1953CAD"
+			rewards: [{
+				id: "27F5826CFD54F6BC"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "568228B783A51876"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "729B2C29CE02836C"
+					item: "minecraft:blue_ice"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "低温工业：电弧蓝冰"
+			x: 6.0d
+			y: 3.6d
+		}
+		{
+			description: [
+				"【MEK：化学氧化机】焦化残骸可以被重新氧化为核废料，使裂变工业遗留的高能残渣重新进入核燃料循环。"
+				"核废料属于化学介质，并不存在可直接持有的普通物品形态；因此本条记录以化学氧化机与焦化残骸作为工艺验收条件。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:chemical_oxidizer"
+			id: "10845AC68818E2BF"
+			rewards: [{
+				id: "625446B7EF3873F7"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4E005B49E6083DC2"
+					item: "mekanism:chemical_oxidizer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "32C03C8011C43BC4"
+					item: "alexscaves:charred_remnant"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "焦化残骸：核废料回收"
+			x: 4.4d
+			y: 2.0d
+		}
+		{
+			description: ["使用熔炉 / 高炉处理Alex洞穴的裂变核心，生产Alex洞穴的焦化残骸。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:charred_remnant"
+			id: "74F07DAB8ECA130C"
+			rewards: [{
+				id: "728ADE4CA63EE482"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "5B6F78975A3B656D"
+				item: "alexscaves:charred_remnant"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "裂变核心：焦化处理"
+			x: 5.2d
+			y: 2.0d
+		}
+		{
+			description: ["使用联合工业工艺处理该工艺登记的原料，生产Alex洞穴的焦化残骸。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:fissile_core"
+			id: "5A15115FF79A6BF8"
+			rewards: [{
+				id: "62B8CB8D123866F2"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "69A204CF62FBD5D7"
+				item: "alexscaves:fissile_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "裂变核心：急冷处理"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理应用能源2的赛特斯石英水晶、红石、Minecraft的下界石英、Minecraft的冰，生产应用能源2的福鲁伊克斯水晶。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "ae2:fluix_crystal"
+			id: "1A3052E2F6A4878B"
+			rewards: [{
+				id: "68F790AF679098CE"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "32E106D95D4DB87B"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "185293B05A9DCE56"
+					item: "ae2:fluix_crystal"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "数字元件：福鲁伊克斯晶体"
+			x: 13.2d
+			y: -3.2d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理MEK的钢制机壳、任意铅锭，生产MEK发电机的裂变反应堆外壳。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanismgenerators:fission_reactor_casing"
+			id: "69AFF582EBD3730E"
+			rewards: [{
+				id: "216B4CA883AF2A53"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "1F11A6B9DA5B9DA5"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "68ACB1C39AFE9E0A"
+					item: "mekanismgenerators:fission_reactor_casing"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "裂变组件：机壳批量"
+			x: 6.4d
+			y: 1.2d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理MEK的基础化学品储罐、任意铅锭、任意钢锭，生产MEK发电机的裂变燃料组件。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanismgenerators:fission_fuel_assembly"
+			id: "10FE88F2146216DE"
+			rewards: [{
+				id: "387A29688C33500B"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "682705ABFA986D9E"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "135A022252687841"
+					item: "mekanismgenerators:fission_fuel_assembly"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "裂变组件：燃料组件批量"
+			x: 5.4d
+			y: 1.2d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理MEK的基础化学品储罐、任意铅锭、红石，生产MEK发电机的控制棒组件。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanismgenerators:control_rod_assembly"
+			id: "3028FBCC011D5629"
+			rewards: [{
+				id: "38AAAED6DEE2E375"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "1946C7599F5F875C"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "41E3125E8076E5C8"
+					item: "mekanismgenerators:control_rod_assembly"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "裂变组件：控制棒批量"
+			x: 4.4d
+			y: 1.2d
+		}
+		{
+			description: [
+				"【能源配给单】可再生不代表免费。生物柴油的发电与供热收益约减半，保持瞬时输出不代表每桶燃料还能持续原来的时间。"
+				"建立石油燃料与余热回收后再扩张用电；不要依赖氢气或蒸汽互转构造永动。"
+			]
+			hide_text_until_complete: false
+			icon: "immersiveengineering:biodiesel_bucket"
+			id: "4C997F4FC4A4AD80"
+			optional: true
+			rewards: [{
+				id: "6301163F6DF904AF"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "401E9340A2FF6FC1"
+				title: "已阅读并理解这份档案"
+				type: "checkmark"
+			}]
+			title: "生物柴油之后"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【燃料实验室】硝化火药可对石油柴油改质。IE 每份处理 125 mB，Create 每份处理 100 mB；生物柴油路线只保留约四成体积。"
+				"成品在指定锅炉、燃气轮机与液体燃烧设备中有更高利用率。它不是所有普通柴油配方都接受的通用替代物。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:high_cetane_diesel_bucket"
+			id: "554451FFFFD514CB"
+			optional: true
+			rewards: [{
+				id: "5F3EDA2212765A44"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "7E49B94B6935BBD5"
+				item: "kubejs:high_cetane_diesel_bucket"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "高十六烷值柴油"
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【军工化学部】冶金灌注、电弧炉、灌装与加热搅拌都能参与三硝基甲苯生产。环烷原油另有联产路线，不同工艺不能沿用同一份硝石与碳源成本。"
+				"将三硝基甲苯送入凝硝链前，再核对乙醇、凝固汽油与气体条件。"
+			]
+			hide_text_until_complete: false
+			icon: "create_tank_defenses:trinitrotoluene"
+			id: "0212EE286A8D1DF7"
+			optional: true
+			rewards: [{
+				id: "479B40B5C934E65A"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "446B3D87AD22A4DC"
+				item: "create_tank_defenses:trinitrotoluene"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "三硝基甲苯工业化"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【冶金废料处】热还原与合金加工产生炉渣。坦克防御与 IE 炉渣有基本转换路线，硝石回收则需要额外工序与试剂。"
+				"炉渣是工厂副产物和建材来源，冲压、铸造成品不会无条件附送同样副产物。"
+			]
+			hide_text_until_complete: false
+			icon: "immersiveengineering:slag"
+			id: "6755E00824F283AF"
+			optional: true
+			rewards: [{
+				id: "3CEDE49FD703374A"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "749B1D96D954A238"
+				item: "immersiveengineering:slag"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "炉渣也有回收单"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"沉浸工程的刀片铁丝网可以接入低压电网。通电后，接触铁丝网的生物会受到电击，因此它既是物理障碍，也是围墙外侧的近距离杀伤层。"
+				"整合包同时强化了它作为工事材料的耐久定位，使其更接近普通钢制装甲而不是一次性消耗品。不要让裸露导线穿过生活区。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:razor_wire"
+			id: "7F7F0582BA69FCB1"
+			rewards: [{
+				id: "5D8433C8299C155D"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "防区工程档案"
+			tasks: [{
+				consume_items: false
+				id: "357E6F5E8A513B2D"
+				item: "immersiveengineering:razor_wire"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "把围栏接上电"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"岩芯钻机不是“找矿按钮”，而是大型矿业和地下储层的调查工具。先取得样本，再决定是否值得建设昂贵的采掘设施。"
+				"钻探活动可能惊动地下感染群。关于这种异常反应的完整记录将在《异变与感染》中展开。"
+			]
+			hide_dependency_lines: false
+			icon: "immersiveengineering:sample_drill"
+			id: "1AC482BF7C1BB726"
+			rewards: [{
+				id: "19615D7B880A3C5A"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				consume_items: false
+				id: "7AB05695E2C83B04"
+				item: "immersiveengineering:sample_drill"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "探寻大地之血"
+			x: 4.8d
+			y: 6.0d
+		}
+		{
+			description: ["地下储层不再只意味着一种原油。岩芯数据可能指向不同性质的油品、地下水、卤水、重水、污水、岩浆甚至异常营养流体。"]
+			hide_dependency_lines: false
+			icon: "immersivepetroleum:bitumen"
+			id: "30504AFEC7349E09"
+			rewards: [{
+				id: "52E0DF13CE125831"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "44F739FE7FAA6ECD"
+				title: "确认工艺记录"
+				type: "checkmark"
+			}]
+			title: "黑金并不纯净"
+			x: 8.8d
+			y: 6.0d
+		}
+		{
+			dependencies: ["30504AFEC7349E09"]
+			description: ["旧工业最熟悉的化石能源，仍是柴油与多种石油化工路线的基准。"]
+			icon: "immersivepetroleum:crudeoil_bucket"
+			id: "3548276441BF22DD"
+			rewards: [{
+				id: "3E8109FDD608D409"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			subtitle: "地下储层档案"
+			tasks: [{
+				id: "2C0B5FDB2B9981B6"
+				title: "阅读储层档案"
+				type: "checkmark"
+			}]
+			title: "标准原油"
+			x: 8.8d
+			y: 8.0d
+		}
+		{
+			dependencies: ["30504AFEC7349E09"]
+			description: ["混入大量污染残留的原油，需要先进行吸附与净化。"]
+			icon: "kubejs:polluted_crude_oil_bucket"
+			id: "0BD16610B5C12065"
+			rewards: [{
+				id: "42604B59ED815B7A"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			subtitle: "地下储层档案"
+			tasks: [{
+				id: "796137D5F19FCD70"
+				title: "阅读储层档案"
+				type: "checkmark"
+			}]
+			title: "污染原油"
+			x: 10.8d
+			y: 8.0d
+		}
+		{
+			dependencies: ["30504AFEC7349E09"]
+			description: ["高沥青质原油，预处理会留下更多固态副产物。"]
+			icon: "kubejs:heavy_crude_oil_bucket"
+			id: "2C0699FC05A03A42"
+			rewards: [{
+				id: "3F8301FE287BD30E"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			subtitle: "地下储层档案"
+			tasks: [{
+				id: "446A1CD85217DBBD"
+				title: "阅读储层档案"
+				type: "checkmark"
+			}]
+			title: "重质原油"
+			x: 12.3d
+			y: 8.0d
+		}
+		{
+			dependencies: ["30504AFEC7349E09"]
+			description: ["含硫量异常，需要在进入常规炼油体系前完成脱硫。"]
+			icon: "kubejs:sour_crude_oil_bucket"
+			id: "2D9FD0529B22E033"
+			rewards: [{
+				id: "3039FEA8419C3B19"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			subtitle: "地下储层档案"
+			tasks: [{
+				id: "2C89277E5C9A238E"
+				title: "阅读储层档案"
+				type: "checkmark"
+			}]
+			title: "硫化原油"
+			x: 8.8d
+			y: 9.0d
+		}
+		{
+			dependencies: ["30504AFEC7349E09"]
+			description: ["轻馏分比例高，适合直接回收石脑油与汽油组分。"]
+			icon: "kubejs:light_crude_oil_bucket"
+			id: "19F1EC6D9019BFF9"
+			rewards: [{
+				id: "23DFDD927D16C076"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			subtitle: "地下储层档案"
+			tasks: [{
+				id: "2FFB03BD26629B89"
+				title: "阅读储层档案"
+				type: "checkmark"
+			}]
+			title: "轻质原油"
+			x: 10.8d
+			y: 9.0d
+		}
+		{
+			dependencies: ["30504AFEC7349E09"]
+			description: ["富含石蜡组分，可直接连接润滑与固态烃工业。"]
+			icon: "kubejs:paraffinic_crude_oil_bucket"
+			id: "5FD4464709FD1D8A"
+			rewards: [{
+				id: "56AA1A839EFBCA52"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			subtitle: "地下储层档案"
+			tasks: [{
+				id: "2EF333C21C506999"
+				title: "阅读储层档案"
+				type: "checkmark"
+			}]
+			title: "石蜡基原油"
+			x: 12.3d
+			y: 9.0d
+		}
+		{
+			description: ["斗轮式挖掘机应建立在已经确认的矿床上。它是一座持续吞噬电力、持续制造噪声，也持续输出原料的固定工业阵地。"]
+			hide_dependency_lines: false
+			icon: "immersiveengineering:storage_steel"
+			id: "5840B16D241BB0F7"
+			rewards: [{
+				id: "666B8DB095B6686B"
+				type: "xp"
+				xp: 12
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_excavator"
+				criterion: ""
+				id: "521EEEDB7F841CEF"
+				type: "advancement"
+			}]
+			title: "撕裂大地"
+			x: 5.6d
+			y: 7.2d
+		}
+		{
+			dependencies: ["30504AFEC7349E09"]
+			description: ["需要耐油分离介质处理的特殊原油。"]
+			icon: "kubejs:naphthenic_crude_oil_bucket"
+			id: "1E38D26D8AD80326"
+			rewards: [{
+				id: "0E7542ED9431F9F0"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			subtitle: "地下储层档案"
+			tasks: [{
+				id: "2350A7F824BD40CF"
+				title: "阅读储层档案"
+				type: "checkmark"
+			}]
+			title: "环烷基原油"
+			x: 8.8d
+			y: 10.5d
+		}
+		{
+			dependencies: ["30504AFEC7349E09"]
+			description: ["普通地下水价值有限，但可以作为远离地表水源的工业补给。"]
+			icon: "minecraft:water_bucket"
+			id: "5EA292D6200496DF"
+			rewards: [{
+				id: "09B2ED1EB762F6D9"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			subtitle: "地下储层档案"
+			tasks: [{
+				id: "21B15FE077D22DFA"
+				title: "阅读储层档案"
+				type: "checkmark"
+			}]
+			title: "地下水"
+			x: 10.8d
+			y: 10.5d
+		}
+		{
+			dependencies: ["30504AFEC7349E09"]
+			description: ["富含矿物盐的地下流体，可以进一步浓缩并接入硝石与化工路线。"]
+			icon: "kubejs:mineralized_brine_bucket"
+			id: "34ACD5EA775CD734"
+			rewards: [{
+				id: "58124271395CB3F3"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			subtitle: "地下储层档案"
+			tasks: [{
+				id: "521F543EC5C0FF59"
+				title: "阅读储层档案"
+				type: "checkmark"
+			}]
+			title: "矿化卤水"
+			x: 12.3d
+			y: 10.5d
+		}
+		{
+			dependencies: ["30504AFEC7349E09"]
+			description: ["高价值核工业原料，储层出现时应优先保护井场。"]
+			icon: "mekanism:heavy_water_bucket"
+			id: "7C2CC2B841E19656"
+			rewards: [{
+				id: "223D01C673012BF8"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			subtitle: "地下储层档案"
+			tasks: [{
+				id: "282C9449B4CC659E"
+				title: "阅读储层档案"
+				type: "checkmark"
+			}]
+			title: "重水"
+			x: 8.8d
+			y: 12.0d
+		}
+		{
+			dependencies: ["30504AFEC7349E09"]
+			description: ["被污染的地下流体，必须按《环境污染与净化》的废水治理方法处理。"]
+			icon: "adpother:polluted_water_bucket"
+			id: "05982F192676AC44"
+			rewards: [{
+				id: "5F99C23C59D464A1"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			subtitle: "地下储层档案"
+			tasks: [{
+				id: "69CA6AE58E6A333E"
+				title: "阅读储层档案"
+				type: "checkmark"
+			}]
+			title: "地下污水"
+			x: 10.8d
+			y: 12.0d
+		}
+		{
+			dependencies: ["30504AFEC7349E09"]
+			description: ["稳定的地下热流体，可作为工业热源或材料原料。"]
+			icon: "minecraft:lava_bucket"
+			id: "1EEBAD56720E0C83"
+			rewards: [{
+				id: "140F4952F0B5A4FB"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			subtitle: "地下储层档案"
+			tasks: [{
+				id: "6761CFD24DFC4105"
+				title: "阅读储层档案"
+				type: "checkmark"
+			}]
+			title: "岩浆储层"
+			x: 12.3d
+			y: 12.0d
+		}
+		{
+			dependencies: ["30504AFEC7349E09"]
+			description: ["异常生物质与矿物盐共同形成的地下流体，需要专门压滤后才能进入生物工业。"]
+			icon: "kubejs:mineralized_nutritional_paste_bucket"
+			id: "7E878400428995E5"
+			rewards: [{
+				id: "69408B685E7419C4"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "diamond"
+			subtitle: "地下储层档案"
+			tasks: [{
+				id: "60AF71FE86A49797"
+				title: "阅读储层档案"
+				type: "checkmark"
+			}]
+			title: "矿化营养糊"
+			x: 8.8d
+			y: 13.5d
+		}
+		{
+			dependencies: ["30504AFEC7349E09"]
+			description: ["抽油机是储层开发的核心。先用勘探数据确认目标，再围绕井场建设供电、管线和防御；一台失去保护的抽油机只是昂贵的坐标信标。"]
+			hide_dependency_lines: false
+			icon: "immersiveengineering:fluid_pipe"
+			id: "31394EC15C5172F1"
+			rewards: [{
+				id: "1557DE4FD7BFF1BA"
+				type: "xp"
+				xp: 12
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "02F888C97ED9CB4D"
+					item: "immersiveengineering:heavy_engineering"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1692EAF0717E4049"
+					item: "immersiveengineering:light_engineering"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 11L
+					id: "562DB7F0A0553406"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 6L
+					id: "150D81E2EDB70CEA"
+					item: "immersiveengineering:treated_fence"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 6L
+					id: "441C160E1BCA07F6"
+					item: "immersiveengineering:fluid_pipe"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "浴血抽油机"
+			x: 6.8d
+			y: 6.0d
+		}
+		{
+			dependencies: ["30504AFEC7349E09"]
+			description: [
+				"原油只有进入炼油体系以后才真正成为工业资源。燃料、石脑油、沥青与其它馏分将在这里分流，并继续供给炸药、润滑和材料工业。"
+				"分馏后可在 IE 大型搅拌机中用 125 mB 石脑油调和 1 份沥青，产出 250 mB 不纯杂酚油，再用糖沉降净化。"
+			]
+			hide_dependency_lines: false
+			icon: "immersivepetroleum:bitumen"
+			id: "7785639C7EAF5F01"
+			rewards: [{
+				id: "2DBD3EE5F97E691D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_refinery"
+				criterion: ""
+				id: "10EF2DB65CCE9307"
+				type: "advancement"
+			}]
+			title: "热力分馏"
+			x: 15.3d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7785639C7EAF5F01"]
+			description: ["【机械动力：机械压力机 / 工作盆压实】重质原油通过加热压实完成脱沥青，回收常规原油并留下可继续利用的沥青。"]
+			disable_toast: true
+			icon: "kubejs:heavy_crude_oil_bucket"
+			id: "37328C5D02D9D020"
+			rewards: [{
+				id: "296BCED77F0B1DA0"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					consume_items: false
+					id: "6453417211C841EE"
+					item: "create:mechanical_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "216963EC9A1A54FC"
+					item: "immersivepetroleum:bitumen"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "重油脱沥青"
+			x: 13.8d
+			y: 8.0d
+		}
+		{
+			dependencies: ["7785639C7EAF5F01"]
+			description: ["【机械动力：机械压力机 / 工作盆压实】石蜡基原油经加热分离，优先回收轻油、润滑馏分与固态石蜡。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:paraffinic_crude_oil_bucket"
+			id: "24E039D97CCB29F2"
+			rewards: [{
+				id: "7D4D7C3E9EC7CCFB"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "423349229A6C3F9A"
+					item: "create:mechanical_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5CF492673127ED72"
+					item: "immersivepetroleum:paraffin_wax"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "石蜡分馏"
+			x: 15.8d
+			y: 9.5d
+		}
+		{
+			dependencies: ["7785639C7EAF5F01"]
+			description: ["【机械动力：加热搅拌】矿化卤水被浓缩为 MEK 盐水，并回收硝石作为火药与化工体系的原料。"]
+			disable_toast: true
+			icon: "kubejs:mineralized_brine_bucket"
+			id: "5B0EDF4890C09293"
+			rewards: [{
+				id: "64C6F15F2D895CFB"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					consume_items: false
+					id: "172B8CCFAA272CAA"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "112F3183D1B58877"
+					item: "immersiveengineering:dust_saltpeter"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "矿化卤水浓缩"
+			x: 13.8d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7785639C7EAF5F01"]
+			description: [
+				"【地下资源回收】大型蒸馏塔可以分离矿化营养糊中的营养成分和污水；消耗滤布的搅拌路线则用滤材换取更高营养回收率。"
+				"本页验收回收的营养糊。污水应独立处理，不可送回营养培养总管。"
+			]
+			disable_toast: true
+			icon: "mekanism:nutritional_paste_bucket"
+			id: "0F437357213AB816"
+			rewards: [{
+				id: "146532D79FF77B31"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "7EE0796ECCEEA5CC"
+				item: "mekanism:nutritional_paste_bucket"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "矿化营养糊压滤"
+			x: 15.8d
+			y: 12.0d
+		}
+		{
+			description: ["使用沉浸工程的挤压机处理Alex洞穴的粪肥，生产沉浸工程的炉渣。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:slag"
+			id: "4E83A5F91F3D70F9"
+			rewards: [{
+				id: "1BD2D34E1715B650"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_squeezer"
+					criterion: ""
+					id: "09C10E4D63F5F775"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "02FCC30A1DEA8A25"
+					item: "immersiveengineering:slag"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "人工原油：挤压路线"
+			x: 6.8d
+			y: 9.600000000000001d
+		}
+		{
+			description: [
+				"【合成油试验线】先将辅助油与煤类制成载煤油浆，再用第二台搅拌机加入远古肥料制成原油。两台设备各自只接收一种固体试剂，避免缺料时另一种试剂堵满槽位。"
+				"油料是工艺载体，合成油只是油井的补充。按 JEI 配方定量供料，不能把旧的单台双固体方案照搬到现场。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersivepetroleum:crudeoil_bucket"
+			id: "76589ACE0F8EA9FE"
+			rewards: [{
+				id: "3E7B95E50991B9FF"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_mixer"
+					criterion: ""
+					id: "55069DD4988E2BDE"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "4D70D649B6ED9B1C"
+					item: "immersivepetroleum:crudeoil_bucket"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "人工原油：工业搅拌"
+			x: 6.8d
+			y: 10.399999999999999d
+		}
+		{
+			description: [
+				"【能源部·联合循环图】燃气轮机先做功，再将烟气余热送入锅炉与蒸汽轮机。完整方案的设计总产能约 64,000 FE/t，由燃气段与余热蒸汽段各约 32,000 FE/t 组成。"
+				"太阳塔供汽受水质影响，一台满负荷蒸汽轮机约需十八座普通水塔或八座蒸馏水塔。氢气只保留低效化学／储能用途，不是闭环正收益燃料。"
+				"不同体系的蒸汽浓度不同。使用专门的换热与转换流程，不能把所有带蒸汽名字的流体直接互接。"
+			]
+			hide_dependency_lines: false
+			icon: "immersivetechnology:gas_turbine"
+			id: "7E15A94C09C2076A"
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "沉浸科技 · 能源档案"
+			tasks: [
+				{
+					consume_items: false
+					id: "11A7C4D2E9306F15"
+					item: "immersivetechnology:gas_turbine"
+					match_nbt: false
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "47B33EC3C49A5F61"
+					type: "checkmark"
+				}
+			]
+			title: "联合循环：总计六万四"
+			x: 4.8999999999999995d
+			y: -3.5d
+		}
+		{
+			description: [
+				"IT 盐浆可以接入 Create、MEK 与沉浸工业设备。每 1,000 mB 盐浆可得到 60 mB MEK 盐水，并回收部分蒸馏水；熔盐与热水本身仍保留给后续工艺。"
+				"IT 的氢气、氯气与蒸汽可以通过 MEK 旋转式气液转换机单向转成 MEK 对应化学品。反向转换没有登记，因此 MEK 流体不能倒灌并绕过 IT 设备的专用蒸汽要求。"
+			]
+			hide_dependency_lines: false
+			icon: "immersivetechnology:salt_slurry_bucket"
+			id: "264646114117332D"
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "21A7C4D2E9306F15"
+				item: "immersivetechnology:salt_slurry_bucket"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "盐浆与单向流体桥"
+			x: 18.5d
+			y: 6.0d
+		}
+		{
+			description: [
+				"加热砾石浆经 IT 熔炼坩埚不再只得到少量普通岩浆，而会形成粘稠岩浆。1 mB 粘稠岩浆可以在 IE、MEK 或 Create 设备中稀释为 10 mB 普通岩浆。"
+				"粘稠岩浆还能绕过钻石粉，以焦炭参与 MEK 强化黑曜石路线；或制成火山金属浓缩物。Create 与 IE 的粉碎分选会固定回收红石，并概率回收镍、铅、铀、锌粒；MEK 破碎机则固定得到 2 红石粉。Create 与 IE 可用 Alex 酸液或液态硫酸酸浸；MEK 在 PRC 中用水水合硫酸气体，再以精密锯木机固定回收 IE 炉渣，并有 20% 概率得到钻石粉。钨使用独立的氯化处理路线。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:viscous_lava_bucket"
+			id: "5A1BF488C634A655"
+			shape: "gear"
+			tasks: [
+				{
+					consume_items: false
+					id: "31A7C4D2E9306F15"
+					item: "kubejs:viscous_lava_bucket"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "31B7C4D2E9306F15"
+					item: "kubejs:volcanic_metal_concentrate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "砾石浆中的粘稠岩浆"
+			x: 16.5d
+			y: 6.0d
+		}
+		{
+			description: [
+				"活性炭可以提供两种中等效率蒸馏水方案。1,000 mB 普通水与 1 活性炭经 Create 加热搅拌或 IE 搅拌，得到 750 mB 蒸馏水。"
+				"若已有热水，Create 可用 400 mB 热水与 1 活性炭得到 250 mB 蒸馏水；IE 搅拌机使用同样原料可得到 300 mB。两种热水净化都存在损耗，IT 原生蒸馏器仍是更完整的专业方案。"
+			]
+			hide_dependency_lines: false
+			icon: "immersivetechnology:distilled_water_bucket"
+			id: "60C2440F8F38F9A8"
+			shape: "gear"
+			tasks: [
+				{
+					consume_items: false
+					id: "41A7C4D2E9306F15"
+					item: "kubejs:activated_carbon"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "41B7C4D2E9306F15"
+					item: "immersivetechnology:distilled_water_bucket"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "活性炭水处理"
+			x: 17.5d
+			y: 6.0d
+		}
+		{
+			description: [
+				"【电解车间】每批 150 mB 矿物凝胶先与硫粉制成硫化凝胶，再与焦炭粉或石油焦粉制成电解质。两步各自只吃一种粉末，避免另一种粉末堵满搅拌机。"
+				"用两台搅拌机串联，不要试图在同一台机器里等待中间液体。电解后的阴极凝胶通过灌装机消耗钢粒形成阴极中间物；废液是含氟废水，可继续回收氟石。"
+				"批次、矿物凝胶量与一份阴极不是同一个计量单位。按 JEI 的实际输入输出配料，四／五／六倍线是后续不同的处理选择。"
+			]
+			hide_dependency_lines: false
+			icon: "immersivetechnology:electrolytic_crucible_battery"
+			id: "1C588CA546934DE3"
+			shape: "gear"
+			tasks: [
+				{
+					consume_items: false
+					id: "3A0BF6BA690159DF"
+					item: "immersivetechnology:electrolytic_crucible_battery"
+					match_nbt: false
+					optional_task: true
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "61B7C4D2E9306F15"
+					item: "kubejs:iron_cathode_intermediate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "电解池：阴极批次"
+			x: 15.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1C588CA546934DE3"]
+			description: [
+				"四倍线把一份阴极中间物与焦炭粉直接送入 IE 电弧炉，固定得到 4 个对应成品锭、返还 1 钢粒并产生 1 矿渣。这是流程最短、产量稳定的沉浸式增产方案。"
+				"【上游交接】阴极前端现按 150 mB 分批、分两台搅拌机供料。以下倍率按标准粗矿价值计量；请区分单批流体与一份阴极，五倍线是长期概率期望。"
+			]
+			hide_dependency_lines: false
+			icon: "immersiveengineering:arc_furnace"
+			id: "1E1ED06FCF17B07D"
+			shape: "gear"
+			tasks: [
+				{
+					id: "25C980D15EAF2BC6"
+					type: "checkmark"
+				}
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					disable_toast: true
+					id: "0512FD81E5128EE7"
+					type: "advancement"
+				}
+			]
+			title: "沉浸四倍：直接还原"
+			x: 17.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1C588CA546934DE3"]
+			description: [
+				"五倍线使用 250 mB 蒸馏水洗涤阴极滤饼，再由 IE 或 Create 粉碎。每份固定得到 1 个粉碎滤饼，并有 50% 概率额外得到 1 个。"
+				"滤饼经 IE 压榨、IP 分馏与 IT 熔炼后，每份阴极长期期望得到 250 mB 熔融精矿。每 50 mB 精矿在灌装机内消耗 1 焦炭粉形成 1 金属粉，再由 IE 金属冲压机压成锭；长期期望正好是 5 锭，但单批并不保证五倍。"
+				"【上游交接】阴极前端现按 150 mB 分批、分两台搅拌机供料。以下倍率按标准粗矿价值计量；请区分单批流体与一份阴极，五倍线是长期概率期望。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:crushed_water_washed_iron_cathode_cake"
+			id: "4F9A20C87D1EB635"
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "622A7D0116ABBA41"
+				item: "kubejs:crushed_water_washed_iron_cathode_cake"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "沉浸五倍：概率滤饼"
+			x: 17.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C588CA546934DE3"]
+			description: [
+				"【IE 灌装机】用 500 mB 普通水（#minecraft:water）洗涤一份阴极中间物，得到 1 污染阴极滤饼。它不要求蒸馏水，也不依赖 IT 的水处理产能。"
+				"污染滤饼经 IE 粉碎机处理，固定得到 1 粉碎水洗滤饼与 1 矿渣，并有 50% 概率额外得到 2 矿渣；钢粒不会返还。后续共用五倍线的压榨、IP 分馏、IT 熔炼和制粉冲压步骤。"
+				"三份阴极可制成 600 mB 粗阴极液，最终得到 500 mB 熔融精矿，也就是 10 锭：稳定 3⅓ 倍。粉碎步骤平均每轮产出 2 矿渣；计入共同电解前端则平均每轮共 3 矿渣，适合围墙与地基生产。"
+				"【上游交接】阴极前端现按 150 mB 分批、分两台搅拌机供料。以下倍率按标准粗矿价值计量；请区分单批流体与一份阴极，五倍线是长期概率期望。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:polluted_iron_cathode_cake"
+			id: "3A13B0A7C8D9E2F1"
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "3A13B0A7C8D9E2F2"
+				item: "kubejs:polluted_iron_cathode_cake"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "3⅓倍一般水洗线"
+			x: 17.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4F9A20C87D1EB635"]
+			description: [
+				"六倍线先消耗 250 mB 热水，再消耗 250 mB 蒸馏水完成深洗。滤饼固定 1:1 粉碎、压榨为 600 mB 稀阴极液。"
+				"之后依次经过 IE 石脑油萃取、IP 分馏、IT 深度蒸馏与熔炼，得到 300 mB 熔融精矿；再制成金属粉并由 IE 金属冲压机成锭，也就是固定 6 锭。石脑油会完整返还，深度蒸馏有 50% 概率返还硫磺。"
+				"【上游交接】阴极前端现按 150 mB 分批、分两台搅拌机供料。以下倍率按标准粗矿价值计量；请区分单批流体与一份阴极，五倍线是长期概率期望。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:crushed_deep_washed_iron_cathode_cake"
+			id: "5D1D15C9FD39E794"
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "5647F7EFA8E4FFFD"
+				item: "kubejs:crushed_deep_washed_iron_cathode_cake"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "沉浸六倍：深洗萃取"
+			x: 17.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1E1ED06FCF17B07D"
+				"3A13B0A7C8D9E2F1"
+				"4F9A20C87D1EB635"
+				"5D1D15C9FD39E794"
+			]
+			description: [
+				"铁只是验收样本。铁、铜、金、锇、锡、铅、铀、铝、锌、镍、钛、银与钨都拥有独立阴极、污染/蒸馏水洗滤饼、萃取液和熔融精矿，各路线的物料倍率一致。"
+				"熔融精矿在 IE 灌装机内消耗焦炭粉沉淀为对应金属粉，再由 IE 金属冲压机使用九宫格冲压模具压成锭。模具留在冲压机模具槽内，不会进入或喷出传送带。"
+			]
+			hide_dependency_lines: false
+			icon: "immersiveengineering:metal_press"
+			id: "12AB5E0C6087040E"
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				consume_items: false
+				id: "49742007847430AC"
+				item: "immersiveengineering:mold_packing_9"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "十三种矿物，同一倍率协议"
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:caramel"
+			id: "5B8056A5EF5678BD"
+			rewards: [{
+				id: "5B9A44EB515A0E9B"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "07B12B2287E4EBE0"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "131B09B560DA16C4"
+					item: "alexscaves:caramel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "异常矿床：甜饼层"
+			x: -6.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:guano"
+			id: "57DF3AC3FAF96A96"
+			rewards: [{
+				id: "196AA0E573F6303D"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "706EAB71CC92C357"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6A188F26B1FC9689"
+					item: "alexscaves:guano"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "异常矿床：异寂空谷"
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:marine_snow"
+			id: "4D7F6A77DDB54CB7"
+			rewards: [{
+				id: "7E91861B4A27D6C3"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "5443175F125537A0"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "42F71E1F55B637F9"
+					item: "alexscaves:marine_snow"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "异常矿床：渊海陷窟"
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:uranium_shard"
+			id: "4A467F54E55AFA7E"
+			rewards: [{
+				id: "1E755FE683BBD861"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "5C2458BEAD5618F3"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "384EFDE70A492053"
+					item: "alexscaves:uranium_shard"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "异常矿床：毒化洞穴"
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:scrap_metal"
+			id: "0808D847814C85F6"
+			rewards: [{
+				id: "332BE16DC92A5831"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "10A7E84C7DFA6513"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "188EB62DE9B80FC3"
+					item: "alexscaves:scrap_metal"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "异常矿床：机械遗迹"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:pewen_sap"
+			id: "7BAB742DB8D54719"
+			rewards: [{
+				id: "3AB799BBB3A9D294"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "27367399BFFA11F7"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5DC15C5568B68B05"
+					item: "alexscaves:pewen_sap"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "异常矿床：原始洞穴"
+			x: -10.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:galena_iron_ore"
+			id: "1664ADD461E03499"
+			rewards: [{
+				id: "0DF918A42FD2942D"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "2D197E316D1510B9"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "22B768A6FD053D4F"
+					item: "alexscaves:galena_iron_ore"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "异常矿床：磁场洞穴"
+			x: -8.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:tesla_bulb"
+			id: "25EE72871DF5DE7E"
+			rewards: [{
+				id: "109B7B525E062F2C"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "60F0B1C9AC3C113E"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "216D276D2AC823E8"
+					item: "alexscaves:tesla_bulb"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "异常矿床：磁场采石遗迹"
+			x: -6.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "spore:armor_fragment"
+			id: "637640AABFF3DCF3"
+			rewards: [{
+				id: "7E0062ED369C9CF0"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "4CBE262B40CD7FB2"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "62C3F47283B3B890"
+					item: "spore:armor_fragment"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "异常矿床：感染遗迹"
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:fluorite_gem"
+			id: "73274599B3591E13"
+			rewards: [{
+				id: "6C0444E42E365ED1"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "4F4C6C439FE041BB"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "71541A744BD85AE7"
+					item: "mekanism:fluorite_gem"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "异常矿床：紫水晶—萤石层"
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:crimsite"
+			id: "158767237C6631C3"
+			rewards: [{
+				id: "1E343DD5EC09ADD8"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "3158F4A339C4F29A"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5809FA4E553835E0"
+					item: "create:crimsite"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "岩性矿床：绯红岩"
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:veridium"
+			id: "7A94AE2E1ACA13E9"
+			rewards: [{
+				id: "3E67FDF5A58FDB65"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "7E49637E80F47EDD"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "421A3DF40EAB256F"
+					item: "create:veridium"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "岩性矿床：绿锈岩"
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:asurine"
+			id: "1AE1CAF9F6888D73"
+			rewards: [{
+				id: "6AF0D05DA8A93D41"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "55D6E5A121790B09"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1D246C1FB66999E4"
+					item: "create:asurine"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "岩性矿床：天青岩"
+			x: -10.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:ochrum"
+			id: "630F85600E27E37E"
+			rewards: [{
+				id: "48360AC1B37613C1"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "215D23450807021D"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0946C6E4C2ED93E3"
+					item: "create:ochrum"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "岩性矿床：赭金岩"
+			x: -8.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:ochrum"
+			id: "27DB7B732E2061B0"
+			rewards: [{
+				id: "58A9BFF21764FCC5"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "0FA4E627FF2E6857"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4C239FAD36BFCCF7"
+					item: "create:ochrum"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "富集矿床：赭金岩"
+			x: -6.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:asurine"
+			id: "7CF6454E568C285B"
+			rewards: [{
+				id: "702705ADF9085561"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "4D7F68CDDBE37AA7"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "70E4D1FDAAB7DF40"
+					item: "create:asurine"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "富集矿床：天青岩"
+			x: -4.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:veridium"
+			id: "245120E10208AFDC"
+			rewards: [{
+				id: "096F86A6CD7A298B"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "7B1F98AD69673F58"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "13A5C80D776E9816"
+					item: "create:veridium"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "富集矿床：绿锈岩"
+			x: -2.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:crimsite"
+			id: "1D62FBB37D428800"
+			rewards: [{
+				id: "23CC9C96A34CAC8D"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "74A09F2F757D95F7"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "417FF20FA8A3DF2E"
+					item: "create:crimsite"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "富集矿床：绯红岩"
+			x: -0.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:sculk"
+			id: "362B8C0C008E512A"
+			rewards: [{
+				id: "77A4C114D2EEFC83"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "1F31AE2A72B8726F"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "322D8C7842B1C351"
+					item: "minecraft:sculk"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "异常矿床：远古城市残层"
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"地层空间撕裂器在当前位置植入半径 8 格的随机 IE 矿脉。每次成功耗 1 点耐久，共两次。"
+				"油藏空间撕裂器可植入随机地下储层。覆盖已有储层时会毁掉原储层并留下损坏的油藏撕裂器；修复需要终局阶段完成凭证和传送核心。"
+			]
+			icon: {
+				Count: 1
+				id: "kubejs:stratum_space_ripper"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "62C8A18E92996D8F"
+			shape: "square"
+			tasks: [{
+				id: "1EF0BBA6EF6935D2"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "矿脉与油藏撕裂器"
+			x: 9.3d
+			y: -1.0d
+		}
+		{
+			description: [
+				"想做铸铁，备 8 铁锭；想做钢，备 8 铸铁锭。沉浸工程搅拌机加入 128 mB 煤炭流体与 1 份铸造砂，得到 128 mB 对应的铸铁冶炼料浆或钢冶炼料浆。"
+				"把整批料浆送进电解坩埚电池，可得到 720 mB 对应的金属液。查具体料浆的 JEI 用途，还可选择适合炉区的坩埚。"
+			]
+			icon: "createbigcannons:casting_sand"
+			id: "48FC0EBF35299C82"
+			shape: "square"
+			tasks: [{
+				id: "73AF59A0C2AA6D8C"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "铁与铸铁 · 料浆入炉"
+			x: 11.7d
+			y: -1.0d
+		}
+		{
+			description: ["矿物倍增加工的废电解质可以继续利用。沉浸工程灌装机用 500 mB 含氟废水和 3 骨粉制得 2 氟石。通用机械与机械动力也有利用废水的配方。"]
+			icon: "minecraft:bone_meal"
+			id: "4B16C236920AB322"
+			shape: "square"
+			tasks: [{
+				id: "40D6FC1743A3EAC9"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "电解副产物 · 含氟废水"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:guanostone"
+			id: "64195F20C1DEF4A4"
+			rewards: [{
+				id: "67C815796B51CCCD"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "7DDAD74ABFD7E4CB"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "23374794A1FA3592"
+					item: "alexscaves:guanostone"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "原生矿床：鸟粪岩"
+			x: -10.5d
+			y: 5.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:frosted_gingerbread_block"
+			id: "61C6920602AD0646"
+			rewards: [{
+				id: "4EAC2C19B2CC0321"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "72B2834B0D81D79C"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3C973E23D923D673"
+					item: "alexscaves:frosted_gingerbread_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "原生矿床：霜冻姜饼"
+			x: -10.5d
+			y: 7.0d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:galena"
+			id: "40BA85416AAB71A7"
+			rewards: [{
+				id: "3007DDB4A4F0917A"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "7AA595C258C5F8B0"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4F90082C3ED4F8B3"
+					item: "alexscaves:galena"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "原生矿床：方铅矿"
+			x: -8.5d
+			y: 5.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:gelatin_green"
+			id: "1AAEDE76D9B875EB"
+			rewards: [{
+				id: "7D316C09EE775F95"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "40C3AACCDE399EB8"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "305033D19F766C64"
+					item: "alexscaves:gelatin_green"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "异常矿床：糖糕层"
+			x: -8.5d
+			y: 7.0d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:radrock"
+			id: "54CB28DCD3173D6D"
+			rewards: [{
+				id: "2EC9099FE55769FC"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "15190337ABA60FEF"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6BCD6322C68EEF3A"
+					item: "alexscaves:radrock"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "原生矿床：辐岩"
+			x: -6.5d
+			y: 5.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:coprolith"
+			id: "01E85FF9FF62658F"
+			rewards: [{
+				id: "6A2387BE61CF67FC"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "77E99CC67DB7F03B"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "75B7B080770A8D96"
+					item: "alexscaves:coprolith"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "原生矿床：粪化石"
+			x: -4.5d
+			y: 5.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:limestone"
+			id: "2FC6CAC5683B4592"
+			rewards: [{
+				id: "4AFFE423ABD12575"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "5908D6376D3203C2"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4947A0F93434B3DB"
+					item: "alexscaves:limestone"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "原生矿床：石灰岩"
+			x: -2.5d
+			y: 5.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:abyssmarine"
+			id: "1197952401FBA1E2"
+			rewards: [{
+				id: "528DDEA8C5715DBC"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "2A31613413DAECFB"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "59B46E4B52825ACE"
+					item: "alexscaves:abyssmarine"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "原生矿床：渊海石"
+			x: -0.5d
+			y: 5.5d
+		}
+		{
+			description: [
+				"这是主世界的沉浸工程矿床。在候选地点打岩芯，读样本上的矿床名，再决定是否部署斗轮挖掘机。群系名和地表岩石不能代替钻探结果。"
+				"本页登记岩芯样本和该矿床的一种代表产物；实际开采时会同时出石料。斗轮设备需专家许可。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:energized_galena_neutral"
+			id: "513C02434AE294A9"
+			rewards: [{
+				id: "2F5234D0987EA83E"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "7B4A0FA2D47C506B"
+					item: "immersiveengineering:coresample"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4E796C025BA006D5"
+					item: "alexscaves:energized_galena_neutral"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "原生矿床：带电方铅矿"
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			description: [
+				"【木材班】九根同种原木可捆装后批量锯切，并能拆回原木。批量处理减少逐件输送，不会凭空免除木材与能耗。"
+				"IE 锯木机与 Create 锯切各有路线，切勿混淆去皮步骤与最终木板产出。"
+			]
+			hide_text_until_complete: false
+			icon: "minecraft:oak_log"
+			id: "38AFB718E0F8FBE7"
+			optional: true
+			rewards: [{
+				id: "3E355B638B6F138B"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "6565D557555529AD"
+				title: "已阅读并理解这份档案"
+				type: "checkmark"
+			}]
+			title: "原木先捆扎"
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【板材车间】木粉、纤维或线与酚醛树脂可进入纤维板自动化。Create 以较多树脂换取无电加工，Mekanism 用乙烯与骨架工艺节省树脂。"
+				"选择能稳定供应的路线，不必把三套工厂全部建好才完成这一份订单。"
+			]
+			hide_text_until_complete: false
+			icon: "immersiveengineering:fiberboard"
+			id: "6300059CD40AF0EF"
+			optional: true
+			rewards: [{
+				id: "1C5B2B5758F11714"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "5360C77798DCD890"
+				item: "immersiveengineering:fiberboard"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "树脂到纤维板"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			description: ["使用工作台处理该工艺登记的原料，生产沉浸工程的高级电子元件。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:component_electronic_adv"
+			id: "486E7E826F9658D3"
+			rewards: [{
+				id: "3584486F697FEE43"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "18502CF718F5935C"
+				item: "immersiveengineering:component_electronic_adv"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "高级电子元件：战时标准"
+			x: 14.0d
+			y: -3.2d
+		}
+		{
+			icon: "immersiveengineering:mixer"
+			id: "2E11CCE33473327D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A0318E7B20376DA"
+				table_id: 7643116546314731522L
+				type: "choice"
+			}]
+			subtitle: "请确保你的铁来源充分"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_mixer"
+					criterion: ""
+					id: "7911567F90500104"
+					type: "advancement"
+				}
+				{
+					id: "73C64F79FDB6A29A"
+					title: "还要更多钢？"
+					type: "checkmark"
+				}
+			]
+			title: "炼药还是算了吧"
+			x: 26.0d
+			y: 2.5d
+		}
+		{
+			description: ["将熟铁与铸造砂投入机器，让金属混合流体煤炭。"]
+			icon: "kubejs:cast_iron_smelting_slurry_bucket"
+			id: "21FB5C0F34388577"
+			rewards: [
+				{
+					count: 2
+					id: "6FA42B5BD8E894CA"
+					item: "immersiveengineering:storage_steel"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7FABB96C574D7CB8"
+					item: "createbigcannons:cast_iron_block"
+					type: "item"
+				}
+			]
+			subtitle: "我们先进的重型搅拌机已经完全超越了安山合金搅拌器"
+			tasks: [
+				{
+					id: "0F23625930D82FE8"
+					title: " 只要我能扔进去，它就得转起来"
+					type: "checkmark"
+				}
+				{
+					advancement: "immersiveengineering:main/make_steel"
+					criterion: ""
+					id: "2C8931041E66ED00"
+					type: "advancement"
+				}
+				{
+					amount: 128L
+					fluid: "kubejs:cast_iron_smelting_slurry"
+					id: "3A58B0892707FDCD"
+					type: "fluid"
+				}
+			]
+			x: 24.0d
+			y: -1.5d
+		}
+		{
+			icon: "create_tank_defenses:coal_fluid_bucket"
+			id: "65D1B2E15657FFD5"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "282603EFD93A082F"
+					table_id: 7643116546314731532L
+					type: "loot"
+				}
+				{
+					id: "21A7438B49A093D7"
+					item: "kubejs:pallet_coal_coke_block"
+					type: "item"
+				}
+			]
+			subtitle: "冲压更上一层"
+			tasks: [
+				{
+					id: "60986EC15F9B1680"
+					type: "checkmark"
+				}
+				{
+					advancement: "immersiveengineering:multiblocks/mb_squeezer"
+					criterion: ""
+					id: "5489509A1D76774D"
+					type: "advancement"
+				}
+				{
+					id: "528B4746BFD8150F"
+					item: "create_tank_defenses:coal_fluid_bucket"
+					type: "item"
+				}
+			]
+			title: "去除固体 留下流体"
+			x: 24.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"熔炼坩埚：体积较小，产生少量污染，在冻土不工作。"
+				"电解坩埚：体积偏大，无污染无环境需求，三重并行。"
+				"加压反应室：单方块，无污染，一次处理8块。"
+				"搅拌机：体积较小，无污染。"
+				"更多炼钢方式详见JEI"
+			]
+			icon: "createbigcannons:cast_iron_ingot"
+			id: "115F79EB8030CC20"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "799AE74B090B8250"
+				table_id: 7643116546314731532L
+				type: "all_table"
+			}]
+			tasks: [{
+				consume_items: false
+				count: 20L
+				id: "4FA7AF0C3624352D"
+				item: "createbigcannons:cast_iron_ingot"
+				type: "item"
+			}]
+			title: "不同的方式"
+			x: 26.0d
+			y: -1.5d
+		}
+		{
+			description: ["再接再厉将其变成钢吧"]
+			icon: "kubejs:steel_smelting_slurry_bucket"
+			id: "2D1CB1F39DE7C699"
+			rewards: [{
+				count: 3
+				id: "576D5FF3609DAF09"
+				item: "superbwarfare:cemented_carbide_block"
+				type: "item"
+			}]
+			subtitle: "那么开始回炉吧"
+			tasks: [
+				{
+					id: "364AC28FE58BA8C8"
+					title: "我现在不需要铸铁了"
+					type: "checkmark"
+				}
+				{
+					consume_items: false
+					count: 20L
+					id: "334D1BBA2791E4E6"
+					item: "immersiveengineering:storage_steel"
+					type: "item"
+				}
+			]
+			title: "铸铁之后？"
+			x: 28.0d
+			y: 2.5d
+		}
+		{
+			id: "45F43B293951F0AB"
+			rewards: [
+				{
+					count: 1
+					id: "6A58BEDB02146BEB"
+					item: "kubejs:emp_tower_token"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "10335E79DCB76734"
+					item: "kubejs:fulton_recovery_device"
+					type: "item"
+				}
+			]
+			subtitle: "现在电弧炉可以一颗焦煤得到一钢块，先进！"
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+				criterion: ""
+				id: "19A3A36021E90BF6"
+				type: "advancement"
+			}]
+			title: "短期上的批量制作"
+			x: 28.0d
+			y: 0.5d
+		}
+		{
+			icon: "mekanism:pressurized_reaction_chamber"
+			id: "3F22B380936728E5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "730D6F95566390CD"
+				table_id: 995320823191003503L
+				type: "all_table"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "7271D7B896CD0ACF"
+				item: "mekanism:pressurized_reaction_chamber"
+				type: "item"
+			}]
+			title: "更先进，更耗电"
+			x: 24.0d
+			y: 0.5d
+		}
+		{
+			id: "6089128FC2127821"
+			rewards: [
+				{
+					id: "5B903C16C8F14A98"
+					item: {
+						Count: 1
+						id: "immersiveengineering:armor_steel_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2BDC28FA78DBF2E9"
+					item: {
+						Count: 1
+						id: "immersiveengineering:armor_steel_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "159C82CFA10270F1"
+					item: {
+						Count: 1
+						id: "immersiveengineering:armor_steel_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6D5641B1AA9FC195"
+					item: {
+						Count: 1
+						id: "immersiveengineering:armor_steel_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "灌注钢不再是最便宜的选择之一。"
+			tasks: [{
+				id: "61065295FDE8353B"
+				item: "kubejs:dense_carburized_iron_mixture"
+				type: "item"
+			}]
+			title: "灌注钢的没落"
+			x: 28.0d
+			y: -1.5d
+		}
+		{
+			id: "53656AABDAB97ADD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "084ABDC055FD6068"
+				table_id: 995320823191003503L
+				type: "all_table"
+			}]
+			subtitle: "树场的木炭没有闲置日。就如你日月清扫家园周边一样"
+			tasks: [{
+				advancement: "immersivepetroleum:main/mb_cokerunit"
+				criterion: ""
+				id: "60E4AA6006C37347"
+				type: "advancement"
+			}]
+			title: "木炭变焦炭。不需要中间商"
+			x: 26.0d
+			y: -0.5d
+		}
+		{
+			id: "43BBD5D09D61E73E"
+			rewards: [{
+				count: 5
+				id: "56FB34E3D4A060FC"
+				item: "immersiveengineering:fluid_sorter"
+				type: "item"
+			}]
+			subtitle: "除原版外，额外添加了多种流体储存，详情请见工程师手册"
+			tasks: [{
+				advancement: "immersivepetroleum:main/mb_distillationtower"
+				criterion: ""
+				id: "041AA3D8A6DE11C8"
+				title: "石化，启动！"
+				type: "advancement"
+			}]
+			x: 26.0d
+			y: 1.5d
+		}
+		{
+			id: "2AECD294BAB8F27E"
+			rewards: [{
+				id: "7329AA2E10EF2734"
+				item: "kubejs:pallet_tungsten_block"
+				type: "item"
+			}]
+			subtitle: "煤与水混合后将煤蒸压成饼。最后送去变成煤油"
+			tasks: [
+				{
+					advancement: "immersivepetroleum:main/mb_hydrotreater"
+					criterion: ""
+					id: "5ADEA226F96D07DC"
+					type: "advancement"
+				}
+				{
+					count: 8L
+					id: "284DE025AA1CA6D6"
+					item: "kubejs:pressurized_coal_feedstock"
+					type: "item"
+				}
+			]
+			title: "树场的新使命"
+			x: 26.0d
+			y: 0.5d
+		}
+	]
+	title: "沉浸工业"
+}

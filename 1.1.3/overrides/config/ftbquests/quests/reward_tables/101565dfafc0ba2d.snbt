@@ -1,0 +1,22 @@
+{
+	id: "101565DFAFC0BA2D"
+	loot_crate: {
+		color: 16777215
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "_"
+	}
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{ count: 4, item: "minecraft:redstone" }
+		{ count: 2, item: "minecraft:iron_ingot" }
+		{ count: 4, item: "minecraft:glass" }
+		{ count: 2, item: "minecraft:lapis_lazuli" }
+		{ count: 4, item: "minecraft:gold_nugget" }
+	]
+	title: "大型电网维护耗材"
+}

@@ -1,0 +1,213 @@
+{
+	autofocus_id: "5CBB483B22077D5C"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "front_22"
+	group: "16ABF279A264D88A"
+	hide_quest_until_deps_complete: true
+	icon: "alexscaves:galena"
+	id: "333611A1E8AD8E71"
+	order_index: 1
+	progression_mode: "linear"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4457D23F7485FB71"]
+			description: [
+				"六种 Alex 洞穴都是主世界正常生成的生物群系，普通防区出门探索就能遇到。路线经过哪一种，可以先带回当地需要的材料。"
+				"五种陆地群系有距世界出生点 960 格的生成门槛。渊海陷窟按海洋条件生成，出生距离门槛为 0。下方六个节点记录各地值得带走的物资。"
+				"{\"text\": \"查阅《Alex 的洞穴与资源》\", \"color\": \"dark_aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/ftbquests open_book 61501660AA64C5DC\"}}"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "alexscaves:galena"
+			id: "5CBB483B22077D5C"
+			rewards: [{
+				count: 8
+				id: "4062BBEDA855E1B4"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "22E34FFE7726F44E"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "主世界勘探 · 六种洞穴生物群系"
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5CBB483B22077D5C"]
+			description: ["遇到大片方铅岩和磁性遗迹时，可收集粗赤钕、粗青钕，也可留意特斯拉球。钕合金锭用于炮塔科技回收箱，特斯拉球用于蓝图研究台。"]
+			hide_dependency_lines: false
+			icon: "alexscaves:galena"
+			id: "2373BFD3744FF81B"
+			rewards: [{
+				id: "26D1EC124566BD56"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "364A4660B535ABE4"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "磁场洞穴 · 磁性材料"
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5CBB483B22077D5C"]
+			description: ["南洋杉树脂适合就地留样。三份树脂能做黏液球，也能和聚合物板、玻璃瓶做载具修复泡沫胶囊。"]
+			hide_dependency_lines: false
+			icon: "alexscaves:pewen_sapling"
+			id: "7A1853E4C3DBB84B"
+			rewards: [{
+				id: "14B96A93D621A6A1"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "147DB8D773E24549"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "原始洞穴 · 南洋杉树脂"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5CBB483B22077D5C"]
+			description: ["渊海陷窟随海洋地形生成。深水中可采海雪和渊海石；若带回活贻贝，还可以在后方开展珍珠加工。"]
+			hide_dependency_lines: false
+			icon: "alexscaves:marine_snow"
+			id: "7A30D45FC11F891A"
+			rewards: [{
+				id: "690A35B16C986439"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "5864CABF6DC380A5"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "渊海陷窟 · 深海资源"
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5CBB483B22077D5C"]
+			description: ["这里能找到秽岩和幽暗蛾。多孔秽岩经灵魂火焰缠魂可制成窥视秽岩；蛾鳞粉可水洗回收矿物粉。"]
+			hide_dependency_lines: false
+			icon: "alexscaves:guano"
+			id: "59CFCFFDB33D757D"
+			rewards: [{
+				id: "47389BE9681842D3"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "2319419D9A8AEE83"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "异寂空谷 · 秽岩与蛾鳞粉"
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5CBB483B22077D5C"]
+			description: ["糖果龋洞能提供焦糖、糖果生物和食物材料。焦糖配面团、丁香和鸡蛋可以做姜饼碎屑。"]
+			hide_dependency_lines: false
+			icon: "alexscaves:peppermint_powder"
+			id: "4743E9CC8F2FE338"
+			rewards: [{
+				id: "5D3D928D10F501D5"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "4EB4A4B4CEB04231"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "糖果龋洞 · 焦糖加工"
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5CBB483B22077D5C"]
+			description: ["备好防护再接近辐射地形。这里的聚合物板可供车组抢修；酸液、硫粉和辐射石还能送入后方化工线。"]
+			hide_dependency_lines: false
+			icon: "alexscaves:toxic_paste"
+			id: "1D9B08E50326DE04"
+			rewards: [{
+				id: "33BB1EBD7046E782"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "49BC1A9F521EB358"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "毒化洞穴 · 车组与化工材料"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"【战术指挥部·破门条例】门后不断补充的敌人，比门本身更危险。先在掩体外观察刷怪笼、规划退路，再考虑靠近箱子。"
+				"&eM79&r：除了 40 mm 榴弹，还可以装入小型火箭、中型穿甲／高爆／集束火箭。需要破坏据点时优先了解高爆弹，不要把普通弹药当作爆破弹。"
+				"&eM98B、NTW-20&r：可以使用小口径穿甲／高爆炮弹。M98B 与 NTW-20 的小口径高爆炮弹适合在掩体外尝试摧毁刷怪笼；NTW-20 还兼容多类火箭。RPG 也是火箭筒方案。"
+				"二次灾变可以使用榴弹和多类火箭，但还要核对当前射击模式与供能。弹药图标和当前选中弹种比武器外形更可靠。切换操作请在按键设置中查找对应绑定。"
+				"&c拆笼不等于清场。&r爆破、手挖和数字采矿都会进入刷怪笼释放判定；笼子消失后仍可能释放感染体。不要冲进爆点，保留射界与撤退通道，也别把战利品箱一起炸掉。"
+				"普通子弹的伤害高，不代表它能破坏方块。命中角度、遮挡、弹种和服务器爆破规则都会影响结果；本条例不保证一发摧毁。"
+			]
+			hide_text_until_complete: false
+			icon: {
+				Count: 1
+				id: "superbwarfare:m_79"
+				tag: {
+					Attachments: { }
+					GunData: { }
+					Perks: { }
+				}
+			}
+			id: "0CF14527E91C549E"
+			optional: true
+			rewards: [{
+				id: "290F8886EF56B8DA"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7BE974EDAC9C6014"
+				title: "已阅读并理解这份档案"
+				type: "checkmark"
+			}]
+			title: "先拆笼，再进门"
+			x: 1.5d
+			y: -3.75d
+		}
+	]
+	title: "2.2 勘探与野战维修"
+}

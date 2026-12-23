@@ -1,0 +1,13 @@
+{
+	id: "6A11CE0100000007"
+	loot_size: 1
+	order_index: 22
+	rewards: [
+		{ count: 3, item: "minecraft:redstone" }
+		{ count: 2, item: "minecraft:quartz" }
+		{ count: 2, item: "ae2:quartz_block" }
+		{ count: 3, item: "refinedstorage:quartz_enriched_iron_block" }
+		{ count: 3, item: "minecraft:glass" }
+	]
+	title: "数字工业零料"
+}

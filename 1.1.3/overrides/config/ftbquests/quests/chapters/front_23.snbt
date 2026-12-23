@@ -1,0 +1,64 @@
+{
+	autofocus_id: "068FDB4EF7F93B68"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "front_23"
+	group: "16ABF279A264D88A"
+	hide_quest_until_deps_complete: true
+	icon: "kubejs:master_token"
+	id: "1299B2A41853BA9F"
+	order_index: 2
+	progression_mode: "linear"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4457D23F7485FB71"]
+			description: ["用蜜脾与原子合金制作大师难度设定凭证。专家可以申请，普通防区也可以直接申请。返回已登记的定居点，在水平 128 格内使用。"]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "kubejs:master_token"
+			id: "068FDB4EF7F93B68"
+			rewards: [{
+				id: "2061576C8C0E5292"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "0399370373E66236"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "最后一次防区评级"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["068FDB4EF7F93B68"]
+			description: [
+				"摧毁本场冲击核心，或在申请者附近水平 128 格内累计 120 个 Spore 生物死亡。留意灾厄与持续空中增援。死亡、下线、跨维度会失败，越出防区须在 30 秒内返回。"
+				"让队友与炮塔守住你周围的交战区，再决定围攻核心还是继续清剿。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:fungal_battle_standard"
+			id: "5A9487ABC9917D7F"
+			rewards: [{
+				id: "054BE0AE93894E65"
+				table_id: 7643116546314731521L
+				type: "random"
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "485BF540B1A4F049"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "最后一次晋升战"
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	title: "2.3 最后一次防区评级"
+}

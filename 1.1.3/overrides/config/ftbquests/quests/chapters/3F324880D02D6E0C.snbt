@@ -1,0 +1,596 @@
+{
+	autofocus_id: "301A25F5624AC127"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3F324880D02D6E0C"
+	group: "2C1B69DFBD56CDDD"
+	icon: "kubejs:starter_hut_rs_token"
+	id: "3F324880D02D6E0C"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"主世界主手持激光目标指示器，对准落点左键绑定，潜行左键解除。副手持已绑定指示器，按支援道具说明呼叫。"
+				"呼叫：强击机高爆弹扫射与呼叫：武装直升机区域压制也已列入战术支援。先确认队友与设备位置，再选落点。"
+			]
+			icon: {
+				Count: 1
+				id: "kubejs:laser_target_designator"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "301A25F5624AC127"
+			shape: "square"
+			tasks: [{
+				id: "68FC8B139E350BB4"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "标出支援坐标"
+			x: 8.5d
+			y: 2.5d
+		}
+		{
+			description: ["地层空间撕裂器与油藏空间撕裂器分别处理矿床和流体储层。使用前核对目标类型、所在区块以及物品说明；损坏的油藏撕裂器另列为后续工艺材料。"]
+			icon: {
+				Count: 1
+				id: "kubejs:oil_reservoir_ripper"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0389B025AEB0DEFA"
+			shape: "square"
+			tasks: [{
+				id: "6ADA8D3080331ED4"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "地层与油藏勘探工具"
+			x: 9.5d
+			y: 2.5d
+		}
+		{
+			description: [
+				"【工兵部部署卡】建筑凭证主手左键方块选择相邻格，左键空气选脚下，潜行左键解绑。客户端预览显示拟投放的建筑；右键执行部署。"
+				"建筑只能在主世界部署。连续部署有三秒冷却，叠放凭证消耗一张后其余解除绑定；失败时先检查空间、坐标与难度许可。"
+				"持证右键即可部署。新增工业与后勤建筑也可在「地基快速建造」下方领取对应的单次部署指令，仍需主手持有该凭证。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:starter_hut_rs_token"
+			id: "41C08D0283C9DF1C"
+			optional: true
+			rewards: [{
+				id: "541CAED5A5E9610E"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "65098A8EA9205777"
+				title: "已阅读并理解这份档案"
+				type: "checkmark"
+			}]
+			title: "先定坐标，再叫空投"
+			x: 8.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["41C08D0283C9DF1C"]
+			description: [
+				"【工程部红线】核心平台需要专家及以上许可，部署锚点所在方块须为 Y=63 或 Y=80。把左键绑定位置与预览核对后再投放。"
+				"普通建筑凭证也要留出完整结构空间，避免把机房压在自己的后勤区。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:xhg_center_token"
+			id: "2FE6F5E88656F9EB"
+			optional: true
+			rewards: [{
+				id: "5487AF15CDF30C84"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "587C0ED2653CBD60"
+				title: "已阅读并理解这份档案"
+				type: "checkmark"
+			}]
+			title: "核心平台的高度"
+			x: 11.5d
+			y: 4.0d
+		}
+		{
+			description: [
+				"【联合基地资料室】这份手册可以单独领取。先按自己的物资与兴趣选择研究方向，再沿章内路线组织生产。"
+				"档案开放不代表作战许可已经批准。难度限制与设备使用条件仍需按各自条例执行。"
+			]
+			hide_text_until_complete: false
+			icon: "minecraft:book"
+			id: "77B3F17D3C70B4B3"
+			optional: true
+			rewards: [{
+				id: "3B256851E74BBC9E"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2475640A67F4D9A4"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "部署与战场工具 · 接收档案"
+			x: 3.75d
+			y: 3.75d
+		}
+		{
+			description: [
+				"固定防御只能保护已经建成的阵地。真正的战略战争还需要侦察、空袭、炮兵、雷区、空降增援、快速建筑部署与撤离手段。"
+				"联合基地终于愿意把这些权限交给你，不是因为它信任你，而是因为已经没有多少人可以接电话了。"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: {
+				Count: 1
+				id: "kubejs:laser_target_designator"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2E81FEF09F13D114"
+			rewards: [{
+				id: "099EF5BB6A49CF51"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "最终战争协议"
+			tasks: [{
+				id: "36BE83F9E2545A89"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "天火协议"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2E81FEF09F13D114"]
+			description: ["使用空袭呼叫器指定攻击方向，强击机编队会对目标走廊实施快速扫射。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:call_fighter_strike"
+			id: "334F24CA8565703F"
+			rewards: [{
+				id: "7C9F44A6DC8BBF04"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "27718127021B4D5E"
+				item: "kubejs:call_fighter_strike"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "强击机快速空袭"
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2E81FEF09F13D114"]
+			description: ["使用轰炸呼叫器指定方向，水平轰炸机会对更大的区域实施覆盖攻击。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:call_bomber_strike"
+			id: "17691B62DD8DF1D5"
+			rewards: [{
+				id: "71C21B3C307B9733"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "38075E3A8615B2B7"
+				item: "kubejs:call_bomber_strike"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "水平轰炸机攻击"
+			x: 5.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2E81FEF09F13D114"]
+			description: ["使用迫击炮呼叫器建立徐进火力，用持续覆盖压制密集感染体。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:call_mortar_battery"
+			id: "5622BEB574E57CAC"
+			rewards: [{
+				id: "32115D1DEE823B74"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "0F01000C88CACDB6"
+				item: "kubejs:call_mortar_battery"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "迫击炮阵地打击"
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2E81FEF09F13D114"]
+			description: ["使用大口径迫击炮呼叫器对指定区域实施更重的间接火力。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:call_heavy_mortar"
+			id: "0295D669857FD9CB"
+			rewards: [{
+				id: "1F863305A104B07F"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "2BA60A2F70027E68"
+				item: "kubejs:call_heavy_mortar"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "大口径迫击炮打击"
+			x: 7.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2E81FEF09F13D114"]
+			description: ["使用联合重炮呼叫器请求广域徐进弹幕。该级火力同样会惩罚错误的坐标选择。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:call_joint_artillery"
+			id: "25A3E6CB03FD8869"
+			rewards: [{
+				id: "02036A1381B26C5F"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "6297106B0787F263"
+				item: "kubejs:call_joint_artillery"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "联合基地重炮徐进弹幕"
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2E81FEF09F13D114"]
+			description: ["使用空投雷区呼叫器在前方区域布设反步兵雷区。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:call_minefield_ap"
+			id: "7082FC5C4E2B5717"
+			rewards: [{
+				id: "06DF0A58C1D717C0"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "4A6AEE7BAD3FBFCC"
+				item: "kubejs:call_minefield_ap"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "空投反步兵雷区"
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2E81FEF09F13D114"]
+			description: ["使用空投雷区呼叫器布设反坦克雷区，用于阻止大型目标和载具级威胁推进。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:call_minefield_at"
+			id: "2517DFB06B0DD8DE"
+			rewards: [{
+				id: "2A821E6C9DBE0989"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "00EA870548040969"
+				item: "kubejs:call_minefield_at"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "空投反坦克雷区"
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2E81FEF09F13D114"]
+			description: ["使用俯冲轰炸呼叫器对远端坐标实施高当量精确轰炸。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:call_dive_bombing"
+			id: "41368741D3227A74"
+			rewards: [{
+				id: "6A6A765329F067AC"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "3E838FF39827E3DC"
+				item: "kubejs:call_dive_bombing"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "重型航弹俯冲轰炸"
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2E81FEF09F13D114"]
+			description: ["使用空降呼叫器请求联合基地敢死队在你附近建立临时防线。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:call_airborne_squad"
+			id: "3BB7CA86ABA0E7E0"
+			rewards: [{
+				id: "6907F891268AA86F"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "50F155C062767E93"
+				item: "kubejs:call_airborne_squad"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "空降敢死队增援"
+			x: 7.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2E81FEF09F13D114"]
+			description: ["使用高阶空降呼叫器请求精英部队进入当前战区。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:call_airborne_elite"
+			id: "6B48FF26C47478B9"
+			rewards: [{
+				id: "638C7A2779F01B2B"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "011C029EF64E5D51"
+				item: "kubejs:call_airborne_elite"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "空降精英部队增援"
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2E81FEF09F13D114"]
+			description: ["主世界主手持指示器左键绑定瞄准的整数方块坐标，潜行左键解除。副手持已绑定的指示器用于支援制导。"]
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "kubejs:laser_target_designator"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "66A5B5FF68C49FD6"
+			rewards: [{
+				id: "151FE639876316A4"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "7E5537DB48568F7F"
+				item: {
+					Count: 1
+					id: "kubejs:laser_target_designator"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "激光目标指示器"
+			x: 5.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["2E81FEF09F13D114"]
+			description: ["扫描附近玩家遗体并进行高亮，用于在高强度战斗后回收关键装备。"]
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "kubejs:battlefield_lost_item_radar"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "43DC3294E081FD2C"
+			rewards: [{
+				id: "463F04F7ADA5512F"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "7AA20656406F364F"
+				item: {
+					Count: 1
+					id: "kubejs:battlefield_lost_item_radar"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "战场遗失物雷达"
+			x: 6.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["2E81FEF09F13D114"]
+			description: [
+				"【医疗撤离卡】先在主世界登记有效定居点，再用便携式空投信标右键绑定专用空投坐标。仅登记定居点不能启动紧急撤离。主手持紧急撤离信标右键，可跨维度返回主世界绑定点上方 128 格，随后获得 60 秒缓降 II；成功启动消耗一个。"
+				"倒地时将信标切至主手，或提前放在副手，可自动尝试撤离；仅放背包无效。同一次倒地最多成功消耗一个，坐标异常仍会失败。提前清理回收落区，撤离不等于自动复活或地面安全着陆。"
+			]
+			disable_toast: true
+			icon: "kubejs:emergency_evac_beacon"
+			id: "7AA53F6F38A064E6"
+			rewards: [{
+				id: "5820E7C4934914AD"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "5DD91CCE63C98B9C"
+				item: "kubejs:emergency_evac_beacon"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "紧急撤离信标"
+			x: 7.0d
+			y: 10.5d
+		}
+		{
+			description: ["使用 Master 许可下的战略材料制造区域拒止装置。它用于主动控制基地周边的高风险区域，而不是普通照明或刷怪抑制。"]
+			disable_toast: true
+			icon: "kubejs:area_denial_device"
+			id: "2703F6E10CCB5F98"
+			rewards: [{
+				id: "3993E0EE88C0FC21"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "742ED2DF90366804"
+				item: "kubejs:area_denial_device"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "区域拒止装置"
+			x: 11.5d
+			y: 5.0d
+		}
+		{
+			description: ["使用 Master 许可下的战略材料制造非战斗人员屏障，为后勤人员与非战斗实体划出更可靠的防护边界。"]
+			disable_toast: true
+			icon: "kubejs:non_combatant_barrier"
+			id: "204119B78FD46559"
+			rewards: [{
+				id: "606DF47E5237CCA9"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "最终战争协议"
+			tasks: [{
+				consume_items: false
+				id: "47FB91A98688050E"
+				item: "kubejs:non_combatant_barrier"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "非战斗人员屏障"
+			x: 11.5d
+			y: 6.0d
+		}
+		{
+			description: [
+				"两份呼叫使用不同的支援凭证。它们可能随基地新闻、行动或战斗补给投放，也可以用机械动力序列装配制造。"
+				"强击机高爆弹扫射的工序使用小口径高爆炮弹；武装直升机区域压制的工序使用小口径穿甲炮弹。出发前确认凭证和指示器。"
+			]
+			icon: "kubejs:call_attack_helicopter_area_suppression"
+			id: "4B26F2340473FFAC"
+			shape: "square"
+			tasks: [{
+				id: "3168D4A0229C0393"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "强击机高爆弹扫射与直升机区域压制"
+			x: 10.5d
+			y: 2.5d
+		}
+		{
+			description: [
+				"两种建筑凭证都用于主世界。左键指定落点，潜行左键解绑，确认预览、地形和领地边界后再右键部署。"
+				"激光防御塔展开后，重新部署波能塔下方的电源模块和无线电路接口。全向装甲防御塔基座会同时部署四个 NPDS114 载具集装箱，给落点四周留出空间。"
+			]
+			icon: "kubejs:laser_defense_tower_token"
+			id: "0B0B97E1526FA32C"
+			shape: "square"
+			tasks: [{
+				id: "44181862D0A4EDF5"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "激光防御塔与全向装甲防御塔基座"
+			x: 11.5d
+			y: 2.5d
+		}
+	]
+	title: "部署与战场工具"
+}

@@ -1,0 +1,226 @@
+
+# Created by Ruins mod Ingame Parser
+# authoring Player: nick_1cewood
+
+# TEMPLATE PARAMETER SETTINGS:
+#
+# criterion expression specifying mod ids required to load template
+# may include plus (AND), minus (AND NOT), comma (OR), and parentheses
+# all required mods listed must be present; no prohibited mods can be
+requiredMods=
+#
+# likelihood this template will be chosen relative to all others
+# e.g., a weight=6 template is chosen 3X as often as one with weight=2
+weight=2.354
+#
+# list of dimensions in which this template may spawn, even if generic
+# one or more dimension names, separated by commas (blank = all)
+dimensionsToSpawnIn=udsd_sporefield
+#
+# list of other biomes in which this template may spawn
+# biome corresponding to directory is always assumed, listed or not
+# generic templates should leave this list empty
+biomesToSpawnIn=
+#
+# criterion expression specifying types of biome where template spawns
+# this is in addition to those explicitly listed as biomesToSpawnIn
+# generic templates should leave this list empty
+biomeTypesToSpawnIn=
+#
+# list of biomes in which this template may not spawn
+# takes precedence over biomeTypesToSpawnIn, but NOT biomesToSpawnIn
+# should be empty if biomeTypesToSpawnIn is empty
+biomesToNotSpawnIn=deep_frozen_ocean,deep_ocean,ocean,warm_ocean,lukewarm_ocean,deep_lukewarm_ocean,cold_ocean,deep_cold_ocean,frozen_ocean,alexscaves:abyssal_chasm
+#
+# depth template is pushed down into the surface when built
+# offset is min/max range of random additional bury depth
+embed_into_distance=1
+random_height_offset=0,0
+#
+# whitelist/blacklist of block states on which template may be built
+# specify one, not both; leave the other empty (both empty = allow all)
+# CAUTION: THE DEFAULTS ONLY APPLY TO NON-FLOWING LAVA AND WATER VARIANTS)
+acceptable_target_blocks=
+unacceptable_target_blocks={Name:"minecraft:water",Properties:{level:"0"}},{Name:"minecraft:lava",Properties:{level:"0"}}
+#
+# size of template (#layers, #rows per layer, #blocks per row)
+dimensions=7,8,10
+#
+# max number of missing blocks allowed in surface beneath template
+allowable_overhang=9999
+#
+# depth/height limit affected by terrain leveling
+# also maximum bumpiness tolerated in surface beneath template
+max_leveling=32
+#
+# padding applied to all sides of template horizontal footprint
+# expands area affected by terrain leveling (-1 = no leveling)
+leveling_buffer=-1
+#
+# do not rotate template randomly when built (1 = no rotation)
+preventRotation=0
+#
+# treat water/lava blocks as air and protect them from rule0 (1 = yes)
+preserve_water=0
+preserve_lava=0
+#
+# minimum distance this template must have from instances of itself
+uniqueMinDistance=256
+#
+# min/max distances this template can be from world spawn (0 = no limit)
+# only applies to overworld--i.e., dimension 0
+spawnMinDistance=64
+spawnMaxDistance=0
+#
+# other template built nearby whenever this one is
+# syntax: <name>;<relativeX>;<maxYdifference>;<relativeZ>[;<chance>]
+# may be used more than once to specify multiple neighbors
+adjoining_template=
+
+rule1={Name:"alexscaves:cinder_block"}
+rule2={Name:"superbwarfare:barbed_wire",Properties:{facing:"west",waterlogged:"false"}}
+rule3={Name:"create_tank_defenses:sandbag",Properties:{facing:"south"}}
+rule4={Name:"superbwarfare:barbed_wire",Properties:{facing:"north",waterlogged:"false"}}
+rule5={Name:"alexscaves:hazmat_block",Properties:{axis:"y"}}
+rule6={Name:"create:framed_glass_trapdoor",Properties:{facing:"west",half:"bottom",open:"true",powered:"false",waterlogged:"false"}}
+rule7={Name:"spore:remains"}
+rule8={Name:"spore:calcified_biomass_block"}
+rule9={Name:"minecraft:smooth_stone"}
+rule10={Name:"create:rotation_speed_controller",Properties:{axis:"x"},Ruins:{entity:{HasAttachedComputer:0b,ScrollValue:256,Speed:0.0f}}}
+rule11={Name:"create:gearbox",Properties:{axis:"y"},Ruins:{entity:{Speed:0.0f}}}
+rule12={Name:"create:gearbox",Properties:{axis:"x"},Ruins:{entity:{Speed:0.0f}}}
+rule13={Name:"create:framed_glass_trapdoor",Properties:{facing:"south",half:"bottom",open:"true",powered:"false",waterlogged:"false"}}
+rule14={Name:"create:gearbox",Properties:{axis:"z"},Ruins:{entity:{Speed:0.0f}}}
+rule15={Name:"create:belt",Properties:{casing:"true",facing:"north",part:"end",slope:"horizontal",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2062,Y:87,Z:2649},Covered:0b,Index:1,IsController:0b,Length:2,Speed:0.0f}}}
+rule16={Name:"create:belt",Properties:{casing:"true",facing:"north",part:"start",slope:"horizontal",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2062,Y:87,Z:2649},Covered:1b,Index:0,Inventory:{Items:[],PositiveOrder:0b},IsController:1b,Length:2,Speed:0.0f}}}
+rule17={Name:"create:depot",Properties:{waterlogged:"false"},Ruins:{entity:{OutputBuffer:{Items:[],Size:8}}}}
+rule18={Name:"create_tank_defenses:sandbag",Properties:{facing:"west"}}
+rule19={Name:"spore:sicken_biomass_block"}
+rule20={Name:"create:mechanical_saw",Properties:{axis_along_first:"true",facing:"up",flipped:"false"},Ruins:{entity:{Filter:{Count:31b,id:"createbigcannons:autocannon_cartridge_sheet"},FilterAmount:64,Inventory:{AppliedRecipe:0b,Items:[],ProcessingTime:0.0f,RecipeTime:0.0f,Size:32},NextTick:0,Progress:0,RecipeIndex:0,Speed:0.0f,UpTo:1b}}}
+rule21={Name:"create:mechanical_saw",Properties:{axis_along_first:"false",facing:"up",flipped:"true"},Ruins:{entity:{Filter:{Count:0b,id:"minecraft:air"},FilterAmount:64,Inventory:{AppliedRecipe:0b,Items:[],ProcessingTime:0.0f,RecipeTime:0.0f,Size:32},NextTick:0,Progress:0,RecipeIndex:0,Speed:0.0f,UpTo:1b}}}
+rule22={Name:"create:framed_glass_trapdoor",Properties:{facing:"east",half:"bottom",open:"true",powered:"false",waterlogged:"false"}}
+rule23={Name:"minecraft:barrel",Properties:{facing:"up",open:"false"},Ruins:{entity:{Items:[{Count:1b,Slot:1b,id:"createbigcannons:empty_machine_gun_round"},{Count:5b,Slot:3b,id:"createbigcannons:empty_machine_gun_round"},{Count:7b,Slot:5b,id:"createbigcannons:empty_machine_gun_round"},{Count:1b,Slot:6b,id:"createbigcannons:empty_machine_gun_round"},{Count:3b,Slot:10b,id:"create:brass_ingot"},{Count:64b,Slot:11b,id:"createbigcannons:empty_machine_gun_round"},{Count:13b,Slot:12b,id:"createbigcannons:empty_machine_gun_round"},{Count:9b,Slot:13b,id:"createbigcannons:empty_machine_gun_round"},{Count:1b,Slot:14b,id:"createbigcannons:empty_machine_gun_round"},{Count:1b,Slot:17b,id:"create:wrench"},{Count:1b,Slot:18b,id:"createbigcannons:empty_machine_gun_round"},{Count:2b,Slot:20b,id:"createbigcannons:empty_machine_gun_round"},{Count:6b,Slot:24b,id:"create:brass_sheet"},{Count:64b,Slot:25b,id:"createbigcannons:empty_machine_gun_round"}]}}}
+rule24={Name:"create_tank_defenses:sandbag",Properties:{facing:"east"}}
+rule25={Name:"spore:growths_small",Properties:{waterlogged:"false"}}
+rule26={Name:"createaddition:modular_accumulator",Properties:{bottom:"true",top:"false"},Ruins:{entity:{EnergyCapacity:24000000,EnergyContent:{energy:0},Height:3,LastKnownPos:{X:-2059,Y:87,Z:2647},Size:2}}}
+rule27={Name:"createaddition:modular_accumulator",Properties:{bottom:"true",top:"false"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2059,Y:87,Z:2648}}}}
+rule28={Name:"create_tank_defenses:sandbag",Properties:{facing:"north"}}
+rule29={Name:"createaddition:modular_accumulator",Properties:{bottom:"true",top:"false"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2058,Y:87,Z:2647}}}}
+rule30={Name:"createaddition:modular_accumulator",Properties:{bottom:"true",top:"false"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2058,Y:87,Z:2648}}}}
+rule31={Name:"minecraft:lever",Properties:{face:"wall",facing:"west",powered:"false"}}
+rule32={Name:"spore:gastric_biomass_block"}
+rule33={Name:"create:andesite_encased_large_cogwheel",Properties:{axis:"z",bottom_shaft:"false",top_shaft:"true"},Ruins:{entity:{Speed:0.0f}}}
+rule34={Name:"create:andesite_encased_shaft",Properties:{axis:"y"},Ruins:{entity:{Speed:0.0f}}}
+rule35={Name:"spore:wall_growths_big",Properties:{facing:"west",waterlogged:"false"}}
+rule36={Name:"create:andesite_belt_funnel",Properties:{facing:"west",powered:"false",shape:"pulling",waterlogged:"false"},Ruins:{entity:{Filter:{Count:0b,id:"minecraft:air"},FilterAmount:64,TransferCooldown:0,UpTo:1b}}}
+rule37={Name:"spore:wall_growths_big",Properties:{facing:"south",waterlogged:"false"}}
+rule38={Name:"create:framed_glass_trapdoor",Properties:{facing:"north",half:"bottom",open:"true",powered:"false",waterlogged:"false"}}
+rule39={Name:"create:depot",Properties:{waterlogged:"false"},Ruins:{entity:{HeldItem:{Angle:59,InDirection:3,InSegment:0,Item:{Count:1b,id:"spore:biomass"},Offset:-0.119444445f,Pos:0.49812075f,PrevOffset:-0.119444445f,PrevPos:0.49812075f},OutputBuffer:{Items:[],Size:8}}}}
+rule40={Name:"create:brass_belt_funnel",Properties:{facing:"south",powered:"false",shape:"pushing",waterlogged:"false"},Ruins:{entity:{Filter:{Count:1b,id:"create:filter",tag:{Blacklist:0b,Items:{Items:[{Count:1b,Slot:0,id:"create:brass_sheet"},{Count:1b,Slot:1,id:"create:iron_sheet"},{Count:1b,Slot:2,id:"create:golden_sheet"},{Count:1b,Slot:3,id:"create:copper_sheet"},{Count:1b,Slot:4,id:"createbigcannons:empty_machine_gun_round"},{Count:1b,Slot:5,id:"createbigcannons:machine_gun_round",tag:{}}],Size:18},RespectNBT:0b}},FilterAmount:64,TransferCooldown:31,UpTo:1b}}}
+rule41={Name:"minecraft:glass"}
+rule42={Name:"minecraft:barrel",Properties:{facing:"east",open:"false"},Ruins:{entity:{Items:[{Count:64b,Slot:0b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:3b,Slot:1b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:2b,Slot:2b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:3b,Slot:3b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:2b,Slot:4b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:2b,Slot:5b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:3b,Slot:6b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:2b,Slot:7b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:2b,Slot:8b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:2b,Slot:10b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:1b,Slot:11b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:2b,Slot:12b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:1b,Slot:13b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:2b,Slot:16b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:1b,Slot:17b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:1b,Slot:18b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:2b,Slot:19b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:2b,Slot:20b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:1b,Slot:21b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:2b,Slot:22b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:5b,Slot:23b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:1b,Slot:24b,id:"createbigcannons:machine_gun_round",tag:{}},{Count:1b,Slot:25b,id:"createbigcannons:machine_gun_round",tag:{}}]}}}
+rule43={Name:"create:framed_glass_trapdoor",Properties:{facing:"east",half:"top",open:"true",powered:"false",waterlogged:"false"}}
+rule44={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"false"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2059,Y:88,Z:2647}}}}
+rule45={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"false"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2059,Y:88,Z:2648}}}}
+rule46={Name:"spore:wall_growths",Properties:{facing:"north",waterlogged:"false"}}
+rule47={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"false"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2058,Y:88,Z:2647}}}}
+rule48={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"false"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2058,Y:88,Z:2648}}}}
+rule49={Name:"superbwarfare:barbed_wire",Properties:{facing:"south",waterlogged:"false"}}
+rule50={Name:"create:chain_conveyor",Ruins:{entity:{Connections:[],LoopingPackages:[],Speed:0.0f,TravellingPackages:[]}}}
+rule51={Name:"create:deployer",Properties:{axis_along_first:"false",facing:"down"},Ruins:{entity:{Filter:{Count:1b,id:"createbigcannons:gunpowder_pinch"},FilterAmount:64,HeldItem:{Count:1b,id:"minecraft:air",tag:{}},Inventory:[],Mode:"USE",Overflow:[],Powered:0b,Speed:0.0f,State:"WAITING",Timer:0,UpTo:1b}}}
+rule52={Name:"create:deployer",Properties:{axis_along_first:"false",facing:"down"},Ruins:{entity:{Filter:{Count:1b,id:"create:copper_nugget"},FilterAmount:64,HeldItem:{Count:64b,id:"create:copper_nugget"},Inventory:[{Count:64b,Slot:0b,id:"create:copper_nugget"}],Mode:"USE",Overflow:[],Powered:0b,Speed:0.0f,State:"WAITING",Timer:0,UpTo:1b}}}
+rule53={Name:"create:framed_glass_trapdoor",Properties:{facing:"north",half:"top",open:"true",powered:"false",waterlogged:"false"}}
+rule54={Name:"create:andesite_belt_funnel",Properties:{facing:"north",powered:"false",shape:"pushing",waterlogged:"false"},Ruins:{entity:{Filter:{Count:0b,id:"minecraft:air"},FilterAmount:64,TransferCooldown:0,UpTo:1b}}}
+rule55={Name:"minecraft:barrel",Properties:{facing:"east",open:"false"},Ruins:{entity:{Items:[{Count:3b,Slot:0b,id:"create:iron_sheet"},{Count:3b,Slot:1b,id:"create:iron_sheet"},{Count:4b,Slot:4b,id:"create:brass_sheet"},{Count:7b,Slot:6b,id:"create:iron_sheet"},{Count:3b,Slot:10b,id:"create:iron_sheet"},{Count:4b,Slot:12b,id:"create:brass_sheet"},{Count:3b,Slot:13b,id:"create:iron_sheet"},{Count:3b,Slot:14b,id:"create:iron_sheet"},{Count:3b,Slot:15b,id:"create:iron_sheet"},{Count:2b,Slot:16b,id:"create:brass_sheet"},{Count:3b,Slot:19b,id:"create:iron_sheet"},{Count:3b,Slot:20b,id:"create:iron_sheet"},{Count:3b,Slot:21b,id:"create:iron_sheet"},{Count:4b,Slot:22b,id:"create:brass_sheet"},{Count:4b,Slot:23b,id:"create:brass_sheet"}]}}}
+rule56={Name:"minecraft:hopper",Properties:{enabled:"true",facing:"west"},Ruins:{entity:{Items:[{Count:1b,Slot:0b,id:"spore:altered_spleen"},{Count:1b,Slot:1b,id:"spore:tumor"},{Count:1b,Slot:2b,id:"spore:mutated_heart"},{Count:1b,Slot:3b,id:"spore:claw"},{Count:1b,Slot:4b,id:"spore:spine_fragment"}],TransferCooldown:0}}}
+rule57={Name:"minecraft:hopper",Properties:{enabled:"true",facing:"west"},Ruins:{entity:{Items:[{Count:64b,Slot:0b,id:"create:copper_nugget"},{Count:1b,Slot:1b,id:"spore:armor_fragment"},{Count:1b,Slot:2b,id:"spore:biomass_lump"},{Count:1b,Slot:3b,id:"spore:mutated_heart"},{Count:1b,Slot:4b,id:"spore:claw_fragment"}],TransferCooldown:0}}}
+rule58={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"true"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2059,Y:89,Z:2647}}}}
+rule59={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"true"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2059,Y:89,Z:2648}}}}
+rule60={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"true"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2058,Y:89,Z:2647}}}}
+rule61={Name:"createaddition:modular_accumulator",Properties:{bottom:"false",top:"true"},Ruins:{entity:{Controller:{X:-2059,Y:87,Z:2647},LastKnownPos:{X:-2058,Y:89,Z:2648}}}}
+rule62={Name:"minecraft:spawner",Ruins:{entity:{Limit:0,Delay:319s,MaxNearbyEntities:5s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:32s,SpawnCount:5s,SpawnData:{entity:{id:"spore:saugling"}},SpawnPotentials:[],SpawnRange:4s}}}
+rule63={Name:"spore:fungal_roots",Properties:{waterlogged:"false"}}
+rule64={Name:"create:mechanical_press",Properties:{facing:"west"},Ruins:{entity:{Finished:0b,Mode:0,NeedsUpdate:0b,Running:0b,Speed:0.0f,Ticks:0}}}
+rule65={Name:"minecraft:barrel",Properties:{facing:"east",open:"false"},Ruins:{entity:{Items:[{Count:64b,Slot:0b,id:"minecraft:gunpowder"},{Count:4b,Slot:1b,id:"minecraft:gunpowder"},{Count:64b,Slot:2b,id:"minecraft:gunpowder"},{Count:3b,Slot:3b,id:"minecraft:gunpowder"},{Count:3b,Slot:4b,id:"minecraft:gunpowder"},{Count:3b,Slot:5b,id:"minecraft:gunpowder"},{Count:3b,Slot:6b,id:"minecraft:gunpowder"},{Count:64b,Slot:7b,id:"minecraft:gunpowder"},{Count:2b,Slot:8b,id:"minecraft:gunpowder"},{Count:64b,Slot:9b,id:"minecraft:gunpowder"},{Count:5b,Slot:10b,id:"minecraft:gunpowder"},{Count:5b,Slot:11b,id:"minecraft:gunpowder"},{Count:5b,Slot:12b,id:"minecraft:gunpowder"},{Count:5b,Slot:13b,id:"minecraft:gunpowder"},{Count:5b,Slot:14b,id:"minecraft:gunpowder"},{Count:5b,Slot:15b,id:"minecraft:gunpowder"},{Count:5b,Slot:16b,id:"minecraft:gunpowder"},{Count:5b,Slot:17b,id:"minecraft:gunpowder"},{Count:2b,Slot:18b,id:"minecraft:gunpowder"},{Count:2b,Slot:19b,id:"minecraft:gunpowder"},{Count:64b,Slot:20b,id:"minecraft:gunpowder"},{Count:3b,Slot:21b,id:"minecraft:gunpowder"},{Count:2b,Slot:22b,id:"minecraft:gunpowder"},{Count:2b,Slot:23b,id:"minecraft:gunpowder"},{Count:5b,Slot:24b,id:"minecraft:gunpowder"},{Count:18b,Slot:25b,id:"minecraft:gunpowder"},{Count:5b,Slot:26b,id:"minecraft:gunpowder"}]}}}
+rule66={Name:"minecraft:barrel",Properties:{facing:"east",open:"false"},Ruins:{entity:{Items:[{Count:1b,Slot:0b,id:"create:copper_nugget"},{Count:63b,Slot:1b,id:"create:copper_nugget"},{Count:2b,Slot:2b,id:"create:copper_nugget"},{Count:6b,Slot:3b,id:"create:copper_nugget"},{Count:12b,Slot:4b,id:"create:copper_nugget"},{Count:12b,Slot:5b,id:"create:copper_nugget"},{Count:64b,Slot:6b,id:"create:copper_nugget"},{Count:64b,Slot:7b,id:"create:copper_nugget"},{Count:2b,Slot:8b,id:"create:copper_nugget"},{Count:64b,Slot:9b,id:"create:copper_nugget"},{Count:64b,Slot:10b,id:"create:copper_nugget"},{Count:64b,Slot:11b,id:"create:copper_nugget"},{Count:34b,Slot:12b,id:"create:copper_nugget"},{Count:64b,Slot:13b,id:"create:copper_nugget"},{Count:2b,Slot:14b,id:"create:copper_nugget"},{Count:12b,Slot:15b,id:"create:copper_nugget"},{Count:12b,Slot:16b,id:"create:copper_nugget"},{Count:42b,Slot:17b,id:"create:copper_nugget"},{Count:2b,Slot:18b,id:"create:copper_nugget"},{Count:18b,Slot:19b,id:"create:copper_nugget"},{Count:16b,Slot:20b,id:"create:copper_nugget"},{Count:34b,Slot:21b,id:"create:copper_nugget"},{Count:18b,Slot:22b,id:"create:copper_nugget"},{Count:18b,Slot:23b,id:"create:copper_nugget"},{Count:64b,Slot:24b,id:"create:copper_nugget"},{Count:2b,Slot:25b,id:"create:copper_nugget"},{Count:12b,Slot:26b,id:"create:copper_nugget"}]}}}
+rule67={Name:"createaddition:electric_motor",Properties:{facing:"west",powered:"false"},Ruins:{entity:{ScrollValue:32,Speed:0.0f,active:0b,energy:0}}}
+rule68={Name:"createaddition:connector",Properties:{facing:"west",mode:"push",rotation:"none",variant:"default"},Ruins:{entity:{nodes:[]}}}
+rule69={Name:"createaddition:connector",Properties:{facing:"down",mode:"pull",rotation:"none",variant:"default"},Ruins:{entity:{nodes:[]}}}
+rule70={Name:"alexscaves:hazmat_block",Properties:{axis:"z"}}
+rule71={Name:"alexscaves:hazmat_block",Properties:{axis:"x"}}
+rule72={Name:"alexscaves:hazmat_warning_block",Properties:{axis:"y"}}
+rule73={Name:"minecraft:spawner",Ruins:{entity:{Limit:0,Delay:319s,MaxNearbyEntities:5s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:32s,SpawnCount:5s,SpawnData:{entity:{id:"spore:inf_hazmat"}},SpawnPotentials:[],SpawnRange:4s}}}
+rule74={Name:"minecraft:spawner",Ruins:{entity:{Limit:0,Delay:319s,MaxNearbyEntities:5s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:32s,SpawnCount:5s,SpawnData:{entity:{id:"spore:inf_hazmat"}},SpawnPotentials:[],SpawnRange:4s}}}
+rule75={Name:"minecraft:spawner",Ruins:{entity:{Limit:2,Delay:319s,MaxNearbyEntities:5s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:32s,SpawnCount:3s,SpawnData:{entity:{id:"spore:spitter"}},SpawnPotentials:[],SpawnRange:4s}}}
+rule76={Name:"minecraft:spawner",Ruins:{entity:{Limit:2,Delay:319s,MaxNearbyEntities:5s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:32s,SpawnCount:3s,SpawnData:{entity:{id:"spore:conductor"}},SpawnPotentials:[],SpawnRange:4s}}}
+rule77={Name:"minecraft:barrel",Properties:{facing:"up",open:"false"},Ruins:{entity:{Items:[{Count:6b,Slot:0b,id:"minecraft:coal"},{Count:9b,Slot:4b,id:"minecraft:iron_nugget"},{Count:4b,Slot:8b,id:"minecraft:redstone"},{Count:2b,Slot:12b,id:"minecraft:string"}]}}}
+layer
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+endlayer
+layer
+1,0,3,2,2,2,2,2,2,0
+0,3,5,0,6,6,5,0,5,4
+7,3,13,12,11,10,9,8,7,4
+0,18,13,17,16,15,14,9,0,4
+3,18,7,9,11,21,20,19,0,4
+3,23,5,0,22,22,22,0,5,4
+3,0,0,7,0,27,26,77,24,4
+18,7,7,31,0,30,29,18,28,74
+endlayer
+layer
+0,0,0,0,0,0,0,0,0,0
+0,0,32,0,0,0,32,0,5,0
+0,35,0,34,12,33,9,19,0,0
+37,3,13,36,8,0,34,32,0,0
+0,18,0,42,41,41,40,39,38,0
+3,0,5,0,0,0,43,22,5,0
+3,46,0,0,0,45,44,0,19,0
+49,0,0,0,0,48,47,0,3,0
+endlayer
+layer
+0,0,0,0,0,0,0,0,0,0
+0,0,5,6,0,0,32,0,8,0
+0,0,0,14,50,9,9,8,0,0
+0,75,13,11,52,51,12,12,38,0
+0,3,0,9,57,56,55,54,53,0
+3,0,32,0,0,0,0,43,5,0
+1,0,0,0,0,59,58,0,0,0
+0,0,0,62,0,61,60,0,0,0
+endlayer
+layer
+0,0,0,0,0,0,0,0,0,0
+0,0,32,0,0,0,8,0,5,0
+0,0,63,9,8,32,9,8,0,0
+0,0,0,19,9,19,9,14,0,0
+0,0,0,9,66,65,9,64,0,0
+0,0,5,0,0,0,0,67,19,0
+0,0,0,0,0,0,69,68,0,0
+0,0,0,0,0,0,0,0,0,0
+endlayer
+layer
+0,0,0,0,0,0,0,0,0,0
+0,0,5,19,70,8,5,8,5,0
+0,0,71,0,0,0,71,7,71,0
+0,0,8,0,76,37,19,46,71,0
+0,0,8,7,0,0,71,0,19,0
+0,0,32,70,70,70,70,70,5,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+endlayer
+layer
+0,0,0,0,0,0,0,0,0,0
+0,0,72,2,2,2,72,0,72,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,7,0,0,0
+0,0,72,0,0,0,0,0,72,0
+0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0
+endlayer

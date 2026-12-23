@@ -1,0 +1,243 @@
+
+# Created by Ruins mod Ingame Parser
+# authoring Player: nick_1cewood
+
+# TEMPLATE PARAMETER SETTINGS:
+#
+# criterion expression specifying mod ids required to load template
+# may include plus (AND), minus (AND NOT), comma (OR), and parentheses
+# all required mods listed must be present; no prohibited mods can be
+requiredMods=
+#
+# likelihood this template will be chosen relative to all others
+# e.g., a weight=6 template is chosen 3X as often as one with weight=2
+weight=2.7
+#
+# list of dimensions in which this template may spawn, even if generic
+# one or more dimension names, separated by commas (blank = all)
+dimensionsToSpawnIn=udsd_sporefield
+#
+# list of other biomes in which this template may spawn
+# biome corresponding to directory is always assumed, listed or not
+# generic templates should leave this list empty
+biomesToSpawnIn=
+#
+# criterion expression specifying types of biome where template spawns
+# this is in addition to those explicitly listed as biomesToSpawnIn
+# generic templates should leave this list empty
+biomeTypesToSpawnIn=
+#
+# list of biomes in which this template may not spawn
+# takes precedence over biomeTypesToSpawnIn, but NOT biomesToSpawnIn
+# should be empty if biomeTypesToSpawnIn is empty
+biomesToNotSpawnIn=deep_frozen_ocean,deep_ocean,ocean,warm_ocean,lukewarm_ocean,deep_lukewarm_ocean,cold_ocean,deep_cold_ocean,frozen_ocean,alexscaves:abyssal_chasm
+#
+# depth template is pushed down into the surface when built
+# offset is min/max range of random additional bury depth
+embed_into_distance=1
+random_height_offset=0,0
+#
+# whitelist/blacklist of block states on which template may be built
+# specify one, not both; leave the other empty (both empty = allow all)
+# CAUTION: THE DEFAULTS ONLY APPLY TO NON-FLOWING LAVA AND WATER VARIANTS)
+acceptable_target_blocks=
+unacceptable_target_blocks={Name:"minecraft:water",Properties:{level:"0"}},{Name:"minecraft:lava",Properties:{level:"0"}}
+#
+# size of template (#layers, #rows per layer, #blocks per row)
+dimensions=8,8,5
+#
+# max number of missing blocks allowed in surface beneath template
+allowable_overhang=9999
+#
+# depth/height limit affected by terrain leveling
+# also maximum bumpiness tolerated in surface beneath template
+max_leveling=32
+#
+# padding applied to all sides of template horizontal footprint
+# expands area affected by terrain leveling (-1 = no leveling)
+leveling_buffer=-1
+#
+# do not rotate template randomly when built (1 = no rotation)
+preventRotation=0
+#
+# treat water/lava blocks as air and protect them from rule0 (1 = yes)
+preserve_water=0
+preserve_lava=0
+#
+# minimum distance this template must have from instances of itself
+uniqueMinDistance=512
+#
+# min/max distances this template can be from world spawn (0 = no limit)
+# only applies to overworld--i.e., dimension 0
+spawnMinDistance=64
+spawnMaxDistance=0
+#
+# other template built nearby whenever this one is
+# syntax: <name>;<relativeX>;<maxYdifference>;<relativeZ>[;<chance>]
+# may be used more than once to specify multiple neighbors
+adjoining_template=
+
+rule1={Name:"create:layered_andesite"}
+rule2={Name:"spore:gastric_biomass_block"}
+rule3={Name:"create:polished_cut_andesite_stairs",Properties:{facing:"west",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule4={Name:"create:layered_diorite"}
+rule5={Name:"spore:sicken_biomass_block"}
+rule6={Name:"spore:calcified_biomass_block"}
+rule7={Name:"create:water_wheel",Properties:{facing:"west"},Ruins:{entity:{FlowScore:0,Material:{Name:"minecraft:spruce_planks"},Speed:0.0f}}}
+rule8={Name:"create:polished_cut_andesite_wall",Properties:{east:"none",north:"none",south:"none",up:"true",waterlogged:"false",west:"none"}}
+rule9={Name:"minecraft:deepslate_tile_stairs",Properties:{facing:"south",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule10={Name:"create:encased_fan",Properties:{facing:"east"},Ruins:{entity:{Speed:0.0f}}}
+rule11={Name:"minecraft:deepslate_tile_stairs",Properties:{facing:"north",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule12={Name:"spore:bloomfung2",Properties:{hanging:"false",persistent:"true",waterlogged:"false"}}
+rule13={Name:"minecraft:water",Properties:{level:"0"}}
+rule14={Name:"spore:rotten_scraps",Properties:{waterlogged:"false"}}
+rule15={Name:"create:andesite_funnel",Properties:{extracting:"false",facing:"west",powered:"false",waterlogged:"false"},Ruins:{entity:{Filter:{Count:0b,id:"minecraft:air"},FilterAmount:64,Owner:[I;544810344,-524593466,-1573821843,1859254044],TransferCooldown:0,UpTo:1b}}}
+rule16={Name:"create:polished_cut_andesite_wall",Properties:{east:"none",north:"none",south:"tall",up:"true",waterlogged:"false",west:"none"}}
+rule17={Name:"create:item_vault",Properties:{axis:"x",large:"true"},Ruins:{entity:{Inventory:{Items:[],Size:20},LastKnownPos:{X:-2105,Y:80,Z:2680},Length:1,Size:3,StorageType:"CombinedInv"}}}
+rule18={Name:"create:item_vault",Properties:{axis:"x",large:"true"},Ruins:{entity:{Controller:{X:-2105,Y:80,Z:2680},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2105,Y:80,Z:2681},StorageType:"CombinedInv"}}}
+rule19={Name:"create:item_vault",Properties:{axis:"x",large:"true"},Ruins:{entity:{Controller:{X:-2105,Y:80,Z:2680},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2105,Y:80,Z:2682},StorageType:"CombinedInv"}}}
+rule20={Name:"create:polished_cut_andesite_wall",Properties:{east:"none",north:"tall",south:"none",up:"true",waterlogged:"false",west:"none"}}
+rule21={Name:"create:andesite_ladder",Properties:{facing:"east",waterlogged:"false"}}
+rule22={Name:"create:polished_cut_andesite_stairs",Properties:{facing:"west",half:"bottom",shape:"inner_right",waterlogged:"false"}}
+rule23={Name:"create:polished_cut_andesite_stairs",Properties:{facing:"north",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule24={Name:"minecraft:polished_andesite_slab",Properties:{type:"bottom",waterlogged:"false"}}
+rule25={Name:"create:chute",Properties:{facing:"down",shape:"intersection",waterlogged:"false"},Ruins:{entity:{BottomAirFlowDistance:0.0f,Item:{Count:0b,id:"minecraft:air"},ItemPosition:0.0f,Pull:0.0f,Push:0.0f}}}
+rule26={Name:"minecraft:spawner",Ruins:{entity:{Limit:0,Delay:0s,MaxNearbyEntities:5s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:32s,SpawnCount:5s,SpawnData:{entity:{id:"spore:inf_pillager"}},SpawnPotentials:[],SpawnRange:4s}}}
+rule27={Name:"spore:overgrown_spawner",Ruins:{entity:{time:965}}}
+rule28={Name:"create:item_vault",Properties:{axis:"x",large:"true"},Ruins:{entity:{Controller:{X:-2105,Y:80,Z:2680},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2105,Y:81,Z:2680},StorageType:"CombinedInv"}}}
+rule29={Name:"create:item_vault",Properties:{axis:"x",large:"true"},Ruins:{entity:{Controller:{X:-2105,Y:80,Z:2680},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2105,Y:81,Z:2681},StorageType:"CombinedInv"}}}
+rule30={Name:"create:item_vault",Properties:{axis:"x",large:"true"},Ruins:{entity:{Controller:{X:-2105,Y:80,Z:2680},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2105,Y:81,Z:2682},StorageType:"CombinedInv"}}}
+rule31={Name:"minecraft:polished_andesite_slab",Properties:{type:"top",waterlogged:"false"}}
+rule32={Name:"spore:bloomfung2",Properties:{hanging:"true",persistent:"true",waterlogged:"false"}}
+rule33={Name:"create:nixie_tube",Properties:{double_face:"ceiling",facing:"west",waterlogged:"false"},Ruins:{entity:{HasAttachedComputer:0b,RedstoneStrength:0}}}
+rule34={Name:"create:chute",Properties:{facing:"north",shape:"intersection",waterlogged:"false"},Ruins:{entity:{BottomAirFlowDistance:0.0f,Item:{Count:0b,id:"minecraft:air"},ItemPosition:0.0f,Pull:0.0f,Push:0.0f}}}
+rule35={Name:"create:chute",Properties:{facing:"down",shape:"normal",waterlogged:"false"},Ruins:{entity:{BottomAirFlowDistance:0.0f,Item:{Count:0b,id:"minecraft:air"},ItemPosition:0.0f,Pull:0.0f,Push:0.0f}}}
+rule36={Name:"create:chute",Properties:{facing:"south",shape:"intersection",waterlogged:"false"},Ruins:{entity:{BottomAirFlowDistance:0.0f,Item:{Count:0b,id:"minecraft:air"},ItemPosition:0.0f,Pull:0.0f,Push:0.0f}}}
+rule37={Name:"create:polished_cut_andesite_wall",Properties:{east:"low",north:"none",south:"none",up:"false",waterlogged:"false",west:"low"}}
+rule38={Name:"create:polished_cut_andesite_wall",Properties:{east:"none",north:"none",south:"low",up:"true",waterlogged:"false",west:"none"}}
+rule39={Name:"create:item_vault",Properties:{axis:"x",large:"true"},Ruins:{entity:{Controller:{X:-2105,Y:80,Z:2680},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2105,Y:82,Z:2680},StorageType:"CombinedInv"}}}
+rule40={Name:"create:item_vault",Properties:{axis:"x",large:"true"},Ruins:{entity:{Controller:{X:-2105,Y:80,Z:2680},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2105,Y:82,Z:2681},StorageType:"CombinedInv"}}}
+rule41={Name:"create:item_vault",Properties:{axis:"x",large:"true"},Ruins:{entity:{Controller:{X:-2105,Y:80,Z:2680},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2105,Y:82,Z:2682},StorageType:"CombinedInv"}}}
+rule42={Name:"create:polished_cut_andesite_wall",Properties:{east:"none",north:"low",south:"none",up:"true",waterlogged:"false",west:"none"}}
+rule43={Name:"create:layered_deepslate"}
+rule44={Name:"create:millstone",Ruins:{entity:{InputInventory:{Items:[],Size:1},OutputInventory:{Items:[],Size:9},Speed:0.0f,Timer:0}}}
+rule45={Name:"create:andesite_encased_cogwheel",Properties:{axis:"y",bottom_shaft:"false",top_shaft:"true"},Ruins:{entity:{Speed:0.0f}}}
+rule46={Name:"create:metal_girder",Properties:{axis:"x",bottom:"true",top:"false",waterlogged:"false",x:"true",z:"false"}}
+rule47={Name:"create:metal_girder",Properties:{axis:"x",bottom:"false",top:"false",waterlogged:"false",x:"true",z:"false"}}
+rule48={Name:"create:metal_girder",Properties:{axis:"y",bottom:"true",top:"true",waterlogged:"false",x:"true",z:"true"}}
+rule49={Name:"create:metal_girder",Properties:{axis:"z",bottom:"false",top:"false",waterlogged:"false",x:"false",z:"true"}}
+rule50={Name:"create:cut_andesite_stairs",Properties:{facing:"west",half:"top",shape:"straight",waterlogged:"false"}}
+rule51={Name:"create:andesite_pillar",Properties:{axis:"x",east:"false",north:"false",south:"false",west:"false"}}
+rule52={Name:"minecraft:deepslate_tile_stairs",Properties:{facing:"east",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule53={Name:"spore:biomass_block"}
+rule54={Name:"spore:growth_mycelium",Properties:{waterlogged:"false"}}
+rule55={Name:"spore:wall_growths_big",Properties:{facing:"south",waterlogged:"false"}}
+rule56={Name:"minecraft:deepslate_tile_stairs",Properties:{facing:"west",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule57={Name:"create:polished_cut_andesite"}
+rule58={Name:"create:chain_conveyor",Ruins:{entity:{Connections:[],LoopingPackages:[],Speed:0.0f,TravellingPackages:[]}}}
+rule59={Name:"create:cut_andesite_stairs",Properties:{facing:"north",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule60={Name:"create:cut_andesite_stairs",Properties:{facing:"south",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule61={Name:"create:polished_cut_andesite_wall",Properties:{east:"low",north:"none",south:"low",up:"true",waterlogged:"false",west:"none"}}
+rule62={Name:"create:polished_cut_andesite_wall",Properties:{east:"none",north:"low",south:"low",up:"false",waterlogged:"false",west:"none"}}
+rule63={Name:"create:polished_cut_andesite_wall",Properties:{east:"low",north:"low",south:"none",up:"true",waterlogged:"false",west:"none"}}
+rule64={Name:"create:mechanical_drill",Properties:{facing:"down",waterlogged:"false"},Ruins:{entity:{NextTick:1,Progress:0,Speed:0.0f}}}
+rule65={Name:"create:cut_andesite_wall",Properties:{east:"tall",north:"none",south:"none",up:"false",waterlogged:"false",west:"tall"}}
+rule66={Name:"create:belt",Properties:{casing:"true",facing:"north",part:"start",slope:"upward",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2108,Y:85,Z:2680},Covered:0b,Index:0,Inventory:{Items:[],PositiveOrder:0b},IsController:1b,Length:2,Speed:0.0f}}}
+rule67={Name:"create:polished_cut_andesite_wall",Properties:{east:"none",north:"none",south:"tall",up:"true",waterlogged:"false",west:"low"}}
+rule68={Name:"create:encased_chain_drive",Properties:{axis:"x",axis_along_first:"false",part:"start"},Ruins:{entity:{Speed:0.0f}}}
+rule69={Name:"create:encased_chain_drive",Properties:{axis:"y",axis_along_first:"false",part:"middle"},Ruins:{entity:{Speed:0.0f}}}
+rule70={Name:"create:encased_chain_drive",Properties:{axis:"x",axis_along_first:"false",part:"end"},Ruins:{entity:{Speed:0.0f}}}
+rule71={Name:"create:polished_cut_andesite_wall",Properties:{east:"none",north:"tall",south:"none",up:"true",waterlogged:"false",west:"tall"}}
+rule72={Name:"create:belt",Properties:{casing:"true",facing:"north",part:"end",slope:"upward",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2108,Y:85,Z:2680},Covered:0b,Index:1,IsController:0b,Length:2,Speed:0.0f}}}
+rule73={Name:"create:cut_andesite_wall",Properties:{east:"low",north:"none",south:"none",up:"false",waterlogged:"false",west:"low"}}
+rule74={Name:"minecraft:oak_fence_gate",Properties:{facing:"west",in_wall:"true",open:"false",powered:"false"}}
+rule75={Name:"create:polished_cut_andesite_wall",Properties:{east:"none",north:"low",south:"none",up:"true",waterlogged:"false",west:"low"}}
+
+layer
+1,3,1,2,1
+2,1,1,1,1
+1,1,4,1,1
+2,1,4,1,5
+2,1,4,1,4
+6,1,4,1,4
+4,1,1,1,5
+5,1,1,5,1
+endlayer
+
+layer
+0,0,7,0,0
+8,11,10,9,8
+12,5,13,9,12
+0,11,14,9,0
+0,11,0,9,12
+0,6,15,9,0
+20,19,18,17,16
+0,12,21,12,12
+endlayer
+
+layer
+0,0,22,0,0
+8,0,23,0,8
+0,0,24,0,0
+0,0,25,0,0
+0,0,24,26,0
+0,27,24,0,0
+20,30,29,28,16
+0,0,21,0,0
+endlayer
+
+layer
+31,31,31,31,31
+8,0,0,32,8
+31,31,31,31,33
+0,36,35,34,33
+32,37,0,37,33
+0,37,0,37,33
+42,41,40,39,38
+0,0,21,0,0
+endlayer
+
+layer
+43,43,43,43,2
+5,5,5,43,43
+43,15,15,15,43
+43,44,44,44,43
+43,32,45,0,43
+47,0,0,0,46
+48,49,49,49,48
+50,0,0,0,50
+endlayer
+
+layer
+53,52,2,52,51
+51,0,0,54,51
+51,0,0,55,51
+51,56,56,56,51
+51,57,58,57,51
+24,60,0,59,2
+53,0,0,0,24
+24,0,0,0,24
+endlayer
+
+layer
+63,62,2,62,61
+37,0,0,0,37
+53,64,64,64,57
+65,0,12,66,65
+71,70,69,68,67
+0,0,0,0,12
+12,0,0,0,0
+0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0
+0,0,0,0,0
+70,69,69,69,68
+73,0,0,0,72
+75,62,74,62,38
+0,0,0,0,0
+0,0,0,0,0
+0,0,0,0,0
+endlayer
+

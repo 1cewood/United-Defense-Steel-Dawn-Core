@@ -1,0 +1,56 @@
+
+[auth]
+	#Range: 1000 ~ 600000
+	timeoutMs = 30000
+	#Legacy compatibility key; timeout always denies. / 旧版兼容配置；超时始终拒绝。
+	allowOfflineOnTimeout = false
+	#Allow only the exact explicit no-session response to request offline admission. / 仅允许精确的无会话响应请求离线身份。
+	allowOfflineOnFailure = true
+	#Translation key for authentication timeout. Non-trueuuid values fall back to the localized default. / 鉴权超时翻译键。非 trueuuid 值会回退到本地化默认文案。
+	timeoutKickMessage = "trueuuid.disconnect.timeout"
+	#Offline fallback chat message. Keep the default trueuuid.* key to use each player's game language. / 离线兜底聊天提示。保留默认 trueuuid.* 翻译键可按每个玩家的游戏语言显示。
+	offlineFallbackMessage = "trueuuid.chat.offline_fallback"
+	#Offline fallback subtitle. Keep the default trueuuid.* key to use each player's game language. / 离线兜底副标题。保留默认 trueuuid.* 翻译键可按每个玩家的游戏语言显示。
+	offlineShortSubtitle = "trueuuid.subtitle.offline"
+	#Premium login subtitle. Keep the default trueuuid.* key to use each player's game language. / 正版登录副标题。保留默认 trueuuid.* 翻译键可按每个玩家的游戏语言显示。
+	onlineShortSubtitle = "trueuuid.subtitle.online"
+	#Show join feedback after a player joins. When disabled, no premium/skin-site/offline/single-player title or offline fallback chat message is sent; authentication and skin refresh are unchanged. / 玩家进服后显示登录状态提示。关闭后不再发送正版、皮肤站、离线、单人模式标题，也不发送离线兜底聊天提示；不影响鉴权和皮肤刷新。
+	showJoinFeedback = true
+	#Also show the full-screen login title. Disabled by default because the transient HUD and Escape-screen badge already show status. / 同时显示全屏登录标题。默认关闭，因为临时 HUD 和暂停菜单角标已显示状态。
+	showJoinTitle = false
+	#Notify only permission-level-2 operators about completed logins. Disabled by default; console audit is always enabled. / 仅向权限等级 2 的管理员发送登录审计通知。默认关闭；控制台审计始终启用。
+	showOperatorNotifications = false
+	#Show a small client account-status overlay after a TrueUUID login handshake. / 在 TrueUUID 登录握手后显示小型客户端账号状态覆盖层。
+	showAccountOverlay = true
+	#Screen corner for the account-status badge: top_left, top_right, bottom_left, bottom_right. Default bottom_right: vanilla keeps status effects and advancement toasts in the top right, chat in the bottom left, and mods commonly take the top left. / 账号状态角标所在屏幕角落。默认 bottom_right。
+	overlayCorner = "bottom_right"
+	#Extra horizontal pixels for the badge, to dodge another mod's HUD. Positive moves right. / 角标水平像素偏移，正值向右。
+	#Range: -4096 ~ 4096
+	overlayOffsetX = 0
+	#Extra vertical pixels for the badge, to dodge another mod's HUD. Positive moves down. / 角标垂直像素偏移，正值向下。
+	#Range: -4096 ~ 4096
+	overlayOffsetY = 0
+	#Size of the account-status badge, scaling the padlock and label together. Whole numbers (1.0, 2.0) keep the bitmap font crisp. / 账号状态角标缩放，整数值字体最清晰。
+	#Range: 0.5 ~ 4.0
+	overlayScale = 1.0
+	#Once a name has been verified as premium/skin-site, deny later offline fallback for that name. / 一旦该名字成功验证过正版或皮肤站，后续鉴权失败时禁止以离线身份进入。
+	knownPremiumDenyOffline = false
+	#Only allow offline fallback for names that have never been verified as premium/skin-site. / 仅对从未验证为正版或皮肤站的新名字允许离线兜底。
+	allowOfflineForUnknownOnly = false
+	#Enable debug logging. / 启用调试日志输出。
+	debug = false
+
+	[auth.recentIpGrace]
+		#Enable short same-IP reconnect grace after logout, reusing the last verified identity only within the TTL window. / 启用退出后同 IP 短时重连容错，只在 TTL 窗口内临时沿用上次认证身份。
+		enabled = true
+		#Same-IP grace seconds after logout. Default is 10 seconds to avoid long-lived misleading premium/skin-site identity. / 退出游戏后允许同 IP 容错重连的秒数。默认 10 秒，避免长期误导为正版或皮肤站登录。
+		#Range: 1 ~ 60
+		ttlSeconds = 10
+
+	[auth.yggdrasil]
+		#Whitelist for authlib-injector skin-site domains. / authlib-injector 皮肤站域名白名单。
+		#Empty by default: reject all client-reported URLs and use Mojang only. / 默认留空：拒绝所有客户端上报 URL，仅使用 Mojang。
+		#Only exact hosts are accepted; use *.example.com explicitly for subdomains. / 仅接受精确主机名；如需子域名请明确填写 *.example.com。
+		#Custom endpoints must use HTTPS port 443, an allowed hasJoined path, and public DNS addresses. / 自定义接口必须使用 HTTPS 443、允许的 hasJoined 路径和公网 DNS 地址。
+		apiRootWhitelist = []
+

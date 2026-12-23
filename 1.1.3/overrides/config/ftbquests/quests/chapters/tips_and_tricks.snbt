@@ -1,0 +1,1268 @@
+{
+	autofocus_id: "29D5FB8DF501D59B"
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "tips_and_tricks"
+	group: "2C1B69DFBD56CDDD"
+	icon: "create_enchantment_industry:hyper_experience_bottle"
+	id: "1BE666F01EFFC00D"
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"制作无限水的方法\\n\\n需要更多水? 那就多做几个!"
+				""
+				"还有更多流体也可以无限！"
+			]
+			icon: {
+				Count: 1
+				id: "mekanism:creative_fluid_tank"
+				tag: {
+					mekData: {
+						FluidTanks: [{
+							Tank: 0b
+							stored: {
+								Amount: 2147483647
+								FluidName: "minecraft:water"
+							}
+						}]
+					}
+				}
+			}
+			id: "722978AC0C1B2649"
+			optional: true
+			rewards: [
+				{
+					id: "42A29455AB42A014"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "104FADB2BAB5F29B"
+					item: "mekanism:ultimate_fluid_tank"
+					type: "item"
+				}
+			]
+			subtitle: "可用作反应堆冷却剂"
+			tasks: [
+				{
+					id: "4C5EAF2BBDF0BB0D"
+					title: "水呢？"
+					type: "checkmark"
+				}
+				{
+					consume_items: false
+					id: "02CFEDB6EA589F8A"
+					item: "kubejs:creative_fluid_core"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "无限水"
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"&9建筑之杖&r可以一次放置多个同类型方块。"
+				"手杖优先使用副手的方块，其次是物品栏中对应的方块。"
+				"面对空气潜行键+Ctrl+右键打开手杖配置界面。"
+				"&e天使核心&r可以让你悬空放置方块。"
+				"&4破坏核心&r会销毁范围内的方块，不产生掉落物。"
+			]
+			icon: {
+				Count: 1
+				id: "constructionwand:diamond_wand"
+				tag: {
+					Damage: 0
+					wand_options: { }
+				}
+			}
+			id: "2A2E3D020B1F5126"
+			optional: true
+			rewards: [
+				{
+					id: "22C0FA1EBE215B17"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "274E8B6A98CB3A56"
+					item: {
+						Count: 1
+						id: "constructionwand:diamond_wand"
+						tag: {
+							Damage: 0
+							wand_options: { }
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "4EAE6AD12D7541EA"
+				item: {
+					Count: 1
+					id: "constructionwand:stone_wand"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				title: "建筑之杖"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -0.5d
+		}
+		{
+			description: ["在此页面上,你将找到一些有用的项目和信息,以帮助你完成旅程!"]
+			icon: "minecraft:cake"
+			id: "0C856BBB1679A7DD"
+			optional: true
+			rewards: [{
+				id: "0CDC0D61F04C168F"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "以及其他有用的物品"
+			tasks: [{
+				id: "3DC008A578A93CCF"
+				title: "提示与技巧!"
+				type: "checkmark"
+			}]
+			title: "提示与技巧!"
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			description: [
+				"巨型火把可以防止具有拆毁能力的敌对生物的生成, 而恐惧之灯则是防止友好生物的生成. 狂野闪耀之灯放下后会在它周围随机生成光源, 寒冻珍珠可以用来清除这些光源. "
+				"推荐使用沉浸工程的电灯代替昂贵的巨型火把，同时阻止所有敌对生物的生成。"
+			]
+			icon: "torchmaster:megatorch"
+			id: "2874646A910EA889"
+			optional: true
+			rewards: [{
+				id: "6B5FD20CC330B71A"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "2EBAFA63D3D96B6C"
+					item: "torchmaster:megatorch"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "32A72CBDA8A7CCB2"
+					item: "torchmaster:dreadlamp"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2771EAC66CE43976"
+					item: "torchmaster:feral_flare_lantern"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "15185F7D9371601D"
+					item: "torchmaster:frozen_pearl"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "火炬大师"
+			x: -3.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"真菌的许多掉落物都可以被回收为矿物。"
+				"尤其是类似硝粉这样的后期产物也可以通过真菌掉落物直接制作。"
+			]
+			hide_text_until_complete: false
+			id: "20F00EEDECC19D15"
+			optional: true
+			rewards: [{
+				id: "028BA97EFB559384"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3F98AD7D7D01B9C6"
+				item: "kubejs:acid_etched_geode"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "掉落物回收"
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"不要再当一战牢兵啦！"
+				"快拿上新时代的小道具，给这些菌子带来笑容吧。"
+			]
+			id: "02D210D7EC981D6E"
+			optional: true
+			rewards: [{
+				id: "0466CED55A621B80"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				consume_items: false
+				id: "46BCE90A7268045D"
+				item: "superbwarfare:monitor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "智能火力系统"
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"激光塔和波能塔是你最好的防御伙伴。"
+				"他们不需要弹药，不需要操控。不仅可以消灭敌人，还能拦截飞弹！"
+			]
+			id: "09CE181D6B3764CC"
+			optional: true
+			rewards: [
+				{
+					id: "09B2FEF5E948E806"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "43F53680A1C55084"
+					item: {
+						Count: 1
+						id: "superbwarfare:container"
+						tag: {
+							BlockEntityTag: {
+								EntityType: "superbwarfare:laser_tower"
+								id: "superbwarfare:container"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "5917446264CB9BC9"
+				item: "superbwarfare:laser_unit"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "防御系统"
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			description: [
+				"还在手动供弹？女仆不听话？"
+				"不如用卓越前线自带的物品接口！"
+				"把他接入你的精致存储或是AE网络，就可以享受按住左键不松手射个爽了。"
+				"所有类型的固定武器都使用和手持版相同的数据，但是拥有更快的射速、更低的后坐力和更远的理论射程。"
+			]
+			id: "321A4968305E03B4"
+			optional: true
+			rewards: [{
+				id: "3CCFFC01C6141B30"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				consume_items: false
+				id: "04B0EBB8198C2D0B"
+				item: "superbwarfare:superb_item_interface"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "固定防御设备"
+			x: -3.5d
+			y: 0.5d
+		}
+		{
+			description: [
+				"【战术手册】不要徒步冲入仍在补兵的房间。先用本章入口附近的主线手册《先拆笼，再进门》核对 M79 火箭、M98B／NTW-20 小口径高爆炮弹与撤退路线。"
+				"爆破拆笼后仍可能释放怪物，载具也不能贴近灾厄反装甲范围。清场与拆笼是两项工作。"
+				"【进攻航线】感染军用设施、装甲阵地、炮位、机库、研究中心及感染船队，均在沦陷区回收名册上。先按普通防区 1.3《越过封锁线》完成部署与回程准备，再谈接管目标。主世界仍有少数外围据点，清理它们不能替代沦陷区远征。"
+			]
+			id: "3732AF41D68FBA26"
+			optional: true
+			rewards: [
+				{
+					id: "74135C8496C58E52"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3D026753F07004E0"
+					item: "kubejs:vehicle_insurance_voucher_basic"
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "7CA7FB5C436A393B"
+				item: "superbwarfare:wheel"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "进攻据点"
+			x: -4.5d
+			y: 0.5d
+		}
+		{
+			description: [
+				"女仆是你的生存好帮手！"
+				"&e招募规则已调整：&r圣代、肉质冰淇淋、巧克力蛋糕或蜂蜜蛋糕仍可用于招募女仆；&c原版蛋糕已不再是有效的招募物品。&r"
+				"在开始，你可以把女仆留在家里，然后给一个“救援玩家”指令。这样当你倒地的时候，就可以/home回到女仆面前让他用爱的亲亲把你扶起来。"
+				"到了中期，你可以让女仆拿枪掩护你探索，或者作为你的坦克副驾驶和直升机炮手出动。"
+				"到了后期，女仆还可以参与自动化……"
+			]
+			icon: "touhou_little_maid:smart_slab_init"
+			id: "551D77D892B7D7B3"
+			optional: true
+			rewards: [{
+				id: "67D0DC8F342F6417"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "1B1C54513870305C"
+				title: "酒狐去给我做个饭"
+				type: "checkmark"
+			}]
+			title: "好帮手"
+			x: -2.5d
+			y: 0.5d
+		}
+		{
+			description: [
+				"用这个设备保护村民！"
+				"它可以每隔一分钟净化周围的村民的与流浪商人，并治疗他们。"
+				"小提示：村民蛋可以合成哦！"
+			]
+			id: "2F520E5E728DDE72"
+			optional: true
+			rewards: [
+				{
+					id: "56CA386C0863C30B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7A9E06678EC94274"
+					item: "minecraft:villager_spawn_egg"
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "3A4B6FB9C7CECD8A"
+				item: "kubejs:spore_purifier"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"【侦察部旧图批注】民宅和外围仓库仍值得搜寻；失守的军工园区、研究所与感染船队已沉入沦陷区。远征队应从封锁线简报重新规划航路，而不是拿旧坐标押上全部家当。"
+				"出发前准备空位、弹药与回收手段；不要把尚未交接的任务货物当作自己的奖励。"
+				"【结构识别补页】沦陷区的重点目标包括感染工厂与冶炼厂、感染炼油厂和 MEK 综合设施、AE2／RS 核心与前哨、研究中心与洞穴研究站、装甲阵地与机库、感染飞艇和重工业船。主世界仍留有少数工业堡垒、炼油堡垒及军用设施；民用废墟与这些外围据点仍可沿地表搜寻。出发与撤离细则见普通防区 1.3《越过封锁线》。"
+			]
+			id: "558D1D12A76CD19C"
+			optional: true
+			rewards: [
+				{
+					id: "4437514ACB9E32AA"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "59416C1E84D57704"
+					item: {
+						Count: 1
+						id: "mekanism:creative_fluid_tank"
+						tag: {
+							mekData: {
+								FluidTanks: [{
+									Tank: 0b
+									stored: {
+										Amount: 2147483647
+										FluidName: "minecraft:milk"
+									}
+								}]
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "3FA2566D8BE04FCA"
+				item: "lootr:trophy"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "遗迹与结构"
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"当你准备长期探索、搬迁或还没有把防区建设到足以接任务的程度时，可以使用这个信标通知联合基地【暂停向本区派遣任务】。"
+				"后勤车队、救援目标和空投都依赖同一套航线与调度资源。暂停后，基地会把这些运力临时调往其他仍在接战的防区，因此每日奖励空投也会一并暂停；重新开放任务后，后勤链才会再次恢复。"
+			]
+			id: "36C1066EEF4BD6E8"
+			optional: true
+			rewards: [
+				{
+					id: "1B9EB819912D0D45"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "396B961F9AF2ED0C"
+					item: "kubejs:portable_airdrop_beacon"
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "67AB1D7457C09906"
+				item: "kubejs:dailyjob_toggle_token"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -5.5d
+			y: 0.5d
+		}
+		{
+			description: [
+				"如果你不幸精神失常，被菌子感染，或者遇到了什么乱七八糟的消除不掉的负面效果——"
+				"这个看起来不太好吃的东西就是你的救星。"
+			]
+			id: "0E6A8D397A5C9175"
+			optional: true
+			rewards: [
+				{
+					id: "4A8B67BB53099A92"
+					type: "xp"
+					xp: 5
+				}
+				{
+					count: 4
+					id: "14D46B3E0A6413DD"
+					item: "spore:milky_sack"
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "3780BA9622901444"
+				item: "spore:milky_sack"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"感觉开飞机很难？不想自己做智能迫击炮阵地？"
+				"你也可以呼叫联合基地的远程支援，但是注意别把自己炸飞咯~"
+			]
+			id: "4452ACA6300E92C2"
+			optional: true
+			rewards: [{
+				id: "5CD06F2C1B3DA024"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				consume_items: false
+				id: "4227F37C10BD8EDD"
+				item: "kubejs:call_dive_bombing"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "远程支援"
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"每天清晨留意联合基地全服广播。正面新闻（绿色）提供较多物资，最近一次任务成功时还会赋予力量；一般新闻（蓝色）提供标准补给；坏新闻（红色）物资较少，还可能引来尸潮并推高回收收益。大师的坏新闻尸潮保持 100% 联合基地拦截。"
+				"{@pagebreak}"
+				"每日清晨，全服共享同一种新闻，每位在线玩家按结算时的个人难度计算威胁变化：坏新闻普通增加 10 点，专家与大师增加 20 点；一般新闻不变；好新闻普通与专家减少 5 点，大师不变。"
+				"新闻同时结算昨日镇压：普通累计 10 / 30 / 50 个，专家 30 / 60 / 90 个，大师 40 / 80 / 120 个，分别减少 5 / 10 / 15 点威胁。只取达到的最高一档，不叠加，超过最高档也最多减少 15 点。"
+				"新闻与镇压合并结算，威胁最低为 0，结算后再检查 100 点袭击触发线。提示会显示具体击杀数和实际减少值。未达到首档不发送镇压提示，但每次结算仍会清空计数。"
+				"只结算当时在线的玩家，离线期间不补新闻；重新上线立即清空镇压计数。是否取得空投、定居点是否登记、奖励资格是否被冻结，均不影响这次威胁与镇压结算。"
+			]
+			icon: "kubejs:realtime_price_terminal"
+			id: "58BFE1584DE62A72"
+			optional: true
+			rewards: [{
+				id: "344DBF9BB769A2AA"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				consume_items: false
+				id: "011D0E81B2514814"
+				item: "minecraft:iron_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "每日空投与新闻"
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			description: ["右键每日任务调度信标可切换个人接单。关闭后立即记为未完成，重新开启并完成新任务后恢复新闻补给资格。战地回收车按实际交货结算，手动叫车不改变每日任务状态。"]
+			id: "051EC8DEA21A27EB"
+			optional: true
+			rewards: [{
+				id: "47601D1B3B989F5A"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				consume_items: false
+				id: "5E7595C5B619F1AD"
+				item: "kubejs:dailyjob_toggle_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "每日任务"
+			x: -0.5d
+			y: 0.5d
+		}
+		{
+			description: [
+				"这个硬度的方块足以抵抗苦力怕单次爆炸，但如果苦力怕贴脸爆炸，其后的结构仍会被破坏"
+				"胜在廉价。"
+			]
+			id: "4ECBCC1721023CD8"
+			optional: true
+			rewards: [{
+				id: "5648FF15FB80EDBF"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "325989CB10987A09"
+					item: "alexscaves:cinder_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "02864121F403A1D0"
+					item: "supplementaries:daub_frame"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "61E0CAD9085C82D9"
+					item: "ae2:sky_stone_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4D8A8267B4939184"
+					item: "alexscaves:rusty_scrap_metal"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "9硬度"
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			description: ["这些方块具有12硬度，可以抵抗苦力怕爆炸并保护身后的方块与设备。"]
+			id: "3A95FBDB4B17A27C"
+			optional: true
+			rewards: [{
+				id: "6B1F9B35CE615105"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "002DC9B500D3B08F"
+					item: "create_tank_defenses:sandbag"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5D91FE6081348905"
+					item: "create_tank_defenses:steel_cage_armor"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7C9359156D376285"
+					item: "alexscaves:hazmat_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "47F9F6BAC70CEDFA"
+					item: "alexscaves:scrap_metal"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "655663A31C438E31"
+					item: "immersiveengineering:slag_brick"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4CFE0F748BB32E1E"
+					item: "immersiveengineering:slag_glass"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "12硬度"
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			description: ["这些方块具有25的硬度，免疫苦力怕的轰击，可以挡住部分进化体"]
+			id: "3975F9EE71922B30"
+			optional: true
+			rewards: [{
+				id: "757F745F5E61B29F"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "2C68C22D7B14E974"
+					item: "create_tank_defenses:steel_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "20B6EFE3DB132E9B"
+					item: "create_tank_defenses:steel_reinforced_cage_armor"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3AC1F79ECB789E9E"
+					item: "create_tank_defenses:steel_blast_glass"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "71D7936AB413CFE3"
+					item: "spore:reinforced_door"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "347824D076C528E0"
+					item: "immersiveengineering:concrete"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "25硬度"
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			description: ["80硬度的方块免疫常规爆炸与生物破坏，仅袭击中的灾厄生物与核弹类爆炸可强拆。"]
+			id: "6002697D125D9B2A"
+			optional: true
+			rewards: [{
+				id: "44F76AB0D32AB2FC"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3B622D6D94E1E216"
+					item: "create_tank_defenses:steel_reinforced_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5764C8A0520BD0FF"
+					item: "create_tank_defenses:steel_explosive_reactive_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5285BAD32CE1367F"
+					item: "create_tank_defenses:steel_composite_reactive_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6A2E3E0E6072DF94"
+					item: "immersiveengineering:concrete_leaded"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3EA282B0472A34EB"
+					item: "mekanism:block_refined_obsidian"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "80硬度"
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			description: ["250硬度的方块免疫所有常规爆炸，且生物无法物理挖掘。不免疫核弹与重炮直击，但是也只会造成很小的破坏。"]
+			id: "0401B550A4396BA4"
+			optional: true
+			rewards: [{
+				id: "4DD5F93FC9C1BC11"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "7070539BF3A95FCA"
+					item: "create_tank_defenses:steel_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7C68288097D01964"
+					item: "superbwarfare:dragon_teeth"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "250硬度"
+			x: 1.5d
+			y: 0.5d
+		}
+		{
+			description: [
+				"300硬度的钛要塞装甲是物理防御顶点，但任然保留钛系“怕火”特性。"
+				"所有的钛装甲都比同等级的钢装甲硬一个等级。"
+			]
+			id: "417184CAE6E31B8F"
+			optional: true
+			rewards: [{
+				id: "4C7F38F165F099A7"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "6ED152C9AE08EFBD"
+					item: "create_tank_defenses:titanium_fortified_armor_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "00C87A9406051255"
+					item: "minecraft:reinforced_deepslate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "300硬度"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"长期交战后，联合基地会逐渐解析出这支菌群的指挥频率。军团累计损失 45 名，或正式战斗持续 10 分钟后，基地会把一枚【停战凭证】投进防区。"
+				"普通与专家级菌群的指挥链可以被凭证发出的干扰信号强行打散。大师级菌群存在多重冗余指挥节点，现有设备无法可靠让整支军团失去组织，因此不要把停战当作大师防区的退路。"
+				"一旦启用停战，前线会立即转入脱离接触。为了避免把稀缺物资投进尚未肃清的危险空域，后续高级补给会被改派到其他仍在作战的防区。"
+				"{@pagebreak}"
+				"累计击杀敌对生物不会自动召来原模组的亡灵军团。拾取的亡灵军旗会自动变为真菌军旗。用旗主动发起正式袭击的方法见《真菌军旗 · 获取与使用》。"
+			]
+			id: "0BFCED1171E21E67"
+			optional: true
+			rewards: [{
+				id: "7D807161AF72B9E3"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				consume_items: false
+				id: "0A85DE93E728D17A"
+				item: "kubejs:undead_stop_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "联合基地支援"
+			x: -4.5d
+			y: 2.5d
+		}
+		{
+			description: [
+				"威胁按人记录，跨过 50 会收到警报。主世界有效真菌死亡时，在线且存活的同维度玩家，只要本人或本人登记的定居点在死亡点 80 格内，就获得一次镇压。两圈重叠只记一次，炮塔与队友击杀也算。"
+				"清晨新闻将昨日镇压折算成威胁减免；重新登录会清零镇压。肉囊死亡单独计算，通常给 64 格内存活玩家增加 1 点威胁。"
+			]
+			hide_text_until_complete: false
+			icon: "majruszsdifficulty:undead_battle_standard"
+			id: "24511FEDE73CE861"
+			optional: true
+			rewards: [{
+				id: "23C5EFD62624C0F5"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "4FBE8E3E8A6454BD"
+				type: "checkmark"
+			}]
+			title: "袭击"
+			x: -5.5d
+			y: 2.5d
+		}
+		{
+			description: ["个人防区评级分普通、专家、大师。登记定居点后持相应凭证申请真菌冲击；通过后才开放科技与补给。普通可直接申请大师。详见 1.4 与 2.3。"]
+			id: "79748890BB1D305F"
+			optional: true
+			rewards: [{
+				id: "7A6ADD908DEF2A8F"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				consume_items: false
+				id: "6F1E71DF743FD039"
+				item: "kubejs:expert_token"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "难度等级"
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			description: [
+				"欢迎游玩统合防御！"
+				"感谢hun提供的初版FTB任务。"
+				"感谢B站 咸到老时变咸鱼 提供的建筑模板。"
+				"感谢Tura1J、chuhen、IGanYu、zjie、"
+				"sujing、181、铃木楠、xhg、zmmxlol 等多位群友在内测与公测阶段的支持与鼓励。"
+			]
+			icon: "minecraft:grass_block"
+			id: "2525D3368776BF21"
+			optional: true
+			rewards: [{
+				id: "11787FB3281BEA27"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "540E34ABF1ECF80A"
+				title: "欢迎游玩统合防御！"
+				type: "checkmark"
+			}]
+			title: "支持者名单"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"卓越前线和车万女仆这个包的核心战力。"
+				"所有的武器和载具都经过精密的平衡性调整，足以应对哪怕是最高密度的真菌攻击。尽情享受吧！"
+			]
+			id: "6E9132C30BEFF84E"
+			optional: true
+			rewards: [
+				{
+					id: "2241E7EC4BFA4D9A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "63B1991D3D2EF2B8"
+					item: "superbwarfare:charging_station"
+					type: "item"
+				}
+				{
+					id: "6F4E6B6F2B74B0E8"
+					item: "superbwarfare:vehicle_assembling_table"
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: false
+				id: "568358DAE8ECD79D"
+				item: {
+					Count: 1
+					id: "superbwarfare:crowbar"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "载具与武器"
+			x: -5.5d
+			y: 1.5d
+		}
+		{
+			description: ["默认按住飘号键[~]可以激活连锁功能。"]
+			icon: {
+				Count: 1
+				id: "minecraft:wooden_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "36B36D314C9E0545"
+			optional: true
+			rewards: [{
+				id: "706EDD0BDC399F13"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "76EB1205C075006B"
+				title: "连锁挖掘"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			description: [
+				"可以容纳大部分的书类物品。"
+				"也可以容纳大部分的工具类物品。"
+				"添加新物品：在合成栏中与物品合成。"
+				"移除物品：切换到要移除的物品，再按潜行键+Q。"
+				"切换物品：左键空气切换到本体，再右键选择。"
+				"&4警告：工具耐久耗尽将不可逆的损坏宝典&r"
+			]
+			icon: "akashictome:tome"
+			id: "3A25C29A6F0C431D"
+			optional: true
+			rewards: [{
+				id: "1E1A876042118C61"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "是工具书，也是工具"
+			tasks: [{
+				id: "56EF6D697AD4E9B0"
+				title: "阿卡什宝典"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			description: ["【普通防区回执】日常任务以基础军需为主，托盘与包装流体只在对应投放条件满足时附带。任务目标货物必须按要求交接，不能扣下后再领取结算。"]
+			disable_toast: true
+			icon: "minecraft:barrel"
+			id: "0D3BC8A87906D0FA"
+			optional: true
+			rewards: [{
+				id: "287226C3C6EFA0C5"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "7C32960C9D5B1066"
+				title: "每日奖励 · Normal"
+				type: "checkmark"
+			}]
+			title: "每日奖励 · Normal"
+			x: -5.5d
+			y: 3.5d
+		}
+		{
+			description: ["【专家防区回执】日常物资范围扩大，但未鉴定蓝图袋与托盘均有独立投放规则。参考实时物价与实际任务清单，不要把阅读档案当成已完成订单。"]
+			disable_toast: true
+			icon: "kubejs:expert_token"
+			id: "570F3F7B2B35465A"
+			optional: true
+			rewards: [{
+				id: "6F153AEE850B8CE9"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "4F20005085C73759"
+				title: "每日奖励 · Expert"
+				type: "checkmark"
+			}]
+			title: "每日奖励 · Expert"
+			x: -4.5d
+			y: 3.5d
+		}
+		{
+			description: ["【大师防区回执】高级奖励仍以真实任务成功结算为前提。高阶物资是随机后勤资产，不保证指定资源；满载补给箱不会额外插入托盘。"]
+			disable_toast: true
+			icon: "kubejs:master_token"
+			id: "61DDF11077545342"
+			optional: true
+			rewards: [{
+				id: "69B82F4FE1A091C7"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "2984AFE253C8D984"
+				title: "每日奖励 · Master"
+				type: "checkmark"
+			}]
+			title: "每日奖励 · Master"
+			x: -3.5d
+			y: 3.5d
+		}
+		{
+			description: [
+				"【回收处回执】托盘基础0.2分、包装流体基础0.1分。单品溢出50分的部分直接换颗粒、不进总分；成功任务未满下一奖励档的余分也换颗粒，两项汇总每满1分换1颗粒。所有货物一律消耗、不返还，×0正常计0分。普通/困难/大师成功需超过1/5/10分，上限100/300/1000，满额奖励4/8/15份。刷怪只增加难度，不检查击杀、不要求守车时间。"
+				"任务货物与最终奖励不同：坠机或干员任务要求提交的资产必须送进撤离交接，不可当作额外战利品。以实时终端和实际结算提示为准。"
+			]
+			disable_toast: true
+			icon: "kubejs:realtime_price_terminal"
+			id: "5781DD7F38EC5E00"
+			optional: true
+			rewards: [{
+				id: "12A9BBCAFA1B87D2"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "787CD48B1E3DCCBA"
+				title: "回收车 · 特级战略物资"
+				type: "checkmark"
+			}]
+			title: "回收车 · 特级战略物资"
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			description: [
+				"【通信部回执】新闻补给与定居点挂机空投有自己的基础物资池，葡萄种子、树苗可以支持农业重建。高级包装流体不是被动挂机的稳定来源。"
+				"定居点每连续 3 次自然扫描未迁移，会在每日新闻军用空投旁增加 1 格长期防守奖励，最多 27 格并另装一桶。该桶固定使用基础军需池，任务奖励资格被冻结时不会投放。"
+			]
+			disable_toast: true
+			icon: "kubejs:realtime_price_terminal"
+			id: "623D641D40031193"
+			optional: true
+			rewards: [{
+				id: "6082691455C8BF42"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "23B0790F86C7A9C4"
+				title: "每日新闻 · 军用空投"
+				type: "checkmark"
+			}]
+			title: "每日新闻 · 军用空投"
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			description: [
+				"【战地后勤条例】战中补给解决持续作战，波次奖励交付本波战果，二者分开。普通最多一波，专家最多四波，大师最多七波；提前停战不会补发后续结算。"
+				"专家阶段开始扩展工业蓝图袋、完整军工材料与更高阶物资。幸运载具箱仅在专家第四波与大师第五至七波的指定结算中出现，不属于任意珍贵池。"
+				"托盘与包装流体受难度、稀有度和箱内空位限制。装满的箱子不会再塞入额外托盘。高阶奖励仍需真实战斗，本页不提供试抽。"
+			]
+			disable_toast: true
+			icon: "majruszsdifficulty:undead_battle_standard"
+			id: "5E9C1ADAB5525C17"
+			optional: true
+			rewards: [{
+				id: "1808D0EAA9868F5C"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "7274B6E56DF012AF"
+				title: "正式袭击 · 空投阶梯"
+				type: "checkmark"
+			}]
+			title: "正式袭击 · 空投阶梯"
+			x: -5.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"【战术部·脑块行动档案】点燃脑块意味着主动开启战斗。第一阶段清除强袭先锋；之后登记的参战人员各自面对个人 Boss，原生竞技场的剩余敌人仍需处理。"
+				"个人原型共有五系：重炮的集束火箭，巨刃的装甲与恢复相位，暴雨的弹雨与落雷，破城的弹射践踏，飞龙的猎群与重构增生体。大师有更高强度。"
+				"奖励优先投送到获奖人员的定居点空投区；空间或加载条件不足时，依次回退到人员附近或死亡位置。不要只在 Boss 尸体处等待。"
+				"工业图纸以未鉴定袋交付。地基与珍贵资产有独立低概率入口，不能以池内条目数量推算出货率。离线或脱离个人战斗追踪不会获得该 Boss 的奖励。"
+			]
+			disable_toast: true
+			icon: "spore:brain_remnants"
+			id: "1C17B0D4EEF061B3"
+			optional: true
+			rewards: [
+				{
+					id: "2E2E0BB34F18388E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "06D30563292C7A74"
+					item: "spore:brain_remnants"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "76D5765B50F66C8A"
+				title: "脑块 · 菌群竞技场奖励"
+				type: "checkmark"
+			}]
+			title: "脑块 · 菌群竞技场奖励"
+			x: -4.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"【工程部索引说明】矿物加工与序列装配的中间物不再挤满物品列表，但配方仍然存在。先从粗矿、成品或机器用途打开配方，再逐步追踪中间物。"
+				"新机器卡住时先检查输入标签、流体类型、输出空间与供能。PRC 的气体输出需要冷凝，不是产物丢失。"
+			]
+			hide_text_until_complete: false
+			icon: "minecraft:book"
+			id: "0D7A169D6B864A4D"
+			optional: true
+			rewards: [{
+				id: "5EAB40EAA932C35D"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "2249D99BC806C65D"
+				title: "已阅读并理解这份档案"
+				type: "checkmark"
+			}]
+			title: "JEI 少了东西？"
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			description: [
+				"【基地采购窗口】流浪商人保留日常杂货，同时可能携带滤材、战术装备、洞穴材料与地基。地基交易需要八个绿宝石块和一块对应建筑材料。"
+				"联合基地代币有独立制造与重铸路线，不是所有商人通用的绿宝石替代物。蓝图以未鉴定袋交付，具体图纸需要鉴定或从合法交易取得。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:coalition_base_token"
+			id: "7C1B13643D8568F2"
+			optional: true
+			rewards: [{
+				id: "0D7D0E7D6F8327D9"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "26C81B63436402E6"
+				title: "已阅读并理解这份档案"
+				type: "checkmark"
+			}]
+			title: "代币、商人与封袋"
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			description: [
+				"【联合基地资料室】这份手册可以单独领取。先按自己的物资与兴趣选择研究方向，再沿章内路线组织生产。"
+				"档案开放不代表作战许可已经批准。难度限制与设备使用条件仍需按各自条例执行。"
+			]
+			hide_text_until_complete: false
+			icon: "minecraft:book"
+			id: "29D5FB8DF501D59B"
+			optional: true
+			rewards: [{
+				id: "70764DC7F1130947"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1C7D88C55BFC9FEA"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "提示与技巧 · 接收档案"
+			x: -5.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0D7A169D6B864A4D"]
+			description: [
+				"通用机械的纸箱和车万女仆的魔理沙的扫帚是禁用物品。它们掉落或进入背包时，统一模组会将其替换成「被整合包禁用的物品」。"
+				"把 1 个占位物单独放进合成栏，可得到 1 份 Alex 的洞穴的粪便。"
+				"亡灵军旗走单独的替换规则，拾取后会变为可用的真菌军旗。"
+			]
+			icon: "kubejs:banned_item_placeholder"
+			id: "13BD4109E6F65CCF"
+			shape: "square"
+			tasks: [{
+				id: "70C42ED6A228B7DF"
+				type: "checkmark"
+			}]
+			title: "被整合包禁用的物品"
+			x: 5.5d
+			y: 0.25d
+		}
+	]
+	title: "提示与技巧"
+}

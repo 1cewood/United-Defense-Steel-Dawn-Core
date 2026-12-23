@@ -1,0 +1,76 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "minecraft:chests/nether_bridge"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "udsd_sporefield:udsd_sporefield"
+          }
+        },
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.02
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:armored_hall_32_token",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:mek_triple_ore_plant_token",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:create_ore_starter_token",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:create_mineral_workshop_token",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:ie_ore_plant_small_token",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:create_brine_workshop_token",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:blaze_cake_factory_token",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:mek_steel_workshop_token",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:arc_steel_plant_token",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

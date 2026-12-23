@@ -1,0 +1,5051 @@
+{
+	autofocus_id: "10961DEA254AA5EC"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "2C1B69DFBD56CDDD"
+	icon: "create:large_cogwheel"
+	id: "100C477F4E63F20A"
+	order_index: 4
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&5&l欢迎来到机械动力!"
+				""
+				"机械动力是一款沉浸式科技模组,将现实主义以全新水准带入 Minecraft!"
+				""
+				"若对任何方块或物品有疑问,按住 W 键进行观察,即可查看惊艳的 3D 游戏内百科!"
+			]
+			id: "57A7A5C79389A96A"
+			rewards: [{
+				id: "11A51E4112342500"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				icon: "create:wrench"
+				id: "695A0E0BC4B78AEC"
+				title: "机械动力"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["57A7A5C79389A96A"]
+			description: [
+				"这将是本模组大多数物品与方块的主要原料."
+				""
+				""
+				"&7[这是本模组大多数物品与方块的主要基础材料。]&f"
+			]
+			id: "0F16498769DFB3B0"
+			rewards: [{
+				id: "5C3788294B3EA3CB"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "5D2B9139C49F5ABA"
+				item: "create:andesite_alloy"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0F16498769DFB3B0"]
+			description: ["&n&5传动轴&r 可在不改变齿轮转速的情况下传递旋转动力."]
+			id: "5B36DE3826F26963"
+			rewards: [{
+				id: "655B066CF15D9F30"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "2F89C6C2CD322B51"
+				item: "create:shaft"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["0F16498769DFB3B0"]
+			description: [
+				"&n&5齿轮&r 可传递旋转动力,同时配合大齿轮能加倍或减半转速."
+				""
+				"加倍转速将使系统负荷翻倍."
+			]
+			id: "3E5E0C768038CDF4"
+			rewards: [{
+				id: "1391BE02D63C6ADC"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "68F2BD699AADA753"
+				item: "create:cogwheel"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["0F16498769DFB3B0"]
+			description: [
+				"&n&5齿轮&r 可传递旋转动力,同时配合小齿轮能加倍或减半转速."
+				""
+				"加倍转速将使系统负荷翻倍."
+			]
+			id: "23A9617F183C4EB1"
+			rewards: [{
+				id: "3637688810CBDDAB"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "3E2A4428BDE92738"
+				item: "create:large_cogwheel"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["23A9617F183C4EB1"]
+			description: [
+				"&n&5&a水车&f&r 是最基础的旋转动力生成方式之一.可通过并排放置连接多个水车."
+				""
+				"使用不同种类的原木可改变其外观!"
+			]
+			id: "1AC0B7934F275EDE"
+			rewards: [{
+				id: "0398BFD5C665E7D0"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				count: 3L
+				id: "35709DE2871F0CED"
+				item: "create:water_wheel"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			description: ["&n&5&a鼓风机&f&r 在旋转时可推/拉物品与实体.箭头指示其朝向,旋转方向决定推进或牵引."]
+			id: "1E9B2D814F50A265"
+			rewards: [{
+				id: "62B0E25E8AD969EF"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "1A4B96C7C821174E"
+				item: "create:encased_fan"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			description: ["&n&5变速箱&r 可将旋转方向任意偏转 90 度."]
+			id: "4285510271B5223D"
+			rewards: [{
+				id: "78FF103D6C558867"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "1840DB80F48921E2"
+				item: "create:gearbox"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			description: ["&n&5离合器&r 在接收红石信号时会阻断所有旋转动力."]
+			id: "2BB3DB19D5EFC7E2"
+			rewards: [{
+				id: "5D76504CFAC64C95"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "54F14BE619292D1D"
+				item: "create:clutch"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			description: ["&n&5换向齿轮&r 在接收红石信号时会反转旋转方向."]
+			id: "67A46ED73E488CEE"
+			rewards: [{
+				id: "2FA538FF97230FFC"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "0CE491535E6FA50B"
+				item: "create:gearshift"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			description: ["&n&5链式传动轴&r可与任意方向的其他传动轴连接(只需物理接触),实现横向旋转力传递."]
+			id: "7F8E50FA436DB4E6"
+			rewards: [{
+				id: "47030BD4B3708686"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "1674E46511507301"
+				item: "create:encased_chain_drive"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7F8E50FA436DB4E6"]
+			description: [
+				"&n&5可调链式传动轴&r在无红石信号时功能与普通链式传动轴相同."
+				""
+				"当接收旋转力且激活红石信号时,会使相连传动轴转速加倍."
+				""
+				"当未接收旋转力但激活红石信号时,会使相连传动轴转速减半."
+			]
+			id: "54EC1C7FC1DA9107"
+			rewards: [{
+				id: "20CE4960170EA745"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "115F81D0A661F71F"
+				item: "create:adjustable_chain_gearshift"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			description: ["&n&5压机&r可用于制造金属板或金属块."]
+			id: "2D41B04C75FA02BC"
+			rewards: [{
+				id: "026361D5BDD10F8D"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "52136CB29F02E923"
+				item: "create:mechanical_press"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2D41B04C75FA02BC"]
+			description: ["&n&5搅拌器&r可与混合盆组合进行合成."]
+			id: "5DC892BA79EB52EC"
+			tasks: [{
+				consume_items: false
+				id: "057EDA1FF37AE35E"
+				item: "create:mechanical_mixer"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0F16498769DFB3B0"]
+			description: ["&n&5混合盆&r用于配方合成,主要配合&n&5&a动力辊压机&f&r和&n&5&a动力搅拌器&f&r使用."]
+			id: "75CBB5BD8C1DFEA1"
+			tasks: [{
+				consume_items: false
+				id: "56DBF4356117F26A"
+				item: "create:basin"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2D41B04C75FA02BC"]
+			description: [
+				"获取&n&5烈焰燃烧器&r需制作空烈焰燃烧器并右击烈焰人."
+				""
+				"置于混合盆下方可提供加热或超高温处理,用于不同配方."
+			]
+			id: "1B182A30604655E2"
+			rewards: [{
+				id: "573FAC456C795E30"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "50FED4EED98A8648"
+				item: "create:blaze_burner"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["47897D827C50629D"]
+			description: ["&n&5&a动力活塞&f&r类似活塞可推动方块,且能自由添加任意数量的延长杆."]
+			id: "45EC31812FB9934D"
+			rewards: [{
+				id: "3BFE5BFCA3162578"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "0BD1BA7949BB5855"
+				item: "create:mechanical_piston"
+				match_nbt: false
+				title: "&a动力活塞&f"
+				type: "item"
+			}]
+			title: "&a动力活塞&f&7[Mechanical Pistons]&f"
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4F95F00ED78FBAB9"]
+			description: ["&a速度表&f显示当前连接齿轮的转速."]
+			id: "29917E6196649F5D"
+			rewards: [{
+				id: "7340946E2677AC81"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "6A5BBAA13F1730F2"
+				item: "create:speedometer"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4F95F00ED78FBAB9"]
+			description: ["&a应力表&f连接后可显示系统承受的应力值."]
+			id: "48BE7DAC5082044D"
+			rewards: [{
+				id: "1F297E515DE8B1D2"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "10CB6FCDDD3E38D4"
+				item: "create:stressometer"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0F16498769DFB3B0"]
+			description: [
+				"&n&5&a矿车装配机&f&r可放置于轨道.顶部建造的结构在收到红石信号时会被矿车装载."
+				""
+				"方块需用粘液球粘合,需旋转力的方块将自动运作."
+				""
+				"关闭红石信号让矿车通过即可“卸载“方块."
+			]
+			id: "09936F8FCEA72C5C"
+			rewards: [{
+				id: "1A5A5718CA3FF6E4"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "15BA4109324B4A44"
+				item: "create:cart_assembler"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0F16498769DFB3B0"]
+			description: ["&n&5&a机壳底盘&f&r功能类似&n&5&a强力胶&f&r,无需粘液球即可直线连接方块."]
+			id: "51EA6B1452883AB2"
+			rewards: [{
+				id: "32035B42D0455CA4"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "4A80AC1DE4002191"
+				item: "create:linear_chassis"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0F16498769DFB3B0"]
+			description: ["&n&5&a旋转底盘&f&r功能类似&n&5&a强力胶&f&r,无需粘液球即可在侧面直线连接方块."]
+			id: "459BA85E48B343AE"
+			rewards: [{
+				id: "38554FA9D9260540"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3598B8EDD5834F92"
+				item: "create:radial_chassis"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0F16498769DFB3B0"]
+			description: ["与&n&5&a旋转底盘&f&r组合可建造高应力容量的强力风车."]
+			id: "76CBFA38D021AC95"
+			tasks: [{
+				consume_items: false
+				id: "3652E21F6AD6D33F"
+				item: "create:white_sail"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			description: ["&n&5钻头&r会破坏前方任何方块.若连接容器,物品将存入其中."]
+			id: "3029E1E133B91ED8"
+			rewards: [{
+				id: "776E85F9AC205420"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "072131C19C185896"
+				item: "create:mechanical_drill"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			description: ["&n&5锯木机&r可砍伐前方树木,亦可作为锯木厂使用.若连接容器,物品将存入其中."]
+			id: "72DCE154E1714890"
+			rewards: [{
+				id: "583B3BADB7D50295"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "36C1D75275CE2AAB"
+				item: "create:mechanical_saw"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			description: ["&n&5部署器&r可用于放置物品/方块,或使用剑类等工具."]
+			id: "3314FBC4FEAE1D08"
+			rewards: [{
+				id: "5EDEEBD10C36932A"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "79D2F12337D1F637"
+				item: "create:deployer"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["48EA6D9923E38B71"]
+			description: [
+				"&n&5便携式接口&r需成对使用.一个固定放置,另一个置于矿车等移动实体上."
+				""
+				"当两接口相对时,将建立连接并传输物品."
+			]
+			id: "134BC365E77C6DB8"
+			rewards: [{
+				id: "62187098B134F643"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "2D54A1DB29903A0A"
+				item: "create:portable_storage_interface"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			description: ["&n&5收割机&r会收割途经的所有作物.若连接容器,物品将存入其中."]
+			id: "4C31649D721F76B5"
+			rewards: [{
+				id: "27F2ECDA0827F1CB"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "1357FF84B9B133C4"
+				item: "create:mechanical_harvester"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			description: ["&n&5耕地机&r会破坏非固体方块,将泥土变为耕地,并能弹飞实体但不会造成伤害.若连接容器,物品将存入其中."]
+			id: "0759CA52EECF3B49"
+			rewards: [{
+				id: "57B2948DBA739A8B"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "7B9B459AAB9F6483"
+				item: "create:mechanical_plough"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["57A7A5C79389A96A"]
+			description: ["&n&5机械外壳&r是多数方块的合成材料."]
+			id: "17885C2DE986F1BD"
+			rewards: [{
+				id: "068272C83CECFDEA"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "0341E5F9B7361D1F"
+				item: "create:andesite_casing"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1DA6B8B2DCC97809"]
+			description: ["&n&5机器外壳&r是多数方块的合成材料."]
+			id: "48EA6D9923E38B71"
+			rewards: [{
+				id: "75F70399CBCCF5F5"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "23E40F6D58658887"
+				item: "create:brass_casing"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 12.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2D41B04C75FA02BC"]
+			description: ["&n&5外壳&r 被用作大多数方块的合成材料."]
+			id: "3F663416E824720C"
+			rewards: [{
+				id: "71F6FA97D4B7F771"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "7FE62F264B4FA5DE"
+				item: "create:copper_casing"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4194397DFD0199C2"]
+			description: [
+				"&n&5机械臂&r 是一种机器,可以从仓库或传送带上取走物品,并将它们放入另一个仓库、传送带或合成器中."
+				""
+				"要选择输入/输出,手持机械臂并右键点击你想要分配的方块."
+				""
+				"要取消选择一个方块,手持机械臂左键点击它."
+			]
+			id: "3F2C1A81C17D2D67"
+			tasks: [{
+				consume_items: false
+				id: "3EC06DE78E520CC9"
+				item: "create:mechanical_arm"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0F16498769DFB3B0"]
+			description: ["&n&5漏斗&r 可以从连接的容器中导入或导出物品."]
+			id: "47A6769B6BF1A46D"
+			tasks: [{
+				consume_items: false
+				id: "5CB1191F8F7BBAA4"
+				item: "create:andesite_funnel"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1DA6B8B2DCC97809"]
+			description: ["&n&5漏斗&r 可以从连接的容器中导入或导出物品."]
+			id: "495B0CC178B4CFA9"
+			rewards: [{
+				id: "266F59039BAB6F89"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "1C5B4D14826937BB"
+				item: "create:brass_funnel"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 10.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0F16498769DFB3B0"]
+			description: ["&n&5隧道&r 可以放置在传送带上,它们会过滤通过的物品.你可以通过将它们相邻放置来链接多个隧道."]
+			id: "7C8CDD259495A31A"
+			rewards: [{
+				id: "6D9504D2A4920E92"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "07162DA2FD7B0E05"
+				item: "create:andesite_tunnel"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1DA6B8B2DCC97809"]
+			description: ["&n&5隧道&r 可以放置在传送带上,它们会过滤通过的物品.你可以通过将它们相邻放置来链接多个隧道."]
+			id: "78656C89EEE80DB5"
+			rewards: [{
+				id: "5F1244EFEB22516B"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "688E14A6938EBEF7"
+				item: "create:brass_tunnel"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 11.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			description: ["&n&5置物台&r 用于存储物品,主要用于被加工."]
+			id: "7F0D59EC1573FDC0"
+			rewards: [{
+				id: "227F8D055A22AA15"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "7EFB9500BBDD745C"
+				item: "create:depot"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2D41B04C75FA02BC"]
+			description: ["&n&5溜槽&r 用于从容器中插入/提取物品,或从传送带上放置/取走物品."]
+			id: "3D2A03EB2B91E9C1"
+			rewards: [{
+				id: "40B9A2463CA7D243"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "105F8859D59964C4"
+				item: "create:chute"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["57A7A5C79389A96A"]
+			description: [
+				"这些护目镜将让你更详细地查看你的装置."
+				""
+				"它会显示诸如转速和应力等信息."
+			]
+			id: "4F95F00ED78FBAB9"
+			rewards: [{
+				id: "487E2D3A9326A82C"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "6989058FD488CE64"
+				item: "create:goggles"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["57A7A5C79389A96A"]
+			description: [
+				"你可以通过制作 &a玫瑰水晶&f 和 &a砂纸&f 来创建这个."
+				""
+				"也可以用通用机械制造"
+				""
+				"你可以将水晶放在副手,或者将它们扔在地上,然后手持 &a砂纸&f 右键点击."
+			]
+			id: "610DEC4FC4FBB63E"
+			rewards: [{
+				id: "40CE7A779442EC1D"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3BC40DF423178031"
+				item: "create:polished_rose_quartz"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C2309DB4B890E71"]
+			description: ["&n&5&a烈焰蛋糕&f&r 用于烈焰人燃烧室."]
+			id: "4C77ABCD41383F32"
+			tasks: [{
+				consume_items: false
+				id: "2E9A4E9BFFC10819"
+				item: "create:blaze_cake"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1DA6B8B2DCC97809"]
+			description: [
+				"&n&5合成器&r 可以相互连接,形成一个巨大的世界内合成台."
+				""
+				"合成器上的箭头最终必须汇聚到同一个合成器上以完成配方.你可以用扳手右键点击来转动箭头."
+			]
+			id: "4194397DFD0199C2"
+			rewards: [{
+				id: "0E6493A31D49FD1A"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "65C6E83AF17405E0"
+				item: "create:mechanical_crafter"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			description: ["&n&5&a起重机取物器&f&r 可以附着在 &a起重机杆&f 上,如果轴在旋转,它会沿着轴移动小车."]
+			id: "75B14A09FE39EDDA"
+			rewards: [{
+				id: "73A44A1C741B197F"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "7DA78C3A582368E2"
+				item: "create:gantry_carriage"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7F0D59EC1573FDC0"]
+			description: ["&n&5&a弹射置物台&f&r 可以将物品或实体发射到选定的位置."]
+			id: "4EA4EDD5A7923F98"
+			rewards: [{
+				id: "07F845D7342A817C"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "34313AA5D327317C"
+				item: "create:weighted_ejector"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3D2A03EB2B91E9C1"]
+			description: ["&n&5&a智能溜槽&f&r 与溜槽相同,但具有额外的功能,如堆叠大小和过滤器."]
+			id: "7EEEEDD5FF31ACD3"
+			rewards: [{
+				id: "6BBF204894937C33"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "37EE09651ED58F6F"
+				item: "create:smart_chute"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 9.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["57A7A5C79389A96A"]
+			description: [
+				"&a蓝图桌&f 会从/向你的示意图读取和写入结构."
+				""
+				"你可以用它来复制建筑或与他人分享!"
+			]
+			id: "0CF69DBA9573A7B3"
+			rewards: [{
+				id: "7232D583F7FD0B95"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "0FB1E9BD14FE8EF8"
+				item: "create:schematic_table"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0CF69DBA9573A7B3"]
+			description: ["&a加农炮&f 会根据示意图建造结构,从附近的箱子中取材料,并使用火药作为燃料."]
+			id: "7D67058592EE5958"
+			rewards: [{
+				id: "2AD0353BE60F1B84"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "5D989C876E9B8AA5"
+				item: "create:schematicannon"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			description: ["&n&5&a绳索滑轮&f&r 可以上下移动方块,它们可以被粘在一起."]
+			id: "24E658BA47367A44"
+			rewards: [{
+				id: "1A140A7D5C6E37ED"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "0674C07C7DE332A9"
+				item: "create:rope_pulley"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3F663416E824720C"]
+			description: ["&n&5喷口&r 用于给物品填充液体.最好在它下面使用一个置物台来存放物品."]
+			id: "1C2309DB4B890E71"
+			rewards: [{
+				id: "4A22AF473329E393"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "6772D04457414991"
+				item: "create:spout"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F663416E824720C"]
+			description: ["&n&5&a软管滑轮&f&r 是一个泵,可以提取液体或在世界中放置液体."]
+			id: "77382D4114E901CB"
+			tasks: [{
+				consume_items: false
+				id: "739701B00C0F8A7B"
+				item: "create:hose_pulley"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			id: "47897D827C50629D"
+			rewards: [{
+				count: 3
+				id: "1FBDC9FE5AE9CAC5"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "473DA14538E1B94C"
+				item: "create:piston_extension_pole"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3F663416E824720C"]
+			description: [
+				"&n&5便携式接口&r需成对使用.一个固定安装于世界,另一个搭载于移动实体(如矿车)."
+				""
+				"当两个接口相互对准时,将建立连接并传输液体."
+			]
+			id: "71B1B53A03A16296"
+			tasks: [{
+				consume_items: false
+				id: "339D26EDFBB54047"
+				item: "create:portable_fluid_interface"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5DC892BA79EB52EC"]
+			id: "1DA6B8B2DCC97809"
+			tasks: [{
+				consume_items: false
+				icon: "create:brass_ingot"
+				id: "07896B715ED0E04F"
+				item: "create:brass_ingot"
+				match_nbt: false
+				title: "任意 &a黄铜锭&f"
+				type: "item"
+				weak_nbt_match: true
+			}]
+			title: "黄铜&7[Brass]&f"
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2D41B04C75FA02BC"]
+			description: ["&n&5&a强力胶&f&r 可用于将方块相互粘附,以便用活塞或其他方式移动它们."]
+			id: "1F58AA51814C7568"
+			rewards: [{
+				id: "007FD73930D5AF4E"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "1A9BC10CDDA9FCF2"
+				item: {
+					Count: 1
+					id: "create:super_glue"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0F16498769DFB3B0"]
+			description: [
+				"&n&5传送带&r可以放置在两个&n&5轴&r之间,用于传输生物/物品或简单地传输旋转能量."
+				""
+				"两个&n&5轴&r必须彼此成45度、90度或180度角."
+			]
+			id: "13AEBC331F29BC3D"
+			rewards: [{
+				id: "7C7D66202DE1312F"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4D2A907287515990"
+				item: "create:belt_connector"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2D41B04C75FA02BC"]
+			description: ["&n&5&a流体储罐&f&r用于存储液体.单个储罐可存储4桶液体.它可以连接到其他储罐以形成更大的储罐.然而,它不能直接用桶倒入或倒出液体,因此必须通过自动化实现.\\n\\n对于我们的最小型锅炉，我们需要4个储罐来开始."]
+			id: "41DBFEEC12FFF8FF"
+			rewards: [{
+				id: "28AD778AFC6EB7DC"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "3DB1388A984B374D"
+				item: "create:fluid_tank"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a流体储罐&f&7[Fluid Tanks]&f"
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"41DBFEEC12FFF8FF"
+				"1B182A30604655E2"
+			]
+			description: ["&n&5&a蒸汽机&f&r是一种可生成旋转动力的简易引擎.它需连接流体罐体组成蒸汽机组装件,该组装件有多项可通过工程师护目镜查看的指标:\\n\\n&l&a热量:&r当前使用&n&5烈焰燃烧器（最佳热源：核能熔炉）&r,但甚至可用熔岩或火焰这样简单的热源\\n\\n&l&a水源:&r任何供水皆可,无限水源最佳\\n\\n&l&a规模:&r当前规模仅为1单位,因4罐体构成的是最小型引擎\\n\\n连接传动轴后,蒸汽机将输出旋转能量.这是机械动力模组中最优质的旋转动力源,且可扩展规模!当前制作的是'基础'级别,但引擎最高可提升至18级!"]
+			id: "197EEDC9A29AE658"
+			rewards: [{
+				id: "4B06EA912255E44C"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "4645A038758D81DC"
+				item: "create:steam_engine"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a蒸汽机&f"
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["197EEDC9A29AE658"]
+			description: [
+				"既然我们已经有了基础配置,现在可以扩展系统了.通过增加蒸汽机、储罐和烈焰燃烧器的数量来提升动力输出!\\n\\n虽然完全可选,但若想让你设想的每台机器都达到最大转速,大型蒸汽机是不错的选择.单台蒸汽机最多输出16,384SU,若组装产能超过这个数值,就需要更多引擎来实现最大输出!"
+				""
+				""
+			]
+			id: "11C2DD79FF4A15B9"
+			tasks: [{
+				id: "106F64860744988E"
+				title: "规模升级!"
+				type: "checkmark"
+			}]
+			title: "规模升级!"
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["17885C2DE986F1BD"]
+			description: ["&n&5&a轧机&f&r 是一种机器,可用于从板材制造线材,并从锭制造棒材."]
+			id: "76CDFDF824583924"
+			rewards: [{
+				id: "719BE4AD8EE92D1D"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "49563357D5F757E0"
+				item: "createaddition:rolling_mill"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"76CDFDF824583924"
+				"1B182A30604655E2"
+			]
+			description: ["&n&5吸管&r是一种通过将竹子放入轧机中制成的物品.此物品可用于烈焰人燃烧器,使其接受流体输入而非物品输入.这允许你将液体燃料直接通过管道输入烈焰人燃烧器.检查配方查询界面以了解哪些液体可以燃烧."]
+			id: "0452F4E91DEFBDF2"
+			tasks: [{
+				consume_items: false
+				id: "3386DA43E68A986F"
+				item: "createaddition:straw"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 7.75d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"3E5E0C768038CDF4"
+				"23A9617F183C4EB1"
+			]
+			description: ["替代99%的齿轮组合"]
+			id: "45E6FDA22F9AA49A"
+			rewards: [{
+				id: "19CD3D874B88E978"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "21F8A194CB12E920"
+				item: "create:rotation_speed_controller"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["67A46ED73E488CEE"]
+			description: ["反向齿轮箱升级版"]
+			id: "64856FD92CF8FE50"
+			rewards: [{
+				id: "4DD9CAD28E38675D"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "6C4E8997406922C1"
+				item: "create_connected:inverted_gearshift"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			description: [
+				"【联合基地资料室】这份手册可以单独领取。先按自己的物资与兴趣选择研究方向，再沿章内路线组织生产。"
+				"档案开放不代表作战许可已经批准。难度限制与设备使用条件仍需按各自条例执行。"
+			]
+			hide_text_until_complete: false
+			icon: "minecraft:book"
+			id: "37A5C1A3C3906A1E"
+			optional: true
+			rewards: [{
+				id: "7326BDD3B4780F4E"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "394E21D1DDFE442F"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "机械动力 · 接收档案"
+			x: -2.25d
+			y: -6.75d
+		}
+		{
+			description: ["使用机械动力的机械压力机处理任意铝块，生产机械动力：坦克防御的导热板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:thermal_conductive_plate"
+			id: "360F087CA9C3B5E7"
+			rewards: [{
+				id: "7872DE20D8646498"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "2F375EB20C09950F"
+					item: "create:mechanical_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "293BF6FEA7F3EC59"
+					item: "create_tank_defenses:thermal_conductive_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "导热板：整块冲压"
+			x: -2.0d
+			y: 12.0d
+		}
+		{
+			description: ["使用机械动力的机械压力机处理沉浸工程的高纯热解石墨粉，生产机械动力：坦克防御的碳板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:carbon_plate"
+			id: "7BEA232056F7D0FC"
+			rewards: [{
+				id: "3222746111D92C5E"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "657ADCE0BC016E50"
+					item: "create:mechanical_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6316F8207F5E1693"
+					item: "create_tank_defenses:carbon_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "碳板：HOP 石墨冲压"
+			x: -0.4d
+			y: 12.0d
+		}
+		{
+			description: ["使用机械动力的机械压力机（工作盆压实）处理该工艺登记的原料，生产机械动力：坦克防御的陶瓷板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:ceramic_plate"
+			id: "01631B0B49A8532D"
+			rewards: [{
+				id: "6FE8925346EFC9E2"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "5FE4AB1F376FFB6F"
+					item: "create:mechanical_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "21D98FC6DDA2859B"
+					item: "create_tank_defenses:ceramic_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "陶瓷板：粘土烧结"
+			x: -1.2d
+			y: 12.0d
+		}
+		{
+			description: ["使用机械动力的机械压力机（工作盆压实）处理该工艺登记的原料，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:quartz_plate"
+			id: "0376D8F99162B722"
+			rewards: [{
+				id: "267E11F346E566D9"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "38B4A1B3F96A4CA9"
+					item: "create:mechanical_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "27ED15B8D0C4938A"
+					item: "create_tank_defenses:quartz_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "石英板：石英粉压实"
+			x: -2.8d
+			y: 12.8d
+		}
+		{
+			description: ["使用机械动力的机械压力机（工作盆压实）处理任意硝石粉，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:quartz_plate"
+			id: "1EA8FECB56E25096"
+			rewards: [{
+				id: "6D3C4B25E7560F65"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "2540A88AB245C6A0"
+					item: "create:mechanical_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4A5865D98DBE19D5"
+					item: "create_tank_defenses:quartz_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "石英板：硝石助剂"
+			x: -2.0d
+			y: 12.8d
+		}
+		{
+			description: ["使用机械动力的机械压力机（工作盆压实）处理该工艺登记的原料，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:quartz_plate"
+			id: "62361A67D6354B97"
+			rewards: [{
+				id: "0CC9B256261511B9"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "6F6DC301FEBC3DE1"
+					item: "create:mechanical_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5BC0D460DE8F05DC"
+					item: "create_tank_defenses:quartz_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "石英板：赛特斯粉压实"
+			x: -1.2d
+			y: 12.8d
+		}
+		{
+			description: ["使用机械动力的机械压力机（工作盆压实）处理任意硝石粉，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:quartz_plate"
+			id: "73911AF79BF0CCF8"
+			rewards: [{
+				id: "4941ABA2C4E8AA6C"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3E05E635E91FE82A"
+					item: "create:mechanical_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "46EE1797112F3BBC"
+					item: "create_tank_defenses:quartz_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "石英板：赛特斯硝石助剂"
+			x: -0.4d
+			y: 12.8d
+		}
+		{
+			description: ["使用机械动力的动力锯处理机械动力的硬纸板，生产Minecraft的纸。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:paper"
+			id: "588ED89E2D8900D6"
+			rewards: [{
+				id: "6D0D8F20927B1D24"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4C3EB54B7E59F90D"
+					item: "create:mechanical_saw"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0102FC42FB3B12BB"
+					item: "minecraft:paper"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "纸板再生"
+			x: 13.6d
+			y: 12.8d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理任意煤炭或木炭，生产机械动力：火炮的铸造砂，并获得机械动力：火炮的熔融钢。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:ash_pile"
+			id: "353AAF1994067EB8"
+			rewards: [{
+				id: "5ECBD8FDEC84D138"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "0B5B6A45B9F393E7"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "711676E44B61C673"
+					item: "create_tank_defenses:ash_pile"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "熔钢：铸造砂路线"
+			x: 5.6d
+			y: 8.4d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理任意煤炭或木炭，生产机械动力：火炮的熔融钢，并获得机械动力：火炮的铸铁粒、Minecraft的铁粒、沉浸工程的钢粒。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "createbigcannons:cast_iron_nugget"
+			id: "2A48324455DA241D"
+			rewards: [{
+				id: "4DA2CB535BDBE012"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "094DC6BAF9EE3A3E"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "63162C87DA12E85B"
+					item: "createbigcannons:cast_iron_nugget"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "熔钢：铁煤应急路线"
+			x: 11.2d
+			y: 12.8d
+		}
+		{
+			description: ["使用机械动力的粉碎轮处理任意铝锭，生产沉浸工程的铝粉。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:dust_aluminum"
+			id: "24E44989A250D684"
+			rewards: [{
+				id: "4F62A6CD1B95DA1E"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "7EBF08BA783F2D73"
+					item: "create:crushing_wheel"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3436A97AF21085BB"
+					item: "immersiveengineering:dust_aluminum"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "铝：机械粉碎"
+			x: 14.399999999999999d
+			y: 12.8d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Minecraft的蓝冰、岩浆，生产Minecraft的黑曜石。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:obsidian"
+			id: "52735227CF65D550"
+			rewards: [{
+				id: "455238710A8FA2EB"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B11E6268ABCA1F1"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "353C6257D7FFB4B3"
+					item: "minecraft:obsidian"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "地幔剥夺：超级加热"
+			x: 12.0d
+			y: 12.8d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理任意钢棒，生产Minecraft的烈焰棒。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:blaze_rod"
+			id: "3592981FDD252AF3"
+			rewards: [{
+				id: "1CB7A74F5C122FBF"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "7DCA44CF6FEA011F"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "12B18FCE1EB5E3CF"
+					item: "minecraft:blaze_rod"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "人造烈焰棒：搅拌路线"
+			x: 12.799999999999999d
+			y: 12.8d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Minecraft的紫水晶碎片，生产Minecraft的回响碎片。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:echo_shard"
+			id: "4EC379918B27A3E3"
+			rewards: [{
+				id: "64F6ACD46CE1BA90"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "797F012792791D97"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7161B0934D2EA0DF"
+					item: "minecraft:echo_shard"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "回声碎片：机械路线"
+			x: 15.2d
+			y: 12.8d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理机械动力：附魔工业的液态经验，生产机械动力的经验粒。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:experience_nugget"
+			id: "1B29309DF65C1E08"
+			rewards: [{
+				id: "4B88CB3665C9D75C"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "71322224FFA4D9D3"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "63FA900003685D0D"
+					item: "create:experience_nugget"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "经验回收：碎粒"
+			x: 16.0d
+			y: 12.8d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理机械动力：附魔工业的液态经验，生产机械动力的经验块。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:experience_block"
+			id: "2C52832DC4770E4B"
+			rewards: [{
+				id: "77F2CE1BFE1C8B0D"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "73943BB47A2526B8"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2BF04D165C4C0F19"
+					item: "create:experience_block"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "经验回收：结晶块"
+			x: 16.799999999999997d
+			y: 12.8d
+		}
+		{
+			description: ["使用机械动力的机械压力机处理任意铜块，生产机械动力：坦克防御的导电板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create_tank_defenses:electrical_conductive_plate"
+			id: "631A2EF500306F9B"
+			rewards: [{
+				id: "6A29622837E78A3C"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3849CA9B94DF28CE"
+					item: "create:mechanical_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "13BF5409067A19B5"
+					item: "create_tank_defenses:electrical_conductive_plate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "导电板：整块冲压"
+			x: -2.8d
+			y: 12.0d
+		}
+		{
+			description: [
+				"部分产线产出的是粘稠的不纯杂酚油。100 mB 不纯杂酚油与 1 份糖在机械搅拌机中沉降，可得 100 mB 沉浸工程杂酚油和一份灰烬。"
+				"生物焦油：IE 大型搅拌机使用 16 份 MEK 生物燃料与 50 mB 任意乙醇可得 250 mB 不纯杂酚油；使用 12 份生物燃料与 50 mB 水则只能得到 100 mB。"
+				"石油调和：125 mB 石脑油与 1 份沥青可得 250 mB 不纯杂酚油；50 mB 石脑油与 1 份石油焦可直接得到 150 mB 纯杂酚油。"
+				"废料发酵：IE 发酵机可将 4 份 IE 木屑制成 25 mB 不纯杂酚油，或将 8 份孢子生物质制成 75 mB。木屑路线只认可沉浸工程自身的木屑。"
+				"纯杂酚油也能被稳定为不纯流体：125 mB 纯杂酚油与黏液球生成 150 mB 不纯杂酚油；100 mB 纯杂酚油与 3 份感染组织生成 120 mB。"
+			]
+			icon: "create_tank_defenses:creosote_oil_bucket"
+			id: "6801F4639E95E6F8"
+			rewards: [{
+				id: "6DFDC899F03D7D8A"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					consume_items: false
+					id: "5A58A76F94388B0B"
+					item: "create_tank_defenses:creosote_oil_bucket"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7D8C485A5CD55C60"
+					item: "minecraft:sugar"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "杂酚油：多源生产与净化"
+			x: 4.8d
+			y: 8.4d
+		}
+		{
+			description: [
+				"使用机械动力的机械搅拌机，将多种染料、高浓度经验介质与经验液混合，可以主动尝试合成虹彩香精。"
+				"存在多组等价染料组合以及不同经验液接口；这些配方只是在色谱上采用不同入口，本档案不再逐组重复列出。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:radiant_essence"
+			id: "0810B1B319643361"
+			rewards: [{
+				id: "152F7A1CB78E1310"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "2E94203EFF292239"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "28FA5D21C586510F"
+					item: "alexscaves:radiant_essence"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "虹彩香精：人工调色"
+			x: 0.4d
+			y: 11.2d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Alex洞穴的神秘宝石、机械动力：附魔工业的墨水，生产Alex洞穴的纯粹黑暗，并获得Alex洞穴的神秘宝石、环境污染的污染水。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:pure_darkness"
+			id: "2D5E16038483893D"
+			rewards: [{
+				id: "7AC76C6AD6B1CD6C"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "68BE16B89B359BC6"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5CF02CF07F9C744C"
+					item: "alexscaves:pure_darkness"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "纯粹黑暗：墨水萃取"
+			x: 1.2d
+			y: 11.2d
+		}
+		{
+			description: ["使用机械动力的缠魂风扇处理Minecraft的绿宝石，生产Alex洞穴的神秘宝石。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:occult_gem"
+			id: "66F9E37BF631C971"
+			rewards: [{
+				id: "7C12E706AA828DCB"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "6533BCC5C19C4400"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6EC7F9F5AEDCB5DC"
+					item: "alexscaves:occult_gem"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "神秘宝石：缠魂绿宝石"
+			x: 2.8d
+			y: 11.2d
+		}
+		{
+			description: ["使用机械动力的机械压力机与工作盆处理机械动力的蜂蜜，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:amber"
+			id: "7057398E49E656E0"
+			rewards: [{
+				id: "5CDE7F5E9D1E0DE1"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "76C98EC9B2A6A1F5"
+					item: "create:mechanical_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "414EB5BA7CBAD9A3"
+					item: "alexscaves:amber"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "琥珀：树液蜂蜜压实"
+			x: 2.0d
+			y: 11.2d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理砂砾与所选介质，可提取铁、铜和金。龙蛋支持水、重水、热水、汽油与煤油五档；反物质路线仍只使用重水。具体概率见总览与 JEI。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:gravel"
+			id: "63BD30E30F81D561"
+			rewards: [{
+				id: "2AB6E7CD5902E047"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "550831023D467A9D"
+				item: "minecraft:gravel"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "矿物生产：砂砾"
+			x: -1.6d
+			y: 14.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理鸟粪岩与所选介质，可提取铁、铜和锌。龙蛋支持五档介质；反物质路线仍只使用重水。具体概率见总览与 JEI。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:guanostone"
+			id: "76736C1B5FEE9136"
+			rewards: [{
+				id: "139888AAA843B5AD"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1DA9F8E1A79221BF"
+				item: "alexscaves:guanostone"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "矿物生产：鸟粪岩"
+			x: -0.10000000000000009d
+			y: 14.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理方铅岩与所选介质，可提取铅、银和镍。龙蛋支持五档介质；反物质路线仍只使用重水。具体概率见总览与 JEI。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:galena"
+			id: "686540A56E7A5452"
+			rewards: [{
+				id: "05C23AB2F6E89D2F"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "47C3E0AA29519861"
+				item: "alexscaves:galena"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "矿物生产：方铅岩"
+			x: 1.4d
+			y: 14.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理辐岩与所选介质，可提取铀、铅和镍；这是龙蛋矿机唯一的铀矿池。龙蛋支持五档介质，反物质路线保持原样。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:radrock"
+			id: "5352FC85F4C00597"
+			rewards: [{
+				id: "259FEB6ED2FB11EE"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "158E2B72B061AF38"
+				item: "alexscaves:radrock"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "矿物生产：辐岩"
+			x: 2.9d
+			y: 14.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理粪化石与所选介质，可提取银、镍和铝。龙蛋支持五档介质；反物质路线仍只使用重水。具体概率见总览与 JEI。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:coprolith"
+			id: "0F7C9479E3916EA9"
+			rewards: [{
+				id: "0C4EA591D86B3852"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "011417CEAFACC76E"
+				item: "alexscaves:coprolith"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "矿物生产：粪化石"
+			x: 4.4d
+			y: 14.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理石灰岩与所选介质，可提取锌、铝和钛。龙蛋支持五档介质；反物质路线仍只使用重水。具体概率见总览与 JEI。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:limestone"
+			id: "54477D06AC93900E"
+			rewards: [{
+				id: "18D44F71665E46BE"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0F944E629D94A145"
+				item: "alexscaves:limestone"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "矿物生产：石灰岩"
+			x: -1.6d
+			y: 16.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理渊海石与所选介质，可提取锇、锡和白钨矿。龙蛋支持五档介质；反物质路线仍只使用重水。具体概率见总览与 JEI。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:abyssmarine"
+			id: "269B65374B95EB25"
+			rewards: [{
+				id: "2C07904348B92DC8"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1199573C5FF2F19C"
+				item: "alexscaves:abyssmarine"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "矿物生产：渊海石"
+			x: -0.10000000000000009d
+			y: 16.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理带电方铅岩与所选介质，可提取粗赤钕、粗青钕和白钨矿。热水旧基准为12%/12%/18%，重水为6%/6%/9%，燃油介质为18%/18%/27%。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:energized_galena_neutral"
+			id: "0274563182D55669"
+			rewards: [{
+				id: "1AD993280C50BAA8"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4A5BA29DC07AB3EE"
+				item: "alexscaves:energized_galena_neutral"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "矿物生产：带电方铅岩"
+			x: 1.4d
+			y: 16.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理末地石与所选介质，可提取石英粉、萤石和钻石粉。龙蛋支持五档介质；反物质路线仍只使用重水。具体概率见总览与 JEI。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:end_stone"
+			id: "660EA49ED34D1CCC"
+			rewards: [{
+				id: "011C00C70A617779"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4EE80D687FF29998"
+				item: "minecraft:end_stone"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "矿物生产：末地石"
+			x: 2.9d
+			y: 16.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理霜冻姜饼块与所选介质，可提取萤石晶体、凝固硝化物和青金石。龙蛋支持五档介质；反物质路线的24%/18%/18%概率保持不变。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:frosted_gingerbread_block"
+			id: "26F93FD69338C121"
+			rewards: [{
+				id: "50DE6274EE1CFAAB"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "49E30E88C87960E8"
+				item: "alexscaves:frosted_gingerbread_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "矿物生产：霜冻姜饼块"
+			x: 4.4d
+			y: 16.0d
+		}
+		{
+			description: ["使用机械动力的磨粉机处理Alex洞穴的赤钕合金锭，生产通量网络的通量粉，并获得红石、Alex洞穴的赤钕合金锭。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "fluxnetworks:flux_dust"
+			id: "5544F0CC6BD93962"
+			rewards: [{
+				id: "6A7056B38D8B21FA"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "7164BA6E38723952"
+					item: "create:millstone"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0794F7A1D3BB322F"
+					item: "fluxnetworks:flux_dust"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "赤钕余能：通量粉"
+			x: -2.8d
+			y: 7.2d
+		}
+		{
+			description: ["使用机械动力的水洗风扇处理毒膏，生产沉浸工程的铀粒，并获得Minecraft的黏液球、毒膏。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:nugget_uranium"
+			id: "2BFFE81BCB3E388F"
+			rewards: [{
+				id: "367E2401E4A5776D"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3D8FE4391389624D"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1C315661B4C67FB9"
+					item: "immersiveengineering:nugget_uranium"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "毒化沉淀：铀回收"
+			x: -1.2d
+			y: 8.8d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理毒膏、水，生产沉浸工程的铀粒，并获得Minecraft的黏液球、毒膏、环境污染的污染水。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:nugget_uranium"
+			id: "18A9F8562679F575"
+			rewards: [{
+				id: "0676EC47C6A05E80"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "5BCD3F13D69EA40B"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "35BCCD0E10A11C0C"
+					item: "immersiveengineering:nugget_uranium"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "毒化洗涤：伴生污染水"
+			x: -0.4d
+			y: 8.8d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理鸟粪、水，生产生物质。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "createaddition:biomass"
+			id: "2A5E9FB87362E40C"
+			rewards: [{
+				id: "60B333D1757CE179"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "761A91A319C80C06"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4303F0B9552913B7"
+					item: "createaddition:biomass"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "鸟粪发酵：生物质"
+			x: -2.8d
+			y: 9.6d
+		}
+		{
+			description: ["使用机械动力的粉碎轮处理Alex洞穴的秽岩，生产火药粒，并获得Minecraft的骨粉。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "createbigcannons:gunpowder_pinch"
+			id: "62960B8CAFAF8ABF"
+			rewards: [{
+				id: "3D5316087D6DAE1D"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "6251BC04C7F90E09"
+					item: "create:crushing_wheel"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7CE7E3E58C2E6D8B"
+					item: "createbigcannons:gunpowder_pinch"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "粪化石：火药粒"
+			x: -2.0d
+			y: 9.6d
+		}
+		{
+			description: ["使用机械动力的水洗风扇处理方铅矿，生产方铅矿。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:galena"
+			id: "29EC2600073108E7"
+			rewards: [{
+				id: "1D8B0DE079037D18"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "6BF03F4D0C8EBB65"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1F65513C8A651B4B"
+					item: "superbwarfare:galena"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "方铅矿：水洗选矿"
+			x: 0.4d
+			y: 8.8d
+		}
+		{
+			description: ["使用机械动力的粉碎轮处理方铅矿，生产金属屑。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:metal_swarf"
+			id: "191B0C8A4177D188"
+			rewards: [{
+				id: "46E4F2BAD23A9560"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "226D29235E41461E"
+					item: "create:crushing_wheel"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2AC3E90437AEE26F"
+					item: "alexscaves:metal_swarf"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "方铅矿：破碎成屑"
+			x: -2.0d
+			y: 8.8d
+		}
+		{
+			description: ["使用机械动力的水洗风扇处理金属屑，生产机械动力的铜粒，并获得Minecraft的铁粒、机械动力的锌粒。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:copper_nugget"
+			id: "526D532FA7B5F5AC"
+			rewards: [{
+				id: "743826DE6814B708"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "504AC40FDC7575DB"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "211840C0E3866168"
+					item: "create:copper_nugget"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "金属屑：多金属水洗"
+			x: 1.2d
+			y: 8.8d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Alex洞穴的废金属块、Alex洞穴的酸液，生产MEK的铅粒，并获得MEK的锡粒、环境污染的污染水。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:nugget_lead"
+			id: "714C5EFF09A0DB13"
+			rewards: [{
+				id: "0006B46B112AF20F"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "13A910E12C6079AA"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "41C9C8BD2B868525"
+					item: "mekanism:nugget_lead"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "废金属：酸洗分离"
+			x: -2.8d
+			y: 8.8d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Alex洞穴的锈蚀废金属、Alex洞穴的酸液，生产MEK的锇粒，并获得Minecraft的金粒、环境污染的污染水。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:nugget_osmium"
+			id: "50CE1EA1938816A8"
+			rewards: [{
+				id: "795DF8D048DD2FBC"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "48B357A96E23D1B3"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5BE95B5FE5075CBC"
+					item: "mekanism:nugget_osmium"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "锈蚀废金属：酸洗分离"
+			x: 2.0d
+			y: 8.8d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Alex洞穴的粗青钕、Minecraft的铁锭、Minecraft的金粒，生产Alex洞穴的青钕合金锭。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:azure_neodymium_ingot"
+			id: "59A66DA207D39CB2"
+			rewards: [{
+				id: "26E5603166BADCEF"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "424A39E3165ED462"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "33C1F9B8591DD6AC"
+					item: "alexscaves:azure_neodymium_ingot"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "青钕：精炼制锭"
+			x: 2.8d
+			y: 8.8d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Alex洞穴的粗赤钕、Minecraft的铁锭、Minecraft的金粒，生产Alex洞穴的赤钕合金锭。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:scarlet_neodymium_ingot"
+			id: "04B8C2CADCD380F8"
+			rewards: [{
+				id: "5055BC0E3561A363"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4FAE1853922E49C7"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6009E2670827F3ED"
+					item: "alexscaves:scarlet_neodymium_ingot"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "赤钕：精炼制锭"
+			x: 3.6d
+			y: 8.8d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Alex洞穴的南洋杉树苗、MEK的营养糊剂，生产Alex洞穴的南洋杉树苗，并获得Alex洞穴的南洋杉树枝。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:pewen_sapling"
+			id: "5FAF13DFA5373187"
+			rewards: [{
+				id: "7093C9AAA5B33A78"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "5AD1B3F7760231FF"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6A15C5B3AA8863EC"
+					item: "alexscaves:pewen_sapling"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "南洋杉 幼苗：营养培养"
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Alex洞穴的南洋杉树苗、机械动力的树木肥料、MEK的营养糊剂，生产Alex洞穴的南洋杉树苗。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:pewen_sapling"
+			id: "5A16525E08BE64EE"
+			rewards: [{
+				id: "65A8B46B5D80B232"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "149F70DB0BA21C3C"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0CC98F18F41CB89D"
+					item: "alexscaves:pewen_sapling"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "南洋杉 幼苗：强化培养"
+			x: -2.8d
+			y: 8.0d
+		}
+		{
+			description: ["使用机械动力的机械压力机与工作盆处理Alex洞穴的南洋杉木，生产Alex洞穴的南洋杉原木，并获得南洋杉树脂。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:pewen_log"
+			id: "4012E517D01DB55B"
+			rewards: [{
+				id: "4C48E1FF0D5C77B0"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "0484873D8FCA9549"
+					item: "create:mechanical_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4983E760BD96FA3F"
+					item: "alexscaves:pewen_log"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "南洋杉 木：热压取液"
+			x: -1.2d
+			y: 8.0d
+		}
+		{
+			description: ["使用机械动力的水洗风扇处理Alex洞穴的去皮南洋杉原木，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "createaddition:biomass"
+			id: "44CDE76188EA9EC4"
+			rewards: [{
+				id: "20A900DF1BEEFB6A"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "1234D015A23FD36A"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B76FF33E0094689"
+					item: "createaddition:biomass"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "南洋杉 木：水洗生物质"
+			x: -0.4d
+			y: 8.0d
+		}
+		{
+			description: ["使用机械动力的缠魂风扇处理毒膏，生产Minecraft的黏液球。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:slime_ball"
+			id: "3C47070538120821"
+			rewards: [{
+				id: "4678572AF8BCB398"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "74A7C36E71A5C82F"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "06E9C978EDC92792"
+					item: "minecraft:slime_ball"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "毒膏：黏液缠魂"
+			x: -2.0d
+			y: 7.2d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理鸟粪、机械动力的煤渣粉，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:gunpowder"
+			id: "3144D4B6C8E95CCA"
+			rewards: [{
+				id: "7B686628AF1A75B6"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "76E2262157737173"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "29A1D3A8A727B782"
+					item: "minecraft:gunpowder"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "鸟粪：火药"
+			x: -1.2d
+			y: 9.6d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Minecraft的骨粉，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:tree_fertilizer"
+			id: "621F4AD7ACA6F298"
+			rewards: [{
+				id: "3A50639F8DAA89C7"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "1FBF3773CC2784A9"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6AAB149C10231143"
+					item: "create:tree_fertilizer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "鸟粪：树木肥料"
+			x: -0.4d
+			y: 9.6d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Minecraft的发酵蛛眼、生物质，生产鸟粪，并获得Minecraft的发酵蛛眼。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:guano"
+			id: "22A0E57A2BE715FC"
+			rewards: [{
+				id: "5F4C49FC25020573"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "455D819E6FBB5E85"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "32F796DD58E505E9"
+					item: "alexscaves:guano"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "生物质：鸟粪回转"
+			x: 0.4d
+			y: 9.6d
+		}
+		{
+			description: ["使用机械动力的磨粉机处理Alex洞穴的蛾鳞粉，生产Minecraft的荧石粉。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:glowstone_dust"
+			id: "620AD3291ADEED17"
+			rewards: [{
+				id: "1A2B7D43EF896C36"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "78FA585A43AC6E50"
+					item: "create:millstone"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "09424BA13AB7DC41"
+					item: "minecraft:glowstone_dust"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "蛾尘：荧石粉"
+			x: 2.0d
+			y: 9.6d
+		}
+		{
+			description: ["使用机械动力的水洗风扇处理Alex洞穴的蛾鳞粉，生产Minecraft的黏液球。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:slime_ball"
+			id: "6ED1E8E80DAC5CF7"
+			rewards: [{
+				id: "3217F05367B50CF1"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "42BBA50929EB6C26"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "30C28625D014BA5A"
+					item: "minecraft:slime_ball"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "蛾尘：黏液水洗"
+			x: 1.2d
+			y: 9.6d
+		}
+		{
+			description: ["使用机械动力的粉碎轮处理窥视粪化石，生产Alex洞穴的蛾鳞粉。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:moth_dust"
+			id: "6983049A90502142"
+			rewards: [{
+				id: "436794DB8E48D559"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "308CC7904357D2BF"
+					item: "create:crushing_wheel"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1820022FB873CB91"
+					item: "alexscaves:moth_dust"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "窥视粪化石：粉碎取蛾尘"
+			x: 2.8d
+			y: 9.6d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理窥视粪化石、沉浸工程的酚醛树脂，生产Alex洞穴的多孔秽岩。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:moth_dust"
+			id: "76CB6EE46EEDAE4F"
+			rewards: [{
+				id: "0FEC1DD6AC71032D"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3B3CDC04229AD014"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "54AEAE3D481687FC"
+					item: "alexscaves:moth_dust"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "窥视粪化石：树脂萃取"
+			x: 3.6d
+			y: 9.6d
+		}
+		{
+			description: ["使用机械动力的缠魂风扇处理Alex洞穴的多孔秽岩，生产Alex洞穴的粪岩，并获得Alex洞穴的粪便块、窥视粪化石。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:guanostone"
+			id: "22C743088FAD5AD9"
+			rewards: [{
+				id: "2DCFAFB6B6FD9567"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4524817B10301BC5"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "454836D0EDC0438B"
+					item: "alexscaves:guanostone"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "多孔粪化石：缠魂重构"
+			x: 4.4d
+			y: 9.6d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理MEK的营养糊剂，生产环境污染的污染水，并获得Alex洞穴的蛾鳞粉、窥视粪化石。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:peering_coprolith"
+			id: "3E13895DF11B5A7F"
+			rewards: [{
+				id: "208602F7F134AB73"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "2068F3F4D211E63F"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "398F3A959E9F3B12"
+					item: "alexscaves:peering_coprolith"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "窥视粪化石：营养萃取"
+			x: 5.2d
+			y: 9.6d
+		}
+		{
+			description: ["使用机械动力的水洗风扇处理Alex洞穴的暗化苹果，生产Minecraft的附魔金苹果。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:enchanted_golden_apple"
+			id: "7F3D8CC9E0710236"
+			rewards: [{
+				id: "78387CAC6AE24B52"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "433EE4A9B71F572E"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "78C5ED977BD07CE5"
+					item: "minecraft:enchanted_golden_apple"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "暗化苹果：逆转亵渎"
+			x: 6.0d
+			y: 9.6d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Alex洞穴的海洋玻璃碎片，生产精致存储的硅。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "refinedstorage:silicon"
+			id: "63EA850B2BEDAAB9"
+			rewards: [{
+				id: "17F01D66DD72DBAB"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "1A5D3AC810D079C2"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1F5F3790374687C2"
+					item: "refinedstorage:silicon"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "海玻璃：数字硅"
+			x: -2.0d
+			y: 10.4d
+		}
+		{
+			description: ["使用机械动力的缠魂风扇处理Alex洞穴的渊海石，生产卓越前线的白钨矿。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:scheelite"
+			id: "028312269556A866"
+			rewards: [{
+				id: "3A654B32DEF3FC8C"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "6A53CE960D965768"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "28209072B914F183"
+					item: "superbwarfare:scheelite"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "渊海石：白钨矿迹象"
+			x: -2.8d
+			y: 10.4d
+		}
+		{
+			description: ["使用机械动力的缠魂风扇处理Alex洞穴的珍珠，生产Minecraft的末影珍珠。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:ender_pearl"
+			id: "7022D14D11860E11"
+			rewards: [{
+				id: "0F5D389D89B191CE"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "63CC25A25F048019"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0A40890A70C09A5F"
+					item: "minecraft:ender_pearl"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "深海珍珠：末影珍珠"
+			x: -1.2d
+			y: 10.4d
+		}
+		{
+			description: ["使用机械动力的缠魂风扇处理Alex洞穴的薄荷糖粉，生产红石。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:redstone"
+			id: "33BE567238C678B7"
+			rewards: [{
+				id: "479F0A4E7B2DE917"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "2623A56B38DE5C70"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5893145E81C358EF"
+					item: "minecraft:redstone"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "薄荷粉：红石回收"
+			x: -0.4d
+			y: 11.2d
+		}
+		{
+			description: ["使用机械动力的粉碎轮处理任意 Alex洞穴岩糖，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:peppermint_powder"
+			id: "5B9E45A0844A86D7"
+			rewards: [{
+				id: "6A7A69495A48D110"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "44AE1E6DBB418ECA"
+					item: "create:crushing_wheel"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "473F4437DAD9DA05"
+					item: "alexscaves:peppermint_powder"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "岩糖：薄荷粉"
+			x: -1.2d
+			y: 11.2d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Alex洞穴的不朽胚胎、MEK的营养糊剂，生产海猪，并获得Alex洞穴的不朽胚胎。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:sea_pig"
+			id: "32868131001BD4A7"
+			rewards: [{
+				id: "1EB8F75CD958220D"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "68073B9C8B38147D"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "795927AAA0260A1C"
+					item: "alexscaves:sea_pig"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "胚胎：海猪培养"
+			x: -0.4d
+			y: 10.4d
+		}
+		{
+			description: ["使用机械动力的序列装配处理海猪，生产海雪。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:marine_snow"
+			id: "33105C93BA2A86F5"
+			rewards: [{
+				id: "633BAE27F407ABD4"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "7A21C6E49BF72D2C"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0E9CD3C4A895627C"
+					item: "alexscaves:marine_snow"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "海猪：海雪序列装配"
+			x: 2.0d
+			y: 10.4d
+		}
+		{
+			description: ["使用机械动力的水洗风扇处理海雪，生产MEK的铅粉，并获得MEK的铜粉、MEK的锇粉、MEK的金粉、MEK的下界合金粉。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:dust_lead"
+			id: "4495EBDB6AA63F9C"
+			rewards: [{
+				id: "51F2744B9FA5EBFF"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "39E701EFEA7ECE31"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5D046F2645CBCC2B"
+					item: "mekanism:dust_lead"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "海雪：水洗矿物回收"
+			x: 1.2d
+			y: 10.4d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机加热萃取海雪，回收MEK的铅粉、铜粉、锇粉、金粉、下界合金粉，并产生污染水。四种普通矿粉均保持原始30%概率，仅将原始单份杂酚油配方的输出数量分别乘4、16、12；下界合金粉输出数量均为1个，杂酚油路线概率为1%，煤油路线为4%，IP润滑油路线为3%。杂酚油路线：每批4个海雪与25 mB杂酚油，四种普通矿粉输出数量各4个、期望各1.2个，固定产生100 mB污染水。煤油批量路线：每批12个海雪与300 mB煤油，四种普通矿粉输出数量各16个、期望各4.8个。IP润滑油批量路线：每批12个海雪与300 mB润滑油，四种普通矿粉输出数量各12个、期望各3.6个。煤油和润滑油路线每批均固定产生300 mB污染水。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:dust_lead"
+			id: "5CC627487B74C60E"
+			rewards: [{
+				id: "78D21943993E0E0A"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "7B8CE30B6858C157"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5BB3985D6242496F"
+					item: "mekanism:dust_lead"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "海雪：化工洗矿与油品批量萃取"
+			x: 0.4d
+			y: 10.4d
+		}
+		{
+			description: ["使用机械动力的粉碎轮处理Alex洞穴的乒乓球树海绵，生产Minecraft的荧石粉。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:glowstone_dust"
+			id: "30C8BEF52C307A55"
+			rewards: [{
+				id: "0B7841D0DC4D6110"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "032D2808C4AF43BA"
+					item: "create:crushing_wheel"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "39E8F6985839A73E"
+					item: "minecraft:glowstone_dust"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "乒乓海绵：机械破碎"
+			x: 2.8d
+			y: 10.4d
+		}
+		{
+			description: ["使用机械动力的缠魂风扇处理Minecraft的嗅探兽蛋，生产Alex洞穴的地底翼龙蛋，并获得Alex洞穴的迅猛龙蛋、Alex洞穴的洞角龙蛋、Alex洞穴的震龙蛋、Alex洞穴的遗迹兽蛋、Alex洞穴的阿特拉斯巨龙蛋。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:subterranodon_egg"
+			id: "629E659CA645D4BD"
+			rewards: [{
+				id: "78B1DE4FC05DA167"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "4EB56F11B42675EB"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "69E88F313FA4C54A"
+					item: "alexscaves:subterranodon_egg"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "嗅探兽蛋：史前胚胎缠魂"
+			x: 0.4d
+			y: 8.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Minecraft的鸡蛋、Alex洞穴的琥珀珍品、MEK的营养糊剂，生产Minecraft的嗅探兽蛋。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:sniffer_egg"
+			id: "2A8E7C200149257D"
+			rewards: [{
+				id: "79EAA544CB47DF43"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3D29742206A6783A"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7CD3D9CB2F94C5BE"
+					item: "minecraft:sniffer_egg"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "嗅探兽蛋：营养酿造"
+			x: 2.8d
+			y: 8.0d
+		}
+		{
+			description: ["使用机械动力的序列装配处理Minecraft的海龟蛋，生产Minecraft的嗅探兽蛋。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:sniffer_egg"
+			id: "4EF9483B0B5390BF"
+			rewards: [{
+				id: "4C5CABE05A32EC48"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "554EFEB42D3CEEA5"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5D9806F270689580"
+					item: "minecraft:sniffer_egg"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "异质工艺：嗅探兽蛋：序列装配"
+			x: 3.6d
+			y: 8.0d
+		}
+		{
+			description: ["使用机械动力的机械压力机与工作盆处理Minecraft的丁香、Minecraft的鸡蛋，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:gingerbread_crumbs"
+			id: "424878A0F14366F7"
+			rewards: [{
+				id: "1FC70CCA564CF950"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "6D2286628A158F83"
+					item: "create:mechanical_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "682CC72DAA7B9273"
+					item: "alexscaves:gingerbread_crumbs"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "姜饼碎屑：压实批量"
+			x: -2.0d
+			y: 11.2d
+		}
+		{
+			description: ["使用机械动力的序列装配处理机械动力的面团，生产姜饼碎屑，并获得毒膏。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:gingerbread_crumbs"
+			id: "7EE93041CD21664C"
+			rewards: [{
+				id: "2C8371997902D0E7"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "15F15921F60780BA"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1B82D8673AC32AD3"
+					item: "alexscaves:gingerbread_crumbs"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "姜饼碎屑：铅粉序列工艺"
+			x: -2.8d
+			y: 11.2d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理机械动力的坚固板、岩浆，生产木馏油，并获得Alex洞穴的板块碎片。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:tectonic_shard"
+			id: "0E7ACB8C858A561D"
+			rewards: [{
+				id: "731817BAD6765277"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "417BE00147C2AFA5"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0262290D4E04C7CA"
+					item: "alexscaves:tectonic_shard"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "构造碎片：坚固板路线"
+			x: 1.2d
+			y: 8.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理沉浸石油的石油焦、岩浆，生产木馏油，并获得Alex洞穴的板块碎片。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:tectonic_shard"
+			id: "78ECB4288E96C29E"
+			rewards: [{
+				id: "704B6C01DEAD21CE"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "5BC262206A6882E0"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6F7280B1C52D8F0A"
+					item: "alexscaves:tectonic_shard"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "构造碎片：石油焦路线"
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Minecraft的煤炭块，生产沉浸工程的焦煤。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:coal_coke"
+			id: "202381F28C88E384"
+			rewards: [{
+				id: "2B822CE49F245C22"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3C549B7BAD1FD3E4"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1D828FFEFDB121F6"
+					item: "immersiveengineering:coal_coke"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "焦煤：高温搅拌替代"
+			x: 11.2d
+			y: 13.600000000000001d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理MEK的基片、水，生产MEK的盐水，并获得MEK的基片。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:substrate"
+			id: "4DE9763E8739E76F"
+			rewards: [{
+				id: "7FA387B97C8EA645"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 阅读后确认"
+			tasks: [{
+				id: "55E5DEBF38C82430"
+				title: "查阅工艺档案"
+				type: "checkmark"
+			}]
+			title: "盐水：基片路线"
+			x: 10.8d
+			y: 8.4d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理MEK的基片、MEK的盐水，生产MEK的锂，并获得MEK的基片。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:substrate"
+			id: "6C9190234A2BB847"
+			rewards: [{
+				id: "77930B3FD0E25C20"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 阅读后确认"
+			tasks: [{
+				id: "2C33BF7671C4D811"
+				title: "查阅工艺档案"
+				type: "checkmark"
+			}]
+			title: "锂：基片盐水路线"
+			x: 10.0d
+			y: 8.4d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理工程塑胶板、水，生产MEK的盐水，并获得工程塑胶板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:plate_duroplast"
+			id: "3F44CDBD826D9EAF"
+			rewards: [{
+				id: "0D4C42976D2BDE9B"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 阅读后确认"
+			tasks: [{
+				id: "503C2619732CA4BD"
+				title: "查阅工艺档案"
+				type: "checkmark"
+			}]
+			title: "盐水：工程塑胶板 路线"
+			x: 11.6d
+			y: 8.4d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理工程塑胶板、MEK的盐水，生产MEK的锂，并获得工程塑胶板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "immersiveengineering:plate_duroplast"
+			id: "22A7CF2E27DB10C3"
+			rewards: [{
+				id: "6A68A03347F31E79"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 阅读后确认"
+			tasks: [{
+				id: "1BE9F6221061CB6B"
+				title: "查阅工艺档案"
+				type: "checkmark"
+			}]
+			title: "锂：工程塑胶板 盐水路线"
+			x: 12.4d
+			y: 8.4d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理机械动力的坚固板、水，生产MEK的盐水，并获得机械动力的坚固板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:sturdy_sheet"
+			id: "71B9E7C6F4EC4473"
+			rewards: [{
+				id: "48FFA946AC5DA8B9"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 阅读后确认"
+			tasks: [{
+				id: "1E10C7B9D1AA5AFD"
+				title: "查阅工艺档案"
+				type: "checkmark"
+			}]
+			title: "盐水：坚固板路线"
+			x: 13.2d
+			y: 8.4d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理机械动力的坚固板、MEK的盐水，生产MEK的锂，并获得机械动力的坚固板。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:sturdy_sheet"
+			id: "60D61479CF4AB0FF"
+			rewards: [{
+				id: "0446AD899C5215B2"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 阅读后确认"
+			tasks: [{
+				id: "378A9D0E7CEBD29A"
+				title: "查阅工艺档案"
+				type: "checkmark"
+			}]
+			title: "锂：坚固板盐水路线"
+			x: 14.0d
+			y: 8.4d
+		}
+		{
+			description: ["使用机械动力的注液器处理机械动力：火炮的硝化火药、沉浸石油的凝固汽油，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:high_energy_explosives"
+			id: "6347FC2BECC5C398"
+			rewards: [{
+				id: "251AA36726D99841"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "1B6CA0081B74A1DA"
+					item: "create:spout"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0AEA3A04207F33E2"
+					item: "superbwarfare:high_energy_explosives"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "高能炸药：注液路线"
+			x: 12.0d
+			y: 13.600000000000001d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理机械动力：火炮的硝化火药、任意氧化铁粉、沉浸石油的汽油，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "superbwarfare:high_energy_explosives"
+			id: "05AC4329A2A64E57"
+			rewards: [{
+				id: "51FC25D85C373235"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "605CEEAF31370757"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "58A9B17C956A7D4F"
+					item: "superbwarfare:high_energy_explosives"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "高能炸药：汽油路线"
+			x: 12.799999999999999d
+			y: 13.600000000000001d
+		}
+		{
+			description: ["使用机械动力的粉碎轮处理Minecraft的干海带块，生产MEK的生物燃料。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:bio_fuel"
+			id: "01B41780DA0DF2C1"
+			rewards: [{
+				id: "58EE56E935314D11"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "4F9801C1FE8174EE"
+					item: "create:crushing_wheel"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7C285A1ED20DD02B"
+					item: "mekanism:bio_fuel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "海带燃料化"
+			x: 11.2d
+			y: 14.4d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理任意树叶、MEK的营养糊剂，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:bio_fuel"
+			id: "22422F6900F92A71"
+			rewards: [{
+				id: "576196B36AA4D72C"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "6D18B79D7A3CE0B4"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "774D0AC896ED7342"
+					item: "mekanism:bio_fuel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "有机质熬制"
+			x: 12.0d
+			y: 14.4d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理机械动力：火炮的硝化火药，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:dust_lithium"
+			id: "7D0A9CCD3C7202CF"
+			rewards: [{
+				id: "779BF77A8847EB6A"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "65FBA7D72FE67880"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6C34C6F4064D651C"
+					item: "mekanism:dust_lithium"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "锂：凝硝碳还原"
+			x: 11.2d
+			y: 17.6d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理水、Minecraft的雪球，生产对应工业产物。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:snowball"
+			id: "0C6E618AEC4C4C0D"
+			rewards: [{
+				id: "6D91638A5230C977"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "67C758775ECF364A"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "24B696F2993B481E"
+					item: "minecraft:snowball"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "低温工业：水制雪"
+			x: 11.2d
+			y: 15.200000000000001d
+		}
+		{
+			description: ["使用机械动力的机械压力机（工作盆压实）处理沉浸石油的石蜡、Minecraft的糖、Minecraft的黄色染料，生产Minecraft的蜜脾。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:honeycomb"
+			id: "5BB11B847CCF4B7F"
+			rewards: [{
+				id: "2253BD0A795F0874"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "354EB8694A9C6593"
+					item: "create:mechanical_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5E546260CDB649C6"
+					item: "minecraft:honeycomb"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "人造蜂巢"
+			x: 12.0d
+			y: 16.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Minecraft的黄色染料、水，生产机械动力的蜂蜜。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:sugar"
+			id: "67A919B5E07740F0"
+			rewards: [{
+				id: "12AA874E4E3399D6"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 阅读后确认"
+			tasks: [{
+				id: "1831B82BA4B7CC13"
+				title: "查阅工艺档案"
+				type: "checkmark"
+			}]
+			title: "人造蜂蜜：全糖路线"
+			x: 11.2d
+			y: 16.0d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理Minecraft的黄色染料、水，可以用铅粉代替糖，生产机械动力的蜂蜜。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:dust_lead"
+			id: "30C16F54C6EDF471"
+			rewards: [{
+				id: "4B8C556B66142508"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 阅读后确认"
+			tasks: [{
+				id: "7B876B3000B4B394"
+				title: "查阅工艺档案"
+				type: "checkmark"
+			}]
+			title: "人造蜂蜜：全铅路线"
+			x: 13.6d
+			y: 16.0d
+		}
+		{
+			description: ["使用机械动力的序列装配处理Minecraft的玻璃瓶，生产Minecraft的蜂蜜瓶。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:honey_bottle"
+			id: "026E8874066D5A19"
+			rewards: [{
+				id: "4C5FCD36C9E938A2"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "5865ECC247E8ECCB"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "38940121C31BBA2D"
+					item: "minecraft:honey_bottle"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "人造蜂蜜：装瓶序列"
+			x: 12.799999999999999d
+			y: 16.0d
+		}
+		{
+			description: ["使用机械动力的机械压力机（工作盆压实）处理该工艺登记的原料，生产Alex洞穴的酸液。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:slime_ball"
+			id: "4C6400D5C8EA8735"
+			rewards: [{
+				id: "13B7218792E4DC66"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "778469698732EEEC"
+					item: "create:mechanical_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "377E7BF3AC39022F"
+					item: "minecraft:slime_ball"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "工业废料：酸液回收"
+			x: 11.2d
+			y: 16.8d
+		}
+		{
+			description: ["使用机械动力的序列装配处理工程塑胶板，生产机械动力的精密构件。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "create:precision_mechanism"
+			id: "408A41EEDA447AD5"
+			rewards: [{
+				id: "75DABCB81772BCA9"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "55A3CC3595E76337"
+					item: "create:deployer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6D76F92F59ADEA92"
+					item: "create:precision_mechanism"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "100% 良率流水线"
+			x: 12.0d
+			y: 16.8d
+		}
+		{
+			description: ["【机械动力：机械搅拌机】硫酸预处理把粗铁矿统一为可继续精制的酸洗状态。它是后续所有深加工路线的共同入口。"]
+			disable_toast: true
+			icon: "kubejs:acid_washed_raw_iron"
+			id: "7EB8DF49731FA76F"
+			rewards: [{
+				id: "33FE9F857A664C88"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					consume_items: false
+					id: "0979FC0DA172C694"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3F523E76FA1C765C"
+					item: "kubejs:acid_washed_raw_iron"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "铁：酸雨洗礼"
+			x: 10.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["7EB8DF49731FA76F"]
+			description: ["【机械动力：机械搅拌机】肥皂与热水提供低门槛精洗方案。该方案产能受限，但是当前情况下的无奈选择，适合尚未建成完整石油化工线的矿厂。"]
+			disable_toast: true
+			icon: "kubejs:acid_washed_raw_iron"
+			id: "67AF90E73529094E"
+			rewards: [{
+				id: "720EFA71BBB1C458"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					consume_items: false
+					id: "3172F6908A6107C8"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0BD151E1EEDD4764"
+					item: "kubejs:acid_washed_raw_iron"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "铁：灰水精洗"
+			x: 12.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["67AF90E73529094E"]
+			description: ["【机械动力：机械搅拌机】以煤油作为萃取介质，把酸洗粗矿进一步富集，使石油工业第一次直接服务于金属工业。"]
+			disable_toast: true
+			icon: "kubejs:enriched_raw_iron"
+			id: "317F72465CEE6F6B"
+			rewards: [{
+				id: "7C6959BD7310E8BA"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					consume_items: false
+					id: "28825AF5819E8167"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5562F618E21FEA2A"
+					item: "kubejs:enriched_raw_iron"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "铁：煤油萃取"
+			x: 13.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["317F72465CEE6F6B"]
+			description: ["【机械动力：机械搅拌机】汽油提供另一条富集路线。它消耗更昂贵的燃料，但能让已经建成的炼油厂直接承担矿物精制。"]
+			disable_toast: true
+			icon: "kubejs:enriched_raw_iron"
+			id: "633963384260D57F"
+			rewards: [{
+				id: "5AE178D5219FDCB4"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					consume_items: false
+					id: "1D78D3B966B32406"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3E05F834BE5D5581"
+					item: "kubejs:enriched_raw_iron"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "铁：汽油精萃"
+			x: 15.0d
+			y: 9.5d
+		}
+		{
+			description: ["【机械动力：机械搅拌机 / 加热】富集铁粗矿与 MEK 盐水转入矿物凝胶阶段。凝胶本身是流体，因此本条记录以装满一桶铁矿物凝胶作为产线验收。"]
+			disable_toast: true
+			icon: "kubejs:iron_mineral_gel_bucket"
+			id: "0581C4E4C1A6E135"
+			rewards: [{
+				id: "18F5194F1EE87CD3"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					consume_items: false
+					id: "42203A3236D17D6B"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3EA68BEC6417535A"
+					item: "kubejs:iron_mineral_gel_bucket"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "铁：盐卤凝胶"
+			x: 16.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["0581C4E4C1A6E135"]
+			description: ["【机械动力：机械搅拌机】矿物凝胶与红石酸完成酸萃，重新得到高品位粉碎粗矿。这是一条在凝胶阶段直接收束的路线。"]
+			disable_toast: true
+			icon: "create:crushed_raw_iron"
+			id: "7B64AD4C9BF320C2"
+			rewards: [{
+				id: "7DDB7393B09930CF"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					consume_items: false
+					id: "4894DCBB962E51B4"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4BB697C491B94566"
+					item: "create:crushed_raw_iron"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "铁：赤石酸萃"
+			x: 18.0d
+			y: 9.5d
+		}
+		{
+			description: ["【机械动力：机械搅拌机】矿物凝胶与碳材料聚合为稳定矿浆，便于运输并为电化学工序准备。"]
+			disable_toast: true
+			icon: "kubejs:polymerized_iron_mineral_gel"
+			id: "2B892B46A1A94DFD"
+			rewards: [{
+				id: "108D364469E724E2"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					consume_items: false
+					id: "7B5A3C634156F84B"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "646B228E81DA1761"
+					item: "kubejs:polymerized_iron_mineral_gel"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "铁：聚合矿浆"
+			x: 19.5d
+			y: 9.5d
+		}
+		{
+			description: ["【机械动力：机械搅拌机】轻质原油与红石在加热条件下完成重整，分流出常规原油、石脑油与汽油组分。"]
+			disable_toast: true
+			icon: "kubejs:light_crude_oil_bucket"
+			id: "551FBD91650789C8"
+			rewards: [{
+				id: "321D73F06DD8305A"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "6CC66C196158D307"
+				item: "create:mechanical_mixer"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "轻油重整"
+			x: 10.5d
+			y: 11.5d
+		}
+		{
+			description: ["【机械动力：机械搅拌机】污染原油使用活性炭与粘性介质吸附杂质，抢救出可继续精炼的重质原油。"]
+			disable_toast: true
+			icon: "kubejs:polluted_crude_oil_bucket"
+			id: "2ACA637DB40FA380"
+			rewards: [{
+				id: "3178DAAA8D400165"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					consume_items: false
+					id: "29BE149DB257A1D5"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "189E2ABC4C6FDF62"
+					item: "kubejs:heavy_crude_oil_bucket"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "污染原油吸附"
+			x: 12.5d
+			y: 11.5d
+		}
+		{
+			description: ["【机械动力：机械搅拌机】硫化原油与石灰石进行加热脱硫，避免腐蚀性含硫组分直接进入后续炼油设备。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:sour_crude_oil_bucket"
+			id: "4AF6E0E51259684F"
+			rewards: [{
+				id: "085B59722B282F51"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "7870526D8EFF2DA2"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "09FBF0F9A812A7F0"
+					item: "immersiveengineering:dust_sulfur"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "硫化原油脱硫"
+			x: 13.2d
+			y: 11.6d
+		}
+		{
+			description: ["【机械动力：机械搅拌机】环烷基原油使用 工程塑胶板 作为耐油分离介质，得到重油与柴油馏分。"]
+			disable_toast: true
+			icon: "kubejs:naphthenic_crude_oil_bucket"
+			id: "529552898560292A"
+			rewards: [{
+				id: "0F15D150AA970729"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "5CCB213379C94076"
+				item: "create:mechanical_mixer"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "环烷油分离"
+			x: 11.5d
+			y: 11.5d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理木馏油，生产沉浸石油的原油。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:iron_ingot"
+			id: "312EAA61146DE652"
+			rewards: [{
+				id: "14EE55B9ACD60032"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3FB0BFF48AA973A7"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "30310FA16BAF9E82"
+					item: "immersivepetroleum:crudeoil_bucket"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "人工原油：木馏油路线"
+			x: 6.4d
+			y: 8.4d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理沉浸工程的植物油，生产沉浸石油的原油。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:iron_ingot"
+			id: "26CBB1797B68BC30"
+			rewards: [{
+				id: "664DA913B89AC6C9"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "3AC5438297A67FD8"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3DA4E796B5E2662E"
+					item: "immersivepetroleum:crudeoil_bucket"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "人工原油：植物油路线"
+			x: 7.2d
+			y: 8.4d
+		}
+		{
+			description: ["使用机械动力的机械搅拌机处理机械动力：附属电气的种子油，生产沉浸石油的原油。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:iron_ingot"
+			id: "2D7E0AA0A0D6EA9A"
+			rewards: [{
+				id: "00DD0D80660BE65D"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "0333BB7527B0AA3F"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4605268FD88110CE"
+					item: "immersivepetroleum:crudeoil_bucket"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "人工原油：种子油路线"
+			x: 8.0d
+			y: 8.4d
+		}
+		{
+			description: [
+				"【选矿班交接单】硫粉与水在 IE 搅拌机内制成硫酸，随后由灌装机酸洗粗矿、用杂酚油或煤油富集，再用盐水制成统一的矿物凝胶。硫粉是消耗品，不再作为精炼厂常驻催化剂。"
+				"十三种金属共用流程。Mekanism PRC 先产出雾化矿物凝胶，再由旋转冷凝器还原为流体；不要寻找 PRC 不存在的流体输出槽。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:iron_mineral_gel_bucket"
+			id: "71B9D40E2C8FA635"
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_mixer"
+					criterion: ""
+					id: "4AFA3B80E1BEBAD1"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "51B7C4D2E9306F15"
+					item: "kubejs:iron_mineral_gel_bucket"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "不依赖机械动力的凝胶入口"
+			x: 10.5d
+			y: 10.5d
+		}
+		{
+			description: [
+				"用真菌文件作底材，按纸、纸板、纸的顺序部署八轮。装配中的文件袋是中间件，最终有 80% 概率得到未修复的文件袋。"
+				"注入 500 mB 墨水得到未鉴定的文件袋；也可以用八份文件围一瓶古董墨水，一次做八袋。每袋配 50 mB 超级经验液混合，形成完成修复的文件袋。"
+				"主手右键完成修复的文件袋，等概率进入工程师蓝图袋或卓越前线蓝图战利品表。"
+			]
+			icon: "kubejs:completed_repaired_document_bag"
+			id: "22563B5D7080EBC7"
+			shape: "square"
+			tasks: [{
+				id: "3D0DA164D34271E8"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "文件修复 · 从真菌文件到蓝图袋"
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"铁只是示范样本。铜、金、锇、锡、铅、铀、铝、锌、镍、钛、银与钨沿用同一处理协议。"
+				"工程部不要求为每种矿石重新验收一遍相同机器；只要工艺线已经闭合，替换对应原料即可。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:raw_copper"
+			id: "705E58CEAF594265"
+			rewards: [{
+				id: "079B8978E77D53D8"
+				table_id: 7643116546314731522L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "24AFDBA5B95A21CB"
+				item: "minecraft:copper_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "同一协议，十三种矿石"
+			x: 9.375d
+			y: 9.375d
+		}
+		{
+			description: ["【机械动力：加热搅拌】电解凝胶与凝固汽油、红石酸完成最终热还原，整条深加工链到此闭合。"]
+			disable_toast: true
+			icon: "create:crushed_raw_iron"
+			id: "5D6B1F166600B060"
+			rewards: [{
+				id: "3635267E2CC5A114"
+				table_id: 7643116546314731525L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					consume_items: false
+					id: "4C4B08802A9FDA02"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2B26622A764EFA87"
+					item: "create:crushed_raw_iron"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "铁：终端还原"
+			x: 20.5d
+			y: 9.5d
+		}
+		{
+			description: [
+				"联合矿物处理协议适用于铁、铜、金、锇、锡、铅、铀、铝、锌、镍、钛、银与钨。它们遵循同一套酸洗、富集、凝胶化与还原逻辑，没有必要把十三份相同流程重复铺在任务图上。"
+				"下面以铁矿作为工艺样本。完成这一行，就代表你已经理解整套深加工流程；其它矿种只需要按当前配方表替换对应原料。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:acid_washed_raw_iron"
+			id: "4A694601B8D9BB49"
+			rewards: [{
+				id: "4D9DE770E21E635F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					consume_items: false
+					id: "6F6813EA58EAFACA"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2289EC5E9D7D9193"
+					item: "mekanism:enrichment_chamber"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "不要问倍率，问成本"
+			x: 9.375d
+			y: 10.625d
+		}
+		{
+			description: ["使用工作台处理该工艺登记的原料，生产机械动力：附属电气的电动马达。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "createaddition:electric_motor"
+			id: "20992A489CF329FF"
+			rewards: [{
+				id: "3A5070279F199CF5"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "5B823BF418E96015"
+				item: "createaddition:electric_motor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "电机：战时标准"
+			x: 0.4d
+			y: 12.8d
+		}
+		{
+			description: ["使用工作台处理该工艺登记的原料，生产机械动力：附属电气的交流发电机。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "createaddition:alternator"
+			id: "26A24BA6E54C940F"
+			rewards: [{
+				id: "0ECB9D0BD46D9F60"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0F7C47A122EFFA6A"
+				item: "createaddition:alternator"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "交流发电机：战时标准"
+			x: 1.4d
+			y: 12.8d
+		}
+		{
+			description: ["该物品功能强大且容易导致大规模感染爆发，因此需要高难度认证。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "trading_floor:trading_depot"
+			id: "1F2C56DD99FFEC36"
+			rewards: [{
+				id: "47EC7E085A334E0B"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "42570D317B819B37"
+				item: "trading_floor:trading_depot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "交易仓：重工业许可"
+			x: 2.9d
+			y: 12.8d
+		}
+		{
+			description: [
+				"【装配班】精密构件增加黄铜板基础的平行序列，以及固定金板、黄铜板、电子管和大齿轮的批量路线。专属中间物必须接回对应序列。"
+				"稳定批量路线与概率路线的材料成本不同，查看完整序列与循环数，不要混用半成品。"
+			]
+			hide_text_until_complete: false
+			icon: "create:precision_mechanism"
+			id: "10E22BAF620AAA06"
+			optional: true
+			rewards: [{
+				id: "3F3717184FCAF964"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "68462424515776A1"
+				item: "create:precision_mechanism"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "黄铜也能做精密构件"
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"【精密制造许可】电弧催化核心与电弧生物核心共同承担精密装配消耗。受限电弧炉配方允许二选一，不应把核心当作永久模具。"
+				"特种箭与部分小口径炮弹免除该核心；实际投料按配方核对。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:arc_catalytic_core"
+			id: "309668C4EACA1450"
+			optional: true
+			rewards: [{
+				id: "26291922F77BAE26"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "33EFCEF870F16403"
+				item: "kubejs:arc_catalytic_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "两种精密装配核心"
+			x: 10.0d
+			y: 6.0d
+		}
+	]
+	title: "机械动力"
+}

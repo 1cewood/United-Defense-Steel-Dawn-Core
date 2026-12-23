@@ -1,0 +1,98 @@
+{
+	autofocus_id: "0D5E6EF12219DC24"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "vinery"
+	group: "2C1B69DFBD56CDDD"
+	icon: "vinery:red_wine"
+	id: "67C50794705AB910"
+	order_index: 19
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【农业重建计划】基地补给中的种子与树苗，可以让前线自己种出葡萄。八种葡萄有各自的园艺玻璃罩工艺，地域品种不能混成同一种果汁。"
+				"酒是后勤消费品，不是放弃口粮与净水的理由。"
+			]
+			hide_text_until_complete: false
+			icon: "vinery:red_grape_seeds"
+			id: "0D5E6EF12219DC24"
+			optional: true
+			rewards: [{
+				id: "6DA43C96D860C266"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "74E26B2307990A58"
+				item: "vinery:red_grape_seeds"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "前线葡萄园"
+			x: 21.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0D5E6EF12219DC24"]
+			description: [
+				"【发酵实验单】八个同种葡萄与一只酒瓶可手工制汁；一瓶对应果汁、三只空酒瓶与五份菌质可变成四瓶对应真菌发酵汁。"
+				"九种发酵汁对应不同酿造需求。每一步都需要容器，不会凭空产生瓶子；它们是工业原料，不可直接饮用。"
+			]
+			hide_text_until_complete: false
+			icon: "kubejs:fungal_ferment_juice_red"
+			id: "22FFD63B6D429354"
+			optional: true
+			rewards: [{
+				id: "531C8ED9A64D2931"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "666B07CE2BF49A7C"
+				item: "kubejs:fungal_ferment_juice_red"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "真菌发酵汁"
+			x: 24.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["22FFD63B6D429354"]
+			description: [
+				"【战地回收处】二十六种成品酒可先打成酒托盘再提交，每托盘基础0.2分并参与具体物品价格浮动。散装酒不再接收；酒托盘只收不发。"
+				"酒托盘只由回收车接收，不从托盘奖励池发放，也不成为请求任务道具。"
+			]
+			hide_text_until_complete: false
+			icon: "vinery:red_wine"
+			id: "095C992402298C46"
+			optional: true
+			rewards: [{
+				id: "1006537049544E59"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "2B37E12D14A7A47C"
+				item: "vinery:red_wine"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "酒也是回收物资"
+			x: 27.0d
+			y: -8.0d
+		}
+	]
+	title: "葡萄酒与发酵"
+}

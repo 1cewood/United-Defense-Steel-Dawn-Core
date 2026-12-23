@@ -1,0 +1,391 @@
+
+# Created by Ruins mod Ingame Parser
+# authoring Player: nick_1cewood
+
+# TEMPLATE PARAMETER SETTINGS:
+#
+# criterion expression specifying mod ids required to load template
+# may include plus (AND), minus (AND NOT), comma (OR), and parentheses
+# all required mods listed must be present; no prohibited mods can be
+requiredMods=
+#
+# likelihood this template will be chosen relative to all others
+# e.g., a weight=6 template is chosen 3X as often as one with weight=2
+weight=0.000
+#
+# list of dimensions in which this template may spawn, even if generic
+# one or more dimension names, separated by commas (blank = all)
+dimensionsToSpawnIn=
+#
+# list of other biomes in which this template may spawn
+# biome corresponding to directory is always assumed, listed or not
+# generic templates should leave this list empty
+biomesToSpawnIn=
+#
+# criterion expression specifying types of biome where template spawns
+# this is in addition to those explicitly listed as biomesToSpawnIn
+# generic templates should leave this list empty
+biomeTypesToSpawnIn=
+#
+# list of biomes in which this template may not spawn
+# takes precedence over biomeTypesToSpawnIn, but NOT biomesToSpawnIn
+# should be empty if biomeTypesToSpawnIn is empty
+biomesToNotSpawnIn=
+#
+# depth template is pushed down into the surface when built
+# offset is min/max range of random additional bury depth
+embed_into_distance=8
+random_height_offset=0,0
+#
+# whitelist/blacklist of block states on which template may be built
+# specify one, not both; leave the other empty (both empty = allow all)
+# CAUTION: THE DEFAULTS ONLY APPLY TO NON-FLOWING LAVA AND WATER VARIANTS)
+acceptable_target_blocks=
+unacceptable_target_blocks={Name:"minecraft:water",Properties:{level:"0"}},{Name:"minecraft:lava",Properties:{level:"0"}}
+#
+# size of template (#layers, #rows per layer, #blocks per row)
+dimensions=13,15,15
+#
+# max number of missing blocks allowed in surface beneath template
+allowable_overhang=9999
+#
+# depth/height limit affected by terrain leveling
+# also maximum bumpiness tolerated in surface beneath template
+max_leveling=32
+#
+# padding applied to all sides of template horizontal footprint
+# expands area affected by terrain leveling (-1 = no leveling)
+leveling_buffer=-1
+#
+# do not rotate template randomly when built (1 = no rotation)
+preventRotation=0
+#
+# treat water/lava blocks as air and protect them from rule0 (1 = yes)
+preserve_water=0
+preserve_lava=0
+#
+# minimum distance this template must have from instances of itself
+uniqueMinDistance=0
+#
+# min/max distances this template can be from world spawn (0 = no limit)
+# only applies to overworld--i.e., dimension 0
+spawnMinDistance=0
+spawnMaxDistance=0
+#
+# other template built nearby whenever this one is
+# syntax: <name>;<relativeX>;<maxYdifference>;<relativeZ>[;<chance>]
+# may be used more than once to specify multiple neighbors
+adjoining_template=
+
+rule1={Name:"minecraft:smooth_stone"}
+rule2={Name:"minecraft:ice"}
+rule3={Name:"create:water_wheel_structure",Properties:{facing:"up"}}
+rule4={Name:"create:water_wheel_structure",Properties:{facing:"north"}}
+rule5={Name:"create:andesite_ladder",Properties:{facing:"north",waterlogged:"false"}}
+rule6={Name:"create:water_wheel_structure",Properties:{facing:"south"}}
+rule7={Name:"create:large_water_wheel",Properties:{axis:"x",extension:"false"},Ruins:{entity:{FlowScore:0,ForgeCaps:{},Material:{Name:"minecraft:spruce_planks"},Owner:[I;-755452141,-1281336836,-2099116191,327145872],Speed:0.0f}}}
+rule8={Name:"create:large_water_wheel",Properties:{axis:"x",extension:"true"},Ruins:{entity:{FlowScore:0,ForgeCaps:{},Material:{Name:"minecraft:spruce_planks"},Owner:[I;-755452141,-1281336836,-2099116191,327145872],Speed:0.0f}}}
+rule9={Name:"create:gearbox",Properties:{axis:"z"},Ruins:{entity:{ForgeCaps:{},Speed:0.0f}}}
+rule10={Name:"create:water_wheel_structure",Properties:{facing:"down"}}
+rule11={Name:"createadditionallogistics:lazy_shaft",Properties:{axis:"y",negative:"false",positive:"true",waterlogged:"false"},Ruins:{entity:{Connected:[L;4L],ForgeCaps:{},Speed:0.0f}}}
+rule12={Name:"createadditionallogistics:lazy_shaft",Properties:{axis:"y",negative:"true",positive:"true",waterlogged:"false"}}
+rule13={Name:"create:fluid_pipe",Properties:{down:"false",east:"true",north:"false",south:"false",up:"true",waterlogged:"false",west:"false"},Ruins:{entity:{ForgeCaps:{},Owner:[I;-755452141,-1281336836,-2099116191,327145872],east:{},up:{}}}}
+rule14={Name:"create:mechanical_pump",Properties:{facing:"west",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},Owner:[I;-755452141,-1281336836,-2099116191,327145872],Speed:0.0f,east:{},west:{}}}}
+rule15={Name:"createadditionallogistics:lazy_cogwheel",Properties:{axis:"x",negative:"false",positive:"false",waterlogged:"false"},Ruins:{entity:{Connected:[L;],ForgeCaps:{},Speed:0.0f}}}
+rule16={Name:"create:mechanical_pump",Properties:{facing:"east",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},Owner:[I;-755452141,-1281336836,-2099116191,327145872],Speed:0.0f,east:{},west:{}}}}
+rule17={Name:"createadditionallogistics:lazy_cogwheel",Properties:{axis:"x",negative:"false",positive:"true",waterlogged:"false"},Ruins:{entity:{Connected:[L;1924145348611L],ForgeCaps:{},Speed:0.0f}}}
+rule18={Name:"create:fluid_pipe",Properties:{down:"false",east:"false",north:"false",south:"false",up:"true",waterlogged:"false",west:"true"},Ruins:{entity:{ForgeCaps:{},Owner:[I;-755452141,-1281336836,-2099116191,327145872],up:{},west:{}}}}
+rule19={Name:"createadditionallogistics:flexible_shaft",Properties:{active:"false",down:"false",east:"false",north:"false",south:"false",up:"true",waterlogged:"false",west:"true"}}
+rule20={Name:"create:blaze_burner",Properties:{blaze:"smouldering",facing:"east"},Ruins:{entity:{ForgeCaps:{},burnTimeRemaining:0,fuelLevel:0}}}
+rule21={Name:"create:blaze_burner",Properties:{blaze:"smouldering",facing:"west"},Ruins:{entity:{ForgeCaps:{},burnTimeRemaining:0,fuelLevel:0}}}
+rule22={Name:"create:item_drain",Ruins:{entity:{ForgeCaps:{},Owner:[I;-755452141,-1281336836,-2099116191,327145872],ProcessingTicks:0,Tanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}]}}}
+rule23={Name:"minecraft:hopper",Properties:{enabled:"true",facing:"east"},Ruins:{entity:{ForgeCaps:{},Items:[],TransferCooldown:0}}}
+rule24={Name:"create:fluid_tank",Properties:{bottom:"true",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:1b,Whistles:0},ForgeCaps:{},Height:4,LastKnownPos:{X:589,Y:8,Z:-1634},Luminosity:0,Owner:[I;-755452141,-1281336836,-2099116191,327145872],Size:1,TankContent:{Amount:0,FluidName:"minecraft:empty"},Window:1b}}}
+rule25={Name:"create:fluid_tank",Properties:{bottom:"true",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:1b,Whistles:0},ForgeCaps:{},Height:4,LastKnownPos:{X:589,Y:8,Z:-1632},Luminosity:0,Owner:[I;-755452141,-1281336836,-2099116191,327145872],Size:1,TankContent:{Amount:0,FluidName:"minecraft:empty"},Window:1b}}}
+rule26={Name:"createadditionallogistics:flexible_shaft",Properties:{active:"false",down:"false",east:"false",north:"false",south:"false",up:"true",waterlogged:"false",west:"false"}}
+rule27={Name:"create:mechanical_saw",Properties:{axis_along_first:"false",facing:"up",flipped:"true"},Ruins:{entity:{Filter:{Count:1b,id:"minecraft:air",tag:{}},FilterAmount:64,ForgeCaps:{},Inventory:{AppliedRecipe:0b,Items:[],ProcessingTime:-1.0f,RecipeTime:0.0f,Size:32},NextTick:0,Owner:[I;-755452141,-1281336836,-2099116191,327145872],Progress:0,RecipeIndex:0,Speed:0.0f,UpTo:1b}}}
+rule28={Name:"create:depot",Properties:{waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},OutputBuffer:{Items:[],Size:8}}}}
+rule29={Name:"create:basin",Properties:{facing:"down"},Ruins:{entity:{DisabledSpoutput:[],Filter:{Count:1b,id:"minecraft:air",tag:{}},FilterAmount:64,FluidOverflow:[],ForgeCaps:{},InputItems:{Items:[],Size:9},InputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],OutputItems:{Items:[],Size:9},OutputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],Overflow:[],UpTo:1b}}}
+rule30={Name:"minecraft:barrel",Properties:{facing:"east",open:"false"},Ruins:{entity:{ForgeCaps:{},Items:[]}}}
+rule31={Name:"create:gearbox",Properties:{axis:"x"},Ruins:{entity:{ForgeCaps:{},Speed:0.0f}}}
+rule32={Name:"create:rotation_speed_controller",Properties:{axis:"z"},Ruins:{entity:{ForgeCaps:{},HasAttachedComputer:0b,Owner:[I;-755452141,-1281336836,-2099116191,327145872],ScrollValue:16,Speed:0.0f}}}
+rule33={Name:"createadditionallogistics:lazy_shaft",Properties:{axis:"y",negative:"true",positive:"false",waterlogged:"false"},Ruins:{entity:{Connected:[L;4092L],ForgeCaps:{},Speed:0.0f}}}
+rule34={Name:"create:speedometer",Properties:{axis_along_first:"false",facing:"up"},Ruins:{entity:{Color:0,ForgeCaps:{},HasAttachedComputer:0b,Speed:0.0f,Value:0.0f}}}
+rule35={Name:"create:stressometer",Properties:{axis_along_first:"false",facing:"up"},Ruins:{entity:{Color:0,ForgeCaps:{},HasAttachedComputer:0b,Owner:[I;-755452141,-1281336836,-2099116191,327145872],Speed:0.0f,Value:0.0f}}}
+rule36={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:1b,Whistles:0},Controller:{X:589,Y:8,Z:-1634},ForgeCaps:{},LastKnownPos:{X:589,Y:9,Z:-1634},Luminosity:0,Owner:[I;-755452141,-1281336836,-2099116191,327145872]}}}
+rule37={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:589,Y:8,Z:-1632},ForgeCaps:{},LastKnownPos:{X:589,Y:9,Z:-1632},Luminosity:0,Owner:[I;-755452141,-1281336836,-2099116191,327145872]}}}
+rule38={Name:"create_connected:fan_splashing_catalyst"}
+rule39={Name:"create_connected:fan_smoking_catalyst"}
+rule40={Name:"create_connected:fan_haunting_catalyst"}
+rule41={Name:"create_connected:fan_blasting_catalyst"}
+rule42={Name:"minecraft:iron_bars",Properties:{east:"true",north:"false",south:"false",waterlogged:"false",west:"true"}}
+rule43={Name:"create:chute",Properties:{facing:"down",shape:"normal",waterlogged:"false"},Ruins:{entity:{BottomAirFlowDistance:0.0f,ForgeCaps:{},Item:{Count:1b,id:"minecraft:air",tag:{}},ItemPosition:0.0f,Owner:[I;-755452141,-1281336836,-2099116191,327145872],Pull:0.0f,Push:0.0f}}}
+rule44={Name:"create:encased_fan",Properties:{facing:"west"},Ruins:{entity:{ForgeCaps:{},Owner:[I;-755452141,-1281336836,-2099116191,327145872],Speed:0.0f}}}
+rule45={Name:"createadditionallogistics:flexible_shaft",Properties:{active:"false",down:"false",east:"false",north:"false",south:"true",up:"false",waterlogged:"false",west:"false"}}
+rule46={Name:"createadditionallogistics:flexible_shaft",Properties:{active:"false",down:"false",east:"false",north:"true",south:"true",up:"false",waterlogged:"false",west:"false"}}
+rule47={Name:"createadditionallogistics:flexible_shaft",Properties:{active:"false",down:"false",east:"false",north:"true",south:"false",up:"true",waterlogged:"false",west:"false"}}
+rule48={Name:"createadditionallogistics:lazy_shaft",Properties:{axis:"y",negative:"false",positive:"false",waterlogged:"false"},Ruins:{entity:{Connected:[L;],ForgeCaps:{},Speed:0.0f}}}
+rule49={Name:"create:large_cogwheel",Properties:{axis:"x",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},Speed:0.0f}}}
+rule50={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:589,Y:8,Z:-1634},ForgeCaps:{},LastKnownPos:{X:589,Y:10,Z:-1634},Luminosity:0,Owner:[I;-755452141,-1281336836,-2099116191,327145872]}}}
+rule51={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"false"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:589,Y:8,Z:-1632},ForgeCaps:{},LastKnownPos:{X:589,Y:10,Z:-1632},Luminosity:0,Owner:[I;-755452141,-1281336836,-2099116191,327145872]}}}
+rule52={Name:"createadditionallogistics:flexible_shaft",Properties:{active:"false",down:"true",east:"true",north:"false",south:"false",up:"false",waterlogged:"false",west:"false"}}
+rule53={Name:"createadditionallogistics:flexible_shaft",Properties:{active:"false",down:"false",east:"false",north:"false",south:"true",up:"false",waterlogged:"false",west:"true"}}
+rule54={Name:"createadditionallogistics:lazy_shaft",Properties:{axis:"z",negative:"true",positive:"true",waterlogged:"false"}}
+rule55={Name:"createadditionallogistics:flexible_shaft",Properties:{active:"false",down:"false",east:"false",north:"true",south:"false",up:"false",waterlogged:"false",west:"false"}}
+rule56={Name:"create:deployer",Properties:{axis_along_first:"false",facing:"down"},Ruins:{entity:{Filter:{Count:1b,id:"minecraft:air",tag:{}},FilterAmount:64,ForgeCaps:{},HeldItem:{Count:1b,id:"minecraft:air",tag:{}},Inventory:[],Mode:"USE",Overflow:[],Owner:[I;-755452141,-1281336836,-2099116191,327145872],Powered:0b,Speed:0.0f,State:"WAITING",Timer:0,UpTo:1b}}}
+rule57={Name:"createadditionallogistics:lazy_shaft",Properties:{axis:"z",negative:"false",positive:"true",waterlogged:"false"},Ruins:{entity:{Connected:[L;-274877902847L],ForgeCaps:{},Speed:0.0f}}}
+rule58={Name:"create:spout",Ruins:{entity:{ForgeCaps:{},Owner:[I;-755452141,-1281336836,-2099116191,327145872],ProcessingTicks:-1,Tanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}]}}}
+rule59={Name:"create:framed_glass_trapdoor",Properties:{facing:"west",half:"bottom",open:"false",powered:"false",waterlogged:"false"}}
+rule60={Name:"create:framed_glass_trapdoor",Properties:{facing:"south",half:"bottom",open:"false",powered:"false",waterlogged:"false"}}
+rule61={Name:"create:mechanical_mixer",Ruins:{entity:{ForgeCaps:{},NeedsUpdate:0b,Owner:[I;-755452141,-1281336836,-2099116191,327145872],Running:0b,Speed:0.0f,Ticks:0}}}
+rule62={Name:"create:millstone",Ruins:{entity:{ForgeCaps:{},InputInventory:{Items:[],Size:1},OutputInventory:{Items:[],Size:9},Owner:[I;-755452141,-1281336836,-2099116191,327145872],Speed:0.0f,Timer:0}}}
+rule63={Name:"createadditionallogistics:lazy_cogwheel",Properties:{axis:"y",negative:"false",positive:"true",waterlogged:"false"},Ruins:{entity:{Connected:[L;-1924145344515L,-1374389534719L],ForgeCaps:{},Speed:0.0f}}}
+rule64={Name:"createadditionallogistics:flexible_shaft",Properties:{active:"false",down:"true",east:"false",north:"false",south:"true",up:"false",waterlogged:"false",west:"false"}}
+rule65={Name:"createadditionallogistics:lazy_shaft",Properties:{axis:"z",negative:"true",positive:"false",waterlogged:"false"},Ruins:{entity:{Connected:[L;],ForgeCaps:{},Speed:0.0f}}}
+rule66={Name:"create:mechanical_press",Properties:{facing:"south"},Ruins:{entity:{Finished:0b,ForgeCaps:{},Mode:0,NeedsUpdate:0b,Owner:[I;-755452141,-1281336836,-2099116191,327145872],Running:0b,Speed:0.0f,Ticks:0,TracksCreated:0}}}
+rule67={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"true"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:589,Y:8,Z:-1634},ForgeCaps:{},LastKnownPos:{X:589,Y:11,Z:-1634},Luminosity:0,Owner:[I;-755452141,-1281336836,-2099116191,327145872]}}}
+rule68={Name:"create:fluid_tank",Properties:{bottom:"false",shape:"window",top:"true"},Ruins:{entity:{Boiler:{ActiveHeat:0,Engines:0,PassiveHeat:0b,Supply:0.0f,Update:0b,Whistles:0},Controller:{X:589,Y:8,Z:-1632},ForgeCaps:{},LastKnownPos:{X:589,Y:11,Z:-1632},Luminosity:0,Owner:[I;-755452141,-1281336836,-2099116191,327145872]}}}
+rule69={Name:"createadditionallogistics:lazy_cogwheel",Properties:{axis:"x",negative:"false",positive:"true",waterlogged:"false"},Ruins:{entity:{Connected:[L;549755813887L],ForgeCaps:{},Speed:0.0f}}}
+rule70={Name:"create:mechanical_pump",Properties:{facing:"east",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},Owner:[I;-755452141,-1281336836,-2099116191,327145872],Speed:0.0f,east:{},west:{OpenEnd:{Amount:0,FluidName:"minecraft:empty",Location:{Face:"WEST",Pos:{X:590,Y:11,Z:-1634}},Pulling:0b}}}}}
+rule71={Name:"create:mechanical_pump",Properties:{facing:"east",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},Owner:[I;-755452141,-1281336836,-2099116191,327145872],Speed:0.0f,east:{},west:{OpenEnd:{Amount:0,FluidName:"minecraft:empty",Location:{Face:"WEST",Pos:{X:590,Y:11,Z:-1632}},Pulling:0b}}}}}
+rule72={Name:"createadditionallogistics:lazy_cogwheel",Properties:{axis:"x",negative:"true",positive:"true",waterlogged:"false"},Ruins:{entity:{Connected:[L;1374389538815L,1374389534720L],ForgeCaps:{},Speed:0.0f}}}
+rule73={Name:"createadditionallogistics:flexible_shaft",Properties:{active:"false",down:"true",east:"false",north:"false",south:"false",up:"false",waterlogged:"false",west:"true"}}
+rule74={Name:"create:fluid_pipe",Properties:{down:"true",east:"false",north:"false",south:"false",up:"false",waterlogged:"false",west:"true"},Ruins:{entity:{ForgeCaps:{},Owner:[I;-755452141,-1281336836,-2099116191,327145872],down:{},west:{}}}}
+rule75={Name:"createadditionallogistics:lazy_shaft",Properties:{axis:"x",negative:"true",positive:"true",waterlogged:"false"}}
+rule76={Name:"createadditionallogistics:flexible_shaft",Properties:{active:"true",down:"true",east:"true",north:"false",south:"false",up:"false",waterlogged:"false",west:"true"},Ruins:{entity:{Connected:[L;-1374389534720L,1099511627776L],ForgeCaps:{},Sides:[B;1B,0B,0B,0B,0B,0B],Speed:0.0f}}}
+rule77={Name:"createadditionallogistics:flexible_shaft",Properties:{active:"true",down:"false",east:"false",north:"false",south:"false",up:"false",waterlogged:"false",west:"true"},Ruins:{entity:{Connected:[L;-1099511627776L],ForgeCaps:{},Sides:[B;1B,0B,0B,0B,0B,0B],Speed:0.0f}}}
+
+layer
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+endlayer
+
+layer
+1,1,1,1,1,1,1,0,0,0,0,0,0,0,1
+1,2,0,0,0,0,1,0,0,0,0,0,0,0,0
+1,2,0,0,0,0,1,0,0,0,0,0,0,0,0
+1,2,0,0,0,0,1,0,0,0,0,0,0,0,0
+1,2,0,0,0,0,1,0,0,0,0,0,0,0,0
+1,2,0,0,0,0,1,0,0,0,0,0,0,0,0
+1,2,0,0,0,0,1,0,0,0,0,0,0,0,0
+1,2,0,0,0,0,1,0,0,0,0,0,0,0,0
+1,2,0,0,0,0,1,0,0,0,0,0,0,0,0
+1,2,0,0,0,0,1,0,0,0,0,0,0,0,0
+1,2,0,0,0,0,1,0,0,0,0,0,0,0,0
+1,2,0,0,0,0,1,0,0,0,0,0,0,0,0
+1,2,0,0,0,0,1,0,0,0,0,0,0,0,0
+1,2,0,0,0,0,1,0,0,0,0,0,0,0,0
+1,1,1,1,1,1,1,0,0,0,0,0,0,0,1
+endlayer
+
+layer
+1,0,0,1,0,0,1,0,0,0,0,0,0,0,1
+0,0,4,3,3,0,0,0,0,0,0,0,0,0,0
+0,0,4,3,3,0,0,0,0,0,0,0,0,0,0
+0,0,4,3,3,0,0,0,0,0,0,0,0,0,0
+0,0,4,3,3,0,0,0,0,0,0,0,0,0,0
+0,0,4,3,3,0,0,0,0,0,0,0,0,0,0
+0,0,4,3,3,0,0,0,0,0,0,0,0,0,0
+0,0,4,3,3,0,0,0,0,0,0,0,0,0,0
+0,0,4,3,3,0,0,0,0,0,0,0,0,0,0
+0,0,4,3,3,0,0,0,0,0,0,0,0,0,0
+0,0,4,3,3,0,0,0,0,0,0,0,0,0,0
+0,0,4,3,3,0,0,0,0,0,0,0,0,0,0
+0,0,4,3,3,0,0,0,0,0,0,0,0,0,0
+1,5,4,3,3,0,0,0,0,0,0,0,0,0,0
+1,1,0,1,0,0,1,0,0,0,0,0,0,0,1
+endlayer
+
+layer
+1,0,0,1,0,0,1,0,0,0,0,0,0,0,1
+0,0,4,7,6,0,0,0,0,0,0,0,0,0,0
+0,0,4,8,6,0,0,0,0,0,0,0,0,0,0
+0,0,4,8,6,0,0,0,0,0,0,0,0,0,0
+0,0,4,8,6,0,0,0,0,0,0,0,0,0,0
+0,0,4,8,6,0,0,0,0,0,0,0,0,0,0
+0,0,4,8,6,0,0,0,0,0,0,0,0,0,0
+0,0,4,8,6,0,0,0,0,0,0,0,0,0,0
+0,0,4,8,6,0,0,0,0,0,0,0,0,0,0
+0,0,4,8,6,0,0,0,0,0,0,0,0,0,0
+0,0,4,8,6,0,0,0,0,0,0,0,0,0,0
+0,0,4,8,6,0,0,0,0,0,0,0,0,0,0
+0,0,4,8,6,0,0,0,0,0,0,0,0,0,0
+1,5,4,8,6,0,0,0,0,0,0,0,0,0,0
+1,1,0,9,0,0,1,0,0,0,0,0,0,0,1
+endlayer
+
+layer
+1,0,0,1,0,0,1,0,0,0,0,0,0,0,1
+0,0,10,10,6,0,0,0,0,0,0,0,0,0,0
+0,0,10,10,6,0,0,0,0,0,0,0,0,0,0
+0,0,10,10,6,0,0,0,0,0,0,0,0,0,0
+0,0,10,10,6,0,0,0,0,0,0,0,0,0,0
+0,0,10,10,6,0,0,0,0,0,0,0,0,0,0
+0,0,10,10,6,0,0,0,0,0,0,0,0,0,0
+0,0,10,10,6,0,0,0,0,0,0,0,0,0,0
+0,0,10,10,6,0,0,0,0,0,0,0,0,0,0
+0,0,10,10,6,0,0,0,0,0,0,0,0,0,0
+0,0,10,10,6,0,0,0,0,0,0,0,0,0,0
+0,0,10,10,6,0,0,0,0,0,0,0,0,0,0
+0,0,10,10,6,0,0,0,0,0,0,0,0,0,0
+1,5,10,10,6,0,0,0,0,0,0,0,0,0,0
+1,1,0,11,0,0,1,0,0,0,0,0,0,0,1
+endlayer
+
+layer
+1,0,0,1,0,0,1,0,0,0,0,0,0,0,1
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,5,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,1,0,12,0,0,1,0,0,0,0,0,0,0,1
+endlayer
+
+layer
+1,1,1,1,1,1,1,0,0,0,0,0,0,0,1
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,0,0,0,0,0,0,1,1,0,0,0,0,0,0
+1,0,0,0,0,0,0,1,1,0,0,0,0,0,0
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,0,0,0,0,0,0,1,1,0,0,0,0,0,0
+1,5,0,0,0,0,0,1,1,0,0,0,0,0,0
+1,1,1,12,1,1,1,0,0,0,0,0,0,0,1
+endlayer
+
+layer
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,13,1,13,1,1,1,1,1,1,1
+1,1,1,1,17,16,15,14,1,1,1,1,1,1,1
+1,1,1,1,19,18,1,18,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,20,20,1,1,1,1,1,1
+1,1,1,1,1,1,1,0,0,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,0,0,1,1,1,1,1,1
+1,5,1,1,1,1,1,21,21,1,1,1,1,1,1
+1,1,1,12,1,1,1,1,1,1,1,1,1,1,1
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,22,0,22,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,12,25,0,24,0,0,0,0,23,23,0
+0,0,0,0,0,0,0,0,0,0,0,0,27,27,26
+0,0,0,0,0,28,0,28,0,0,28,28,28,28,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,1,1,1,1,0
+0,0,0,0,0,0,0,0,0,0,28,28,28,28,0
+0,0,0,0,0,30,30,29,29,0,28,28,28,28,0
+0,0,0,0,0,0,0,0,0,0,28,28,28,28,0
+0,0,0,0,0,0,0,0,0,0,28,28,28,28,0
+0,0,0,0,0,0,0,0,0,0,1,1,1,1,0
+0,0,0,32,31,28,28,29,29,0,0,0,0,0,0
+0,35,34,33,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,12,37,0,36,0,0,0,0,30,30,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,12
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,41,40,39,38,0
+0,0,0,0,0,0,0,0,0,0,42,0,0,42,0
+0,0,0,0,0,43,43,0,0,0,42,0,0,42,0
+0,0,0,0,0,0,0,0,0,0,42,0,0,42,0
+0,0,0,0,0,0,0,0,0,0,42,0,0,42,0
+0,0,0,0,0,0,0,0,0,0,44,44,44,44,0
+0,0,0,49,48,0,0,0,0,0,47,46,46,45,0
+0,0,0,9,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,12,51,0,50,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,52
+0,0,0,0,0,58,0,58,47,57,56,56,55,54,53
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,60,60,60,59,0
+0,0,0,0,63,62,62,61,61,0,60,60,60,59,0
+0,0,0,0,0,0,0,0,0,0,60,60,60,59,0
+0,0,0,0,0,0,0,0,0,0,60,60,60,59,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,31,66,66,66,66,65,64,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,52,68,0,67,0,0,0,0,0,0,0
+0,0,0,0,72,71,15,70,69,0,0,0,0,0,0
+0,0,0,0,75,74,0,74,73,0,0,0,0,0,0
+0,0,0,0,75,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,75,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,75,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,76,43,43,0,0,0,0,0,0,0,0
+0,0,0,0,75,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,75,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,75,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,77,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,30,30,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+

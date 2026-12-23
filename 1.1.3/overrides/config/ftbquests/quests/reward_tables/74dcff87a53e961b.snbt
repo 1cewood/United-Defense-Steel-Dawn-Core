@@ -1,0 +1,12 @@
+{
+	id: "74DCFF87A53E961B"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{ count: 3, item: "minecraft:redstone" }
+		{ count: 3, item: "minecraft:glass" }
+		{ count: 2, item: "minecraft:copper_ingot" }
+		{ count: 6, item: "minecraft:iron_nugget" }
+	]
+	title: "通量布线耗材"
+}

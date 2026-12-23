@@ -1,0 +1,13 @@
+{
+	id: "6A11CE010000000C"
+	loot_size: 1
+	order_index: 27
+	rewards: [
+		{ count: 2, item: "minecraft:iron_ingot" }
+		{ count: 2, item: "minecraft:copper_ingot" }
+		{ count: 4, item: "minecraft:brick" }
+		{ count: 2, item: "minecraft:quartz" }
+		{ count: 3, item: "minecraft:charcoal" }
+	]
+	title: "板材工坊余料"
+}

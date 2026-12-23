@@ -1,0 +1,13 @@
+{
+	id: "6A11CE0100000008"
+	loot_size: 1
+	order_index: 23
+	rewards: [
+		{ count: 3, item: "superbwarfare:primer" }
+		{ count: 2, item: "minecraft:gunpowder" }
+		{ count: 2, item: "minecraft:copper_ingot" }
+		{ count: 6, item: "minecraft:iron_nugget" }
+		{ item: "majruszsdifficulty:bandage" }
+	]
+	title: "军工消耗品"
+}

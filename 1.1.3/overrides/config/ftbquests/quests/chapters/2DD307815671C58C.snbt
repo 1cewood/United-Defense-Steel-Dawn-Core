@@ -1,0 +1,3616 @@
+{
+	autofocus_id: "20617D2E8D873AF3"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2DD307815671C58C"
+	group: "2C1B69DFBD56CDDD"
+	icon: {
+		Count: 1
+		id: "createbigcannons:autocannon_ammo_container"
+		tag: { }
+	}
+	id: "2DD307815671C58C"
+	order_index: 6
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"先选一条路线：做炮塔靠核心和工业材料，找插件用防御工业券，回收闲置插件可以换交易币。"
+				"下方分别记录停用的设施、仍可使用的机器及三种工业路线。"
+			]
+			icon: "kubejs:st_technology_recovery_crate"
+			id: "20617D2E8D873AF3"
+			shape: "square"
+			tasks: [{
+				id: "0F3D3712761F0EBD"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "S炮塔 · 改造后的生产与回收"
+			x: 3.4d
+			y: -8.3d
+		}
+		{
+			description: [
+				"从左往右，材料的等级越高越耐用，高等级的材料不容易发生炸膛"
+				"同时，不同的等级的材料，炮筒的制作方式也不同"
+				"其中，原木和铁锭炮筒可以通过合成的方式直接制作"
+				"铸铁锭和青铜在浇筑完成钻孔后即可使用"
+				"钢锭与合金锭的制作最为麻烦，同时也是最通用，耐用的材料"
+			]
+			id: "68A7365400CF7765"
+			tasks: [{
+				id: "4A2340EADBEB57D9"
+				title: "材料"
+				type: "checkmark"
+			}]
+			title: "火炮材料"
+			x: -3.5d
+			y: -2.5d
+		}
+		{
+			description: ["所有原木都可以"]
+			id: "660A83E2B8260447"
+			tasks: [{
+				consume_items: false
+				id: "1FF4285727A11EE0"
+				item: "minecraft:oak_log"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			id: "6BB03BCFA32DA110"
+			tasks: [{
+				consume_items: false
+				id: "6A3702D811B1A409"
+				item: "minecraft:iron_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			id: "624D40B3D4607E3D"
+			tasks: [{
+				consume_items: false
+				id: "5602CC4A34EA6C0A"
+				item: "createbigcannons:cast_iron_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			id: "0492021B96356F0B"
+			tasks: [{
+				consume_items: false
+				id: "62DDA79A20F6168C"
+				item: "createbigcannons:bronze_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			id: "7EC667D991A0A65C"
+			tasks: [{
+				consume_items: false
+				id: "7C6283106374FE55"
+				item: "mekanism:ingot_steel"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			id: "735E9261DA830530"
+			tasks: [{
+				consume_items: false
+				id: "6FBD60B75B446ECD"
+				item: "createbigcannons:nethersteel_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["68A7365400CF7765"]
+			id: "5E35413CDD599E6B"
+			tasks: [{
+				id: "7AA26EFD9EE1971F"
+				title: "第一步：浇筑"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			description: ["使用工作盆铸造盖让工作盆进入熔炼状态"]
+			id: "2823033A89B7B598"
+			tasks: [
+				{
+					consume_items: false
+					id: "734E6857D77FCA71"
+					item: "create:basin"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2F595D7D17CE584B"
+					item: "createbigcannons:basin_foundry_lid"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "581EA060E23698DF"
+					item: "create:blaze_cake"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2E2A86A07B00E6EF"
+					item: "create:blaze_burner"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			description: ["通过漏斗加入金属材料使其熔炼成液体，导出备用"]
+			id: "2989B387D064E73A"
+			tasks: [{
+				consume_items: false
+				id: "3321BE857610D657"
+				item: "create:andesite_funnel"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "熔炼金属"
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"浇筑需要使用到对应的炮筒模具"
+				"模具的制作则需要通过动力锯获取"
+				"大炮的浇筑需要先进行定模"
+				"将模具放在铸造砂（沙沙沙）中间，随后使用铸造砂右键模具取出模具"
+				"                                   （沙模沙）"
+				"                                   （沙沙沙）    "
+				"然后输入金属溶液（注意输出量别多了），等待定型，可以用红石比较器看，满强度即冷却完成"
+				"&4注意一定要一体完成！一体完成！一体完成！&r"
+			]
+			id: "02287E094033135D"
+			rewards: [{
+				id: "717EBF8E57A5A891"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "1FA2D92E53AED32A"
+					item: "createbigcannons:casting_sand"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1F35D5B3A06C146C"
+					item: "createbigcannons:very_small_cast_mould"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2596305552D7135E"
+					item: "createbigcannons:very_large_cast_mould"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "458BCE79FD3792CF"
+					item: "createbigcannons:cannon_end_cast_mould"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3AFEF52E62CA8D9E"
+					item: "createbigcannons:screw_breech_cast_mould"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4FA550AB32A1E7AF"
+					item: "createbigcannons:small_cast_mould"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2390380620082287"
+					item: "createbigcannons:small_cast_mould"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "25C869FFC5C9CFF4"
+					item: "createbigcannons:medium_cast_mould"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "51AFCAE90E34F49B"
+					item: "createbigcannons:large_cast_mould"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5E35413CDD599E6B"]
+			description: [
+				"钻孔需要使用到钻孔机"
+				"钻孔机在工作时需要不断的水供应和军够长的活塞杆距离，同时需要使用动力承轴使炮筒旋转，打开开关，钻孔托始工作，无声音时表示转孔完成"
+			]
+			id: "682128CBC9DF3B3A"
+			tasks: [{
+				id: "75A9B179FB53064E"
+				title: "第二步：转孔"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: -0.5d
+		}
+		{
+			id: "43F1D521FD460CFE"
+			rewards: [{
+				id: "12D85A06835871D0"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "71C641DEAA79F579"
+				item: "createbigcannons:cannon_drill"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["682128CBC9DF3B3A"]
+			description: [
+				"套管组仓成炮腔"
+				"炮腔一共有五种组合，每种组奇都霉要所有下一级组装，加小号炮筒可以直接烧结，组合需要使用到火炮构建器"
+				"大号管层无法一次性组装完毕，需要再已组装中号管层的基础上，再次加入大号管层。"
+				"加厚大号炮筒的组装同理，在大号的基础上加入加厚号。"
+			]
+			id: "36A73A3739EC3F45"
+			tasks: [{
+				id: "68CE1E3480DE3404"
+				title: "第三步：组装"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: 0.5d
+		}
+		{
+			id: "6FFAB9454C9617ED"
+			tasks: [{
+				consume_items: false
+				id: "0B7BC4F8C13E3750"
+				item: "createbigcannons:cannon_builder"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["36A73A3739EC3F45"]
+			description: ["使用鼓风机吹岩浆（熔炼触媒）产生的热风烧结，且烧结的方向只能在上面吹（结构方块Y轴+1）"]
+			id: "2EB7FE9EA2A29B12"
+			tasks: [{
+				id: "3B0588087B7F9C87"
+				title: "第四步：烧结"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			id: "21B34415A63D9676"
+			tasks: [
+				{
+					consume_items: false
+					id: "223BBED761CD1206"
+					item: "create:encased_fan"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2F5D0B7C61602B8A"
+					item: "create_connected:fan_blasting_catalyst"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"炮尾在浇筑完成后直接打孔就可以进行组装，使用传动杆组装炮尾，随后使用楔书门体进行最后组装。"
+				"螺式炮尾的组装原理相同。"
+				"炮尾 共有四种选择：分别是炮尾，螺式炮闩，楔式炮闩，速射楔式炮闩。"
+				"炮尾可以直接用任意活塞类推开"
+				"螺式炮尾则需要开锁后，才可以使用活塞推开"
+				"楔式炮门则可以直接在俩侧传动杆接动力进行开关"
+				"在楔式炮门的基础上按速射构件则可以组合成速射炮闩"
+			]
+			id: "17507E004E779EB3"
+			tasks: [{
+				consume_items: false
+				id: "40A15D566059CCF9"
+				item: "createbigcannons:log_cannon_end"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2EB7FE9EA2A29B12"]
+			description: [""]
+			id: "7FE34FBD17F889A3"
+			tasks: [{
+				id: "142073EC18C6AB04"
+				title: "第五步：安装"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			description: ["组装完毕后，使用扳手右键即可加载"]
+			id: "6BCA0E01D305463A"
+			tasks: [{
+				consume_items: false
+				id: "27BCA8A58EFF89CA"
+				item: "createbigcannons:cannon_carriage"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			description: [
+				"给座架电的锤子图案施加红石即可完成加载。"
+				"另一面则是开火，通入红石信号开火"
+			]
+			id: "63081C588CC4C69E"
+			tasks: [
+				{
+					consume_items: false
+					id: "7FA913918DB4578B"
+					item: "createbigcannons:cannon_mount"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "60C489AF4C1A5DDB"
+					item: "createbigcannons:fixed_cannon_mount"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "51CCE9C1B08A6F26"
+					item: "createbigcannons:cannon_mount_extension"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			description: [
+				"驱动、酸蚀和下界核心对应不同系列。用普通工作台制造一级核心；升级消耗同系前一级核心，合成炮塔时再投入功能部件。"
+				"搬迁整机使用手套，报废整机使用拆解锤。"
+			]
+			icon: "silence_s_defense_tower:driving_core_1"
+			id: "4543C3060011712F"
+			rewards: [{
+				id: "090DC82BB65C792E"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "6D5E682D28504779"
+					item: {
+						Count: 1
+						id: "silence_s_defense_tower:welding_torch"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "269685C36610B5BC"
+					item: "silence_s_defense_tower:gloves"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4482310D16432859"
+					item: "silence_s_defense_tower:driving_core_1"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "S炮塔"
+			x: -4.5d
+			y: -2.5d
+		}
+		{
+			description: [
+				"通用机械的炮塔难以被破坏，穿透力强，是很好的一线防御选择。"
+				"不过这些炮塔的AI较弱，在攻击移动速度快的敌人的时候会给指挥官带来笑容。"
+			]
+			id: "0D236E6EBC1FEAD0"
+			rewards: [{
+				id: "7338206AE338978D"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: false
+				id: "533EB7C240E0BB3E"
+				item: "mekanism_turrets:elite_laser_turret"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "MEK炮塔"
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			description: ["机械动力雷达可以扫描并自动控制机械动力火炮，虽然会造成些许卡顿，但是考虑到可以做自动机炮，也许做一个可开关的重火力系统也是可行的。"]
+			icon: {
+				Count: 1
+				id: "create_radar:guided_fuze"
+				tag: { }
+			}
+			id: "3483B1A0277D96F9"
+			rewards: [{
+				id: "76F0BB1DEED056AB"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "600D522AEEA92D47"
+					item: "create_radar:radar_bearing"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "73F2771516E12C59"
+					item: "create_radar:radar_receiver_block"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2E7A3A1CEE9141A4"
+					item: "create_radar:auto_yaw_controller"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "44B30ACB9CF87EAE"
+					item: "create_radar:auto_pitch_controller"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "机械动力雷达"
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"【联合基地资料室】这份手册可以单独领取。先按自己的物资与兴趣选择研究方向，再沿章内路线组织生产。"
+				"档案开放不代表作战许可已经批准。难度限制与设备使用条件仍需按各自条例执行。"
+			]
+			hide_text_until_complete: false
+			icon: "minecraft:book"
+			id: "5F7D3A47E281757B"
+			optional: true
+			rewards: [{
+				id: "03152D5F3DC8AB39"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "3CC2CC05F5407BD5"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "火炮与炮塔 · 接收档案"
+			x: -4.5d
+			y: -5.5d
+		}
+		{
+			description: [
+				"先用工作台做一级核心，再做第一台炮塔；按防区需要升级。核心升级台与杂货铺已撤去合成，击杀数不再是制造门槛。"
+				"驱动和下界系列最高四级，酸蚀系列最高三级。售货机普通防区可用，维修站、研究台和实验室需要专家许可。"
+			]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "silence_s_defense_tower:maintenance_station0"
+			id: "1109F5EF902AE9EA"
+			rewards: [{
+				id: "7471A6A759AA9453"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "781EEA274EDF642C"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "防线的基础"
+			x: -0.5d
+			y: 6.7d
+		}
+		{
+			description: [
+				"工作台用4 铁锭、4 红石粉和 1 铜锭制成 1 个。"
+				"持有对应分类的工程师蓝图还可以在工程师工作台成批制造。蓝图每批产出 2 个一级核心。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "silence_s_defense_tower:driving_core_1"
+			id: "4C92ED4D143906A0"
+			rewards: [{
+				id: "09D153CA32F918C2"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "209575C9E3894301"
+				item: "silence_s_defense_tower:driving_core_1"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "驱动核心（1级）"
+			x: -1.7d
+			y: 8.1d
+		}
+		{
+			description: [
+				"取 1 个同系前一级核心，加入基础电子材料和 2 钢锭，制成 1 个。电子材料见《三种工业路线的电子材料》。"
+				"持有对应分类的工程师蓝图还可以在工程师工作台成批制造。蓝图每批产出 2 个；升级每批投入 2 个前一级核心。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "silence_s_defense_tower:driving_core_2"
+			id: "789D344F361BC044"
+			rewards: [{
+				id: "0A7070CE0AEF50C2"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "49A19231BF0F2900"
+				item: "silence_s_defense_tower:driving_core_2"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "驱动核心（2级）"
+			x: -0.9d
+			y: 8.1d
+		}
+		{
+			description: [
+				"取 1 个同系前一级核心，加入高级电子材料、1 特斯拉球和 2 钢板，制成 1 个。电子材料见《三种工业路线的电子材料》。"
+				"持有对应分类的工程师蓝图还可以在工程师工作台成批制造。蓝图每批产出 2 个；升级每批投入 2 个前一级核心。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "silence_s_defense_tower:driving_core_3"
+			id: "3EDDC50D149B38BE"
+			rewards: [{
+				id: "1DCF3DE00D80575F"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "532C246B8B89D24F"
+				item: "silence_s_defense_tower:driving_core_3"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "驱动核心（3级）"
+			x: -0.1d
+			y: 8.1d
+		}
+		{
+			description: [
+				"取 1 个同系前一级核心，加入精英电子材料和 1 个卓越前线火炮核心，制成 1 个。电子材料见《三种工业路线的电子材料》。"
+				"持有对应分类的工程师蓝图还可以在工程师工作台成批制造。蓝图每批产出 2 个；升级每批投入 2 个前一级核心。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "silence_s_defense_tower:driving_core_4"
+			id: "5F6DC31E2BBED400"
+			rewards: [{
+				id: "2D34473054340BA0"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "36FDAC6F19C098CD"
+				item: "silence_s_defense_tower:driving_core_4"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "驱动核心（4级）"
+			x: 0.7d
+			y: 8.1d
+		}
+		{
+			description: [
+				"工作台用4 铜锭、4 黏液球和 1 红石粉制成 1 个。"
+				"持有对应分类的工程师蓝图还可以在工程师工作台成批制造。蓝图每批产出 2 个一级核心。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "silence_s_defense_tower:acid_core_1"
+			id: "6419CF293AA646EF"
+			rewards: [{
+				id: "062A097FC1DC8A97"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "78EEA3E0A4FACFC0"
+				item: "silence_s_defense_tower:acid_core_1"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "酸蚀核心（1级）"
+			x: -1.7d
+			y: 8.9d
+		}
+		{
+			description: [
+				"取 1 个同系前一级核心，加入基础电子材料、4 铜锭和 1 黏液球，制成 1 个。电子材料见《三种工业路线的电子材料》。"
+				"持有对应分类的工程师蓝图还可以在工程师工作台成批制造。蓝图每批产出 2 个；升级每批投入 2 个前一级核心。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "silence_s_defense_tower:acid_core_2"
+			id: "2BDC71ED0ED9283E"
+			rewards: [{
+				id: "71A7BFCE824B3841"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "751798D02A5CB05A"
+				item: "silence_s_defense_tower:acid_core_2"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "酸蚀核心（2级）"
+			x: -0.9d
+			y: 8.9d
+		}
+		{
+			description: [
+				"取 1 个同系前一级核心，加入高级电子材料、1 裂变核心和 2 铜锭，制成 1 个。电子材料见《三种工业路线的电子材料》。"
+				"持有对应分类的工程师蓝图还可以在工程师工作台成批制造。蓝图每批产出 2 个；升级每批投入 2 个前一级核心。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "silence_s_defense_tower:acid_core_3"
+			id: "58A53A8798F32D3C"
+			rewards: [{
+				id: "52D9CA59D4C96071"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "75FBA9B6E2A84875"
+				item: "silence_s_defense_tower:acid_core_3"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "酸蚀核心（3级）"
+			x: -0.1d
+			y: 8.9d
+		}
+		{
+			description: [
+				"工作台用4 金粒、4 下界疣和 1 红石粉制成 1 个。"
+				"持有对应分类的工程师蓝图还可以在工程师工作台成批制造。蓝图每批产出 2 个一级核心。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "silence_s_defense_tower:nether_core_1"
+			id: "3109FFF27CE79E8F"
+			rewards: [{
+				id: "1D6B4835CD0DFFFC"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "6865C6458AE9A635"
+				item: "silence_s_defense_tower:nether_core_1"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "下界核心（1级）"
+			x: -1.7d
+			y: 9.7d
+		}
+		{
+			description: [
+				"取 1 个同系前一级核心，加入基础电子材料、4 份下界疣酱和 1 金锭，制成 1 个。电子材料见《三种工业路线的电子材料》。"
+				"持有对应分类的工程师蓝图还可以在工程师工作台成批制造。蓝图每批产出 2 个；升级每批投入 2 个前一级核心。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "silence_s_defense_tower:nether_core_2"
+			id: "3AE512DEF0F4BCEA"
+			rewards: [{
+				id: "263614059C916F50"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "04A6BB352AF77AB4"
+				item: "silence_s_defense_tower:nether_core_2"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "下界核心（2级）"
+			x: -0.9d
+			y: 9.7d
+		}
+		{
+			description: [
+				"取 1 个同系前一级核心，加入高级电子材料、1 份纯粹黑暗和 2 金锭，制成 1 个。电子材料见《三种工业路线的电子材料》。"
+				"持有对应分类的工程师蓝图还可以在工程师工作台成批制造。蓝图每批产出 2 个；升级每批投入 2 个前一级核心。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "silence_s_defense_tower:nether_core_3"
+			id: "067C984D6504B854"
+			rewards: [{
+				id: "17039712475733F3"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "3620DDC4FCC642A5"
+				item: "silence_s_defense_tower:nether_core_3"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "下界核心（3级）"
+			x: -0.1d
+			y: 9.7d
+		}
+		{
+			description: [
+				"取 1 个同系前一级核心，加入精英电子材料、1 枚神秘宝石和 1 枚窥愿珍珠，制成 1 个。电子材料见《三种工业路线的电子材料》。"
+				"持有对应分类的工程师蓝图还可以在工程师工作台成批制造。蓝图每批产出 2 个；升级每批投入 2 个前一级核心。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "silence_s_defense_tower:nether_core_4"
+			id: "365A8EEB07B98F05"
+			rewards: [{
+				id: "5FE0CED8DA8A869D"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "203234276121F2D2"
+				item: "silence_s_defense_tower:nether_core_4"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "下界核心（4级）"
+			x: 0.7d
+			y: 9.7d
+		}
+		{
+			description: [
+				"工作台材料：驱动核心（2级）、投掷器、木桶各 1 件。另加 2 枚钢锭，并任选一组基础电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+				"将成品售货机单独放入工作台，即得炮塔售货机（安全交易终端）；已摆放的旧机也会迁移。主手持 1 件炮塔科技回收件右键换 1 枚交易币，持 4 枚交易币右键抽 1 件物资。"
+			]
+			disable_toast: true
+			icon: "silence_s_defense_tower:vending_machine_1"
+			id: "2C7949F8B57AEB17"
+			rewards: [{
+				id: "78A9DEF239A7E314"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "2480CFD9F91E7E6C"
+				item: "silence_s_defense_tower:vending_machine_1"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "售货机"
+			x: -2.0d
+			y: 10.7d
+		}
+		{
+			description: [
+				"工作台材料：驱动核心（2级）、铁砧、铁块各 1 件。另加 2 枚钢锭，并任选一组基础电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+				"该设施需专家或大师许可。拆解前先取走库存，只返对应的驱动核心。"
+			]
+			disable_toast: true
+			icon: "silence_s_defense_tower:maintenance_station0"
+			id: "754A58AC44272BBF"
+			rewards: [{
+				id: "254DBA7A24417C47"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "6508DEE73C56CE44"
+				item: "silence_s_defense_tower:maintenance_station0"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "维修站"
+			x: -1.0d
+			y: 10.7d
+		}
+		{
+			description: [
+				"工作台材料：驱动核心（3级）、书架、全息编码器各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+				"该设施需专家或大师许可。拆解前先取走库存，只返对应的驱动核心。"
+			]
+			disable_toast: true
+			icon: "silence_s_defense_tower:research_table"
+			id: "3060D8850C383C62"
+			rewards: [{
+				id: "241606EF0424AFF3"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "4FBA6B444CC726E9"
+				item: "silence_s_defense_tower:research_table"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "研究台"
+			x: 0.0d
+			y: 10.7d
+		}
+		{
+			description: [
+				"工作台材料：驱动核心（4级）、远古残骸、奥秘引擎各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+				"该设施需专家或大师许可。拆解前先取走库存，只返对应的驱动核心。"
+			]
+			disable_toast: true
+			icon: "silence_s_defense_tower:laborartory"
+			id: "2B98820F7D23A5CF"
+			rewards: [{
+				id: "74E1D734BF1D6E84"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: false
+				id: "3980FDC2ADBA3E64"
+				item: "silence_s_defense_tower:laborartory"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "实验室"
+			x: 1.0d
+			y: 10.7d
+		}
+		{
+			description: [
+				"纸配合机械动力、沉浸工业或通用机械的部件可制作防御工业券。主手右键采购，按个人普通／专家／大师难度分别抽 1／4／9 个不同插件。"
+				"采购信号会在周围各轴 24 格内引来 4～6／8～12／14～18 个真菌单位。完全找不到可用刷新位置时会提示移位并保留凭证。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:st_defense_industry_voucher"
+			id: "3C73F124BD65FA90"
+			rewards: [{
+				id: "5E25AE08490D756C"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "0D12076AF20256CF"
+				item: "kubejs:st_defense_industry_voucher"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "防御工业券 · 采购与截击"
+			x: -3.22d
+			y: 11.1d
+		}
+		{
+			dependencies: ["2C7949F8B57AEB17"]
+			description: [
+				"把可回收的闲置插件放入工作台，每个按稀有度拆成 1～4 个炮塔科技回收件。坚固零件（可合成）不能这样换币。"
+				"整机搬迁用手套。决定拆解时先卸插件、弹药并修好受损炮塔，主手持拆解锤右键目标。列入清单的整机只返 1 个同类同级核心，金属、电子件与库存不会退回。物品形态也可在工作台回收。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:st_turret_recovery_scrap"
+			id: "00C48B6B94404EF4"
+			rewards: [{
+				id: "26152C89A1F985B7"
+				type: "xp"
+				xp: 8
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "自动防御工业档案"
+			tasks: [
+				{
+					consume_items: false
+					id: "4BDA9EE530DD20A4"
+					item: "kubejs:st_turret_recovery_scrap"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "651F9C44EDDAF5A5"
+					item: "silence_s_defense_tower:vending_machine_1"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "炮塔科技回收件与整机拆解"
+			x: -3.22d
+			y: 9.9d
+		}
+		{
+			description: [
+				"把 4 枚交易币和 5 个青钕合金锭或赤钕合金锭合成 S炮塔科技回收箱。五个钕锭位置允许两色混放。"
+				"主手右键开箱得一件：攻击力、攻速、生命值或治疗的小型科技，或大型烟花（1级）、易爆物（1级）。箱内没有射程科技。"
+			]
+			hide_dependency_lines: false
+			icon: "kubejs:st_technology_recovery_crate"
+			id: "033ADE8871CA0FCB"
+			rewards: [{
+				id: "6856193246A8FBA5"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "21FABEC59EF50540"
+				item: "kubejs:st_technology_recovery_crate"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "S炮塔科技回收箱"
+			x: 1.3d
+			y: 12.02d
+		}
+		{
+			description: [
+				"使用 S炮塔核心、结构件与对应工业材料生产自动炮塔。相同炮塔如果存在多套工业配方，只在一个任务中归档。"
+				"【轻型阵地工单】整机保留 1 个对应核心与两种功能部件；一阶附加金属为 1 铁锭，二阶为 1 钢锭加 1 份基础电子材料。工单中的整块铁、铜已改用单锭，二阶路线辅件已撤下。具体功能部件见当前配方。"
+			]
+			hide_dependency_lines: false
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:cannon_level1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "646C8920F2D5F828"
+			rewards: [{
+				id: "3F015A6739CB9259"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "2A18FD2612A0FCBC"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:cannon_level1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "让机器接管夜班"
+			x: -0.5d
+			y: 12.9d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: ["工作台材料：驱动核心（1级）、铁块、任意原木各 1 件。另加 2 枚铁锭。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:cannon_level1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "67BAA373C42308F5"
+			rewards: [{
+				id: "30A95E8B609F81F3"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4BBB8894674AB70E"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:cannon_level1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "加农炮（1级）"
+			x: -1.3d
+			y: 16.1d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: ["工作台材料：驱动核心（1级）、弩、木桶各 1 件。另加 2 枚铁锭。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:crossbow_turret_level1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "17B85063F05B14E8"
+			rewards: [{
+				id: "57DFD32D002BDBB4"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "6618B08318EF8DD2"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:crossbow_turret_level1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "箭塔 (1级) "
+			x: -0.5d
+			y: 16.1d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: ["工作台材料：驱动核心（1级）、弩、石砖各 1 件。另加 2 枚铁锭。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:dart_launcher_level1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "659A2825620B497C"
+			rewards: [{
+				id: "1FCEBAA6672D999C"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "386381F9086C9395"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:dart_launcher_level1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "飞镖发射器（1级）"
+			x: 2.7d
+			y: 16.1d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: ["工作台材料：酸蚀核心（1级）、铜块、石砖各 1 件。另加 2 枚铁锭。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:acid_eater_level1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "149F117E7761D113"
+			rewards: [{
+				id: "6285EAA94942CEAC"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "5D97A4267AF5A550"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:acid_eater_level1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "酸蚀炮台（1级）"
+			x: -2.0d
+			y: 14.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: ["工作台材料：酸蚀核心（1级）、弩、玻璃罐各 1 件。另加 2 枚铁锭。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:acid_crossbow_turret_level1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2691777965548CCF"
+			rewards: [{
+				id: "198A6ED47A2C15A0"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "05FEE5D15EC44023"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:acid_crossbow_turret_level1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "酸蚀箭塔 (1级) "
+			x: -4.5d
+			y: 16.1d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: ["工作台材料：下界核心（1级）、玻璃罐、烈焰棒各 1 件。另加 2 枚铁锭。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:hellraiser_level_1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4D7ADAC95781019E"
+			rewards: [{
+				id: "22C87587D8159A10"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "30C236790B43A85D"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:hellraiser_level_1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "地狱塔（1级）"
+			x: 1.0d
+			y: 14.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（2级）、铁块、活塞各 1 件。另加 2 枚钢锭，并任选一组基础电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:cannon_level2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6AF98786FEA4BA38"
+			rewards: [{
+				id: "47517810A72AF9D4"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0080ED098278F57D"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:cannon_level2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "加农炮（2级）"
+			x: -1.3d
+			y: 16.9d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（2级）、弩、木桶各 1 件。另加 2 枚钢锭，并任选一组基础电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:crossbow_turret_leavl2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6A9EB2C8FE72DE83"
+			rewards: [{
+				id: "4A8606DED4549CD5"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "54BD91E9DC3ECE31"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:crossbow_turret_leavl2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "箭塔 (2级) "
+			x: -0.5d
+			y: 16.9d
+		}
+		{
+			dependencies: [
+				"6A9EB2C8FE72DE83"
+				"3EDDC50D149B38BE"
+			]
+			description: [
+				"工作台材料：驱动核心（3级）、箭塔 (2级) 、弩各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:crossbow_turret_leavl3_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7A93416DB408ABFF"
+			rewards: [{
+				id: "7FCBFD954D343D80"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "3EFB2D2AAF9188B2"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:crossbow_turret_leavl3_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "箭塔 (3级) "
+			x: -0.5d
+			y: 17.7d
+		}
+		{
+			dependencies: [
+				"7A93416DB408ABFF"
+				"5F6DC31E2BBED400"
+			]
+			description: [
+				"工作台材料：驱动核心（4级）、箭塔 (3级) 、弩各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:crossbow_turret_leavl4_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "796F42C46B19FACF"
+			rewards: [{
+				id: "5B08EEDEB1D37358"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "157920B7CED04224"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:crossbow_turret_leavl4_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "箭塔 (4级) "
+			x: -0.5d
+			y: 18.5d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（2级）、蓝冰、铁块各 1 件。另加 2 枚钢锭，并任选一组基础电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:ice_cannon_level1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1EADA93A96115D30"
+			rewards: [{
+				id: "4E0C18A0BC193B88"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4AB08CE6D3D2BE50"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:ice_cannon_level1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "冰雪加农炮（1级）"
+			x: -1.3d
+			y: 19.3d
+		}
+		{
+			dependencies: [
+				"1EADA93A96115D30"
+				"3EDDC50D149B38BE"
+			]
+			description: [
+				"工作台材料：驱动核心（3级）、冰雪加农炮（1级）、蓝冰各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:ice_cannon_level2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "016405BDC505243E"
+			rewards: [{
+				id: "626579AAF1E93898"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "68D9717E9232546F"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:ice_cannon_level2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "冰雪加农炮（2级）"
+			x: -1.3d
+			y: 20.1d
+		}
+		{
+			dependencies: [
+				"016405BDC505243E"
+				"5F6DC31E2BBED400"
+			]
+			description: [
+				"工作台材料：驱动核心（4级）、冰雪加农炮（2级）、蓝冰各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:ice_cannon_level3_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7FA6EC6307DC3B99"
+			rewards: [{
+				id: "459DD0C0C65C33A0"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1356B28B90E84F4A"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:ice_cannon_level3_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "冰雪加农炮（3级）"
+			x: -1.3d
+			y: 20.9d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（2级）、红石灯、荧石各 1 件。另加 2 枚钢锭，并任选一组基础电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:healing_pylon_level1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6D6D339736F2BCCC"
+			rewards: [{
+				id: "21275CE29BEAEE25"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4DC7D5BD51F10B5C"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:healing_pylon_level1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "治疗光塔（1级）"
+			x: -2.1d
+			y: 16.1d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：酸蚀核心（2级）、弩、玻璃罐各 1 件。另加 2 枚钢锭，并任选一组基础电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:dart_launcher_level2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "39DA6F37A9ED3F2C"
+			rewards: [{
+				id: "7B12F55B9C08D39F"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4D2E7168069AC842"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:dart_launcher_level2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "飞镖发射器（2级）"
+			x: 2.7d
+			y: 16.9d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：酸蚀核心（2级）、铜块、石砖各 1 件。另加 2 枚钢锭，并任选一组基础电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:acid_eater_level2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6CE118C66BB33C91"
+			rewards: [{
+				id: "310D9D86E8D0C085"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "42F2B6C9DA37C350"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:acid_eater_level2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "酸蚀炮台（2级）"
+			x: -3.0d
+			y: 14.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：酸蚀核心（2级）、弩、玻璃罐各 1 件。另加 2 枚钢锭，并任选一组基础电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:acid_crossbow_turret_level2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "44464F32EE0FB8A7"
+			rewards: [{
+				id: "420E0103312A584F"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "5D8C3F6C706FCE1D"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:acid_crossbow_turret_level2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "酸蚀箭塔 (2级) "
+			x: -4.5d
+			y: 16.9d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：酸蚀核心（2级）、铜块、玻璃罐各 1 件。另加 2 枚钢锭，并任选一组基础电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:acid_mortar_level1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "258AC0F3D4651A05"
+			rewards: [{
+				id: "4EC348605DA3E5B1"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "762BB60BDC099C45"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:acid_mortar_level1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "酸蚀迫击炮（1级）"
+			x: -3.0d
+			y: 13.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：下界核心（2级）、玻璃罐、烈焰棒各 1 件。另加 2 枚钢锭，并任选一组基础电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:hellraiser_level_2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7666B18000595AD8"
+			rewards: [{
+				id: "3EE60CCEFA36DE4C"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "5C89FAD2537C16C8"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:hellraiser_level_2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "地狱塔（2级）"
+			x: 2.0d
+			y: 14.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：下界核心（2级）、红石灯、荧石各 1 件。另加 2 枚钢锭，并任选一组基础电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:healing_pylon_level2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7436F90D82E01F0E"
+			rewards: [{
+				id: "612F394C562BDF68"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "64D011A0744BCCDD"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:healing_pylon_level2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "治疗光塔（2级）"
+			x: -2.1d
+			y: 16.9d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（3级）、铁块、高炉各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:cannon_level3_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "235D9419375EA83E"
+			rewards: [{
+				id: "45EF6DEA73D5B9D6"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0073A89AA71D108B"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:cannon_level3_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "加农炮(3级)"
+			x: -1.3d
+			y: 17.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（3级）、弩、铁块各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:heavy_crossbow_turret_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3403889AF3E2FD2A"
+			rewards: [{
+				id: "120C9FBFA91100F1"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0360E6D0081BFEBC"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:heavy_crossbow_turret_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "重弩"
+			x: 2.7d
+			y: 17.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（3级）、弩、铁块各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:giant_dart_launcher_level1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "25D75217407D6C18"
+			rewards: [{
+				id: "400741415A587389"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "32296460417F31FF"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:giant_dart_launcher_level1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "巨型飞镖发射器（1级）"
+			x: 1.9d
+			y: 16.1d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（3级）、弩、羽毛各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:hurricane_crossbow_turret_level1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2D87A0525A4ADFEF"
+			rewards: [{
+				id: "4479924861D009DA"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0E9AA2C06698FEF5"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:hurricane_crossbow_turret_level1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "风之弩 (1级)"
+			x: 0.3d
+			y: 17.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（3级）、特斯拉球、铜块各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:rapid_electro_turret_level1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "207FE90F91B153D1"
+			rewards: [{
+				id: "15DA8AFC020A7329"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "390FDF42D5D1ABE9"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:rapid_electro_turret_level1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "闪击炮（1级）"
+			x: 1.5d
+			y: 13.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（3级）、轻型武装模块、铁块各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:sentry_gun_level1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "28253ACB52C615CE"
+			rewards: [{
+				id: "54FD2C3176715903"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0DBE968B29FBED6D"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:sentry_gun_level1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "哨戒炮（1级） "
+			x: 0.3d
+			y: 16.1d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（3级）、铜块、黄色染色玻璃板各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:submarine_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "076FCB7A0A7D2E48"
+			rewards: [{
+				id: "20DC6AE9E763EAD4"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "537F0970D73B1946"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:submarine_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "潜艇"
+			x: -3.7d
+			y: 16.1d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（3级）、蛋糕、蜜脾块各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:candy_turret_level1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "55941FF173C31030"
+			rewards: [{
+				id: "5842A2D4BFFC8DB9"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1E8EECA4B2EA7E91"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:candy_turret_level1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "糖果炮（1级）"
+			x: 1.1d
+			y: 16.1d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（3级）、特斯拉电塔底座、特斯拉球各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "silence_s_defense_tower:tesla_electric_tower"
+			id: "30FFBD16CA0F3BA9"
+			rewards: [{
+				id: "494DF0C4EB76B4C3"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "59313845F0DF4247"
+				item: "silence_s_defense_tower:tesla_electric_tower"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "特斯拉电塔"
+			x: -2.9d
+			y: 18.5d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：酸蚀核心（3级）、铜块、辐射石各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:acid_eater_level3_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "18914A1AF83D9725"
+			rewards: [{
+				id: "1AD75421B3B8AE5A"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "74C0D420B4C58A88"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:acid_eater_level3_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "酸蚀炮台（3级）"
+			x: -4.0d
+			y: 14.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：酸蚀核心（3级）、迫击炮管、铜块各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:acid_mortar_level2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "599F5E49F0425545"
+			rewards: [{
+				id: "56BCB68368F30D72"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "08E73F8F8687EB94"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:acid_mortar_level2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "酸蚀迫击炮（2级）"
+			x: -4.0d
+			y: 13.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：酸蚀核心（3级）、炼药锅、毒化烂泥各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:acid_robot_factory_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "54FB95FAE203C576"
+			rewards: [{
+				id: "1ABD6A969F15B279"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "068CE672B9C5F933"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:acid_robot_factory_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "酸液机器人工厂"
+			x: -2.9d
+			y: 16.9d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：下界核心（3级）、玻璃罐、纯粹黑暗各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:hellraiser_level_3_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4495B2C101DE15E9"
+			rewards: [{
+				id: "0E6DA8F124349EE4"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "72BD6A15CECB1C3F"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:hellraiser_level_3_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "地狱塔（3级）"
+			x: 3.0d
+			y: 14.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：下界核心（3级）、高能炸药、黏液球各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:sticky_bomb_battery_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3ADDD2B114054FA2"
+			rewards: [{
+				id: "3EB38B3BB42151C3"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "035C544AE62F6F27"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:sticky_bomb_battery_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "粘性炸弹炮台"
+			x: -2.0d
+			y: 13.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：下界核心（3级）、骨块、聚合板各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:tyrant_cannon_level1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4929ECD065B9AFE2"
+			rewards: [{
+				id: "55D50D25F6AD256F"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4909714156D11592"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:tyrant_cannon_level1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "暴君加农炮（1级）"
+			x: 1.9d
+			y: 17.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：下界核心（3级）、弩、灵魂土各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:soul_crossbow_turret_1_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6233A2BE859C7C77"
+			rewards: [{
+				id: "1E6DDB642AA8374C"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "720B3D38D8DE982B"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:soul_crossbow_turret_1_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "噬魂弩 (1级) "
+			x: 1.1d
+			y: 17.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：下界核心（3级）、荧石、远古残骸各 1 件。另加 3 块钢板，并任选一组高级电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:healing_pylon_level3_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "03F3425402CCD4E9"
+			rewards: [{
+				id: "36961F3B4BA8F8E9"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "355E17A3C0E78D60"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:healing_pylon_level3_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "治疗光塔（3级）"
+			x: -2.1d
+			y: 17.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（4级）、铁块、高炉各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:cannon_level4_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "38EAFBC7FBFC5FD5"
+			rewards: [{
+				id: "5D90D2F65A2400CD"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1B7F059EC8EBC491"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:cannon_level4_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "加农炮(4级)"
+			x: -1.3d
+			y: 18.5d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（4级）、特斯拉球、避雷针各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:ball_lightning_gennerator_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1EA12DB3E0A355C4"
+			rewards: [{
+				id: "10875A53DC3EB4AB"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "433B607A8000C25E"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:ball_lightning_gennerator_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "球状闪电发生器"
+			x: -3.7d
+			y: 16.9d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（4级）、特斯拉球、铜块各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:plasma_turret_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1E1C64B5EB8CE095"
+			rewards: [{
+				id: "5ACD7537824C0BE0"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "6AA24008D790AD85"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:plasma_turret_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "等离子炮"
+			x: 4.5d
+			y: 13.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（4级）、火炮核心、铜块各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:plasma_rail_turret_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "08E61781D3B3F950"
+			rewards: [{
+				id: "786643E188A81BA1"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "697E09BFB981167D"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:plasma_rail_turret_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "等离子轨道炮"
+			x: 3.5d
+			y: 13.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（4级）、黑曜石、纯粹黑暗各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:black_hole_generator_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0E8F9F400936B7A6"
+			rewards: [{
+				id: "6842D9051B0EFBF7"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "6A213719D4DA4C1D"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:black_hole_generator_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "黑洞发生器"
+			x: -3.7d
+			y: 18.5d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（4级）、高能炸药、烟花火箭各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:firework_launcher_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4730D2321A991170"
+			rewards: [{
+				id: "6FD832BE07359E62"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4DF287B48F1965DE"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:firework_launcher_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "烟花发射器"
+			x: 2.7d
+			y: 18.5d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（4级）、巨型飞镖发射器（1级）、弩各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:giant_dart_launcher_level2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3012C1FB0EB48BA4"
+			rewards: [{
+				id: "644FD3D6A59F4BC4"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "088429A995902FB6"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:giant_dart_launcher_level2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "巨型飞镖发射器（2级）"
+			x: 1.9d
+			y: 16.9d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（4级）、糖果炮（1级）、蜜脾块各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:candy_turret_level2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "198A0A9CC2938D9F"
+			rewards: [{
+				id: "0346C737E428743B"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "027E3F8A03A7AED4"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:candy_turret_level2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "糖果炮（2级）"
+			x: 1.1d
+			y: 16.9d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（4级）、制箭台、铁块各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:bow_robot_factory_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1AE43CFA7D59A9CD"
+			rewards: [{
+				id: "1EF7431023A47F63"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "29D7E4CDA49A7B87"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:bow_robot_factory_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "弓箭机器人工厂"
+			x: -2.9d
+			y: 16.1d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（4级）、高炉、高能炸药各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "silence_s_defense_tower:bomb_robot_factory"
+			id: "3E7A3D0DD25A5459"
+			rewards: [{
+				id: "6BE5194133397F82"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "5E9A84E400B37D18"
+				item: "silence_s_defense_tower:bomb_robot_factory"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "炸弹机器人工厂"
+			x: -2.9d
+			y: 17.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（4级）、风之弩 (1级)、幻翼膜各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:hurricane_crossbow_turret_level2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "76C44B2453614BD7"
+			rewards: [{
+				id: "3F9C856E3C3A0B80"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4F3008F6EE7B8B54"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:hurricane_crossbow_turret_level2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "风之弩 (2级)"
+			x: 0.3d
+			y: 18.5d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（4级）、闪击炮（1级）、特斯拉球各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:rapid_electro_turret_level2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "358861ACE44CAAD9"
+			rewards: [{
+				id: "33E0C711314BA1A1"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "4BEF782697915AE9"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:rapid_electro_turret_level2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "闪击炮（2级）"
+			x: 2.5d
+			y: 13.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：驱动核心（4级）、哨戒炮（1级） 、中型武装模块各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:sentry_gun_level2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "50D5F6C6F7453C54"
+			rewards: [{
+				id: "4321D61686A0D8FA"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "3D6B313187847765"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:sentry_gun_level2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "哨戒炮（2级） "
+			x: 0.3d
+			y: 16.9d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：下界核心（4级）、地狱塔（3级）、纯粹黑暗各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:hellraiser_level_4_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3578869BEA0C960D"
+			rewards: [{
+				id: "0C9754F9E6E8E3D8"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "578E58E524E6EFA8"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:hellraiser_level_4_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "地狱塔（4级）"
+			x: 4.0d
+			y: 14.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：下界核心（4级）、紫水晶块、青钕合金锭各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:amethyst_cannon_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7401A21997DD5C2A"
+			rewards: [{
+				id: "5214C3A8255BB567"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "7AE1594D53D8EA5D"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:amethyst_cannon_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "紫水晶加农炮"
+			x: -3.7d
+			y: 17.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：下界核心（4级）、暴君加农炮（1级）、聚合板各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:tyrant_cannon_level2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "43A9EE25E556E286"
+			rewards: [{
+				id: "5C9111BDE74DB671"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "2705D23D703645F8"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:tyrant_cannon_level2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "暴君加农炮（2级）"
+			x: 1.9d
+			y: 18.5d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：下界核心（4级）、噬魂弩 (1级) 、神秘宝石各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:soul_crossbow_turret_2_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3FF9D7FEFAB6310F"
+			rewards: [{
+				id: "79C575F47403B14E"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "75FE263C1580264B"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:soul_crossbow_turret_2_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "噬魂弩 (2级) "
+			x: 1.1d
+			y: 18.5d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：下界核心（4级）、蓝冰、纯粹黑暗各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:cloud_cannon_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6B4CC6BF7F4EC087"
+			rewards: [{
+				id: "1F4A6ED5DE34E8E1"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			subtitle: "自动防御工业档案"
+			tasks: [{
+				consume_items: false
+				id: "125B9B8310C1DD39"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:cloud_cannon_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "浮云炮"
+			x: 5.0d
+			y: 14.7d
+		}
+		{
+			dependencies: ["646C8920F2D5F828"]
+			description: [
+				"工作台材料：下界核心（4级）、治疗光塔（3级）、下界之星各 1 件。另加 2 块钢板，并任选一组精英电子材料。"
+				"可用沉浸工业、通用机械或机械动力路线，材料组合见《三种工业路线的电子材料》。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "silence_s_defense_tower:healing_pylon_level4_p"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6364FB0DF798DA92"
+			rewards: [{
+				id: "466C8CD55B900C09"
+				table_id: 7643116546314731528L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "1604FED7911DE52C"
+				item: {
+					Count: 1
+					id: "silence_s_defense_tower:healing_pylon_level4_p"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "治疗光塔（4级）"
+			x: -2.1d
+			y: 18.5d
+		}
+		{
+			description: [
+				"【防线后勤】把炮台与个人／队伍频道绑定，再让终端从频道提取物资。只收取归属可确认的击杀，不能把普通怪物经验一并存进仓库。"
+				"频道物品只存在运行内存中，退出世界或服务器重启会清空。不要把频道当作永久仓库。"
+			]
+			hide_text_until_complete: false
+			icon: "ud_drop_collector:channel_card"
+			id: "76B2B117B10AE6E6"
+			optional: true
+			rewards: [{
+				id: "6AB01E211DE89C1C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "03FEA1917A0A312A"
+				item: "ud_drop_collector:channel_card"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "清道夫频道"
+			x: 9.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["76B2B117B10AE6E6"]
+			description: [
+				"【清道夫接口】保留合格样本供后续物流提取。容量、过滤和掉落归属会影响实际能留下哪些物资。"
+				"终端需要外部物流真实抽取。容量溢出的普通掉落会销毁，孢子污染不进入频道。"
+			]
+			hide_text_until_complete: false
+			icon: "ud_drop_collector:collector"
+			id: "61E970799E706FF4"
+			optional: true
+			rewards: [{
+				id: "50557F81D5C43B74"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "19180B9EC55274F1"
+				item: "ud_drop_collector:collector"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "样本回收终端"
+			x: 12.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["76B2B117B10AE6E6"]
+			description: [
+				"【清道夫接口】通过被动提取处理可回收物资并输出生物质，按八件兑换一份；不是每秒自动喷出产物的发电机。"
+				"终端需要外部物流真实抽取。容量溢出的普通掉落会销毁，孢子污染不进入频道。"
+			]
+			hide_text_until_complete: false
+			icon: "ud_drop_collector:biomass_collector"
+			id: "773419EF227397DD"
+			optional: true
+			rewards: [{
+				id: "22AB770EDE47101D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "05985A4C6E2783CE"
+				item: "ud_drop_collector:biomass_collector"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "生物质回收终端"
+			x: 15.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["76B2B117B10AE6E6"]
+			description: [
+				"【清道夫接口】提取转换产物为经验碎粒，按八件兑换一份；这不代表保留怪物原本掉落的经验。"
+				"终端需要外部物流真实抽取。容量溢出的普通掉落会销毁，孢子污染不进入频道。"
+			]
+			hide_text_until_complete: false
+			icon: "ud_drop_collector:data_collector"
+			id: "6585C41D278139AB"
+			optional: true
+			rewards: [{
+				id: "37FA59F3A336F97D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "54529AAF6F543948"
+				item: "ud_drop_collector:data_collector"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "数据回收终端"
+			x: 18.5d
+			y: 6.5d
+		}
+		{
+			description: [
+				"【频道操作卡】个人频道初始 32 类，每枚扩容芯片增加八类，上限 128 类；队伍频道取在线队员相关容量规则，不直接吃扩容。"
+				"格式化芯片可切换个人／队伍操作。只在理解用途后操作，超额物资与不安全物品不会由频道兜底保存。"
+			]
+			hide_text_until_complete: false
+			icon: "ud_drop_collector:capacity_chip"
+			id: "6B6D9ECE4B43C072"
+			optional: true
+			rewards: [{
+				id: "36B158889821C4D5"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "6F943943AEC14A4A"
+				item: "ud_drop_collector:capacity_chip"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "扩容、格式化与溢出"
+			x: 9.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["20617D2E8D873AF3"]
+			description: [
+				"核心升级台、杂货铺两个方块都已移除合成配方。计数器、超级计数器两件物品也已移除合成配方。无需制作或提交它们。"
+				"旧升级台的击杀要求设为 999。现行路线在工作台或工程师工作台升级核心；想取得插件可用防御工业券，闲置插件可换交易币。"
+				"炮塔击杀奖励已关闭。被改装的烟花发射器、被改装的哨戒炮和被改装的紫水晶加农炮已关闭自然生成。要找攻击、攻速、生命或治疗科技，制作 S炮塔科技回收箱。"
+			]
+			icon: "silence_s_defense_tower:core_upgrade_table"
+			id: "2D1AA30A4443D206"
+			shape: "square"
+			tasks: [{
+				id: "1600D3F686DF65AC"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "停用清单 · 核心升级台、杂货铺与计数器"
+			x: 5.8d
+			y: -8.3d
+		}
+		{
+			dependencies: ["20617D2E8D873AF3"]
+			description: [
+				"将原售货机单独合成安全交易终端再放置；空手右键可查看交易提示。普通防区即可使用。"
+				"主手持 1 件炮塔科技回收件，右键换 1 枚交易币。主手有至少 4 枚交易币时，一次消耗 4 枚抽取物资。奖池有物理、电气、酸蚀插件，也有不祥药水与生物干扰装置。"
+				"生物干扰装置可从终端抽取。交易币与联合基地代币分别使用，管道不能向终端投料。"
+			]
+			icon: "kubejs:st_secure_vending_machine"
+			id: "33F1399733291935"
+			shape: "square"
+			tasks: [{
+				id: "485BCC84F96B2E22"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "炮塔售货机（安全交易终端）"
+			x: 8.2d
+			y: -8.3d
+		}
+		{
+			dependencies: ["20617D2E8D873AF3"]
+			description: [
+				"基础组任选一组：电子管＋安山合金，电子元件＋铁机械零件，或基础控制电路＋灌注合金。"
+				"高级组任选一种，两件一组：精密构件、高级电子元件、高级控制电路。"
+				"精英组任选一组：2 精密构件＋电容，2 高级电子元件＋钢机械零件，或 2 精英控制电路＋强化合金。工程师蓝图另有批量工单。"
+			]
+			icon: "create:electron_tube"
+			id: "02615B7FA8C52C6B"
+			shape: "square"
+			tasks: [{
+				id: "7EDFC39CB63CF2E5"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "三种工业路线的电子材料"
+			x: 10.6d
+			y: -8.3d
+		}
+		{
+			description: [
+				"转化只允许 CBC 炮弹进入 SBW 弹药体系，不提供反向配方。两张图纸都在工程师工作台使用。"
+				"大口径图纸来自重武器蓝图袋。小口径图纸来自单兵武器袋或重武器袋。"
+				"机械动力和MEK也有对应的转化配方。"
+			]
+			icon: "immersiveengineering:blueprint"
+			id: "6C42D8B70A91EF35"
+			shape: "square"
+			tasks: [{
+				id: "3672CFB469308EAA"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "通用弹药转化 · CBC → SBW"
+			x: -3.0d
+			y: -5.5d
+		}
+	]
+	title: "火炮与炮塔"
+}

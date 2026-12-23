@@ -1,0 +1,13 @@
+{
+	id: "50E2C2A8477AC97D"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ count: 8, item: "minecraft:stone_bricks" }
+		{ count: 6, item: "minecraft:glass" }
+		{ count: 8, item: "minecraft:spruce_planks" }
+		{ item: "minecraft:lantern" }
+		{ count: 4, item: "minecraft:ladder" }
+	]
+	title: "营建物资"
+}

@@ -1,0 +1,13 @@
+{
+	id: "6A11CE010000000B"
+	loot_size: 1
+	order_index: 26
+	rewards: [
+		{ count: 8, item: "minecraft:torch" }
+		{ count: 5, item: "minecraft:ladder" }
+		{ count: 2, item: "minecraft:glass_bottle" }
+		{ count: 4, item: "minecraft:paper" }
+		{ count: 6, item: "minecraft:iron_nugget" }
+	]
+	title: "异常矿床采样物资"
+}

@@ -1,0 +1,15 @@
+{
+  "//": "KubeJS 注册的所有方块都加入 Create 扳手回收标签；新增方块后请重跑 docs/generate_kubejs_block_tag.js 或手工在此加一行（All KubeJS blocks are wrench-pickup-able; after adding a new block, re-run docs/generate_kubejs_block_tag.js or add a line here).",
+  "values": [
+    "kubejs:area_denial_device",
+    "kubejs:area_spore_absorber",
+    "kubejs:coalition_base_token_block",
+    "kubejs:corrosion_resistant_electrostatic_filter_bed_azure",
+    "kubejs:corrosion_resistant_electrostatic_filter_bed_scarlet",
+    "kubejs:electrostatic_filter_bed_azure",
+    "kubejs:electrostatic_filter_bed_scarlet",
+    "kubejs:industrial_purification_tower",
+    "kubejs:non_combatant_barrier",
+    "kubejs:spore_purifier"
+  ]
+}

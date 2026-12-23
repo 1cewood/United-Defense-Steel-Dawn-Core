@@ -1,0 +1,11 @@
+{
+	id: "627D2952DCF3F49C"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{ count: 4, item: "minecraft:redstone" }
+		{ count: 4, item: "minecraft:gold_nugget" }
+		{ count: 8, item: "minecraft:iron_nugget" }
+	]
+	title: "电路车间耗材"
+}

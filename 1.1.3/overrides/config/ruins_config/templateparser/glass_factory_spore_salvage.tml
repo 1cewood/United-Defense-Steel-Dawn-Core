@@ -1,0 +1,256 @@
+
+# Created by Ruins mod Ingame Parser
+# authoring Player: nick_1cewood
+
+# TEMPLATE PARAMETER SETTINGS:
+#
+# criterion expression specifying mod ids required to load template
+# may include plus (AND), minus (AND NOT), comma (OR), and parentheses
+# all required mods listed must be present; no prohibited mods can be
+requiredMods=
+#
+# likelihood this template will be chosen relative to all others
+# e.g., a weight=6 template is chosen 3X as often as one with weight=2
+weight=5.346
+#
+# list of dimensions in which this template may spawn, even if generic
+# one or more dimension names, separated by commas (blank = all)
+dimensionsToSpawnIn=udsd_sporefield
+#
+# list of other biomes in which this template may spawn
+# biome corresponding to directory is always assumed, listed or not
+# generic templates should leave this list empty
+biomesToSpawnIn=
+#
+# criterion expression specifying types of biome where template spawns
+# this is in addition to those explicitly listed as biomesToSpawnIn
+# generic templates should leave this list empty
+biomeTypesToSpawnIn=
+#
+# list of biomes in which this template may not spawn
+# takes precedence over biomeTypesToSpawnIn, but NOT biomesToSpawnIn
+# should be empty if biomeTypesToSpawnIn is empty
+biomesToNotSpawnIn=deep_frozen_ocean,deep_ocean,ocean,warm_ocean,lukewarm_ocean,deep_lukewarm_ocean,cold_ocean,deep_cold_ocean,frozen_ocean,alexscaves:abyssal_chasm
+#
+# depth template is pushed down into the surface when built
+# offset is min/max range of random additional bury depth
+embed_into_distance=1
+random_height_offset=0,0
+#
+# whitelist/blacklist of block states on which template may be built
+# specify one, not both; leave the other empty (both empty = allow all)
+# CAUTION: THE DEFAULTS ONLY APPLY TO NON-FLOWING LAVA AND WATER VARIANTS)
+acceptable_target_blocks=
+unacceptable_target_blocks={Name:"minecraft:water",Properties:{level:"0"}},{Name:"minecraft:lava",Properties:{level:"0"}}
+#
+# size of template (#layers, #rows per layer, #blocks per row)
+dimensions=8,9,7
+#
+# max number of missing blocks allowed in surface beneath template
+allowable_overhang=9999
+#
+# depth/height limit affected by terrain leveling
+# also maximum bumpiness tolerated in surface beneath template
+max_leveling=32
+#
+# padding applied to all sides of template horizontal footprint
+# expands area affected by terrain leveling (-1 = no leveling)
+leveling_buffer=-1
+#
+# do not rotate template randomly when built (1 = no rotation)
+preventRotation=0
+#
+# treat water/lava blocks as air and protect them from rule0 (1 = yes)
+preserve_water=0
+preserve_lava=0
+#
+# minimum distance this template must have from instances of itself
+uniqueMinDistance=256
+#
+# min/max distances this template can be from world spawn (0 = no limit)
+# only applies to overworld--i.e., dimension 0
+spawnMinDistance=64
+spawnMaxDistance=0
+#
+# other template built nearby whenever this one is
+# syntax: <name>;<relativeX>;<maxYdifference>;<relativeZ>[;<chance>]
+# may be used more than once to specify multiple neighbors
+adjoining_template=
+
+rule1={Name:"minecraft:smooth_stone"}
+rule2={Name:"spore:biomass_block"}
+rule3={Name:"minecraft:spawner",Ruins:{entity:{Limit:0,Delay:117s,MaxNearbyEntities:5s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:32s,SpawnCount:5s,SpawnData:{entity:{id:"spore:inf_pillager"}},SpawnPotentials:[],SpawnRange:4s}}}
+rule4={Name:"spore:overgrown_spawner",Ruins:{entity:{time:492}}}
+rule5={Name:"spore:sicken_biomass_block"}
+rule6={Name:"spore:overgrown_spawner",Ruins:{entity:{time:397}}}
+rule7={Name:"spore:biomass_bulb",Properties:{waterlogged:"false"}}
+rule8={Name:"alexscaves:hazmat_block",Properties:{axis:"y"}}
+rule9={Name:"minecraft:cauldron"}
+rule10={Name:"minecraft:smooth_stone_slab",Properties:{type:"bottom",waterlogged:"false"}}
+rule11={Name:"create:gearbox",Properties:{axis:"x"},Ruins:{entity:{Speed:0.0f}}}
+rule12={Name:"create:belt",Properties:{casing:"true",facing:"west",part:"end",slope:"horizontal",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2050,Y:85,Z:2581},Covered:0b,Index:2,IsController:0b,Length:3,Speed:0.0f}}}
+rule13={Name:"spore:bloomfung2",Properties:{hanging:"false",persistent:"true",waterlogged:"false"}}
+rule14={Name:"create:item_vault",Properties:{axis:"z",large:"false"},Ruins:{entity:{Inventory:{Items:[],Size:20},LastKnownPos:{X:-2051,Y:85,Z:2578},Length:1,Size:2,StorageType:"CombinedInv"}}}
+rule15={Name:"create:belt",Properties:{casing:"true",facing:"west",part:"middle",slope:"horizontal",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2050,Y:85,Z:2581},Covered:0b,Index:1,IsController:0b,Length:3,Speed:0.0f}}}
+rule16={Name:"create:item_vault",Properties:{axis:"z",large:"false"},Ruins:{entity:{Controller:{X:-2051,Y:85,Z:2578},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2050,Y:85,Z:2578},StorageType:"CombinedInv"}}}
+rule17={Name:"create:brass_funnel",Properties:{extracting:"false",facing:"south",powered:"false",waterlogged:"false"},Ruins:{entity:{Filter:{Count:1b,id:"create:filter",tag:{Blacklist:1b,Items:{Items:[{Count:1b,Slot:0,id:"minecraft:sand"}],Size:18},RespectNBT:0b}},FilterAmount:64,TransferCooldown:0,UpTo:1b}}}
+rule18={Name:"create:belt",Properties:{casing:"true",facing:"west",part:"start",slope:"horizontal",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2050,Y:85,Z:2581},Covered:0b,Index:0,Inventory:{Items:[],PositiveOrder:0b},IsController:1b,Length:3,Speed:0.0f}}}
+rule19={Name:"create:item_drain",Ruins:{entity:{ProcessingTicks:0,Tanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}]}}}
+rule20={Name:"create:encased_fan",Properties:{facing:"west"},Ruins:{entity:{Speed:0.0f}}}
+rule21={Name:"create:item_vault",Properties:{axis:"x",large:"false"},Ruins:{entity:{Inventory:{Items:[],Size:20},LastKnownPos:{X:-2049,Y:85,Z:2581},Length:2,Size:2,StorageType:"CombinedInv"}}}
+rule22={Name:"create:item_vault",Properties:{axis:"x",large:"false"},Ruins:{entity:{Controller:{X:-2049,Y:85,Z:2581},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2049,Y:85,Z:2582},StorageType:"CombinedInv"}}}
+rule23={Name:"create:belt",Properties:{casing:"true",facing:"north",part:"end",slope:"downward",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2048,Y:87,Z:2580},Covered:0b,Index:2,IsController:0b,Length:3,Speed:0.0f}}}
+rule24={Name:"create:gearbox",Properties:{axis:"y"},Ruins:{entity:{Speed:0.0f}}}
+rule25={Name:"create:rotation_speed_controller",Properties:{axis:"z"},Ruins:{entity:{HasAttachedComputer:0b,ScrollValue:256,Speed:0.0f}}}
+rule26={Name:"create:item_vault",Properties:{axis:"x",large:"false"},Ruins:{entity:{Controller:{X:-2049,Y:85,Z:2581},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2048,Y:85,Z:2581},StorageType:"CombinedInv"}}}
+rule27={Name:"create:item_vault",Properties:{axis:"x",large:"false"},Ruins:{entity:{Controller:{X:-2049,Y:85,Z:2581},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2048,Y:85,Z:2582},StorageType:"CombinedInv"}}}
+rule28={Name:"create:brass_funnel",Properties:{extracting:"true",facing:"west",powered:"false",waterlogged:"false"},Ruins:{entity:{Filter:{Count:1b,id:"minecraft:flint"},FilterAmount:64,TransferCooldown:0,UpTo:0b}}}
+rule29={Name:"create:framed_glass_trapdoor",Properties:{facing:"east",half:"bottom",open:"false",powered:"false",waterlogged:"false"}}
+rule30={Name:"create:gearbox",Properties:{axis:"z"},Ruins:{entity:{Speed:0.0f}}}
+rule31={Name:"create:basin",Properties:{facing:"north"},Ruins:{entity:{DisabledSpoutput:[],Filter:{Count:0b,id:"minecraft:air"},FilterAmount:64,FluidOverflow:[],InputItems:{Items:[],Size:9},InputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],OutputItems:{Items:[],Size:9},OutputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],Overflow:[],UpTo:1b}}}
+rule32={Name:"create:item_vault",Properties:{axis:"z",large:"false"},Ruins:{entity:{Controller:{X:-2051,Y:85,Z:2578},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2051,Y:86,Z:2578},StorageType:"CombinedInv"}}}
+rule33={Name:"create:andesite_encased_shaft",Properties:{axis:"x"},Ruins:{entity:{Speed:0.0f}}}
+rule34={Name:"create:item_vault",Properties:{axis:"z",large:"false"},Ruins:{entity:{Controller:{X:-2051,Y:85,Z:2578},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2050,Y:86,Z:2578},StorageType:"CombinedInv"}}}
+rule35={Name:"create:andesite_belt_funnel",Properties:{facing:"west",powered:"false",shape:"retracted",waterlogged:"false"},Ruins:{entity:{Filter:{Count:0b,id:"minecraft:air"},FilterAmount:64,TransferCooldown:0,UpTo:1b}}}
+rule36={Name:"create:basin",Properties:{facing:"down"},Ruins:{entity:{DisabledSpoutput:[],Filter:{Count:0b,id:"minecraft:air"},FilterAmount:64,FluidOverflow:[],InputItems:{Items:[],Size:9},InputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],OutputItems:{Items:[],Size:9},OutputTanks:[{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}},{Level:{Speed:0.25f,Target:0.0f,Value:0.0f},TankContent:{Amount:0,FluidName:"minecraft:empty"}}],Overflow:[],UpTo:1b}}}
+rule37={Name:"create:brass_belt_funnel",Properties:{facing:"east",powered:"false",shape:"pushing",waterlogged:"false"},Ruins:{entity:{Filter:{Count:1b,id:"minecraft:clay_ball"},FilterAmount:16,TransferCooldown:0,UpTo:0b}}}
+rule38={Name:"create:encased_chain_drive",Properties:{axis:"z",axis_along_first:"false",part:"start"},Ruins:{entity:{Speed:0.0f}}}
+rule39={Name:"create:item_vault",Properties:{axis:"x",large:"false"},Ruins:{entity:{Controller:{X:-2049,Y:85,Z:2581},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2049,Y:86,Z:2581},StorageType:"CombinedInv"}}}
+rule40={Name:"create:item_vault",Properties:{axis:"x",large:"false"},Ruins:{entity:{Controller:{X:-2049,Y:85,Z:2581},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2049,Y:86,Z:2582},StorageType:"CombinedInv"}}}
+rule41={Name:"create:belt",Properties:{casing:"true",facing:"north",part:"middle",slope:"downward",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2048,Y:87,Z:2580},Covered:0b,Index:1,IsController:0b,Length:3,Speed:0.0f}}}
+rule42={Name:"create:andesite_encased_large_cogwheel",Properties:{axis:"x",bottom_shaft:"true",top_shaft:"false"},Ruins:{entity:{Speed:0.0f}}}
+rule43={Name:"create:item_vault",Properties:{axis:"x",large:"false"},Ruins:{entity:{Controller:{X:-2049,Y:85,Z:2581},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2048,Y:86,Z:2581},StorageType:"CombinedInv"}}}
+rule44={Name:"create:item_vault",Properties:{axis:"x",large:"false"},Ruins:{entity:{Controller:{X:-2049,Y:85,Z:2581},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2048,Y:86,Z:2582},StorageType:"CombinedInv"}}}
+rule45={Name:"spore:bloomfung2",Properties:{hanging:"true",persistent:"true",waterlogged:"false"}}
+rule46={Name:"create:crushing_wheel",Properties:{axis:"x"},Ruins:{entity:{Speed:0.0f}}}
+rule47={Name:"create:crushing_wheel_controller",Properties:{facing:"down",valid:"false"},Ruins:{entity:{Inventory:{AppliedRecipe:0b,Items:[],ProcessingTime:0.0f,RecipeTime:0.0f,Size:32},Speed:0.0f}}}
+rule48={Name:"create:depot",Properties:{waterlogged:"false"},Ruins:{entity:{OutputBuffer:{Items:[],Size:8}}}}
+rule49={Name:"create:brass_funnel",Properties:{extracting:"true",facing:"south",powered:"false",waterlogged:"false"},Ruins:{entity:{Filter:{Count:0b,id:"minecraft:air"},FilterAmount:64,TransferCooldown:0,UpTo:1b}}}
+rule50={Name:"create:belt",Properties:{casing:"false",facing:"west",part:"end",slope:"horizontal",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2048,Y:87,Z:2581},Covered:0b,Index:3,IsController:0b,Length:4,Speed:0.0f}}}
+rule51={Name:"create:belt",Properties:{casing:"true",facing:"west",part:"middle",slope:"horizontal",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2048,Y:87,Z:2581},Covered:1b,Index:2,IsController:0b,Length:4,Speed:0.0f}}}
+rule52={Name:"create:encased_chain_drive",Properties:{axis:"z",axis_along_first:"false",part:"middle"},Ruins:{entity:{Speed:0.0f}}}
+rule53={Name:"create:belt",Properties:{casing:"true",facing:"west",part:"middle",slope:"horizontal",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2048,Y:87,Z:2581},Covered:0b,Index:1,IsController:0b,Length:4,Speed:0.0f}}}
+rule54={Name:"create:belt",Properties:{casing:"true",facing:"north",part:"start",slope:"downward",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2048,Y:87,Z:2580},Covered:0b,Index:0,Inventory:{Items:[],PositiveOrder:0b},IsController:1b,Length:3,Speed:0.0f}}}
+rule55={Name:"create:belt",Properties:{casing:"true",facing:"west",part:"start",slope:"horizontal",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2048,Y:87,Z:2581},Covered:0b,Index:0,Inventory:{Items:[],PositiveOrder:0b},IsController:1b,Length:4,Speed:0.0f}}}
+rule56={Name:"spore:wall_growths",Properties:{facing:"south",waterlogged:"false"}}
+rule57={Name:"spore:wall_growths",Properties:{facing:"east",waterlogged:"false"}}
+rule58={Name:"spore:hanging_fungal_stem",Properties:{waterlogged:"false"}}
+rule59={Name:"create:crushing_wheel_controller",Properties:{facing:"down",valid:"false"},Ruins:{entity:{Inventory:{AppliedRecipe:0b,Items:[{Count:2b,Slot:0,id:"minecraft:iron_ingot"}],ProcessingTime:150.0f,RecipeTime:0.0f,Size:32},Speed:0.0f}}}
+rule60={Name:"create:belt",Properties:{casing:"true",facing:"south",part:"end",slope:"downward",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2052,Y:89,Z:2580},Covered:0b,Index:1,IsController:0b,Length:2,Speed:0.0f}}}
+rule61={Name:"create:mechanical_press",Properties:{facing:"east"},Ruins:{entity:{Finished:0b,Mode:0,NeedsUpdate:0b,Running:0b,Speed:0.0f,Ticks:0}}}
+rule62={Name:"create:crushing_wheel_controller",Properties:{facing:"down",valid:"false"},Ruins:{entity:{Inventory:{AppliedRecipe:0b,Items:[{Count:64b,Slot:0,id:"minecraft:cobblestone"}],ProcessingTime:250.0f,RecipeTime:0.0f,Size:32},Speed:0.0f}}}
+rule63={Name:"create:belt",Properties:{casing:"true",facing:"south",part:"end",slope:"downward",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2051,Y:89,Z:2580},Covered:0b,Index:1,IsController:0b,Length:2,Speed:0.0f}}}
+rule64={Name:"create:mechanical_press",Properties:{facing:"west"},Ruins:{entity:{Finished:0b,Mode:0,NeedsUpdate:0b,Running:0b,Speed:0.0f,Ticks:0}}}
+rule65={Name:"create:belt",Properties:{casing:"true",facing:"south",part:"end",slope:"downward",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2050,Y:89,Z:2580},Covered:0b,Index:1,IsController:0b,Length:2,Speed:0.0f}}}
+rule66={Name:"create:encased_chain_drive",Properties:{axis:"z",axis_along_first:"false",part:"end"},Ruins:{entity:{Speed:0.0f}}}
+rule67={Name:"create:encased_chain_drive",Properties:{axis:"x",axis_along_first:"false",part:"start"},Ruins:{entity:{Speed:0.0f}}}
+rule68={Name:"create:encased_chain_drive",Properties:{axis:"x",axis_along_first:"false",part:"middle"},Ruins:{entity:{Speed:0.0f}}}
+rule69={Name:"create:encased_chain_drive",Properties:{axis:"x",axis_along_first:"false",part:"end"},Ruins:{entity:{Speed:0.0f}}}
+rule70={Name:"spore:bloomfung2",Properties:{hanging:"true",persistent:"false",waterlogged:"false"}}
+rule71={Name:"spore:fungal_roots",Properties:{waterlogged:"false"}}
+rule72={Name:"create:chute",Properties:{facing:"down",shape:"normal",waterlogged:"false"},Ruins:{entity:{BottomAirFlowDistance:0.0f,Item:{Count:1b,id:"minecraft:air",tag:{}},ItemPosition:0.0f,Owner:[I;-755452141,-1281336836,-2099116191,327145872],Pull:0.0f,Push:0.0f}}}
+rule73={Name:"create:belt",Properties:{casing:"true",facing:"south",part:"start",slope:"downward",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2052,Y:89,Z:2580},Covered:0b,Index:0,Inventory:{Items:[{Angle:121,InDirection:1,InSegment:0,Item:{Count:5b,id:"spore:mutated_fiber"},Offset:-0.05462963f,Pos:0.5625f,PrevOffset:-0.05462963f,PrevPos:0.5625f}],PositiveOrder:0b},IsController:1b,Length:2,Speed:0.0f}}}
+rule74={Name:"create:brass_belt_funnel",Properties:{facing:"north",powered:"false",shape:"retracted",waterlogged:"false"},Ruins:{entity:{Filter:{Count:0b,id:"minecraft:air"},FilterAmount:63,TransferCooldown:0,UpTo:0b}}}
+rule75={Name:"create:item_vault",Properties:{axis:"x",large:"false"},Ruins:{entity:{Inventory:{Items:[],Size:20},LastKnownPos:{X:-2052,Y:89,Z:2582},Length:3,Size:1,StorageType:"CombinedInv"}}}
+rule76={Name:"create:belt",Properties:{casing:"true",facing:"south",part:"start",slope:"downward",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2051,Y:89,Z:2580},Covered:0b,Index:0,Inventory:{Items:[],PositiveOrder:0b},IsController:1b,Length:2,Speed:0.0f}}}
+rule77={Name:"create:brass_belt_funnel",Properties:{facing:"north",powered:"false",shape:"retracted",waterlogged:"false"},Ruins:{entity:{Filter:{Count:0b,id:"minecraft:air"},FilterAmount:63,TransferCooldown:8,UpTo:0b}}}
+rule78={Name:"create:item_vault",Properties:{axis:"x",large:"false"},Ruins:{entity:{Controller:{X:-2052,Y:89,Z:2582},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2051,Y:89,Z:2582},StorageType:"CombinedInv"}}}
+rule79={Name:"create:chute",Properties:{facing:"down",shape:"normal",waterlogged:"false"},Ruins:{entity:{BottomAirFlowDistance:0.0f,Item:{Count:0b,id:"minecraft:air"},ItemPosition:0.0f,Pull:0.0f,Push:0.0f}}}
+rule80={Name:"create:belt",Properties:{casing:"true",facing:"south",part:"start",slope:"downward",waterlogged:"false"},Ruins:{entity:{Casing:"NONE",Controller:{X:-2050,Y:89,Z:2580},Covered:0b,Index:0,Inventory:{Items:[],PositiveOrder:0b},IsController:1b,Length:2,Speed:0.0f}}}
+rule81={Name:"create:item_vault",Properties:{axis:"x",large:"false"},Ruins:{entity:{Controller:{X:-2052,Y:89,Z:2582},Inventory:{Items:[],Size:20},LastKnownPos:{X:-2050,Y:89,Z:2582},StorageType:"CombinedInv"}}}
+rule82={Name:"spore:overgrown_spawner",Ruins:{entity:{time:455}}}
+rule83={Name:"alexscaves:hazmat_block",Properties:{axis:"z"}}
+rule84={Name:"alexscaves:hazmat_block",Properties:{axis:"x"}}
+rule85={Name:"spore:fungal_stem",Properties:{waterlogged:"false"}}
+rule86={Name:"spore:growth_mycelium",Properties:{waterlogged:"false"}}
+rule87={Name:"alexscaves:hazmat_warning_block",Properties:{axis:"y"}}
+rule88={Name:"spore:growths_small",Properties:{waterlogged:"false"}}
+rule89={Name:"spore:fungal_stem_top",Properties:{waterlogged:"false"}}
+layer
+1,1,2,1,1,2,1
+1,2,2,1,1,1,1
+1,1,1,1,1,1,1
+2,1,1,1,1,1,1
+1,1,1,1,1,1,2
+1,1,1,1,1,1,2
+5,1,1,1,1,1,1
+1,1,2,5,1,1,1
+1,1,5,1,1,5,1
+endlayer
+layer
+0,0,0,7,0,3,0
+8,0,0,0,0,0,8
+0,1,12,11,10,9,0
+0,5,15,1,10,14,13
+0,5,18,1,17,16,0
+0,22,21,1,20,19,0
+0,27,26,25,24,23,0
+8,0,0,0,0,0,8
+0,0,0,0,0,0,0
+endlayer
+layer
+0,0,0,0,0,0,0
+8,0,0,0,0,0,8
+0,31,0,30,29,28,0
+0,31,0,33,29,32,0
+0,36,35,30,29,34,0
+0,40,39,24,38,37,0
+0,44,43,42,41,1,0
+8,0,0,0,0,0,8
+0,0,0,0,0,0,0
+endlayer
+layer
+0,0,0,0,0,0,0
+8,0,0,45,0,0,8
+0,49,48,46,47,46,0
+0,49,50,46,47,46,0
+0,49,51,46,47,46,0
+0,30,53,24,52,24,0
+0,24,55,54,1,5,45
+5,0,45,0,0,56,8
+0,0,0,0,0,0,57
+endlayer
+layer
+0,0,0,0,0,0,0
+8,0,0,58,0,0,8
+0,61,60,46,59,46,0
+0,64,63,46,62,46,0
+0,61,65,46,47,46,0
+0,30,30,24,66,24,0
+70,69,68,67,1,1,58
+5,0,58,0,0,0,8
+0,0,0,0,0,0,0
+endlayer
+layer
+0,0,0,0,0,0,0
+8,0,0,58,0,0,8
+0,75,74,73,72,1,71
+0,78,77,76,72,1,0
+0,81,74,80,79,2,0
+0,1,2,1,1,5,0
+58,1,82,5,1,5,58
+8,0,58,0,0,0,8
+0,0,0,0,0,0,0
+endlayer
+layer
+0,0,0,0,0,0,0
+8,83,5,83,83,83,8
+84,0,0,0,0,0,84
+84,0,0,0,0,0,84
+5,0,0,0,0,0,84
+5,0,0,85,0,0,84
+84,0,0,0,0,86,84
+5,83,83,83,83,83,8
+0,57,0,0,0,0,0
+endlayer
+layer
+0,0,0,0,0,0,0
+87,0,0,88,0,0,87
+0,0,0,0,0,0,0
+88,0,0,0,0,0,0
+0,0,0,0,0,0,0
+0,0,0,89,0,0,0
+0,0,0,0,0,0,0
+87,0,0,0,0,0,87
+0,0,0,0,0,0,0
+endlayer

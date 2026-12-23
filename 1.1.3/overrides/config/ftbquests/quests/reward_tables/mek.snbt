@@ -1,0 +1,15 @@
+{
+	id: "716E8AA76958311C"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{ item: "minecraft:iron_ingot" }
+		{ count: 3, item: "minecraft:redstone" }
+		{ count: 2, item: "minecraft:coal" }
+		{ item: "mekanism:raw_osmium" }
+		{ count: 2, item: "mekanism:block_osmium" }
+		{ count: 2, item: "minecraft:redstone_block" }
+		{ item: "kubejs:pallet_iron_block" }
+	]
+	title: "车间常备料"
+}

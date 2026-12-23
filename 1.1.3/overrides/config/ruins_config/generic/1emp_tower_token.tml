@@ -1,0 +1,138 @@
+
+# Created by Ruins mod Ingame Parser
+# authoring Player: nick_1cewood
+
+# TEMPLATE PARAMETER SETTINGS:
+#
+# criterion expression specifying mod ids required to load template
+# may include plus (AND), minus (AND NOT), comma (OR), and parentheses
+# all required mods listed must be present; no prohibited mods can be
+requiredMods=
+#
+# likelihood this template will be chosen relative to all others
+# e.g., a weight=6 template is chosen 3X as often as one with weight=2
+weight=0.000
+#
+# list of dimensions in which this template may spawn, even if generic
+# one or more dimension names, separated by commas (blank = all)
+dimensionsToSpawnIn=
+#
+# list of other biomes in which this template may spawn
+# biome corresponding to directory is always assumed, listed or not
+# generic templates should leave this list empty
+biomesToSpawnIn=
+#
+# criterion expression specifying types of biome where template spawns
+# this is in addition to those explicitly listed as biomesToSpawnIn
+# generic templates should leave this list empty
+biomeTypesToSpawnIn=
+#
+# list of biomes in which this template may not spawn
+# takes precedence over biomeTypesToSpawnIn, but NOT biomesToSpawnIn
+# should be empty if biomeTypesToSpawnIn is empty
+biomesToNotSpawnIn=
+#
+# depth template is pushed down into the surface when built
+# offset is min/max range of random additional bury depth
+embed_into_distance=2
+random_height_offset=0,0
+#
+# whitelist/blacklist of block states on which template may be built
+# specify one, not both; leave the other empty (both empty = allow all)
+# CAUTION: THE DEFAULTS ONLY APPLY TO NON-FLOWING LAVA AND WATER VARIANTS)
+acceptable_target_blocks=
+unacceptable_target_blocks={Name:"minecraft:water",Properties:{level:"0"}},{Name:"minecraft:lava",Properties:{level:"0"}}
+#
+# size of template (#layers, #rows per layer, #blocks per row)
+dimensions=5,5,5
+#
+# max number of missing blocks allowed in surface beneath template
+allowable_overhang=9999
+#
+# depth/height limit affected by terrain leveling
+# also maximum bumpiness tolerated in surface beneath template
+max_leveling=32
+#
+# padding applied to all sides of template horizontal footprint
+# expands area affected by terrain leveling (-1 = no leveling)
+leveling_buffer=-1
+#
+# do not rotate template randomly when built (1 = no rotation)
+preventRotation=0
+#
+# treat water/lava blocks as air and protect them from rule0 (1 = yes)
+preserve_water=0
+preserve_lava=0
+#
+# minimum distance this template must have from instances of itself
+uniqueMinDistance=0
+#
+# min/max distances this template can be from world spawn (0 = no limit)
+# only applies to overworld--i.e., dimension 0
+spawnMinDistance=0
+spawnMaxDistance=0
+#
+# other template built nearby whenever this one is
+# syntax: <name>;<relativeX>;<maxYdifference>;<relativeZ>[;<chance>]
+# may be used more than once to specify multiple neighbors
+adjoining_template=
+
+rule1={Name:"create_tank_defenses:steel_mesa_armor_block"}
+rule2={Name:"minecraft:barrel",Properties:{facing:"up",open:"false"},Ruins:{entity:{ForgeCaps:{},Items:[{Count:1b,Slot:13b,id:"fluxnetworks:flux_point"},{Count:2b,Slot:22b,id:"create:redstone_link"}]}}}
+rule3={Name:"minecraft:redstone_block"}
+rule4={Name:"copycats:copycat_stairs",Properties:{facing:"south",half:"bottom",shape:"outer_left",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_mesa_armor_block"},Material:{Name:"create_tank_defenses:steel_mesa_armor_block"}}}}
+rule5={Name:"copycats:copycat_stairs",Properties:{facing:"east",half:"bottom",shape:"straight",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_mesa_armor_block"},Material:{Name:"create_tank_defenses:steel_mesa_armor_block"}}}}
+rule6={Name:"copycats:copycat_stairs",Properties:{facing:"north",half:"bottom",shape:"outer_right",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_mesa_armor_block"},Material:{Name:"create_tank_defenses:steel_mesa_armor_block"}}}}
+rule7={Name:"copycats:copycat_stairs",Properties:{facing:"east",half:"bottom",shape:"outer_right",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_mesa_armor_block"},Material:{Name:"create_tank_defenses:steel_mesa_armor_block"}}}}
+rule8={Name:"copycats:copycat_slab",Properties:{axis:"y",type:"bottom",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},material_data:{bottom:{consumedItem:{Count:1b,id:"create_tank_defenses:steel_mesa_armor_block"},enableCT:1b,material:{Name:"create_tank_defenses:steel_mesa_armor_block"}},top:{consumedItem:{Count:1b,id:"minecraft:air"},enableCT:1b,material:{Name:"create:copycat_base"}}}}}}
+rule9={Name:"copycats:copycat_stairs",Properties:{facing:"east",half:"bottom",shape:"outer_left",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_mesa_armor_block"},Material:{Name:"create_tank_defenses:steel_mesa_armor_block"}}}}
+rule10={Name:"copycats:copycat_stairs",Properties:{facing:"south",half:"bottom",shape:"straight",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_mesa_armor_block"},Material:{Name:"create_tank_defenses:steel_mesa_armor_block"}}}}
+rule11={Name:"createaddition:tesla_coil",Properties:{facing:"down",powered:"false"},Ruins:{entity:{ForgeCaps:{},energy:0}}}
+rule12={Name:"copycats:copycat_stairs",Properties:{facing:"north",half:"bottom",shape:"straight",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_mesa_armor_block"},Material:{Name:"create_tank_defenses:steel_mesa_armor_block"}}}}
+rule13={Name:"copycats:copycat_stairs",Properties:{facing:"west",half:"bottom",shape:"outer_left",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_mesa_armor_block"},Material:{Name:"create_tank_defenses:steel_mesa_armor_block"}}}}
+rule14={Name:"copycats:copycat_stairs",Properties:{facing:"west",half:"bottom",shape:"outer_right",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_mesa_armor_block"},Material:{Name:"create_tank_defenses:steel_mesa_armor_block"}}}}
+rule15={Name:"copycats:copycat_stairs",Properties:{facing:"south",half:"bottom",shape:"outer_right",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_mesa_armor_block"},Material:{Name:"create_tank_defenses:steel_mesa_armor_block"}}}}
+rule16={Name:"copycats:copycat_stairs",Properties:{facing:"west",half:"bottom",shape:"straight",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_mesa_armor_block"},Material:{Name:"create_tank_defenses:steel_mesa_armor_block"}}}}
+rule17={Name:"copycats:copycat_stairs",Properties:{facing:"north",half:"bottom",shape:"outer_left",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_mesa_armor_block"},Material:{Name:"create_tank_defenses:steel_mesa_armor_block"}}}}
+rule18={Name:"create_tank_defenses:steel_mesa_reinforced_cage_armor",Properties:{east:"false",north:"false",south:"false",waterlogged:"false",west:"false"}}
+
+layer
+0,0,0,0,0
+0,1,1,1,0
+0,1,2,1,0
+0,1,1,1,0
+0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0
+0,1,1,1,0
+0,1,3,1,0
+0,1,1,1,0
+0,0,0,0,0
+endlayer
+
+layer
+0,6,5,4,0
+9,1,8,1,7
+12,8,11,8,10
+14,1,8,1,13
+0,17,16,15,0
+endlayer
+
+layer
+0,0,0,0,0
+0,18,0,18,0
+0,0,0,0,0
+0,18,0,18,0
+0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0
+0,9,5,7,0
+0,12,1,10,0
+0,14,16,15,0
+0,0,0,0,0
+endlayer
+

@@ -1,0 +1,13 @@
+{
+	id: "154AEB5C7C77B375"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{ count: 2, item: "minecraft:amethyst_shard" }
+		{ count: 3, item: "minecraft:lapis_lazuli" }
+		{ count: 2, item: "minecraft:quartz" }
+		{ item: "minecraft:emerald" }
+		{ item: "minecraft:diamond" }
+	]
+	title: "宝石标本"
+}

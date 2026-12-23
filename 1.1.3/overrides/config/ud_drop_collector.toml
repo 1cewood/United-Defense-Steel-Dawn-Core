@@ -1,0 +1,75 @@
+# 统合防御：清道夫 — 客户端/单人默认配置
+# 修改后重启游戏。频道物品只存在内存中；退出世界或服务器重启即清空。
+
+[general]
+enabled = true
+
+[xp]
+# 固定设计：绑定炮台击杀不产生、不保存、不转换任何怪物经验。
+conversion = "discard"
+
+[storage]
+# 个人频道：初始 32 类，扩容芯片每次 +8，永久容量上限 128 类。
+# 队伍频道不能直接扩容；实时取当前队员中最大的个人频道容量。
+# 扩容芯片始终只扩充使用者的个人频道；格式化芯片可潜行右键空地切换个人/队伍。
+# 每类只保存一个合法物品堆；装不下或不安全的普通掉落直接销毁。
+initial_types = 32
+upgrade_step = 8
+maximum_types = 128
+max_item_nbt_chars = 8192
+general_slots = 32
+overflow_policy = "void"
+orphan_channel_policy = "stop_collect"
+channel_binding_limit = 64
+never_collect_items = ["adpother:spore_cloud"]
+
+[terminals]
+# 三种终端均为被动抽取接口，没有 60 tick 主动处理。
+# 生物质/数据终端只有在真实抽取至少成功输出一个产物后，才处理最终不足 8 件的余数。
+biomass_output = "spore:biomass"
+data_output = "create:experience_nugget"
+items_per_output = 8
+
+[turrets]
+auto_detect = true
+categories = ["defense", "artillery"]
+extra = []
+extra_turret_blocks = []
+anchor_check_interval_ticks = 200
+anchor_grace_ticks = 6000
+vanilla_team_channel_with_ftb = false
+
+[attribution]
+fuzzy_radius = 8
+track_projectiles = true
+crew_only_projectiles = true
+link_radius = 8.0
+link_ticks = 600
+
+[sweep]
+# 保留 Spore 绕过 LivingDropsEvent、直接生成物品及尸体容器的兼容路径。
+enabled = true
+radius = 4.0
+window_ticks = 100
+max_items_per_kill = 512
+hit_interval_ticks = 10
+loot_containers = true
+loot_containers_auto = true
+loot_container_entities = ["spore:corpse_piece"]
+loot_container_ticks = 10
+loot_container_radius = 3.0
+loot_container_claim_radius = 10.0
+
+[manned]
+require_nearby_player = false
+nearby_player_radius = 32
+
+[feedback]
+channel = "actionbar"
+
+[compat]
+hud_hides_terminal_contents = true
+
+[debug]
+level = "off"
+near_miss_radius = 16.0

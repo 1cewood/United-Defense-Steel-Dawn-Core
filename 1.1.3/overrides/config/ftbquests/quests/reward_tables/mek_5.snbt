@@ -1,0 +1,11 @@
+{
+	id: "5D56B66852648C42"
+	loot_size: 1
+	order_index: 13
+	rewards: [
+		{ count: 4, item: "minecraft:redstone" }
+		{ count: 2, item: "minecraft:copper_ingot" }
+		{ count: 4, item: "minecraft:gold_nugget" }
+	]
+	title: "储能车间耗材"
+}

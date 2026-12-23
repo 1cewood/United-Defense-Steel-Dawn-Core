@@ -1,0 +1,17 @@
+{
+	id: "6BCBD7ABA89DEC7B"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{ count: 4, item: "minecraft:glass" }
+		{ count: 8, item: "minecraft:iron_nugget" }
+		{ count: 3, item: "minecraft:redstone" }
+		{ item: "mekanism:basic_tier_installer" }
+		{ item: "mekanism:advanced_tier_installer" }
+		{ item: "mekanism:upgrade_speed" }
+		{ item: "mekanism:upgrade_energy" }
+		{ item: "refinedstorage:speed_upgrade" }
+		{ item: "ae2:speed_card" }
+	]
+	title: "机器改装辅料"
+}

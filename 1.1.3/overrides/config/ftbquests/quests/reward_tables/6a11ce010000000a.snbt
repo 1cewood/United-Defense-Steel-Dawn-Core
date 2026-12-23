@@ -1,0 +1,13 @@
+{
+	id: "6A11CE010000000A"
+	loot_size: 1
+	order_index: 25
+	rewards: [
+		{ count: 4, item: "minecraft:bone_meal" }
+		{ count: 3, item: "minecraft:clay_ball" }
+		{ count: 3, item: "minecraft:moss_carpet" }
+		{ count: 6, item: "minecraft:dirt" }
+		{ count: 4, item: "minecraft:wheat_seeds" }
+	]
+	title: "洞穴植被培育耗材"
+}

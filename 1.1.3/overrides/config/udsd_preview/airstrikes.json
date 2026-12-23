@@ -1,0 +1,71 @@
+{
+  "_说明": "空袭道具：物品 ID -> 落点范围与颜色。dMin/dMax 为沿投弹方向的距离区间，lateral 为横向半宽（格）；color 支持 \"#RRGGBB\"。未写的字段用 defaults；未登记的空袭道具只显示绑定坐标盒，并提示一次。",
+  "_note": "Airstrike items: item id -> impact range and color. dMin/dMax = distance range along the strike direction, lateral = half width in blocks, color = \"#RRGGBB\". Unlisted call_* items show only the marker box.",
+  "defaults": {
+    "dMin": 13,
+    "dMax": 49,
+    "lateral": 5
+  },
+  "strikes": {
+    "kubejs:call_fighter_strike": {
+      "color": "#55FFFF",
+      "dMin": 13,
+      "dMax": 49,
+      "lateral": 5
+    },
+    "kubejs:call_attack_aircraft_he_strafe": {
+      "color": "#FFAA00",
+      "dMin": 13,
+      "dMax": 49,
+      "lateral": 5
+    },
+    "kubejs:call_attack_helicopter_area_suppression": {
+      "color": "#FFFF55",
+      "dMin": 64,
+      "dMax": 64,
+      "lateral": 5
+    },
+    "kubejs:call_bomber_strike": {
+      "color": "#FF5555",
+      "dMin": 28,
+      "dMax": 100,
+      "lateral": 8
+    },
+    "kubejs:call_mortar_battery": {
+      "color": "#55FF55",
+      "dMin": 29,
+      "dMax": 65,
+      "lateral": 10
+    },
+    "kubejs:call_heavy_mortar": {
+      "color": "#FFFF55",
+      "dMin": 28,
+      "dMax": 68,
+      "lateral": 16
+    },
+    "kubejs:call_joint_artillery": {
+      "color": "#AA00AA",
+      "dMin": 29,
+      "dMax": 95,
+      "lateral": 16
+    },
+    "kubejs:call_minefield_ap": {
+      "color": "#00AA00",
+      "dMin": 28,
+      "dMax": 96,
+      "lateral": 12
+    },
+    "kubejs:call_minefield_at": {
+      "color": "#555555",
+      "dMin": 27,
+      "dMax": 101,
+      "lateral": 15
+    },
+    "kubejs:call_dive_bombing": {
+      "color": "#FFAA00",
+      "dMin": 64,
+      "dMax": 64,
+      "lateral": 0
+    }
+  }
+}

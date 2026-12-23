@@ -1,0 +1,1193 @@
+{
+	autofocus_id: "0084024F394B90A8"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "alex_caves"
+	group: "2C1B69DFBD56CDDD"
+	icon: "alexscaves:azure_neodymium_ingot"
+	id: "61501660AA64C5DC"
+	order_index: 17
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"六种洞穴和其他生物群系一样，是主世界地图的常见组成部分。陆地探勘走出出生点约 960 格后再找合适地形；渊海陷窟去海洋。普通防区即可采集。"
+				"野外采样看 2.2 的地形介绍；本章讲样本带回基地后的加工和养殖。沉浸工程岩芯标的是地下工业矿床，不能用它判定脚下是哪种生物群系。"
+			]
+			icon: "alexscaves:azure_neodymium_ingot"
+			id: "0084024F394B90A8"
+			shape: "square"
+			tasks: [{
+				id: "45CBE5213ADB5D3A"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "主世界洞穴 · 样本带回来以后"
+			x: 1.5d
+			y: -8.5d
+		}
+		{
+			description: ["工作台四角放福鲁伊克斯珍珠，四边放纯粹黑暗，中央放虹彩香精，一次制成 16 份嬗变粉尘。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:transmutation_dust"
+			id: "61CFFD00AA93211F"
+			rewards: [{
+				id: "6C4CE4792C4B960B"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "4A6D1672805303D3"
+				item: "kubejs:transmutation_dust"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "嬗变粉尘：纯粹黑暗路线"
+			x: 5.6d
+			y: -2.8d
+		}
+		{
+			description: ["工作台用 4 颗福鲁伊克斯珍珠、3 个钚丸、1 个反物质丸和 1 份虹彩香精制成 64 份。尚未生产反物质时可选旁边的纯粹黑暗配方。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "kubejs:transmutation_dust"
+			id: "4D9C0E6D3277E1DE"
+			rewards: [{
+				id: "2EC7CD479AD6CA10"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "2CFC0FF7D638B0B4"
+				item: "kubejs:transmutation_dust"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "嬗变粉尘：反物质路线"
+			x: 5.6d
+			y: -2.0d
+		}
+		{
+			description: [
+				"每批在加热的工作盆中放入 24 个配方指定的岩石和一枚龙蛋。龙蛋返还，命中矿物产出时每项给 6 个粗矿。普通水路线已撤去。"
+				"用 500 mB 重水时概率为基础百分数的一半、向下取整且至少 1%，产 100 mB 污水。250 mB 热水按基础概率、产 50 mB 污水。也可用 1 mB 汽油或煤油，概率按基础的 1.5 倍向上取整，无污水。"
+			]
+			hide_dependency_lines: false
+			icon: "minecraft:dragon_egg"
+			id: "4CEDACFDE3C1E61E"
+			rewards: [{
+				id: "0F8EABA414A1E63A"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "封存技术档案"
+			tasks: [{
+				consume_items: false
+				id: "712005A43EC5C79A"
+				item: "create:mechanical_mixer"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "从岩层中榨出矿脉"
+			x: 3.0d
+			y: -8.4d
+		}
+		{
+			description: ["先按本地样本选工序。方铅岩可粉碎或水洗，聚合物板可以有损回收，深海产物则适合做珍珠和海洋材料。"]
+			hide_dependency_lines: false
+			hide_text_until_complete: false
+			icon: "alexscaves:polymer_plate"
+			id: "70800F9B7AB6C22A"
+			rewards: [{
+				id: "36CB6AE49C1C0FC5"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "2BF7B9E61D4596DD"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "把洞穴样本送进工厂"
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["70800F9B7AB6C22A"]
+			description: ["赤钕、青钕、方铅矿与遗迹机械具有极高的电子工业价值。"]
+			hide_dependency_lines: false
+			icon: "alexscaves:scarlet_neodymium_ingot"
+			id: "500DD976EBD657AA"
+			rewards: [{
+				id: "227CB443DF8323B3"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "工程部异质材料工艺卡"
+			tasks: [{
+				consume_items: false
+				id: "6B4D19AD5FC1989F"
+				item: "alexscaves:scarlet_neodymium_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "磁场演算"
+			x: -10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["70800F9B7AB6C22A"]
+			description: [
+				"原子计划的廉价酸液与裂变核心兼容配方已撤去。酸液可到毒化洞穴采集，也可在工作盆混合 125 mB 硫酸、125 mB 水、3 块冰与 1 份毒化烂泥，得到 250 mB 酸液。"
+				"3 份未精炼的废料在超级加热的工作盆中压实，还可回收 270 mB 酸液与 3 个黏液球。"
+			]
+			hide_dependency_lines: false
+			icon: "alexscaves:toxic_paste"
+			id: "11067EF7A54BF1FB"
+			rewards: [{
+				id: "1E28F7F5C237CD5A"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "工程部异质材料工艺卡"
+			tasks: [{
+				consume_items: false
+				id: "4F2927D606C29B33"
+				item: "alexscaves:toxic_paste"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "腐蚀性工业"
+			x: -5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["70800F9B7AB6C22A"]
+			description: ["南洋杉树脂、琥珀与史前植物可以补充树脂、生物燃料和繁育材料。"]
+			hide_dependency_lines: false
+			icon: "alexscaves:pewen_sap"
+			id: "0A350BE312522B4C"
+			rewards: [{
+				id: "018DE6FBA452803A"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "工程部异质材料工艺卡"
+			tasks: [{
+				consume_items: false
+				id: "709D821B62087849"
+				item: "alexscaves:pewen_sap"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "远古生物质"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["70800F9B7AB6C22A"]
+			description: [
+				"多孔秽岩原有的纯粹黑暗工作台配方已撤去。用灵魂火焰缠魂可一换一；也可在常温工作盆用一份纯粹黑暗催化八个多孔秽岩，得到八个窥视秽岩并收回催化物。"
+				"IE 灌装机可给每个多孔秽岩注入 25 mB 营养糊。取得蛾鳞粉后，可水洗得到荧石粉，另有机会得到矿物粉。"
+			]
+			hide_dependency_lines: false
+			icon: "alexscaves:moth_dust"
+			id: "5509E5B7BCC9A4BD"
+			rewards: [{
+				id: "167E17DC7CC56B8C"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "工程部异质材料工艺卡"
+			tasks: [{
+				consume_items: false
+				id: "0C31BCB8769CE24E"
+				item: "alexscaves:moth_dust"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "异寂空谷 · 秽岩与蛾鳞粉"
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["70800F9B7AB6C22A"]
+			description: ["海雪、渊海石、深海玻璃与海绵构成另一套矿物和数字材料来源。"]
+			hide_dependency_lines: false
+			icon: "alexscaves:marine_snow"
+			id: "54A4114853C2D9EE"
+			rewards: [{
+				id: "1E4CFCB0D560A428"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "工程部异质材料工艺卡"
+			tasks: [{
+				consume_items: false
+				id: "20519ADB6A0958B6"
+				item: "alexscaves:marine_snow"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "深海物质学"
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["70800F9B7AB6C22A"]
+			description: ["糖果龋洞的材料不仅能食用，也能进入红石、凝胶、培养基和抗菌食品工业。"]
+			hide_dependency_lines: false
+			icon: "alexscaves:peppermint_powder"
+			id: "17DC41F89926F89A"
+			rewards: [{
+				id: "51E8F170DA508CA0"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "工程部异质材料工艺卡"
+			tasks: [{
+				consume_items: false
+				id: "186943FDA236B209"
+				item: "alexscaves:peppermint_powder"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "糖化工业"
+			x: 15.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["11067EF7A54BF1FB"]
+			description: [
+				"【材料所·回收规程】旧式聚合物板与工程塑胶板的直接压片互转已经封存。九块 Alex 聚合物板可在 IE 挤压机中回收少量酚醛树脂与复合板，不能指望无损循环。"
+				"工程塑胶板以 250 mB 酚醛树脂为材料基准，Create 模具成型与 Mekanism 骨架增产另有工艺。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:polymer_plate"
+			id: "5952EEF5F7C12BD6"
+			rewards: [{
+				id: "387C3A7852A1D06A"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "629DBE4DD97F4E15"
+				item: "alexscaves:polymer_plate"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "聚合物板：树脂回收"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11067EF7A54BF1FB"]
+			description: [
+				"【材料所·塑胶互通】三块 IE 工程塑胶板可回收为一块 HDPE 板。材料压缩损失用于换取体系互通，不再提供板材之间的无损回转。"
+				"批量生产请使用酚醛树脂和对应模具；不要把回收工序当作增殖产线。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:hdpe_sheet"
+			id: "039BF42C2201B676"
+			rewards: [{
+				id: "664C04E9C376D24A"
+				table_id: 7643116546314731532L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "19996225521AC2D7"
+				item: "mekanism:hdpe_sheet"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "工程塑胶板：HDPE 回收"
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			description: ["工作台中央放全息编码器，左右各放一份红石粉，上方放处理器黏合剂，下方放硅，一次产出 4 个高级处理器。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "refinedstorage:advanced_processor"
+			id: "2B457DD7E948B5DF"
+			rewards: [{
+				id: "79CFEDB78170C44E"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "752CC86E3329CBEF"
+				item: "refinedstorage:advanced_processor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "全息编码器加工高级处理器"
+			x: -11.0d
+			y: 0.0d
+		}
+		{
+			description: ["工作台中央放磁流核，左右各放一份红石粉，上方放处理器黏合剂，下方放硅，一次产出 4 个改良处理器。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "refinedstorage:improved_processor"
+			id: "7A3616F071381225"
+			rewards: [{
+				id: "6CB8C944FCCADE72"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0F3D1EF3C4CED773"
+				item: "refinedstorage:improved_processor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "磁流核加工改良处理器"
+			x: -9.5d
+			y: 0.0d
+		}
+		{
+			description: ["用 2 个采石粉碎者、2 个原子合金、2 块能量板、钢制机壳和传送核心制作数字型采矿机；最后一格可选基础控制电路或精密构件。机器使用需要专家许可。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:digital_miner"
+			id: "66DEC1C2EEF4E5FC"
+			rewards: [{
+				id: "3959C63B0F3BF102"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "67126BCC069CC97B"
+				item: "mekanism:digital_miner"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "旧采石设施：数字采矿机"
+			x: -9.5d
+			y: 8.0d
+		}
+		{
+			description: ["工作台同一列从上到下放扫描机兵零件、能量板、个人箱子，产出 1 个 Robit。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:robit"
+			id: "7FAE0A07BFD38045"
+			rewards: [{
+				id: "7469FF374F7CCC70"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "3529E0B3153458D1"
+				item: "mekanism:robit"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "扫描机兵零件：Robit"
+			x: -8.0d
+			y: 8.0d
+		}
+		{
+			description: [
+				"原制锭配方已经替换。工作台上一行放 3 个粗青钕，下一行放 3 个铁锭，得到 1 个青钕合金锭。"
+				"加热工作盆改用 2 个同色粗钕、2 个铁锭和 1 个金粒，产出 1 锭并留下 1 份矿渣碎屑。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:azure_neodymium_ingot"
+			id: "79DC17C31FDDB5B3"
+			rewards: [{
+				id: "262399316396A6C9"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "690086E0F367BAA1"
+				item: "alexscaves:azure_neodymium_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "青钕：标准制锭"
+			x: -11.0d
+			y: 9.5d
+		}
+		{
+			description: [
+				"原制锭配方已经替换。工作台上一行放 3 个粗赤钕，下一行放 3 个铁锭，得到 1 个赤钕合金锭。"
+				"加热工作盆改用 2 个同色粗钕、2 个铁锭和 1 个金粒，产出 1 锭并留下 1 份矿渣碎屑。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:scarlet_neodymium_ingot"
+			id: "2F21B37F959ABE65"
+			rewards: [{
+				id: "4BFE69CF5D80D1A4"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "3A9726B27774DF22"
+				item: "alexscaves:scarlet_neodymium_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "赤钕：标准制锭"
+			x: -9.5d
+			y: 9.5d
+		}
+		{
+			description: ["将 1 个青钕合金块放入工作台，拆成 9 个同色合金锭。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:azure_neodymium_ingot"
+			id: "0F684DA99F1EC4B2"
+			rewards: [{
+				id: "39BD46782586F244"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "7FF0B495CF86880D"
+				item: "alexscaves:azure_neodymium_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "青钕块：拆锭"
+			x: -9.5d
+			y: 11.0d
+		}
+		{
+			description: ["将 1 个赤钕合金块放入工作台，拆成 9 个同色合金锭。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:scarlet_neodymium_ingot"
+			id: "108BFE87FF80D881"
+			rewards: [{
+				id: "29684C2ACFE2A8B4"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "5056CE2A7DDDCC53"
+				item: "alexscaves:scarlet_neodymium_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "赤钕块：拆锭"
+			x: -8.0d
+			y: 11.0d
+		}
+		{
+			description: ["将 9 个青钕合金锭铺满工作台，可压成 1 个同色合金块，便于储运。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:block_of_azure_neodymium"
+			id: "59EFB1A63A838068"
+			rewards: [{
+				id: "3F1297E64434AC74"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "0627BB7BD4B02D1A"
+				item: "alexscaves:block_of_azure_neodymium"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "青钕：压块"
+			x: -11.0d
+			y: 12.5d
+		}
+		{
+			description: ["将 9 个赤钕合金锭铺满工作台，可压成 1 个同色合金块，便于储运。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:block_of_scarlet_neodymium"
+			id: "3BBE228982007122"
+			rewards: [{
+				id: "07829F93FBD0B674"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "112BDE6C41738873"
+				item: "alexscaves:block_of_scarlet_neodymium"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "赤钕：压块"
+			x: -9.5d
+			y: 12.5d
+		}
+		{
+			description: ["3 份南洋杉树脂在工作台无序合成 1 个黏液球。也可留作粘性滤网和修复胶囊的原料。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:slime_ball"
+			id: "29D3B5F4FD70C4B9"
+			rewards: [{
+				id: "2765494A04A23216"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "61E43A11B256AC1C"
+				item: "minecraft:slime_ball"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "南洋杉树脂：黏液替代"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11067EF7A54BF1FB"]
+			description: ["【材料所】九块 Alex 聚合物板只能回收一份 HDPE 颗粒，不是直接变成一张 HDPE 板。需要板材时继续按 Mekanism 的颗粒加工路线生产。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "mekanism:hdpe_pellet"
+			id: "1030E62D06F586D2"
+			rewards: [{
+				id: "0F3FF328000E08AB"
+				table_id: 7643116546314731524L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "722AB0CDF00D7EAC"
+				item: "mekanism:hdpe_pellet"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "聚合物板：HDPE"
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			description: ["工作台用 3 焦糖、1 面团、1 丁香和 1 鸡蛋合成 2 份姜饼碎屑。加热工作盆中用 9 焦糖、3 面团、1 丁香和 1 鸡蛋压实，可得 6 份。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:gingerbread_crumbs"
+			id: "287DBD1BC6E324D5"
+			rewards: [{
+				id: "75826804086D4895"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "19592DF14302CA3B"
+				item: "alexscaves:gingerbread_crumbs"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "焦糖面团：姜饼碎屑"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11067EF7A54BF1FB"]
+			description: [
+				"【异常材料工艺】工程塑胶板与岩浆进入对应搅拌流程，可回收板块碎片等产物；按成品的 JEI 页面核对工艺。"
+				"Alex 聚合物板与 IE 工程塑胶板已采用有损回收，不可直接无损互换。原料不足时，应先建立树脂或 HDPE 工艺。"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "alexscaves:tectonic_shard"
+			id: "3AE5A3C51E4BB3EF"
+			rewards: [{
+				id: "7361752404FBAA95"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					consume_items: false
+					id: "65EFBB2924DA6C52"
+					item: "create:mechanical_mixer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "387DAAD39C434CD3"
+					item: "alexscaves:tectonic_shard"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "构造碎片：工程塑胶路线"
+			x: -6.0d
+			y: 6.0d
+		}
+		{
+			description: ["使用孢子生物组织催化恐龙蛋可以产生变异的恐龙生物组织，此类组织可以作为高效的生物质和骨头来源。"]
+			id: "03481E8A6F07420E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67A0E15DC07AA925"
+				table_id: 7643116546314731529L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			tasks: [{
+				consume_items: false
+				id: "68F3ABCC23E5171A"
+				item: "kubejs:abnormal_dinosaur_tissue"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -0.8d
+			y: 6.0d
+		}
+		{
+			description: ["科学部发现一种深海蠕虫可以富集淤泥与动物骸骨中的钙质，并生成主要材质为方解石的外壳。使用技术手段催化此类生物的生化过程可以高效的生产方解石，从而生产骨粉。蠕虫本身也可以用于增产或是分解已有的大块骸骨，提高材料利用率。"]
+			icon: "minecraft:calcite"
+			id: "301C83F324732C95"
+			rewards: [{
+				id: "21205142C64DEA17"
+				table_id: 7643116546314731531L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			tasks: [
+				{
+					consume_items: false
+					id: "63A3A1D7BB040A0A"
+					item: "minecraft:calcite"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "751B29924D9785EA"
+					item: "alexscaves:tube_worm"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "方解石生产·深海蠕虫精炼"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"深海守卫者掉落的锻造模板可以将紫水晶碎片催化为海晶碎片。当然，海洋之心也能替代这个过程。"
+				"工程部则认为催化本身效率太低，直接粉碎锻造模板可以最大化生产效率。"
+			]
+			icon: "minecraft:tide_armor_trim_smithing_template"
+			id: "7CF38E68DD996511"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "41C437281399CF81"
+				table_id: 7643116546314731531L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			tasks: [
+				{
+					consume_items: false
+					id: "050448456DD59850"
+					item: "minecraft:prismarine_shard"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1921E0C22796CDC3"
+					item: "minecraft:tide_armor_trim_smithing_template"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "15C1D3CA010ABD80"
+					item: "minecraft:heart_of_the_sea"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "海晶碎片生产·深海造物回收"
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["500DD976EBD657AA"]
+			description: [
+				"【动物围栏兼容 · 磁场洞穴】这些漂浮生物使用飞行捕捉器捕捉，并放入鸟舍。喂食冷却结束后再次交互即可继续复制；攻击鸟舍则按实体掉落表屠宰。"
+				"富铁史莱姆：至少 1 只，消耗金属砂复制，冷却 3 分钟；屠宰获得 0～1 个富铁黏液球。"
+				"扫描机兵：至少 1 只，消耗铁锭复制，冷却 5 分钟；屠宰获得 0～1 个扫描机兵零件。"
+				"磁流灵：至少 2 只，消耗任意铅锭繁殖，冷却 10 分钟；屠宰获得 1～2 个粗赤钕或粗青钕，并有 0～1 个磁流核。"
+			]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: "alexscaves:ferrouslime_ball"
+			id: "71E790B2CC049AD7"
+			rewards: [{
+				id: "67B29F45C58E76F5"
+				table_id: 7643116546314731531L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "动物围栏 · 磁场洞穴"
+			tasks: [
+				{
+					id: "269304306A8154D2"
+					title: "确认磁场洞穴饲养规程"
+					type: "checkmark"
+				}
+				{
+					consume_items: false
+					id: "017DED45AD3BBA8A"
+					item: "animal_pen:bird_catcher"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "围栏档案：磁场洞穴"
+			x: -10.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["11067EF7A54BF1FB"]
+			description: [
+				"【动物围栏兼容 · 毒化洞穴】伽马蟑螂与射线猫使用动物笼和动物围栏；辐鳃鱼使用水生动物容器和水族箱。"
+				"伽马蟑螂：至少 2 只，消耗硫心蛋糕卷繁殖，冷却 2 分钟；屠宰获得 0～3 个毒化烂泥。"
+				"辐鳃鱼：至少 2 只，消耗毒化烂泥繁殖，冷却 1 分钟；屠宰必得 1 条辐鳃鱼，并有 50% 概率额外获得骨粉。"
+				"射线猫：至少 2 只，消耗辐鳃鱼繁殖，冷却 5 分钟；屠宰必得 1 个铀晶碎片，并有 50% 概率额外获得骨头。"
+			]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: "alexscaves:uranium_shard"
+			id: "78164CAEE58B3AD6"
+			rewards: [{
+				id: "03C8553F085AADED"
+				table_id: 7643116546314731531L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "动物围栏 · 毒化洞穴"
+			tasks: [
+				{
+					id: "5223A4F433A157C7"
+					title: "确认毒化洞穴饲养规程"
+					type: "checkmark"
+				}
+				{
+					consume_items: false
+					id: "27912E12D373D9EB"
+					item: "animal_pen:animal_cage"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "围栏档案：毒化洞穴"
+			x: -5.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["0A350BE312522B4C"]
+			description: [
+				"【动物围栏兼容 · 原始洞穴】洞穴角龙、遗迹恐手龙、撼地龙与阔鼻迅猛龙使用动物笼；地底翼龙使用飞行捕捉器；三叶虾使用水生动物容器。"
+				"洞穴角龙：至少 2 只，消耗星树果繁殖，冷却 5 分钟；屠宰获得 1～2 个恐龙肉骨和 0～2 个坚韧兽皮。遗迹恐手龙同样消耗星树果、冷却 5 分钟，屠宰获得 1～2 个恐龙肉骨、1～3 个沉重骨头和 1～4 根羽毛。"
+				"地底翼龙：至少 2 只，消耗生鳕鱼或熟鳕鱼繁殖，冷却 5 分钟；屠宰获得 0～1 个幻翼膜和 1 个骨头。"
+				"撼地龙：至少 2 只，消耗生或熟恐龙肉骨繁殖，冷却 5 分钟；屠宰获得 1～2 个恐龙肉骨、2～3 个沉重骨头和 0～2 个坚韧兽皮。"
+				"三叶虾：至少 2 只，消耗蕨菜繁殖，冷却 90 秒；屠宰必得 1 个三叶虾尾。阔鼻迅猛龙：至少 2 只，消耗恐龙肉块繁殖，冷却 2 分钟；屠宰获得 2～4 个骨头。"
+			]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: "alexscaves:dinosaur_chop"
+			id: "12FD80C19D87E815"
+			rewards: [{
+				id: "1FF27BEBAEAEF0CB"
+				table_id: 7643116546314731531L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "动物围栏 · 原始洞穴"
+			tasks: [
+				{
+					id: "5D0799C1836A3A07"
+					title: "确认远古洞穴饲养规程"
+					type: "checkmark"
+				}
+				{
+					consume_items: false
+					id: "7D3DE41DB387FBAC"
+					item: "animal_pen:water_animal_container"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "围栏档案：原始洞穴"
+			x: 0.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["5509E5B7BCC9A4BD"]
+			description: [
+				"【动物围栏兼容 · 异寂空谷】蚀牙兽使用动物笼和动物围栏；幽暗蛾、夜行蝠使用飞行捕捉器和鸟舍。"
+				"蚀牙兽：至少 2 只，消耗任意 Alex洞穴 生肉标签食物繁殖，冷却 3 分钟；屠宰获得 0～1 个蚀牙和 0～2 个砂土。"
+				"幽暗蛾：至少 2 只，消耗发光浆果繁殖，冷却 1 分钟；屠宰获得 0～2 个蛾鳞粉。"
+				"夜行蝠：至少 2 只，消耗蛾鳞粉繁殖，冷却 3 分钟；屠宰获得 0～2 个粪便和 0～1 个夜行蝠翼。"
+			]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: "alexscaves:moth_dust"
+			id: "7C00E8706002E668"
+			rewards: [{
+				id: "65A1CCD891EC1AFA"
+				table_id: 7643116546314731531L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "动物围栏 · 异寂空谷"
+			tasks: [
+				{
+					id: "02166356DC535DA7"
+					title: "确认异寂空谷饲养规程"
+					type: "checkmark"
+				}
+				{
+					consume_items: false
+					id: "745BB7199195C8D0"
+					item: "animal_pen:bird_catcher"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "围栏档案：异寂空谷"
+			x: 5.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["54A4114853C2D9EE"]
+			description: [
+				"【动物围栏兼容 · 渊海陷窟】本组全部使用水生动物容器捕捉，并放入水族箱。"
+				"海猪不可繁殖。向水族箱投入黏土球、泥巴或淤泥可触发消化，冷却 2 分钟；奖励按原生态权重产出 1～2 个海雪、1～2 个淤泥或 1 个珍珠。攻击水族箱屠宰时固定掉落 1 个海猪。"
+				"浮蚕：至少 2 只，消耗海雪繁殖，冷却 90 秒；屠宰获得 0～3 个生物荧光质。灯笼鱼：至少 2 只，消耗海雪繁殖，冷却 1 分钟；屠宰获得 1 条灯笼鱼。"
+				"三脚鱼：至少 2 只，消耗海雪繁殖，冷却 90 秒；屠宰获得 1 条三脚鱼。水雷守卫者：至少 1 只，消耗任意钢锭复制，冷却 10 分钟；屠宰获得 0～2 个深海弹。"
+			]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: "alexscaves:marine_snow"
+			id: "50EA3E74609745F1"
+			rewards: [{
+				id: "5CA7622465B711E9"
+				table_id: 7643116546314731531L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "动物围栏 · 渊海陷窟"
+			tasks: [
+				{
+					id: "763A1E294A292ED8"
+					title: "确认渊海陷窟饲养规程"
+					type: "checkmark"
+				}
+				{
+					consume_items: false
+					id: "2F3FA173A8484737"
+					item: "animal_pen:water_animal_container"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "围栏档案：渊海陷窟"
+			x: 10.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["17DC41F89926F89A"]
+			description: [
+				"【动物围栏兼容 · 糖果龋洞】糖果独角兽、焦糖怪、姜饼人与软糖熊使用动物笼和动物围栏；软糖鱼使用水生动物容器和水族箱。"
+				"糖果独角兽：至少 2 只，消耗拐杖糖繁殖，冷却 5 分钟；屠宰获得 0～1 个甜泡芙。"
+				"焦糖怪：至少 1 只，消耗糖玻璃复制，冷却 5 分钟；屠宰掉落 0～2 个焦糖。"
+				"姜饼人：至少 2 只，消耗曲奇繁殖，冷却 3 分钟；屠宰获得 0～1 个姜饼屑。"
+				"软糖熊：至少 2 只，只接受与自身颜色相同的软糖鱼，屠宰获得对应颜色的凝胶，冷却 5 分钟；"
+				"软糖鱼：至少 2 只，消耗糖繁殖，冷却 1 分钟；屠宰获得与自身颜色相同的软糖鱼。"
+			]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: "alexscaves:sugar_glass"
+			id: "1359CC44E8A108FB"
+			rewards: [{
+				id: "708B7B5E5A564D93"
+				table_id: 7643116546314731531L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "动物围栏 · 糖果龋洞"
+			tasks: [
+				{
+					id: "2C74DF84BF342438"
+					title: "确认糖果洞穴饲养规程"
+					type: "checkmark"
+				}
+				{
+					consume_items: false
+					id: "4DAEB2732EF87559"
+					item: "animal_pen:animal_cage"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "围栏档案：糖果龋洞"
+			x: 15.0d
+			y: 17.0d
+		}
+		{
+			description: [
+				"【深海资源班】海猪互动、活贻贝培养与熟贻贝加工可以维持珍珠资源。Create 熟贻贝路线长期每只 1/32 珍珠，石脑油提取可提高到 1/16。"
+				"IE 粉碎机得到的是海玻璃碎片，不是完整珍珠。孢子诱变另有路线；先核对目标产物，再建设自动供料。"
+			]
+			hide_text_until_complete: false
+			icon: "alexscaves:pearl"
+			id: "039D21B4ABF23E6C"
+			optional: true
+			rewards: [{
+				id: "5BFE60143C7432CC"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "286A7AF07E4A2277"
+				item: "alexscaves:pearl"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "贻贝与珍珠"
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			description: [
+				"副手持控心图腾，主手持猛汉午餐肉，右键空气开启战争物资交换。在营地也能操作，无须寻找邪教徒。"
+				"图腾须至少剩余 100 点耐久，每次成功交易消耗 100 点。连续频繁交换可能收到废品。"
+			]
+			hide_dependency_lines: false
+			icon: "alexscaves:slam"
+			id: "70C5ADAAEB0A883F"
+			rewards: [{
+				id: "4C3E5F81C481ADB1"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "5773D0346E798F84"
+					item: "alexscaves:slam"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "31443C891C5516A4"
+					item: {
+						Count: 1
+						id: "alexscaves:totem_of_possession"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "控心图腾与猛汉午餐肉"
+			x: 5.3999999999999995d
+			y: 18.0d
+		}
+		{
+			description: [
+				"副手持神奇海螺，主手持深海寿司卷，右键空气从科技物资池交换。不需与深潜者交互。"
+				"成功交易消耗寿司卷和海螺耐久。频繁交换可能只换回灯笼鱼。"
+			]
+			hide_dependency_lines: false
+			icon: "alexscaves:deep_sea_sushi_roll"
+			id: "10B92D0393D13A7B"
+			rewards: [{
+				id: "0EC153D4CB5A1BDF"
+				table_id: 7643116546314731526L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "异境勘探记录"
+			tasks: [
+				{
+					consume_items: false
+					id: "6915EE81285C2FB2"
+					item: "alexscaves:deep_sea_sushi_roll"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0020DE7B3D86085F"
+					item: {
+						Count: 1
+						id: "alexscaves:magic_conch"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "神奇海螺与深海寿司卷"
+			x: 10.799999999999999d
+			y: 18.0d
+		}
+		{
+			dependencies: ["11067EF7A54BF1FB"]
+			description: [
+				"融合机用 4 块酸蚀辐射石与 16 个玻璃瓶，产出 16 个氡气瓶。"
+				"工作盆常温混合 1 个地热通口、16 个玻璃瓶和 4 mB 酸液，也产出 16 瓶并返还地热通口。电弧炉另有同批量配方。"
+			]
+			icon: "alexscaves:radon_bottle"
+			id: "1364D2447E1415F4"
+			shape: "square"
+			tasks: [{
+				id: "1346B399FB34C1C6"
+				type: "checkmark"
+			}]
+			title: "氡气瓶 · 三种工厂都能补货"
+			x: -5.0d
+			y: -6.5d
+		}
+		{
+			description: ["使用联合工业工艺处理机械动力：坦克防御的石英板，生产Minecraft的紫水晶碎片。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:amethyst_shard"
+			id: "63A6BA4C21BF0726"
+			rewards: [{
+				id: "273A5118FDF5BFCE"
+				table_id: 7643116546314731523L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [{
+				consume_items: false
+				id: "77FF896654FF7358"
+				item: "minecraft:amethyst_shard"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "石英板：灵魂转晶"
+			x: 0.0d
+			y: -2.8d
+		}
+	]
+	title: "Alex 的洞穴与资源"
+}

@@ -1,0 +1,994 @@
+{
+	autofocus_id: "4536BFD94DFE3E81"
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "refined_storage"
+	group: "2C1B69DFBD56CDDD"
+	icon: "refinedstorage:creative_controller"
+	id: "15AAF17B6665223D"
+	order_index: 8
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["本章保留模组基础教程。先查下方本包配方与替代材料，再用 JEI 确认机器、输入和产出。《按产物找工艺》提供跨模组入口。"]
+			icon: "refinedstorage:basic_processor"
+			id: "4536BFD94DFE3E81"
+			shape: "square"
+			tasks: [{
+				id: "2059F8FE52AC980F"
+				title: "已阅"
+				type: "checkmark"
+			}]
+			title: "本包工艺 · 精致存储"
+			x: -3.679d
+			y: -13.8d
+		}
+		{
+			description: ["&9&d精致存储&f&r是一款大规模存储模组,提供基于网络的存储系统.\\n\\n模组入门需要先制作&e控制器&r.\\n\\n&a控制器&f是存储网络的「核心」.通电后,它为所有连接的精致存储组件注入活力.每个网络只能有一个控制器."]
+			disable_toast: true
+			icon: "refinedstorage:creative_controller"
+			id: "01F18150EC923482"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "入门指南"
+			tasks: [{
+				consume_items: false
+				id: "196B8B6D59ABFC74"
+				item: "refinedstorage:controller"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&d&d精致存储&f"
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7604D8B3C9FCCFD9"]
+			description: ["&a1k 存储磁盘&f 可以存储1000个物品."]
+			id: "4101F8275B41C79B"
+			rewards: [{
+				id: "440069E4EE04A2B4"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "1121780C6403D660"
+				item: "refinedstorage:1k_storage_part"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&e&a1k存储元件&f&r"
+			x: -2.143d
+			y: -0.339d
+		}
+		{
+			dependencies: ["4101F8275B41C79B"]
+			description: ["&a4k 存储磁盘&f 可以存储4000个物品."]
+			id: "3FD801D7DE9176FB"
+			rewards: [{
+				id: "179993BC5E14709F"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "1420D2099CBB6833"
+				item: "refinedstorage:4k_storage_part"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a4k存储元件&f"
+			x: -1.003d
+			y: 0.161d
+		}
+		{
+			dependencies: ["3FD801D7DE9176FB"]
+			description: ["&a16k 存储磁盘&f 可以存储16000个物品."]
+			id: "03C78165C5CBD9E1"
+			rewards: [{
+				id: "6CDB825A53B22C2E"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "0346A00E2F8F7532"
+				item: "refinedstorage:16k_storage_part"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a16k存储元件&f"
+			x: -1.179d
+			y: 1.301d
+		}
+		{
+			dependencies: ["03C78165C5CBD9E1"]
+			description: ["&a64k 存储磁盘&f 可以存储64000个物品."]
+			id: "3F8EEE1AD4420702"
+			rewards: [{
+				id: "27434AC2FA533020"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				consume_items: false
+				id: "02A8CBA1DAC84DAE"
+				item: "refinedstorage:64k_storage_part"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a64k存储元件&f"
+			x: 0.033d
+			y: 1.304d
+		}
+		{
+			dependencies: ["65C8A43FEDBA3835"]
+			description: ["&9合成器&r 是我们存储配方的方式,让网络知道如何合成物品.一旦配方放入合成器,你就可以从你的网格中'请求'合成物品.你可以通过按住CTRL+潜行键点击你拥有配方的物品来打开合成界面.\\n\\n这个方块也可以面向机器放置,以使用 &e&a处理样板&f&r.例如,如果你将合成器指向熔炉,你可以放入一个需要熔炉的配方,比如熔炼原始处理器.只要合成器连接到你的系统,并且熔炉有导入器连接到它,合成器就会允许你请求处理器的熔炼版本!"]
+			id: "44881E39AB1D62AA"
+			min_width: 300
+			rewards: [{
+				id: "690E94A070F31C6B"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			size: 1.25d
+			subtitle: "自动合成!"
+			tasks: [{
+				consume_items: false
+				id: "202A7EA0318662C5"
+				item: "refinedstorage:crafter"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "合成器"
+			x: -1.5d
+			y: -6.375d
+		}
+		{
+			dependencies: ["01F18150EC923482"]
+			description: ["&9线缆&r 用于将方块和物品连接到你的系统.\\n\\n起初,你可以通过将方块彼此相邻放置来连接它们到你的系统,但线缆允许你扩展!这是任何 &d精致存储&f 网络的基础."]
+			id: "6904EC449FBEE387"
+			rewards: [{
+				id: "0496216F4EC7907F"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "连接系统"
+			tasks: [{
+				consume_items: false
+				id: "1A2C2B95FDA9D2DA"
+				item: "refinedstorage:cable"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "线缆"
+			x: -6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6904EC449FBEE387"]
+			description: ["&9导入器&r 用于从连接的方块中拉取物品.\\n\\n例如,你可以在熔炉上使用它们,将成品拉入你的系统.\\n\\n确保为它们获取一些 &e速度&r 或 &e堆叠&r 升级!\\n\\n你还可以过滤拉取的物品.需要更多过滤槽？升级它!"]
+			id: "532229D285CA4858"
+			rewards: [{
+				id: "4FC440E9A4A37C7C"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "hexagon"
+			subtitle: "导入物品!"
+			tasks: [{
+				consume_items: false
+				id: "0E57EE9B975D05C3"
+				item: "refinedstorage:importer"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "导入器"
+			x: -6.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["6904EC449FBEE387"]
+			description: [
+				"该接口会自动破坏其附着的方块.\\n\\n还可设置为方块白名单模式,适用于自动化特定流程(如在机械动力中制作外壳)."
+				"【自动采集条例】破坏面板／破坏器禁用时运增产，精准采集仍可使用。把时运塞进设备不会提高矿物产率。"
+			]
+			id: "6092490EC9008A05"
+			rewards: [{
+				id: "2D1A68743809661B"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "hexagon"
+			subtitle: "方块破坏!"
+			tasks: [{
+				consume_items: false
+				id: "5762E9CE9A7D3FCA"
+				item: "refinedstorage:destructor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "破坏器"
+			x: -4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6904EC449FBEE387"]
+			description: ["这个接口会将指定的方块放置在它指向的方向.\\n\\n你可以在图形用户界面中指定方块.这对自动化很有用!"]
+			id: "2CFEE04BA574921E"
+			rewards: [{
+				id: "4389B65A7B2C6611"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "hexagon"
+			subtitle: "放置方块!"
+			tasks: [{
+				consume_items: false
+				id: "2BB33FEBA2B071DF"
+				item: "refinedstorage:constructor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "构造器"
+			x: -5.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["6904EC449FBEE387"]
+			description: ["&9输出总线&r用于将物品从你的系统推送到网络存储中的一个方块.\\n\\n这可以用来向熔炉填充矿石或燃料,将材料推送到指定的箱子等.\\n\\n你还可以过滤推送的物品.需要更多过滤槽位？升级它!"]
+			id: "4CD83943865018EA"
+			rewards: [{
+				id: "4DC195135C937CA6"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "hexagon"
+			subtitle: "导出物品!"
+			tasks: [{
+				consume_items: false
+				id: "528F054C15BB7191"
+				item: "refinedstorage:exporter"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "输出总线"
+			x: -7.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7604D8B3C9FCCFD9"]
+			description: ["&a64k流体存储元件&f用于合成&a64k流体存储磁盘&f."]
+			id: "4B81E84CAE814BA9"
+			rewards: [{
+				id: "6599AA9A5BAEC1DD"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3F9B17A338B2EEFE"
+				item: "refinedstorage:64k_fluid_storage_part"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&e64k流体部件&r"
+			x: -4.143d
+			y: -0.339d
+		}
+		{
+			dependencies: ["4B81E84CAE814BA9"]
+			description: ["&a256k流体存储元件&f用于合成&a256k流体存储磁盘&f."]
+			id: "39C8E1705EF1CD31"
+			rewards: [{
+				id: "4848A3776939A514"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "440737C224526B0B"
+				item: "refinedstorage:256k_fluid_storage_part"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&e256k流体部件&r"
+			x: -5.283d
+			y: 0.161d
+		}
+		{
+			dependencies: ["39C8E1705EF1CD31"]
+			description: ["&a1024k流体存储元件&f用于合成&a1024k流体存储磁盘&f."]
+			id: "60244F26B9ABED49"
+			rewards: [{
+				id: "74C13185E59813B3"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "40AEA1CE52FAFCAB"
+				item: "refinedstorage:1024k_fluid_storage_part"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a1024k流体部件&r"
+			x: -5.107d
+			y: 1.265d
+		}
+		{
+			dependencies: ["60244F26B9ABED49"]
+			description: ["&a4096k流体存储元件&f用于合成&a4096k流体存储磁盘&f."]
+			id: "3751015CD5C84134"
+			rewards: [{
+				id: "2441CD9090062915"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				consume_items: false
+				id: "2B57DE504688FC8D"
+				item: "refinedstorage:4096k_fluid_storage_part"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&b4096k流体部件&r"
+			x: -6.211d
+			y: 1.196d
+		}
+		{
+			dependencies: ["6904EC449FBEE387"]
+			description: ["这种线缆接口可能是你在&d精致存储&f旅程中能制作的最重要物品.\\n\\n这种线缆接口将外部存储连接到你的&d精致存储&f网络.它基本上让精致存储查看存储容器,让你在网格中访问它!\\n\\n这适用于许多东西,包括但不限于:箱子、桶、抽屉、&a抽屉控制器&f等!\\n\\n如果你无法制作驱动器,而且到处都有箱子,这是创建存储网络的最佳选择!"]
+			id: "253657BE5D9D9162"
+			min_width: 300
+			rewards: [{
+				id: "2256FF0F8696574B"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				consume_items: false
+				id: "4D9E7CCF420BDE8C"
+				item: "refinedstorage:external_storage"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "外部存储&7[External Storage]&f"
+			x: -7.32d
+			y: -4.0d
+		}
+		{
+			dependencies: ["01F18150EC923482"]
+			description: ["&9&a权限管理器&f&r允许你授予网络内用户的访问权限和权限.\\n\\n当放置在系统中时,你需要为每个你想配置权限的玩家创建一张&9&a安全卡&f&r.当没有卡片时,每个人都有所有权限.\\n\\n要限制所有未配置玩家的权限和访问,配置一张未绑定到玩家的卡片并将其放入管理器.放置&a权限管理器&f的人将始终有权访问它."]
+			id: "3B84215240D9F2CB"
+			min_width: 300
+			optional: true
+			rewards: [{
+				id: "6F277D2CA58AA55F"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			subtitle: "保护你的网格!"
+			tasks: [{
+				consume_items: false
+				id: "20F3020C07C9D22B"
+				item: "refinedstorage:security_manager"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a权限管理器&f"
+			x: -7.64d
+			y: -1.5d
+		}
+		{
+			dependencies: ["12A43F82FC67A289"]
+			description: ["太好了!我们可以虚拟存储物品,但如何查看网络上的内容？\\n\\n要访问系统,你需要创建一个&9网格终端&r.网格终端是库存物品的最基本显示形式."]
+			id: "43E8912CB307E421"
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "68A80F00CAFF427D"
+				item: "refinedstorage:grid"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "访问我们的网络存储"
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["43E8912CB307E421"]
+			description: ["此设备让你能通过工作台界面访问存储!\\n\\n说实话,没人会只用普通网格."]
+			hide_dependent_lines: true
+			id: "0F00BBDF3618B3BA"
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "5B74E6CB7AB75F92"
+				item: "refinedstorage:crafting_grid"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "合成网格"
+			x: -2.64d
+			y: -1.5d
+		}
+		{
+			dependencies: ["59F5ED931FD70C55"]
+			description: ["此网格可将配方刻录到网络的样板上.\\n\\n最简单的配方录入方式:通过配方查询界面查找物品,点击配方右下角的「+」按钮,配方即会自动填入网格.\\n\\n右侧顶部槽位用于存放空白样板.放入空白样板后,点击下方的箭头即可将配方刻录至样板.\\n\\n之后将样板放入合成器即可使用!"]
+			id: "65C8A43FEDBA3835"
+			min_width: 300
+			rewards: [{
+				id: "741638103066E452"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				consume_items: false
+				id: "79E70744DBC24777"
+				item: "refinedstorage:pattern_grid"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a样板终端&f"
+			x: -1.464d
+			y: -5.125d
+		}
+		{
+			dependencies: ["43E8912CB307E421"]
+			description: ["计划存储液体？你需要一个&9&a流体终端&f&r才能查看你的流体磁盘中的流体. \\n\\n专业提示:如果你想存储来自&d通用机械&f的气体,看看能否先用&a回旋式气液转换机&f将其转化为液体."]
+			hide_dependent_lines: true
+			id: "51E9D03CD755A607"
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "4EAE7D47133842B1"
+				item: "refinedstorage:fluid_grid"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a流体终端&f"
+			x: -1.0d
+			y: -1.18d
+		}
+		{
+			dependencies: ["43E8912CB307E421"]
+			description: ["&a便携式终端&f是一个便携式存储,不连接到网络.它允许你在不连接网络的情况下与存储磁盘交互."]
+			hide_dependency_lines: false
+			icon: {
+				Count: 1
+				id: "refinedstorage:creative_portable_grid"
+				tag: { }
+			}
+			id: "66D85424EC74EDCC"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "301E0669A3CD84EF"
+				item: "refinedstorage:portable_grid"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a便携式终端&f"
+			x: 0.1d
+			y: -1.0d
+		}
+		{
+			dependencies: ["01F18150EC923482"]
+			description: ["要存储你的物品,你需要创建磁盘,这些磁盘存放在&a&a磁盘驱动器&f&r中.你可以通过将其放置在控制器旁边或使用管道将其连接到你的网络.\\n\\n这些有8个槽位用于存储磁盘."]
+			id: "12A43F82FC67A289"
+			shape: "rsquare"
+			size: 1.25d
+			subtitle: "磁盘时间!"
+			tasks: [{
+				consume_items: false
+				id: "3724447C3E0F9942"
+				item: "refinedstorage:disk_drive"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "创建虚拟存储"
+			x: -3.125d
+			y: -2.82d
+		}
+		{
+			dependencies: ["12A43F82FC67A289"]
+			description: ["允许你将物品和流体从一个磁盘转移到另一个网络的磁盘中."]
+			id: "4844DEF57A2287B4"
+			shape: "hexagon"
+			tasks: [{
+				consume_items: false
+				id: "057EA89AE615DA6D"
+				item: "refinedstorage:disk_manipulator"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a磁盘操纵器&f"
+			x: -3.179d
+			y: -4.088d
+		}
+		{
+			dependencies: ["43E8912CB307E421"]
+			description: ["&9模板&r是自动合成的核心.它们存储配方,让你的精致存储网络知道如何合成物品."]
+			id: "59F5ED931FD70C55"
+			rewards: [{
+				id: "123AE35DB311005A"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "45359CC3EC90B74B"
+				item: "refinedstorage:pattern"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "自动合成!"
+			x: 0.064d
+			y: -3.839d
+		}
+		{
+			dependencies: ["6904EC449FBEE387"]
+			description: ["当连接到你的系统时,这个方块会显示网络中物品的当前数量."]
+			id: "64E85274D24FE394"
+			optional: true
+			rewards: [{
+				id: "498643CE99BFC9F1"
+				table_id: 7643116546314731522L
+				type: "random"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				consume_items: false
+				id: "59E1432B592B686C"
+				item: "refinedstorage:storage_monitor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a存储监控器&f"
+			x: -4.68d
+			y: -4.0d
+		}
+		{
+			dependencies: ["43E8912CB307E421"]
+			dependency_requirement: "one_started"
+			description: ["如果你想无线访问你的&d精致存储&f网络,你需要先创建一个&9无线发射器&r.\\n\\n你可以将其附加到系统的任何位置.这是使用无线终端所必需的."]
+			hide_dependency_lines: false
+			id: "6B04FC81351CD1AB"
+			shape: "hexagon"
+			tasks: [{
+				consume_items: false
+				id: "48935A6041672A29"
+				item: "refinedstorage:wireless_transmitter"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&5无线访问&f"
+			x: 0.143d
+			y: -2.446d
+		}
+		{
+			dependencies: ["12A43F82FC67A289"]
+			dependency_requirement: "one_started"
+			description: ["是时候创建&d精致存储&f的'硬盘'了.为此,我们需要一个&9&a磁盘外壳&f&r,我们将它与&a存储部件&r结合来创建一个&d存储磁盘&r.只需制作所需尺寸的部件,然后与外壳结合即可创建磁盘.\\n\\n&a存储&f磁盘用于虚拟存储你的物品,一旦放入&a磁盘驱动器&f中.它必须放入&a磁盘驱动器&f中.&a存储&f磁盘掉落在世界中不会消失."]
+			id: "7604D8B3C9FCCFD9"
+			min_width: 300
+			rewards: [{
+				id: "1A0D0FEA19CF1C0E"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: false
+				id: "546B04909ABE8383"
+				item: "refinedstorage:storage_housing"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a磁盘外壳&f&7[Storage Housing]&f"
+			x: -3.819d
+			y: -1.516d
+		}
+		{
+			dependencies: ["01F18150EC923482"]
+			description: ["由于&a控制器&f的数量限制,您可能需要将不同系统连接到主枢纽,同时避免使用海量线缆连接.\\n\\n这可通过&e&a网络变送器&f&r和&e接收器&r实现.\\n\\n&9变送器&r应连接至您的主系统(即&a控制器&f所在位置).\\n\\n&9接收器&r应置于外部网络所需位置,例如工厂等独立区域.\\n\\n需使用&e&a网卡&f&r将接收器接入主网络:右键点击&a网络接收器&f绑定&a网卡&f,再将其放入主系统的&a网络变送器&f中."]
+			id: "3E890BABC4C41370"
+			min_width: 300
+			rewards: [{
+				id: "4B5F3AB2180E5587"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			subtitle: "无线连接网络!"
+			tasks: [
+				{
+					consume_items: false
+					id: "2E028480454ECBB5"
+					item: "refinedstorage:network_transmitter"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1CB0AFE99559C1B5"
+					item: "refinedstorage:network_receiver"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "网格网络"
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"4101F8275B41C79B"
+				"4B81E84CAE814BA9"
+			]
+			dependency_requirement: "one_completed"
+			description: ["不喜欢将物品存储在驱动器？\\n\\n可创建存储&9方块&r,将其置于系统任意位置.\\n\\n方块被破坏时,其中存储的物品将完整保留.\\n\\n手持方块时潜行右键单击可取消制作."]
+			id: "62625CAF6649AB53"
+			optional: true
+			shape: "rsquare"
+			tasks: [{
+				consume_items: false
+				id: "2B787DFE90FFB239"
+				item: "refinedstorage:1k_storage_block"
+				match_nbt: false
+				title: "&6存储方块&r"
+				type: "item"
+			}]
+			x: -3.143d
+			y: 0.661d
+		}
+		{
+			dependencies: ["6092490EC9008A05"]
+			description: [
+				"精准采集升级会让破坏面板完整采集方块，适合回收玻璃、矿石原矿等需要精准采集的方块。"
+				""
+				"&c出于平衡考虑，破坏面板中的时运升级不会改变方块掉落；该升级仍可制作和安装。精准采集功能保持正常。&f"
+			]
+			hide_dependency_lines: false
+			id: "787415570026FFAA"
+			min_width: 300
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "416E0011066156D2"
+				item: "refinedstorage:silk_touch_upgrade"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "精准采集升级"
+			x: -3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6904EC449FBEE387"]
+			dependency_requirement: "one_completed"
+			description: ["&9&a速度&f升级&r如其字面效果:提升设备/方块运作速度.需加速导入器提取？提升合成器效率？选它就对了!\\n\\n&e堆叠升级&r使物品传输速度提升至每组64个(原为单件).可与&a速度升级&f叠加使用!"]
+			id: "2B27E4E04A628C60"
+			rewards: [{
+				id: "4373C089383F9DEF"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "0B3AB478E6493DBC"
+					item: "refinedstorage:speed_upgrade"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2B39C12AEFA55C59"
+					item: "refinedstorage:stack_upgrade"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "全面加速!"
+			x: -7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6904EC449FBEE387"]
+			description: ["&9过滤器&r用于在网格中设定可见的物品/流体类型."]
+			id: "35EC08D610382860"
+			optional: true
+			tasks: [{
+				consume_items: false
+				id: "5BFCB4F5C8CCA8C9"
+				item: "refinedstorage:filter"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "过滤器"
+			x: -4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6904EC449FBEE387"]
+			description: ["&9调节升级&r可维持设备内特定物品数量.示例:在熔炉中保持64个煤炭.将升级放入连接熔炉的输出器并设定数量,系统将自动补充燃料!\\n\\n若需合成物品？&9合成升级&r可解决:在合成器录入配方后,将此升级加入接口,系统便会在缺料时自动合成.\\n\\n"]
+			hide_dependency_lines: true
+			id: "30700E99091B712A"
+			min_width: 300
+			rewards: [{
+				id: "19EC3417FFB8F840"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "33CE02A9C852D835"
+					item: "refinedstorage:regulator_upgrade"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "37BB3E6C1BF5560C"
+					item: "refinedstorage:crafting_upgrade"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "接口物品调控"
+			x: -8.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["65C8A43FEDBA3835"]
+			description: ["&9合成监控器&r接入系统后,可查看当前合成队列中的物品.\\n\\n若需要取消异常或卡住的合成任务,此设备必不可少."]
+			hide_dependent_lines: true
+			id: "7044EAB5EDF32BBC"
+			shape: "pentagon"
+			tasks: [{
+				consume_items: false
+				id: "79FEA8AA18E5ED45"
+				item: "refinedstorage:crafting_monitor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "监控合成队列"
+			x: -2.464d
+			y: -5.125d
+		}
+		{
+			dependencies: ["6B04FC81351CD1AB"]
+			description: ["「我需要更大范围!!!」\\n\\n将此装置接入无线发射器,即可无限范围访问网络存储.\\n\\n但该效果无法跨维度生效....."]
+			id: "6FE2D0B83A342E64"
+			rewards: [{
+				id: "6453B4650069F687"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "681EC80CB2ED7F51"
+				item: "rsinfinitybooster:infinity_card"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "无限范围增强器"
+			x: 1.103d
+			y: -1.446d
+		}
+		{
+			dependencies: ["6FE2D0B83A342E64"]
+			description: ["而这个可以!\\n\\n这允许你从任何维度无线访问精致存储系统."]
+			id: "4B77657055E0D36A"
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "13098082ACDD0118"
+				item: "rsinfinitybooster:dimension_card"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "&a维度卡&f"
+			x: 0.143d
+			y: 0.194d
+		}
+		{
+			dependencies: ["01F18150EC923482"]
+			description: ["扳手是具有双重功能的工具:\\n-> 旋转方块\\n-> 拆卸精致存储覆盖板\\n\\n使用时需潜行并右键点击."]
+			id: "37F34DF76D30ADC9"
+			subtitle: "你让我转了个圈"
+			tasks: [{
+				consume_items: false
+				id: "394598A9632C73BA"
+				item: "refinedstorage:wrench"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "扳手"
+			x: -4.36d
+			y: -2.78d
+		}
+		{
+			dependencies: ["44881E39AB1D62AA"]
+			description: ["合成管理器让你在单个方块内轻松访问网络中所有装配室.右键打开图形用户界面后,可向任意装配室放入或取出样板."]
+			id: "7C0A020352FF4C60"
+			rewards: [{
+				id: "5F2EDB8C07AADFEC"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			subtitle: "让合成变得简单&7[让合成变得简单]&f"
+			tasks: [{
+				consume_items: false
+				id: "6E1EF9630C2CFDE2"
+				item: "refinedstorage:crafter_manager"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "合成管理器&7[合成管理器]&f"
+			x: -1.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6B04FC81351CD1AB"]
+			description: ["无线合成监控器用于查看合成任务。升级到创造型时，在工作台中心放无线合成监控器，上方放侦测器，下方放高级处理器，左右两列放满石英富集铁。"]
+			icon: "refinedstorageaddons:creative_wireless_crafting_grid"
+			id: "3B88B480306B0964"
+			tasks: [{
+				consume_items: false
+				id: "42A9ED71674DEDE5"
+				item: "refinedstorage:creative_wireless_crafting_monitor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "无线查看合成进度"
+			x: 1.143d
+			y: -2.446d
+		}
+		{
+			description: [
+				"这里提供一个机械动力xRS的思路"
+				"以鼓风机为例，可以使用合成仓对接置物台，将需要处理的物品部署到置物台上，然后用输入总线对接置物台，黑名单你要处理的物品或者白名单你会收到的产物。然后不论是注液（用流体接口对接注液器）还是批量闹鬼都随你操作了。"
+			]
+			id: "3E2A480B87AFFAF9"
+			tasks: [{
+				consume_items: false
+				id: "7E1FBE23DAA09240"
+				item: "create:depot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "批量操作自动化"
+			x: -7.5d
+			y: -8.0d
+		}
+		{
+			description: ["使用输出总线向灌注机输入红石、富集铁等物品，然后再使用合成仓部署通用机械电路板或是合金的样板就可以完成自动化。熔炉等有第二原材料或者燃料消耗的设备都可以这样操作。你可能需要为每一种灌注材料都造一台灌注机。"]
+			id: "02417DC156FB8ED6"
+			tasks: [{
+				consume_items: false
+				id: "4522743AA0255429"
+				item: "mekanism:metallurgic_infuser"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "冶金自动化"
+			x: -6.5d
+			y: -8.0d
+		}
+		{
+			description: [
+				"【联合基地资料室】这份手册可以单独领取。先按自己的物资与兴趣选择研究方向，再沿章内路线组织生产。"
+				"档案开放不代表作战许可已经批准。难度限制与设备使用条件仍需按各自条例执行。"
+			]
+			hide_text_until_complete: false
+			icon: "minecraft:book"
+			id: "3C32D527C6E947F1"
+			optional: true
+			rewards: [{
+				id: "31259A549E3A7D70"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1DD43F0F59753B9B"
+				title: "接收本章档案"
+				type: "checkmark"
+			}]
+			title: "精致存储[精致存储] · 接收档案"
+			x: -8.5d
+			y: -11.0d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理任意可烧制为玻璃的材料，生产精致存储的硅。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "refinedstorage:silicon"
+			id: "098F404734A65859"
+			rewards: [{
+				id: "229CBB07F433EDB8"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "165428B58A2F660C"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "749BE4234140A63D"
+					item: "refinedstorage:silicon"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "数字元件：RS 硅"
+			x: -7.6d
+			y: -0.4d
+		}
+		{
+			description: ["使用沉浸工程的电弧炉处理Minecraft的石头、精致存储的石英富集铁，生产精致存储的机器外壳。"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "refinedstorage:machine_casing"
+			id: "5B2CC5F7A54F485F"
+			rewards: [{
+				id: "017AC3D7A6D3457D"
+				table_id: 7643116546314731527L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 0.8d
+			subtitle: "工艺档案 · 持有成品"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "6CA6B1FF670D342A"
+					type: "advancement"
+				}
+				{
+					consume_items: false
+					id: "642C601387911AEF"
+					item: "refinedstorage:machine_casing"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "数字元件：RS 机壳批量"
+			x: -7.6d
+			y: 0.4d
+		}
+	]
+	title: "精致存储&7[精致存储]&f"
+}

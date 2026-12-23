@@ -1,0 +1,142 @@
+[
+  {
+    "id": "kubejs:packaged_distilled_water",
+    "name": "包装蒸馏水",
+    "file": "assets/kubejs/textures/item/packaged_distilled_water.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#6B4A2F"
+  },
+  {
+    "id": "kubejs:packaged_brine",
+    "name": "包装卤水",
+    "file": "assets/kubejs/textures/item/packaged_brine.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#B9C4A8"
+  },
+  {
+    "id": "kubejs:packaged_redstone_acid",
+    "name": "包装红石酸",
+    "file": "assets/kubejs/textures/item/packaged_redstone_acid.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#9E1B1B"
+  },
+  {
+    "id": "kubejs:packaged_sulfuric_acid",
+    "name": "包装硫酸",
+    "file": "assets/kubejs/textures/item/packaged_sulfuric_acid.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#C8B22E"
+  },
+  {
+    "id": "kubejs:packaged_hydrofluoric_acid",
+    "name": "包装氢氟酸",
+    "file": "assets/kubejs/textures/item/packaged_hydrofluoric_acid.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#63C9A8"
+  },
+  {
+    "id": "kubejs:packaged_hydrogen_chloride",
+    "name": "包装盐酸",
+    "file": "assets/kubejs/textures/item/packaged_hydrogen_chloride.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#9FB63A"
+  },
+  {
+    "id": "kubejs:packaged_gasoline",
+    "name": "包装汽油",
+    "file": "assets/kubejs/textures/item/packaged_gasoline.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#D9A441"
+  },
+  {
+    "id": "kubejs:packaged_diesel",
+    "name": "包装柴油",
+    "file": "assets/kubejs/textures/item/packaged_diesel.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#B5772E"
+  },
+  {
+    "id": "kubejs:packaged_high_cetane_diesel",
+    "name": "包装高十六烷值柴油",
+    "file": "assets/kubejs/textures/item/packaged_high_cetane_diesel.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#E3A12F"
+  },
+  {
+    "id": "kubejs:packaged_napalm",
+    "name": "包装凝固汽油",
+    "file": "assets/kubejs/textures/item/packaged_napalm.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#8A2B0F"
+  },
+  {
+    "id": "kubejs:packaged_kerosene",
+    "name": "包装煤油",
+    "file": "assets/kubejs/textures/item/packaged_kerosene.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#D6C98F"
+  },
+  {
+    "id": "kubejs:packaged_lubricant",
+    "name": "包装润滑油",
+    "file": "assets/kubejs/textures/item/packaged_lubricant.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#6B5A2E"
+  },
+  {
+    "id": "kubejs:packaged_creosote",
+    "name": "包装杂酚油",
+    "file": "assets/kubejs/textures/item/packaged_creosote.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#3B2A16"
+  },
+  {
+    "id": "kubejs:packaged_naphtha",
+    "name": "包装石脑油",
+    "file": "assets/kubejs/textures/item/packaged_naphtha.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#CFC49A"
+  },
+  {
+    "id": "kubejs:packaged_bioethanol",
+    "name": "包装生物乙醇",
+    "file": "assets/kubejs/textures/item/packaged_bioethanol.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#7FC08F"
+  },
+  {
+    "id": "kubejs:packaged_ethanol",
+    "name": "包装乙醇",
+    "file": "assets/kubejs/textures/item/packaged_ethanol.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#9CC8D8"
+  },
+  {
+    "id": "kubejs:packaged_ethene",
+    "name": "包装乙烯",
+    "file": "assets/kubejs/textures/item/packaged_ethene.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#B6D94A"
+  },
+  {
+    "id": "kubejs:packaged_acetaldehyde",
+    "name": "包装乙醛",
+    "file": "assets/kubejs/textures/item/packaged_acetaldehyde.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#C98FB5"
+  },
+  {
+    "id": "kubejs:packaged_seed_oil",
+    "name": "包装种子油",
+    "file": "assets/kubejs/textures/item/packaged_seed_oil.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#E0C05A"
+  },
+  {
+    "id": "kubejs:packaged_nutritional_paste",
+    "name": "包装营养糊",
+    "file": "assets/kubejs/textures/item/packaged_nutritional_paste.png",
+    "source": "packaged_fluid_drum_base.png",
+    "color": "#7A6B35"
+  }
+]

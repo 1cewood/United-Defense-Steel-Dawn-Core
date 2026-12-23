@@ -1,0 +1,59 @@
+# Global Options for the Ruins mod
+#
+# tries_per_chunk is the number of times, per chunk, that the generator will
+#     attempt to create a ruin.
+#
+# chance_to_spawn is the chance, out of 100, that a ruin will be generated per
+#     try in this chunk.  This may still fail if the ruin does not have a
+#     suitable place to generate.
+#
+# specific_<biome name> is the chance, out of 100, that a ruin spawning in the
+#     specified biome will be chosen from the biome specific folder.  If not,
+#     it will choose a generic ruin from the folder of the same name.
+#
+tries_per_chunk_normal=6
+chance_to_spawn_normal=10
+tries_per_chunk_nether=6
+chance_to_spawn_nether=10
+#
+# prevent a message from being logged every time a ruin is built
+disableRuinSpawnCoordsLogging=true
+#
+# minimum distance a template must have from instances of itself
+templateInstancesMinDistance=256
+#
+# legacy compatibility/audit radius; cross-template collision uses occupied 16x16 chunks
+anyRuinsMinDistance=64
+#
+# min/max distances overworld templates can have from world spawn (0 = no limit)
+anySpawnMinDistance=32
+anySpawnMaxDistance=0
+#
+# allow displaying a block's data by hitting it with a stick
+enableStick=true
+#
+# size-priority generation: volume is width*length*height; spacing/reserve are blocks
+mediumStructureVolume=10000
+largeStructureVolume=27324
+extraLargeStructureVolume=250000
+mediumStructureSpacing=192
+largeStructureSpacing=368
+extraLargeStructureSpacing=448
+mediumStructureReserve=48
+largeStructureReserve=144
+extraLargeStructureReserve=160
+#
+# dimension IDs whitelisted for ruins spawning, add custom dimensions IDs here as needed
+allowedDimensions=overworld,the_end,the_nether,udsd_sporefield
+#
+# make /parseruin rule IDs line up nicely in template files
+# note: overworld (i.e., dimension 0) setting applies to all dimensions
+enableFixedWidthRuleIds=false
+#
+# tileentity blocks, those (nonvanilla)blocks which cannot function without storing their nbt data, full name as stick dictates, seperated by commata
+teblocks=
+
+# 0=off, 1=success and exceptions, 2=full per-attempt CSV
+auditLevel=1
+# Legacy command-block scan on player section changes
+enableRuinTriggerCommands=false

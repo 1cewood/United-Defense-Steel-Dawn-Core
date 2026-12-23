@@ -1,0 +1,14 @@
+
+[debug]
+	#Detection/output level: off | basic | verbose.
+	#  off     - no extra detection and no per-command output (published level).
+	#  basic   - capture-window entry/exit edges and a per-command summary, to the log file.
+	#  verbose - the above plus one line per mirrored message and the reason for every skip.
+	#This is the only setting: which command is watched, the echo marker and the click-hint
+	#fix are fixed decisions, not options. The file is read once at load and re-read when
+	#Forge notices a change, so an edit never requires a restart.
+	#档位：off 发布档 / basic 日常实测 / verbose 排查“为什么没生效”。
+	#这是唯一的配置项：监视哪条命令、回显标记、点击提示的改写都是固定行为，不做开关。
+	#Default / 默认值: "off"
+	level = "off"
+

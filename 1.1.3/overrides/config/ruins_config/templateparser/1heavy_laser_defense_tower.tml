@@ -1,0 +1,383 @@
+
+# Created by Ruins mod Ingame Parser
+# authoring Player: nick_1cewood
+
+# TEMPLATE PARAMETER SETTINGS:
+#
+# criterion expression specifying mod ids required to load template
+# may include plus (AND), minus (AND NOT), comma (OR), and parentheses
+# all required mods listed must be present; no prohibited mods can be
+requiredMods=
+#
+# likelihood this template will be chosen relative to all others
+# e.g., a weight=6 template is chosen 3X as often as one with weight=2
+weight=0.000
+#
+# list of dimensions in which this template may spawn, even if generic
+# one or more dimension names, separated by commas (blank = all)
+dimensionsToSpawnIn=
+#
+# list of other biomes in which this template may spawn
+# biome corresponding to directory is always assumed, listed or not
+# generic templates should leave this list empty
+biomesToSpawnIn=
+#
+# criterion expression specifying types of biome where template spawns
+# this is in addition to those explicitly listed as biomesToSpawnIn
+# generic templates should leave this list empty
+biomeTypesToSpawnIn=
+#
+# list of biomes in which this template may not spawn
+# takes precedence over biomeTypesToSpawnIn, but NOT biomesToSpawnIn
+# should be empty if biomeTypesToSpawnIn is empty
+biomesToNotSpawnIn=
+#
+# depth template is pushed down into the surface when built
+# offset is min/max range of random additional bury depth
+embed_into_distance=0
+random_height_offset=0,0
+#
+# whitelist/blacklist of block states on which template may be built
+# specify one, not both; leave the other empty (both empty = allow all)
+# CAUTION: THE DEFAULTS ONLY APPLY TO NON-FLOWING LAVA AND WATER VARIANTS)
+acceptable_target_blocks=
+unacceptable_target_blocks={Name:"minecraft:water",Properties:{level:"0"}},{Name:"minecraft:lava",Properties:{level:"0"}}
+#
+# size of template (#layers, #rows per layer, #blocks per row)
+dimensions=11,17,17
+#
+# max number of missing blocks allowed in surface beneath template
+allowable_overhang=9999
+#
+# depth/height limit affected by terrain leveling
+# also maximum bumpiness tolerated in surface beneath template
+max_leveling=32
+#
+# padding applied to all sides of template horizontal footprint
+# expands area affected by terrain leveling (-1 = no leveling)
+leveling_buffer=-1
+#
+# do not rotate template randomly when built (1 = no rotation)
+preventRotation=0
+#
+# treat water/lava blocks as air and protect them from rule0 (1 = yes)
+preserve_water=0
+preserve_lava=0
+#
+# minimum distance this template must have from instances of itself
+uniqueMinDistance=0
+#
+# min/max distances this template can be from world spawn (0 = no limit)
+# only applies to overworld--i.e., dimension 0
+spawnMinDistance=0
+spawnMaxDistance=0
+#
+# other template built nearby whenever this one is
+# syntax: <name>;<relativeX>;<maxYdifference>;<relativeZ>[;<chance>]
+# may be used more than once to specify multiple neighbors
+adjoining_template=
+
+rule1={Name:"alexscaves:cinder_block"}
+rule2={Name:"alexscaves:cinder_block_stairs",Properties:{facing:"east",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule3={Name:"create_tank_defenses:steel_armor_block"}
+rule4={Name:"create_tank_defenses:washed_steel_armor_block"}
+rule5={Name:"alexscaves:cinder_block_stairs",Properties:{facing:"north",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule6={Name:"alexscaves:cinder_block_stairs",Properties:{facing:"south",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule7={Name:"alexscaves:cinder_block_stairs",Properties:{facing:"west",half:"bottom",shape:"straight",waterlogged:"false"}}
+rule8={Name:"immersiveengineering:steel_fence",Properties:{east:"false",north:"false",south:"false",waterlogged:"false",west:"false"}}
+rule9={Name:"immersiveengineering:slab_steel_scaffolding_grate_top",Properties:{type:"bottom",waterlogged:"false"}}
+rule10={Name:"copycats:copycat_sliding_door",Properties:{ct:"true",facing:"west",half:"lower",hinge:"left",open:"false",powered:"false",visible:"true"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_armor_block"},Material:{Name:"create_tank_defenses:steel_armor_block"}}}}
+rule11={Name:"immersiveengineering:stairs_steel_scaffolding_standard",Properties:{facing:"south",half:"top",shape:"straight",waterlogged:"false"}}
+rule12={Name:"copycats:copycat_sliding_door",Properties:{ct:"true",facing:"south",half:"lower",hinge:"left",open:"false",powered:"false",visible:"true"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_armor_block"},Material:{Name:"create_tank_defenses:steel_armor_block"}}}}
+rule13={Name:"copycats:copycat_sliding_door",Properties:{ct:"true",facing:"north",half:"lower",hinge:"right",open:"false",powered:"false",visible:"true"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_armor_block"},Material:{Name:"create_tank_defenses:steel_armor_block"}}}}
+rule14={Name:"immersiveengineering:stairs_steel_scaffolding_standard",Properties:{facing:"north",half:"top",shape:"straight",waterlogged:"false"}}
+rule15={Name:"copycats:copycat_sliding_door",Properties:{ct:"true",facing:"east",half:"lower",hinge:"right",open:"false",powered:"false",visible:"true"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_armor_block"},Material:{Name:"create_tank_defenses:steel_armor_block"}}}}
+rule16={Name:"immersiveengineering:lantern",Properties:{facing:"up",waterlogged:"false"}}
+rule17={Name:"copycats:copycat_wall",Properties:{east:"none",north:"none",south:"none",up:"true",waterlogged:"false",west:"none"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:washed_steel_armor_block"},Material:{Name:"create_tank_defenses:washed_steel_armor_block"}}}}
+rule18={Name:"copycats:copycat_sliding_door",Properties:{ct:"true",facing:"west",half:"upper",hinge:"left",open:"false",powered:"false",visible:"true"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_armor_block"},Material:{Name:"create_tank_defenses:steel_armor_block"}}}}
+rule19={Name:"copycats:copycat_sliding_door",Properties:{ct:"true",facing:"south",half:"upper",hinge:"left",open:"false",powered:"false",visible:"true"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_armor_block"},Material:{Name:"create_tank_defenses:steel_armor_block"}}}}
+rule20={Name:"copycats:copycat_sliding_door",Properties:{ct:"true",facing:"north",half:"upper",hinge:"right",open:"false",powered:"false",visible:"true"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_armor_block"},Material:{Name:"create_tank_defenses:steel_armor_block"}}}}
+rule21={Name:"copycats:copycat_sliding_door",Properties:{ct:"true",facing:"east",half:"upper",hinge:"right",open:"false",powered:"false",visible:"true"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_armor_block"},Material:{Name:"create_tank_defenses:steel_armor_block"}}}}
+rule22={Name:"immersiveengineering:steel_fence",Properties:{east:"true",north:"true",south:"false",waterlogged:"false",west:"false"}}
+rule23={Name:"immersiveengineering:steel_fence",Properties:{east:"false",north:"true",south:"true",waterlogged:"false",west:"false"}}
+rule24={Name:"immersiveengineering:steel_fence",Properties:{east:"true",north:"false",south:"true",waterlogged:"false",west:"false"}}
+rule25={Name:"immersiveengineering:steel_fence",Properties:{east:"true",north:"false",south:"false",waterlogged:"false",west:"true"}}
+rule26={Name:"immersiveengineering:steel_fence",Properties:{east:"false",north:"false",south:"false",waterlogged:"false",west:"true"}}
+rule27={Name:"immersiveengineering:steel_fence",Properties:{east:"true",north:"false",south:"false",waterlogged:"false",west:"false"}}
+rule28={Name:"immersiveengineering:steel_fence",Properties:{east:"false",north:"true",south:"false",waterlogged:"false",west:"true"}}
+rule29={Name:"immersiveengineering:steel_fence",Properties:{east:"false",north:"false",south:"true",waterlogged:"false",west:"true"}}
+rule30={Name:"copycats:copycat_stairs",Properties:{facing:"north",half:"top",shape:"outer_right",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:washed_steel_armor_block"},Material:{Name:"create_tank_defenses:washed_steel_armor_block"}}}}
+rule31={Name:"copycats:copycat_stairs",Properties:{facing:"east",half:"top",shape:"straight",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:washed_steel_armor_block"},Material:{Name:"create_tank_defenses:washed_steel_armor_block"}}}}
+rule32={Name:"copycats:copycat_stairs",Properties:{facing:"south",half:"top",shape:"outer_left",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:washed_steel_armor_block"},Material:{Name:"create_tank_defenses:washed_steel_armor_block"}}}}
+rule33={Name:"copycats:copycat_stairs",Properties:{facing:"east",half:"top",shape:"outer_right",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:washed_steel_armor_block"},Material:{Name:"create_tank_defenses:washed_steel_armor_block"}}}}
+rule34={Name:"copycats:copycat_stairs",Properties:{facing:"north",half:"top",shape:"straight",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:washed_steel_armor_block"},Material:{Name:"create_tank_defenses:washed_steel_armor_block"}}}}
+rule35={Name:"copycats:copycat_stairs",Properties:{facing:"south",half:"top",shape:"straight",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:washed_steel_armor_block"},Material:{Name:"create_tank_defenses:washed_steel_armor_block"}}}}
+rule36={Name:"copycats:copycat_stairs",Properties:{facing:"north",half:"top",shape:"outer_left",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:washed_steel_armor_block"},Material:{Name:"create_tank_defenses:washed_steel_armor_block"}}}}
+rule37={Name:"copycats:copycat_stairs",Properties:{facing:"west",half:"top",shape:"straight",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:washed_steel_armor_block"},Material:{Name:"create_tank_defenses:washed_steel_armor_block"}}}}
+rule38={Name:"copycats:copycat_stairs",Properties:{facing:"south",half:"top",shape:"outer_right",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:washed_steel_armor_block"},Material:{Name:"create_tank_defenses:washed_steel_armor_block"}}}}
+rule39={Name:"immersiveengineering:stairs_steel_scaffolding_standard",Properties:{facing:"east",half:"top",shape:"straight",waterlogged:"false"}}
+rule40={Name:"immersiveengineering:slab_steel_scaffolding_wooden_top",Properties:{type:"bottom",waterlogged:"false"}}
+rule41={Name:"immersiveengineering:stairs_steel_scaffolding_standard",Properties:{facing:"west",half:"top",shape:"straight",waterlogged:"false"}}
+rule42={Name:"copycats:copycat_stairs",Properties:{facing:"east",half:"top",shape:"outer_left",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:washed_steel_armor_block"},Material:{Name:"create_tank_defenses:washed_steel_armor_block"}}}}
+rule43={Name:"copycats:copycat_stairs",Properties:{facing:"west",half:"top",shape:"outer_right",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:washed_steel_armor_block"},Material:{Name:"create_tank_defenses:washed_steel_armor_block"}}}}
+rule44={Name:"copycats:copycat_stairs",Properties:{facing:"west",half:"top",shape:"outer_left",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:washed_steel_armor_block"},Material:{Name:"create_tank_defenses:washed_steel_armor_block"}}}}
+rule45={Name:"immersiveengineering:steel_slope",Properties:{facing:"south",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:1b,slopePosition:2,totalLength:3}}}
+rule46={Name:"immersiveengineering:steel_slope",Properties:{facing:"south",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:1b,slopePosition:1,totalLength:3}}}
+rule47={Name:"immersiveengineering:steel_slope",Properties:{facing:"south",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:1b,slopePosition:0,totalLength:3}}}
+rule48={Name:"immersiveengineering:steel_slope",Properties:{facing:"north",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:1b,slopePosition:0,totalLength:3}}}
+rule49={Name:"immersiveengineering:steel_slope",Properties:{facing:"north",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:1b,slopePosition:1,totalLength:3}}}
+rule50={Name:"immersiveengineering:steel_slope",Properties:{facing:"north",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:1b,slopePosition:2,totalLength:3}}}
+rule51={Name:"immersiveengineering:steel_slope",Properties:{facing:"west",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:1b,slopePosition:2,totalLength:3}}}
+rule52={Name:"immersiveengineering:steel_slope",Properties:{facing:"west",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:1b,slopePosition:1,totalLength:3}}}
+rule53={Name:"immersiveengineering:steel_slope",Properties:{facing:"west",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:1b,slopePosition:0,totalLength:3}}}
+rule54={Name:"mekanism_turrets:elite_laser_turret",Properties:{facing:"east",fluid_logged:"empty"},Ruins:{entity:{EnergyContainers:[],ForgeCaps:{},Items:[],componentFrequency:{},componentSecurity:{securityMode:0},componentUpgrade:{Items:[],upgrades:[]},redstone:0b,targetsHostile:1b,targetsPassive:0b,targetsPlayers:0b,targetsTrusted:1b}}}
+rule55={Name:"mekanism:basic_energy_cube",Properties:{facing:"north",fluid_logged:"empty"},Ruins:{entity:{EnergyContainers:[],ForgeCaps:{},Items:[],componentConfig:{config0:{side0:4,side1:1,side2:1,side3:1,side4:1,side5:1},config6:{side0:4,side1:1,side2:1,side3:1,side4:1,side5:1},eject0:1b,eject6:0b},componentEjector:{color0:-1,color1:-1,color2:-1,color3:-1,color4:-1,color5:-1,strictInput:0b},componentFrequency:{},componentSecurity:{securityMode:0},controlType:0,currentRedstone:0,redstone:0b}}}
+rule56={Name:"mekanism_turrets:elite_laser_turret",Properties:{facing:"west",fluid_logged:"empty"},Ruins:{entity:{EnergyContainers:[],ForgeCaps:{},Items:[],componentFrequency:{},componentSecurity:{securityMode:0},componentUpgrade:{Items:[],upgrades:[]},redstone:0b,targetsHostile:1b,targetsPassive:0b,targetsPlayers:0b,targetsTrusted:1b}}}
+rule57={Name:"immersiveengineering:steel_slope",Properties:{facing:"east",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:1b,slopePosition:0,totalLength:3}}}
+rule58={Name:"immersiveengineering:steel_slope",Properties:{facing:"east",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:1b,slopePosition:1,totalLength:3}}}
+rule59={Name:"immersiveengineering:steel_slope",Properties:{facing:"east",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:1b,slopePosition:2,totalLength:3}}}
+rule60={Name:"immersiveengineering:steel_slope",Properties:{facing:"north",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:0b,slopePosition:0,totalLength:1}}}
+rule61={Name:"immersiveengineering:steel_slope",Properties:{facing:"south",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:0b,slopePosition:0,totalLength:1}}}
+rule62={Name:"superbwarfare:container",Properties:{facing:"south",opened:"false"},Ruins:{entity:{EntityType:"superbwarfare:laser_tower",ForgeCaps:{},Tick:0}}}
+rule63={Name:"immersiveengineering:steel_slope",Properties:{facing:"east",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:0b,slopePosition:0,totalLength:1}}}
+rule64={Name:"mekanism:basic_universal_cable",Properties:{fluid_logged:"empty"},Ruins:{entity:{ForgeCaps:{},connection0:0,connection1:0,connection2:0,connection3:0,connection4:0,connection5:0,redstone:0b}}}
+rule65={Name:"immersiveengineering:steel_slope",Properties:{facing:"west",waterlogged:"false"},Ruins:{entity:{ForgeCaps:{},onCeiling:0b,slopePosition:0,totalLength:1}}}
+rule66={Name:"create_tank_defenses:steel_reinforced_cage_armor",Properties:{east:"false",north:"true",south:"false",waterlogged:"false",west:"false"}}
+rule67={Name:"create_tank_defenses:steel_reinforced_cage_armor",Properties:{east:"false",north:"true",south:"true",waterlogged:"false",west:"false"}}
+rule68={Name:"create_tank_defenses:steel_reinforced_cage_armor",Properties:{east:"false",north:"false",south:"true",waterlogged:"false",west:"false"}}
+rule69={Name:"create_tank_defenses:steel_reinforced_cage_armor",Properties:{east:"true",north:"true",south:"false",waterlogged:"false",west:"false"}}
+rule70={Name:"create_tank_defenses:steel_reinforced_cage_armor",Properties:{east:"true",north:"false",south:"true",waterlogged:"false",west:"false"}}
+rule71={Name:"create_tank_defenses:steel_reinforced_cage_armor",Properties:{east:"true",north:"false",south:"false",waterlogged:"false",west:"true"}}
+rule72={Name:"mekanism:basic_universal_cable",Properties:{fluid_logged:"empty"},Ruins:{entity:{ForgeCaps:{},connection0:0,connection1:0,connection2:2,connection3:0,connection4:0,connection5:0,redstone:0b}}}
+rule73={Name:"mekanism:basic_energy_cube",Properties:{facing:"south",fluid_logged:"empty"},Ruins:{entity:{EnergyContainers:[],ForgeCaps:{},Items:[],componentConfig:{config0:{side0:4,side1:1,side2:1,side3:1,side4:1,side5:1},config6:{side0:4,side1:1,side2:1,side3:1,side4:1,side5:1},eject0:1b,eject6:0b},componentEjector:{color0:-1,color1:-1,color2:-1,color3:-1,color4:-1,color5:-1,strictInput:0b},componentFrequency:{},componentSecurity:{securityMode:0},controlType:0,currentRedstone:0,redstone:0b}}}
+rule74={Name:"mekanism:basic_universal_cable",Properties:{fluid_logged:"empty"},Ruins:{entity:{ForgeCaps:{},connection0:0,connection1:0,connection2:0,connection3:2,connection4:0,connection5:0,redstone:0b}}}
+rule75={Name:"create_tank_defenses:steel_reinforced_cage_armor",Properties:{east:"false",north:"true",south:"false",waterlogged:"false",west:"true"}}
+rule76={Name:"create_tank_defenses:steel_reinforced_cage_armor",Properties:{east:"false",north:"false",south:"true",waterlogged:"false",west:"true"}}
+rule77={Name:"minecraft:barrel",Properties:{facing:"up",open:"false"},Ruins:{entity:{ForgeCaps:{},Items:[{Count:1b,Slot:0b,id:"fluxnetworks:flux_point"}]}}}
+rule78={Name:"copycats:copycat_vertical_slope",Properties:{facing:"east",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_armor_block"},Material:{Name:"create_tank_defenses:steel_armor_block"}}}}
+rule79={Name:"copycats:copycat_vertical_slope",Properties:{facing:"south",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_armor_block"},Material:{Name:"create_tank_defenses:steel_armor_block"}}}}
+rule80={Name:"superbwarfare:charging_station",Properties:{facing:"west",show_range:"false"},Ruins:{entity:{Energy:0,ForgeCaps:{},FuelTick:0,Items:[],MaxFuelTick:800,ShowRange:0b}}}
+rule81={Name:"copycats:copycat_vertical_slope",Properties:{facing:"north",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_armor_block"},Material:{Name:"create_tank_defenses:steel_armor_block"}}}}
+rule82={Name:"copycats:copycat_vertical_slope",Properties:{facing:"west",waterlogged:"false"},Ruins:{entity:{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:"create_tank_defenses:steel_armor_block"},Material:{Name:"create_tank_defenses:steel_armor_block"}}}}
+rule83={Name:"superbwarfare:container",Properties:{facing:"south",opened:"false"},Ruins:{entity:{EntityType:"superbwarfare:waveforce_tower",ForgeCaps:{},Tick:0}}}
+
+layer
+1,1,1,1,1,2,2,2,2,2,2,2,1,1,1,1,1
+1,3,3,3,1,4,4,4,4,4,4,4,1,3,3,3,1
+1,3,3,3,1,4,4,4,4,4,4,4,1,3,3,3,1
+1,3,3,3,1,4,4,4,4,4,4,4,1,3,3,3,1
+1,1,1,1,1,4,4,4,4,4,4,4,1,1,1,1,1
+5,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,6
+5,4,4,4,4,4,1,1,1,1,1,4,4,4,4,4,6
+5,4,4,4,4,4,1,1,1,1,1,4,4,4,4,4,6
+5,4,4,4,4,4,1,1,1,1,1,4,4,4,4,4,6
+5,4,4,4,4,4,1,1,1,1,1,4,4,4,4,4,6
+5,4,4,4,4,4,1,1,1,1,1,4,4,4,4,4,6
+1,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,6
+1,1,1,1,1,4,4,4,4,4,4,4,1,1,1,1,1
+1,3,3,3,1,4,4,4,4,4,4,4,1,3,3,3,1
+1,3,3,3,1,4,4,4,4,4,4,4,1,3,3,3,1
+1,3,3,3,1,4,4,4,4,4,4,4,1,3,3,3,1
+1,1,1,1,1,7,7,7,7,7,7,7,1,1,1,1,1
+endlayer
+
+layer
+1,6,0,5,1,0,0,0,0,0,0,0,1,6,0,5,1
+7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7
+0,0,4,0,0,0,0,0,0,0,0,0,0,0,4,0,0
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,8,0,0,0,8,0,0,0,0,0,0
+0,0,0,9,0,0,0,0,10,0,0,0,0,9,0,0,0
+0,0,0,9,11,0,0,12,0,13,0,0,14,9,0,0,0
+0,0,0,9,0,0,0,0,15,0,0,0,0,9,0,0,0
+0,0,0,0,0,0,8,0,0,0,8,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7
+0,0,4,0,0,0,0,0,0,0,0,0,0,0,4,0,0
+2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+1,6,0,5,1,0,0,0,0,0,0,0,1,6,0,5,1
+endlayer
+
+layer
+16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,16
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,17,0,0,0,0,0,0,0,0,0,0,0,17,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,8,0,0,0,8,0,0,0,0,0,0
+0,0,0,0,9,0,0,0,18,0,0,0,9,0,0,0,0
+0,0,0,0,9,11,0,19,0,20,0,14,9,0,0,0,0
+0,0,0,0,9,0,0,0,21,0,0,0,9,0,0,0,0
+0,0,0,0,0,0,8,0,0,0,8,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,17,0,0,0,0,0,0,0,0,0,0,0,17,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,16
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,4,0,0,0,0,0,0,0,0,0,0,0,17,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,22,23,23,23,24,0,0,0,0,0,0
+0,0,0,0,0,9,25,0,0,0,26,9,0,0,0,0,0
+0,0,0,0,0,9,25,0,4,0,14,9,0,0,0,0,0
+0,0,0,0,0,9,25,0,0,0,27,9,0,0,0,0,0
+0,0,0,0,0,0,28,23,23,23,29,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,4,0,0,0,0,0,0,0,0,0,0,0,4,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,30,31,32,0,0,0,0,0,0,0,0,0,30,31,33,0
+0,34,4,35,0,0,0,0,0,0,0,0,0,34,4,35,0
+0,36,37,38,0,0,0,0,0,0,0,0,0,36,37,38,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,39,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,40,40,40,40,40,0,0,0,0,0,0
+0,0,0,0,0,0,40,0,0,0,40,0,0,0,0,0,0
+0,0,0,0,0,0,40,0,17,0,40,0,0,0,0,0,0
+0,0,0,0,0,0,40,0,0,0,40,0,0,0,0,0,0
+0,0,0,0,0,0,40,40,40,40,40,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,41,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,42,31,32,0,0,0,0,0,0,0,0,0,30,31,33,0
+0,34,4,35,0,0,0,0,0,0,0,0,0,34,4,35,0
+0,43,37,44,0,0,0,0,0,0,0,0,0,36,37,38,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,3,3,3,45,46,47,0,0,0,48,49,50,3,3,3,0
+0,3,3,3,45,46,47,0,0,0,48,49,50,3,3,3,0
+0,3,3,3,45,46,47,0,0,0,48,49,50,3,3,3,0
+0,51,51,51,0,0,0,0,39,0,0,0,0,51,51,51,0
+0,52,52,52,0,0,0,9,9,9,0,0,0,52,52,52,0
+0,53,53,53,0,0,0,0,0,0,0,0,0,53,53,53,0
+0,0,54,0,0,0,0,0,0,0,0,0,0,0,54,0,0
+0,0,55,0,0,0,0,0,17,0,0,0,0,0,55,0,0
+0,0,56,0,0,0,0,0,0,0,0,0,0,0,56,0,0
+0,57,57,57,0,0,0,0,0,0,0,0,0,57,57,57,0
+0,58,58,58,0,0,0,9,9,9,0,0,0,58,58,58,0
+0,59,59,59,0,0,0,0,41,0,0,0,0,59,59,59,0
+0,3,3,3,45,46,47,0,0,0,48,49,50,3,3,3,0
+0,3,3,3,45,46,47,0,0,0,48,49,50,3,3,3,0
+0,3,3,3,45,46,47,0,0,0,48,49,50,3,3,3,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,60,3,3,3,3,3,3,3,61,0,0,0,0
+0,0,62,0,60,3,3,3,3,3,3,3,61,0,62,0,0
+0,0,0,0,60,3,3,3,3,3,3,3,61,0,0,0,0
+0,63,63,63,0,0,0,9,9,9,0,0,0,63,63,63,0
+0,3,3,3,0,0,0,0,0,0,0,0,0,3,3,3,0
+0,3,3,3,0,0,0,0,0,0,0,0,0,3,3,3,0
+0,3,3,3,0,0,0,0,0,0,0,0,0,3,3,3,0
+0,3,64,3,0,0,0,0,17,0,0,0,0,3,64,3,0
+0,3,3,3,0,0,0,0,0,0,0,0,0,3,3,3,0
+0,3,3,3,0,0,0,0,0,0,0,0,0,3,3,3,0
+0,3,3,3,0,0,0,0,0,0,0,0,0,3,3,3,0
+0,65,65,65,0,0,0,9,9,9,0,0,0,65,65,65,0
+0,0,0,0,60,3,3,3,3,3,3,3,61,0,0,0,0
+0,0,62,0,60,3,3,3,3,3,3,3,61,0,62,0,0
+0,0,0,0,60,3,3,3,3,3,3,3,61,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,66,67,67,67,68,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,69,68,0,0,0,0,0,0,0,0,0,0,0,66,70,0
+0,71,0,0,0,0,0,0,0,0,0,0,0,0,0,71,0
+0,71,64,64,64,64,64,72,73,74,64,64,64,64,64,71,0
+0,71,0,0,0,0,0,0,0,0,0,0,0,0,0,71,0
+0,75,68,0,0,0,0,0,0,0,0,0,0,0,66,76,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,66,67,67,67,68,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,42,31,33,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,34,77,35,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,36,37,38,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,78,3,3,3,79,0,0,0,0,0,0
+0,0,0,0,0,0,3,3,3,3,3,0,0,0,0,0,0
+0,0,0,0,0,0,3,3,80,3,3,0,0,0,0,0,0
+0,0,0,0,0,0,3,3,3,3,3,0,0,0,0,0,0
+0,0,0,0,0,0,81,3,3,3,82,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
+layer
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,83,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+endlayer
+
