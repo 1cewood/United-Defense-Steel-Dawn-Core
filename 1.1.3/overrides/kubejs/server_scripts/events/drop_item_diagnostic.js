@@ -29,7 +29,7 @@ function udsdDropEntityStatus(level, uuid) {
 
 EntityEvents.spawned('minecraft:item', event => {
     let server = event.server;
-    if (!server || server.persistentData.udsdDropDebugEnabled !== true) return;
+    if (!server || !server.persistentData.getBoolean('udsdDropDebugEnabled')) return;
     if (!udsdDropDebugCanLog(server)) return;
 
     let e = event.entity;
@@ -65,18 +65,18 @@ ServerEvents.commandRegistry(event => {
                 let extra = endgameActive
                     ? ` phase=${data.phase} intermission=${data.intermission} center=(${data.centerX},${data.centerY},${data.centerZ}) a1UUID=${data.a1UUID}`
                     : '';
-                ctx.source.sendSuccess(`[UDSD-DropDebug] enabled=${server.persistentData.udsdDropDebugEnabled === true}; endgame.active=${endgameActive}${extra}`, false);
+                ctx.source.sendSuccess(`[UDSD-DropDebug] enabled=${server.persistentData.getBoolean('udsdDropDebugEnabled')}; endgame.active=${endgameActive}${extra}`, false);
                 return 1;
             }))
             .then(Commands.literal('on').executes(ctx => {
                 let server = ctx.source.getServer();
-                server.persistentData.udsdDropDebugEnabled = true;
+                server.persistentData.putBoolean('udsdDropDebugEnabled', true);
                 ctx.source.sendSuccess('[UDSD-DropDebug] 已开启事件式掉落物生命周期日志（每10秒最多20个实体）。', false);
                 return 1;
             }))
             .then(Commands.literal('off').executes(ctx => {
                 let server = ctx.source.getServer();
-                server.persistentData.udsdDropDebugEnabled = false;
+                server.persistentData.putBoolean('udsdDropDebugEnabled', false);
                 ctx.source.sendSuccess('[UDSD-DropDebug] 已关闭掉落物生命周期日志。', false);
                 return 1;
             }))

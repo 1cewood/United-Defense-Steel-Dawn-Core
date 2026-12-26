@@ -72,6 +72,11 @@ function tivRecord(item) {
 
 function tivBind(player, target, item) {
     try {
+        // 任务人员的身份会写入快照，复制的回收专员会在生成后被任务清理逻辑移除。
+        if (tivRaw(target).persistentData.getBoolean('isMissionEntity')) {
+            player.tell('§e[交易员投保] 任务人员不能投保，凭证未变更。');
+            return;
+        }
         let record = new TivTag();
         record.putInt('Version', 1);
         record.putString('Type', tivType(target));
@@ -158,6 +163,10 @@ function tivSummon(event) {
 
     let stage = '读取交易员数据';
     try {
+        if (record.getCompound('Entity').getCompound('KubeJSPersistentData').getBoolean('isMissionEntity')) {
+            player.tell('§e[交易员投保] 任务人员无法索赔，凭证未消耗，请重新记录村民。');
+            return;
+        }
         let level = event.level;
         let mutation = Math.random() < 0.05;
         let resultName;

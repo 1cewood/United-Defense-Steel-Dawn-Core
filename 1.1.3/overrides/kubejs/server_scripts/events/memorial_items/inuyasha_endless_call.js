@@ -37,30 +37,31 @@ function udsdInuyashaMaidCounter(player) {
 }
 
 function udsdInuyashaMigrateOldLimitOffset(player) {
-    const data = player.persistentData;
+    let data = player.persistentData;
     if (data.udsdInuyashaMaidLimitMigrated) return;
 
     try {
-        const maidCounter = udsdInuyashaMaidCounter(player);
+        let maidCounter = udsdInuyashaMaidCounter(player);
         if (maidCounter == null) return;
 
         let loadedOwnedMaids = 0;
-        const playerUuid = String(player.uuid);
+        let playerUuid = String(player.uuid);
         player.server.getAllLevels().forEach(serverLevel => {
             serverLevel.getAllEntities().forEach(entity => {
                 if (String(entity.type) !== 'touhou_little_maid:maid') return;
-                const ownerUuid = entity.getOwnerUUID();
+                let ownerUuid = entity.getOwnerUUID();
                 if (ownerUuid != null && String(ownerUuid) === playerUuid) loadedOwnedMaids++;
             });
         });
 
-        const internalCount = Number(maidCounter.get());
+        let internalCount = Number(maidCounter.get());
         if (loadedOwnedMaids > internalCount) {
             data.udsdInuyashaMaidLimitOffset = loadedOwnedMaids - internalCount;
-            data.udsdInuyashaMaidLimitMigrated = true;
             player.tell('§a[女仆大军] 已从已加载女仆中恢复旧版上限加成：+' +
                 (loadedOwnedMaids - internalCount));
         }
+        // 首次核对成功后不再为每次查询扫描所有维度。
+        data.udsdInuyashaMaidLimitMigrated = true;
     } catch (error) {
         console.error('[Inuyasha的女仆大军] 旧版上限迁移失败: ' + error);
     }

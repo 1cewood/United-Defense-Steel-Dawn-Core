@@ -223,6 +223,28 @@ ServerEvents.tags('block', event => {
     event.remove(UDSD_FOUNDATION_REPLACEABLE, UDSD_FOUNDATION_PROTECTED);
 });
 
+// 仅用于 /fill 零改动分片。整节通过原生调色板计数核验，局部混合层才逐格读取。
+function udsdFoundationCheckSection(level, x, z, minY, maxY, target) {
+    try {
+        let section = level.getChunk(x / 16, z / 16).getSection(level.getSectionIndex(minY));
+        if (section.hasOnlyAir()) return target === 'minecraft:air';
+        if (maxY - minY !== 15) return null;
+
+        let checked = 0;
+        let valid = true;
+        section.getStates().count((state, count) => {
+            if (count <= 0) return;
+            let id = state.getBlock().id;
+            if (id == null) return;
+            checked += Number(count);
+            if (String(id) !== target && !UDSD_FOUNDATION_PROTECTED.includes(String(id))) valid = false;
+        });
+        if (checked === 4096) return valid;
+    } catch (ignored) {}
+    // 若当前映射不能读取区块节，不以失败或成功猜测实际结果。
+    return null;
+}
+
 function udsdFoundationRunFillSlices(server, dimension, startX, endX, startZ, endZ, minY, maxY, blockId, verifyLevel, alternateBlock, chunkParity) {
     // 单一材料分片填充，钛钢按区块奇偶逐层交替。清空段使用同一保护规则。
     const sliceHeight = alternateBlock ? 1 : 64;
@@ -235,13 +257,20 @@ function udsdFoundationRunFillSlices(server, dimension, startX, endX, startZ, en
             `${target} replace #${UDSD_FOUNDATION_REPLACEABLE}`
         );
 
-        // 主防线重复铺设允许零改动，保留原有失败检查。
-        if (verifyLevel && Number(changed) <= 0) {
-            for (let checkY = y; checkY <= sliceEndY; checkY++) {
-                for (let x = startX; x <= endX; x++) {
-                    for (let z = startZ; z <= endZ; z++) {
-                        let id = String(verifyLevel.getBlock(x, checkY, z).id);
-                        if (id !== target && !UDSD_FOUNDATION_PROTECTED.includes(id)) return false;
+        // /fill 失败和重复铺设都会返回 0。核对零改动分片，避免地基未铺成却继续清空上方。
+        if (Number(changed) <= 0) {
+            let sectionEnd;
+            for (let bottom = y; bottom <= sliceEndY; bottom = sectionEnd + 1) {
+                sectionEnd = Math.min(sliceEndY, Math.floor(bottom / 16) * 16 + 15);
+                let result = udsdFoundationCheckSection(verifyLevel, startX, startZ, bottom, sectionEnd, target);
+                if (result === false) return false;
+                if (result === true) continue;
+                for (let checkY = bottom; checkY <= sectionEnd; checkY++) {
+                    for (let x = startX; x <= endX; x++) {
+                        for (let z = startZ; z <= endZ; z++) {
+                            let id = String(verifyLevel.getBlock(x, checkY, z).id);
+                            if (id !== target && !UDSD_FOUNDATION_PROTECTED.includes(id)) return false;
+                        }
                     }
                 }
             }
@@ -338,16 +367,15 @@ ItemEvents.rightClicked(event => {
     let originalPlayerBlockY = Math.floor(playerY);
     let clearTopY = Math.min(originalPlayerBlockY, maxBuildY);
 
-    let verifyLevel = config.masterOnly ? level : null;
     let deploymentOk = udsdFoundationRunFillSlices(
         server, dimension, startX, endX, startZ, endZ, foundationBottomY, foundationTopY,
-        config.targetBlock, verifyLevel, config.alternateBlock, chunkParity
+        config.targetBlock, level, config.alternateBlock, chunkParity
     );
 
     if (deploymentOk && config.clearAboveFoundation !== false && clearTopY > foundationTopY) {
         deploymentOk = udsdFoundationRunFillSlices(
             server, dimension, startX, endX, startZ, endZ, foundationTopY + 1, clearTopY,
-            'minecraft:air', verifyLevel
+            'minecraft:air', level
         );
     }
 

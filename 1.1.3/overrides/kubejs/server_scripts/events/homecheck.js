@@ -1314,37 +1314,48 @@ ServerEvents.commandRegistry(event => {
         .executes(ctx => {
             let server = ctx.source.server;
 
-            if (typeof global.udsdResetFormalRaidForAdmin !== 'function' || typeof global.udsdPrepareNewsDawn !== 'function' ||
-                typeof global.udsdResetAmbientEventCooldowns !== 'function') {
-                ctx.source.sendFailure(Text.red('袭击、新闻或环境事件维护接口未就绪。'));
+            if (typeof global.udsdResetFormalRaidForAdmin !== 'function' ||
+                typeof global.udsdStopEndgameForAdmin !== 'function' ||
+                typeof global.udsdResetDailyMissionForAdmin !== 'function') {
+                ctx.source.sendFailure(Text.red('终局、袭击或每日任务维护接口未就绪，未执行修复。'));
                 return 0;
             }
+            let errors = [];
+            try {
+                global.udsdStopEndgameForAdmin(server);
+            } catch (error) {
+                errors.push('终局清理异常 ' + error);
+            }
+            // 作废正在集结的旧回调。单个军团无法停止时，保留其绑定和冷却供再次修复。
+            server.persistentData.udsdRaidCountdownLockUntilGameTime = 0;
+            server.persistentData.udsdRaidCountdownEpoch = Number(server.persistentData.udsdRaidCountdownEpoch || 0) + 1;
             let unresolvedRaids = [];
             server.players.forEach(player => {
                 try {
-                    if (!global.udsdResetFormalRaidForAdmin(player)) unresolvedRaids.push(player.username);
+                    if (!global.udsdResetDailyMissionForAdmin(player)) errors.push(player.username + ' 有任务实体未移除');
+                } catch (error) {
+                    errors.push(player.username + ' 每日任务清理异常 ' + error);
+                }
+                try {
+                    let raidResult = global.udsdResetFormalRaidForAdmin(player);
+                    if (!raidResult) unresolvedRaids.push(player.username);
+                    else if (raidResult === 'cleanup_pending') errors.push(player.username + ' 的观察员或卫队待复查');
                 } catch (error) {
                     console.error('[UDSD AdminRepair] 无法重置 ' + player.username + ' 的袭击：' + error);
                     unresolvedRaids.push(player.username);
                 }
             });
             if (unresolvedRaids.length) {
-                ctx.source.sendFailure(Text.red('以下玩家的正式袭击未能结束，全服冷却保留：' + unresolvedRaids.join('、')));
-                return 0;
-            }
-            if (!global.udsdPrepareNewsDawn(server)) {
-                ctx.source.sendFailure(Text.red('正式袭击已清理，时间未能推进至破晓，其余重置未执行。'));
-                return 0;
+                errors.push('正式袭击未结束，保留全服袭击冷却：' + unresolvedRaids.join('、'));
+            } else {
+                server.persistentData.globalRaidCooldown = 0;
+                server.persistentData.globalRaidCooldownUntilGameTime = 0;
+                server.persistentData.udsdGlobalRaidCooldownV2Migrated = true;
+                server.persistentData.lastKnownRaidCooldown = 0;
             }
 
-            // 2. 初始化全局变量（清除错误的长时间冷却）
-            server.persistentData.globalRaidCooldown = 0;
-            server.persistentData.globalRaidCooldownUntilGameTime = 0;
+            // 全面修复同时撤销终局正常收尾写入的战后冷却。
             server.persistentData.udsdEndgameThreatCooldownUntilGameTime = 0;
-            server.persistentData.udsdRaidCountdownLockUntilGameTime = 0;
-            server.persistentData.udsdRaidCountdownEpoch = Number(server.persistentData.udsdRaidCountdownEpoch || 0) + 1;
-            server.persistentData.udsdGlobalRaidCooldownV2Migrated = true;
-            server.persistentData.lastKnownRaidCooldown = 0;
             server.persistentData.emergencyAmbientSuppressUntil = 0;
             server.persistentData.emergencyAmbientSuppressUntilGameTime = 0;
             server.persistentData.testSuppressUntil = 0;
@@ -1355,54 +1366,45 @@ ServerEvents.commandRegistry(event => {
             let cleanerInterval = server.persistentData.cleanerIntervalMin || 30;
             server.persistentData.cleanerNextRunTick = server.tickCount + cleanerInterval * 60 * 20;
 
-            // 3. 修复所有在线玩家的数据并清理残留实体
+            // 已经终止的军团才允许重置个人袭击冷却。
             server.players.forEach(player => {
-                let data = player.persistentData;
-                
-                // 回收车由原结算流程恢复，修复指令保留车辆和结算清单。
-                if (data.activeMissionId !== 'coalition_trade' && !data.tradeSettlementJson) {
-                    // 将每日任务状态强制修改为“否 (未完成)”
-                    data.lastMissionSuccess = false;
+                try {
+                    let data = player.persistentData;
+                    data.udsdRaidCountdownUntilGameTime = 0;
+                    if (unresolvedRaids.includes(player.username)) return;
 
-                    // 重置所有任务计时器
-                    data.missionCheckTimer = 600; // 等同于 MISSION_CONFIG.checkInterval
-                    data.missionTimer = 0;
-                    data.tradeTimer = 0;
+                    // 清除个人孢子袭击状态
+                    data.udsdThreat = 0;
+                    data.udsdSuppressionKills = 0;
+                    data.raidCooldownUntilGameTime = 0;
+                    data.udsdRaidFarmPenaltyDeliveriesJson = '[]';
+                    data.udsdRaidFarmPenaltyPendingEpoch = 0;
+                    data.udsdRaidFarmPenaltyPendingUntilGameTime = 0;
+                    data.udsdRaidFarmOffworldEpoch = 0;
+                    data.udsdRaidFarmOffworldThreatAdded = 0;
+                    data.udsdRaidFarmCooldownUntilGameTime = 0;
+                    data.raidCooldownUntil = 0;
+                    data.raidTokenUsed = false;
 
-                    // 清理所有卡在世界中的任务载具与NPC实体
-                    if (data.activeTruckUUID) { let e = player.level.getEntity(data.activeTruckUUID); if(e && e.isAlive()) e.discard(); }
-                    if (data.activeFugitiveUUID) { let e = player.level.getEntity(data.activeFugitiveUUID); if(e && e.isAlive()) e.discard(); }
-                    if (data.activeHeliUUID) { let e = player.level.getEntity(data.activeHeliUUID); if(e && e.isAlive()) e.discard(); }
-                    if (data.activeVillagerUUID) { let e = player.level.getEntity(data.activeVillagerUUID); if(e && e.isAlive()) e.discard(); }
-
-                    // 清除任务指针绑定
-                    data.remove('activeMissionId');
-                    data.remove('activeTruckUUID');
-                    data.remove('activeFugitiveUUID');
-                    data.remove('activeHeliUUID');
-                    data.remove('activeVillagerUUID');
+                    // 注：故意保留了 difficultyLevel, hasSettlement 以及 marketMultipliers 经济数据
+                } catch (error) {
+                    errors.push(player.username + ' 的个人威胁或冷却未完全重置');
+                    console.error('[UDSD AdminRepair] 个人重置失败 ' + player.username + ' ' + error);
                 }
-
-                // 清除个人孢子袭击状态
-                data.udsdThreat = 0;
-                data.udsdSuppressionKills = 0;
-                data.raidCooldownUntilGameTime = 0;
-                data.udsdRaidCountdownUntilGameTime = 0;
-                data.udsdRaidFarmPenaltyDeliveriesJson = '[]';
-                data.udsdRaidFarmPenaltyPendingEpoch = 0;
-                data.udsdRaidFarmPenaltyPendingUntilGameTime = 0;
-                data.udsdRaidFarmOffworldEpoch = 0;
-                data.udsdRaidFarmOffworldThreatAdded = 0;
-                data.udsdRaidFarmCooldownUntilGameTime = 0;
-                data.raidCooldownUntil = 0;
-                data.raidTokenUsed = false;
-                
-                // 注：故意保留了 difficultyLevel, hasSettlement 以及 marketMultipliers 经济数据
             });
 
-            let ambientEventsReset = global.udsdResetAmbientEventCooldowns(server);
-            ctx.source.sendSuccess(Text.green('✔ 在线玩家的正式袭击已清理，常规每日任务、袭击冷却和 ' + ambientEventsReset +
-                ' 个环境事件的冷却已重置。回收车沿用原结算流程，时间已推进至破晓前。'), true);
+            let ambientEventsReset = 0;
+            try {
+                if (!global.udsdPrepareNewsDawn(server)) errors.push('时间未能推进至破晓前');
+            } catch (error) { errors.push('新闻重置异常 ' + error); }
+            try { ambientEventsReset = global.udsdResetAmbientEventCooldowns(server); }
+            catch (error) { errors.push('环境事件重置异常 ' + error); }
+            if (errors.length) {
+                ctx.source.sendFailure(Text.red('修复部分完成，以下项目需要检查：' + errors.join('；')));
+                return 0;
+            }
+            ctx.source.sendSuccess(Text.green('✔ 已结束终局及在线玩家的正式袭击。在线玩家每日任务均设为失败，回收车结算已取消。未加载的任务单位、观察员与卫队已安排后续清理。已重置战后冷却及 ' +
+                ambientEventsReset + ' 个环境事件的冷却，时间已推进至破晓前。'), true);
             return 1;
         }))
     );

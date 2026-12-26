@@ -65,6 +65,6 @@ def build(side, release, output):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("side", choices=("client", "server"))
-    parser.add_argument("release", type=Path, help="Original 23 December ZIP for the selected side")
+    parser.add_argument("release", type=Path, help="Original 26 December ZIP for the selected side")
     parser.add_argument("output", type=Path, help="New .mrpack (client) or .zip (server)")
     build(**vars(parser.parse_args()))

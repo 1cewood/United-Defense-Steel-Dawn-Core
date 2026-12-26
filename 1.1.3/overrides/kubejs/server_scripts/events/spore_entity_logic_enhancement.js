@@ -509,7 +509,7 @@ function sporeLogicScheduleShortGlow(server, mob, chargingKey, glowFlagKey, tota
 
 function sporeLogicClearOwnGlow(mob, glowFlagKey) {
     if (!mob) return;
-    if (mob.persistentData[glowFlagKey] === true) {
+    if (sporeLogicGetPersistentBoolean(mob, glowFlagKey)) {
         sporeLogicRemoveEffectSafe(mob, 'minecraft:glowing');
     }
     mob.persistentData[glowFlagKey] = false;

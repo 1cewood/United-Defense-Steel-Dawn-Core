@@ -552,13 +552,13 @@ const ST_SPORE_EVOLVED = [
 const ST_SPORE_HEAVY = [
     { entity: 'spore:brute', weight: 10 },
     { entity: 'spore:gorgon', weight: 8 },
-    { entity: 'spore:vervathorn', weight: 7 },
+    { entity: 'spore:thorn', weight: 7 },
     { entity: 'spore:specter', weight: 6 },
     { entity: 'spore:reaper', weight: 6 }
 ];
 
 const ST_SPORE_ELITE = [
-    { entity: 'spore:axtwerfer', weight: 8 },
+    { entity: 'spore:hvindicator', weight: 8 },
     { entity: 'spore:inquisitor', weight: 5 },
     { entity: 'spore:ogre', weight: 4 }
 ];

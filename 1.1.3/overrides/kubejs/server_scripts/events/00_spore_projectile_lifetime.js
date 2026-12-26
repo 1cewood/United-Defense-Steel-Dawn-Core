@@ -8,6 +8,7 @@ const UDSD_SHOT_CHILD = 'superbwarfare:gun_grenade';
 const udsdShotParents = {};
 const udsdShotDeadlines = {};
 let udsdShotReindex = true;
+const udsdShotsBeforeReindex = new Set();
 
 global.udsdArmMobShot = function(entity, ticks, clusterCount, aa) {
     let d = entity.persistentData;
@@ -99,6 +100,8 @@ function udsdShotWatch(entity, server, type, reindex) {
     }
     if (!reindex && d.contains('udsdShotWire')) entity.setWireLength(d.getInt('udsdShotWire'));
 
+    // 首轮扫描前的入场事件已经登记过弹体，重复登记会把唯一同点母弹误判成多枚。
+    if (udsdShotReindex) udsdShotsBeforeReindex.add(String(entity.uuid));
     let rec = {entity: entity, type: type, until: until, cluster: cluster};
     if (type === UDSD_SHOT_ROCKET || type === UDSD_SHOT_AP) {
         let owner = entity.getOwner();
@@ -127,8 +130,11 @@ ServerEvents.tick(event => {
         // /reload 后只重建一次尚在世界中的弹体索引，不重置原生年龄或寿命。
         udsdShotReindex = false;
         server.getEntities().forEach(entity => {
-            if (entity.persistentData.contains('udsdShotUntil')) udsdShotWatch(entity, server, String(entity.type), true);
+            if (entity.persistentData.contains('udsdShotUntil') && !udsdShotsBeforeReindex.has(String(entity.uuid))) {
+                udsdShotWatch(entity, server, String(entity.type), true);
+            }
         });
+        udsdShotsBeforeReindex.clear();
     }
     let tick = Number(server.tickCount), due = udsdShotDeadlines[tick];
     if (!due) return;

@@ -10,18 +10,18 @@ EntityEvents.death(event => {
     if (!type.startsWith('spore:')) return;
     if (global.udsdSporeReactiveBlockedByFrostbite(entity)) return;
 
-    const ignored = ['spore:nuke', 'spore:hallucination', 'spore:tendril'];
+    const ignored = ['spore:nuke', 'spore:illusion', 'spore:tendril'];
     if (ignored.includes(type)) return;
 
     const bosses = [
-        'spore:proto', 'spore:hivetumor', 'spore:womb', 'spore:hindenburg', 
+        'spore:proto', 'spore:hivetumor', 'spore:reconstructor', 'spore:hindenburg', 
         'spore:gazenbreacher', 'spore:howitzer', 'spore:sieger', 'spore:leviathan', 
-        'spore:stahlmorder', 'spore:hohlfresser', 'spore:groberfub', 'spore:nuckelave'
+        'spore:stahl', 'spore:hohlfresser', 'spore:grober', 'spore:nuclea'
     ];
     
     const organoids = [
-        'spore:mound', 'spore:scent', 'spore:vigil', 'spore:umarmer', 
-        'spore:usurper', 'spore:braurei', 'spore:gastgeber', 'spore:verwahrung'
+        'spore:mound', 'spore:scent', 'spore:vigil', 'spore:umarmed', 
+        'spore:usurper', 'spore:braurei', 'spore:gastgaber', 'spore:verva'
     ];
     
     const basics = ['spore:plagued', 'spore:saugling'];

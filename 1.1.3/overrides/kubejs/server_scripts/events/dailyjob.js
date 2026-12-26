@@ -946,6 +946,7 @@ function udsdSaveMissionEntityRegistry(server, entries) {
             UDSD_MISSION_ENTITY_REGISTRY_KEY,
             JSON.stringify(Array.isArray(entries) ? entries : [])
         );
+        return true;
     } catch (e) {
         console.error(`[UDSD][DailyJob] 保存任务实体注册表失败: ${e}`);
     }
@@ -988,8 +989,13 @@ function udsdUnregisterMissionEntity(server, uuid) {
 function udsdDiscardMissionEntity(entity) {
     if (!entity) return;
     let server = entity.server || (entity.level ? entity.level.server : null);
-    if (server && entity.uuid) udsdUnregisterMissionEntity(server, entity.uuid.toString());
     if (entity.isAlive()) entity.discard();
+    if (entity.isAlive()) {
+        if (entity.persistentData && String(entity.persistentData.missionType) === 'coalition_trade')
+            throw new Error('回收车任务实体未移除 ' + entity.uuid);
+        return;
+    }
+    if (server && entity.uuid) udsdUnregisterMissionEntity(server, entity.uuid.toString());
 }
 
 function markMissionEntity(entity, player, type) {
@@ -1351,6 +1357,7 @@ const UDSD_TRADE_SPAWN_RADIUS = { min: 80, max: 88 };
 // Rhino 2001.2.3 does not expose Math.PI.
 const UDSD_TRADE_FULL_TURN = 6.283185307179586;
 const UDSD_TRADE_RETRY_TICKS = 100;
+const UDSD_TRADE_ERROR_LIMIT = 18;
 const UDSD_TRADE_MISSING_RETRIES = 18;
 const UDSD_TRADE_DELIVERY_ATTEMPTS = 24;
 
@@ -1509,26 +1516,133 @@ function udsdTradeRewardItems(rolls, xp, difficulty) {
 
 function udsdTradeClearState(player) {
     let data = player.persistentData;
-    ['activeMissionId', 'activeTruckUUID', 'activeVillagerUUID', 'tradeTimer', 'tradePricesJson', 'tradeSettlementJson', 'tradeSettlementLastWarning', 'udsdTradeManualCall', 'udsdTradeDailyCancelled'].forEach(key => data.remove(key));
+    ['activeMissionId', 'activeTruckUUID', 'activeVillagerUUID', 'tradeTimer', 'tradePricesJson',
+        'tradeSettlementJson', 'tradeSettlementLastWarning', 'tradeSettlementFailures', 'tradeSettlementFailureTick',
+        'udsdTradeOutputStarted',
+        'udsdTradeManualCall', 'udsdTradeDailyCancelled'].forEach(key => data.remove(key));
     data.missionTimer = 0;
     data.missionCheckTimer = MISSION_CONFIG.checkInterval;
     udsdResetMissionVisibilityState(data);
 }
 
+// 强制终止不走结算，不补发、不回滚已写入的奖励和市场价格。先解锁，载具接口异常也不能卡住任务。
+function udsdAbortPlayerMission(player, admin) {
+    let data = player.persistentData, server = player.server;
+    let trade = data.activeMissionId === 'coalition_trade' || !!data.tradeSettlementJson;
+    let manual = data.getBoolean('udsdTradeManualCall');
+    let truckId = String(data.activeTruckUUID || '');
+    let ids = [truckId, String(data.activeVillagerUUID || '')];
+    if (admin) ids.push(String(data.activeHeliUUID || ''), String(data.activeFugitiveUUID || ''));
+    let receipt = truckId || String(data.udsdTradeThreatReceipt || '');
+    if (data.tradeSettlementJson) {
+        try {
+            let plan = JSON.parse(String(data.tradeSettlementJson));
+            receipt = truckId || String(plan.id || receipt);
+            manual = manual || !!plan.manualCall;
+        } catch (ignored) {} // 损坏的清单也必须能清掉。
+    }
+    if (admin || !manual) data.putBoolean('lastMissionSuccess', false);
+    udsdTradeClearState(player);
+    if (admin) {
+        ['activeHeliUUID', 'activeFugitiveUUID', 'crashExplosionTimer', 'crashTargetX', 'crashTargetY',
+            'crashTargetZ', 'corpseTargetItem', 'corpseTargetCount', 'forceNextMission'].forEach(key => data.remove(key));
+        data.putBoolean('forceCallUsed', false);
+    }
+    if (trade && receipt) server.persistentData.getCompound('udsdTradePriceReceipts').remove(receipt);
+    ['udsdTradeThreatReceipt', 'udsdTradeThreatBefore', 'udsdTradeThreatReduction'].forEach(key => data.remove(key));
+
+    let owner = String(player.uuid);
+    let entries = udsdLoadMissionEntityRegistry(server);
+    let pending = {}, registered = {};
+    entries.forEach(entry => {
+        if (entry && entry.uuid) registered[entry.uuid] = true;
+        if (!entry || !entry.uuid || String(entry.ownerUUID) !== owner ||
+            (!admin && entry.missionType !== 'coalition_trade')) return;
+        pending[entry.uuid] = entry;
+    });
+    ids.forEach(id => {
+        if (!id || registered[id]) return;
+        registered[id] = true;
+        let tradeUnit = trade && (id === truckId || id === ids[1]);
+        let entry = {uuid:id, ownerUUID:owner, dim:'minecraft:overworld',
+            missionType:tradeUnit ? 'coalition_trade' : 'unknown',
+            expireTime:tradeUnit ? 0 : Date.now() + 900000};
+        pending[id] = entry;
+        entries.push(entry);
+    });
+    let keys = Object.keys(pending);
+    if (!keys.length) return true;
+    // 先登记撤销意图。卸载的回收车撤销登记后由 spawned 清除。
+    keys.forEach(id => { pending[id].cancelled = true; });
+    let clean = udsdSaveMissionEntityRegistry(server, entries);
+    let keep = entries.filter(entry => {
+        if (!entry || pending[entry.uuid] !== entry) return true;
+        let entity;
+        try { entity = udsdLookupCancelledUnit(server, entry); }
+        catch (error) {
+            clean = false;
+            console.error('[UDSD] 任务实体查询失败，保留撤销登记 ' + entry.uuid + ' ' + error);
+            return true;
+        }
+        if (!entity) return entry.missionType !== 'coalition_trade';
+        if (udsdDiscardCancelledUnit(entity, entry)) return false;
+        clean = false;
+        return true;
+    });
+    if (keep.length !== entries.length && !udsdSaveMissionEntityRegistry(server, keep)) clean = false;
+    return clean;
+}
+
+// 查询异常和确实未加载必须分开。前者即使 expireTime 为 0 也要继续复查。
+function udsdLookupCancelledUnit(server, entry) {
+    let level = server.getLevel(entry.dim || 'minecraft:overworld');
+    if (!level) throw new Error('任务维度不可用');
+    return level.getEntity(String(entry.uuid));
+}
+
+function udsdOwnTradeUnit(entity, owner, type) {
+    let tags = entity.persistentData;
+    return tags && tags.isMissionEntity && String(tags.ownerUUID) === String(owner) &&
+        String(tags.missionType) === 'coalition_trade' && String(entity.type) === type;
+}
+
+function udsdDiscardCancelledUnit(entity, entry) {
+    try {
+        let tags = entity.persistentData;
+        if (!tags || !tags.isMissionEntity || String(tags.ownerUUID) !== String(entry.ownerUUID) ||
+            (entry.missionType === 'coalition_trade' && !udsdOwnTradeUnit(entity, entry.ownerUUID, 'superbwarfare:truck') &&
+                !udsdOwnTradeUnit(entity, entry.ownerUUID, 'minecraft:villager'))) {
+            console.warn('[UDSD] 任务归属无法确认，保留待核实登记 ' + entry.uuid);
+            return false;
+        }
+        if (entry.missionType === 'coalition_trade' && typeof entity.clearContent === 'function') {
+            try { entity.clearContent(); }
+            catch (error) { console.warn('[UDSD] 清空库存失败，继续移除车辆 ' + entry.uuid + ' ' + error); }
+        }
+        entity.discard();
+        return !entity.isAlive();
+    } catch (error) {
+        console.error('[UDSD] 任务实体移除失败 ' + entry.uuid + ' ' + error);
+        return false;
+    }
+}
+
+global.udsdResetDailyMissionForAdmin = player => udsdAbortPlayerMission(player, true);
+
 function udsdTradeTruckDestroyed(truck) {
     return truck && (!truck.isAlive() || (typeof truck.getHealth === 'function' && truck.getHealth() <= 0));
 }
 
-function udsdTradeAbortBeforeDebit(player, reason) {
-    player.persistentData.remove('tradeSettlementJson');
-    udsdFailTransportMission(player, reason);
+function udsdAbortTrade(player, reason) {
+    udsdAbortPlayerMission(player, false);
+    player.tell(Text.red('[回收车失败] ' + reason));
     return false;
 }
 
 function udsdTradeWaitForVehicle(player, plan) {
-    plan.missingChecks = (plan.missingChecks || 0) + 1;
+    plan.missingChecks = Math.max(0, Number(plan.missingChecks) || 0) + 1;
     if (plan.missingChecks >= UDSD_TRADE_MISSING_RETRIES) {
-        return udsdTradeAbortBeforeDebit(player, '回收车或专员在扣货前失联，已结束待结算任务。');
+        return udsdAbortTrade(player, '回收车或专员在扣货前失联，已结束待结算任务。');
     }
     player.persistentData.tradeSettlementJson = JSON.stringify(plan);
     if (plan.missingChecks === 1) player.tell(Text.yellow('回收车或专员暂时失联，等待区块恢复。'));
@@ -1538,6 +1652,11 @@ function udsdTradeWaitForVehicle(player, plan) {
 function udsdTradePrepareRewardBlocks(level, plan) {
     let BlockPos = Java.loadClass('net.minecraft.core.BlockPos');
     let blocks = [], missing = [], occupied = {};
+    // 前面已经发过的桶可能被拆走，后续补选位置也不能与其记录重叠。
+    for (let i = 0; i < plan.outputIndex; i++) {
+        let pos = plan.outputs[i].pos;
+        if (pos) occupied[[pos.x, pos.y, pos.z].join(',')] = true;
+    }
     for (let i = plan.outputIndex; i < plan.outputs.length; i++) {
         let output = plan.outputs[i], pos = output.pos;
         if (!pos) {
@@ -1554,7 +1673,7 @@ function udsdTradePrepareRewardBlocks(level, plan) {
             let barrel = block.entity;
             if (!barrel) throw new Error('奖励木桶实体暂不可用');
             let tags = barrel.getPersistentData(), marker = plan.id + ':' + i;
-            usable = tags.getString('udsdTradeOutput') === marker || tags.getString('udsdTradePendingOutput') === marker;
+            usable = tags.getString('udsdTradeOutput') === marker;
         }
         if (usable) {
             blocks[i] = block;
@@ -1594,20 +1713,11 @@ function udsdTradePrepareRewardBlocks(level, plan) {
     return null;
 }
 
-function udsdTradePlaceReward(level, plan, block) {
+function udsdTradePlaceReward(level, plan, block, data) {
     let output = plan.outputs[plan.outputIndex];
     let marker = plan.id + ':' + plan.outputIndex;
     if (block.id === 'minecraft:barrel' && block.entity.getPersistentData().getString('udsdTradeOutput') === marker) {
-        block.entity.setChanged();
         return;
-    }
-    if (block.id === 'minecraft:air') {
-        block.set('minecraft:barrel');
-        let pos = output.pos;
-        block = level.getBlock(pos.x, pos.y, pos.z);
-        if (block.id !== 'minecraft:barrel' || !block.entity) throw new Error('奖励木桶放置失败');
-        block.entity.getPersistentData().putString('udsdTradePendingOutput', marker);
-        block.entity.setChanged();
     }
     let items = output.items.map((snbt, index) => {
         let tag = NBT.toTagCompound(snbt);
@@ -1616,7 +1726,27 @@ function udsdTradePlaceReward(level, plan, block) {
     });
     let payload = NBT.toTagCompound('{Items:[' + items.join(',') + '],CustomName:' +
         JSON.stringify(JSON.stringify({ text: output.name, color: 'light_purple' })) + '}');
-    block.mergeEntityData(payload);
+    if (block.id === 'minecraft:air') {
+        block.set('minecraft:barrel');
+        let pos = output.pos;
+        block = level.getBlock(pos.x, pos.y, pos.z);
+        if (block.id !== 'minecraft:barrel' || !block.entity) throw new Error('奖励木桶放置失败');
+    }
+    // 先在玩家数据登记，不依赖可被拆走的木桶。保存清单进度后再移除。
+    data.putString('udsdTradeOutputStarted', marker);
+    try {
+        block.mergeEntityData(payload);
+    } catch (writeError) {
+        // 仅在同一次同步调用内，能确认新桶仍为空时恢复为可重试。下一刻的空桶不能证明未发放。
+        let empty = false;
+        try { empty = block.entity.saveWithFullMetadata().getList('Items', 10).size() === 0; }
+        catch (ignored) {}
+        if (empty && block.id === 'minecraft:barrel') {
+            block.set('minecraft:air');
+            data.remove('udsdTradeOutputStarted');
+        }
+        throw writeError;
+    }
     let barrel = block.entity;
     // Compare the saved slots by item ID and count. Item loading can add mod-specific NBT.
     let actual = barrel.saveWithFullMetadata().getList('Items', 10);
@@ -1631,25 +1761,146 @@ function udsdTradePlaceReward(level, plan, block) {
     }
     let tags = barrel.getPersistentData();
     tags.putString('udsdTradeOutput', marker);
-    tags.remove('udsdTradePendingOutput');
     barrel.setChanged();
 }
 
-// All settlement entrances share the persisted plan. A delivery prepares space for the full batch.
+function udsdTradeValidatePlan(plan, data) {
+    if (!plan || typeof plan.id !== 'string' || !plan.id || plan.id.length > 64 || !plan.result || !plan.result.rules ||
+        !Number.isFinite(plan.result.totalScore) || !Array.isArray(plan.result.inflated) ||
+        !plan.outcome || typeof plan.outcome.success !== 'boolean' || typeof plan.cargoTaken !== 'boolean' ||
+        !Array.isArray(plan.outputs) || !Number.isInteger(plan.outputIndex) || plan.outputIndex < 0 ||
+        (plan.deliveryFailed ? plan.outputs.length !== 0 : plan.outputIndex > plan.outputs.length) ||
+        (!plan.cargoTaken && (plan.outputIndex !== 0 || plan.effectsDone || plan.deliveryFailed)) ||
+        (plan.effectsDone && plan.outputIndex < plan.outputs.length) ||
+        (data.activeTruckUUID && String(data.activeTruckUUID) !== plan.id)) {
+        throw new Error('结算清单或发放进度异常，已停止投放');
+    }
+    let result = plan.result, rules = result.rules, outcome = plan.outcome;
+    if (plan.version !== 3 || !result.rawUnits || typeof result.rawUnits !== 'object' || Array.isArray(result.rawUnits) ||
+        !Number.isFinite(rules.cap) || rules.cap <= 0 || !Number.isFinite(rules.success) || rules.success < 0 ||
+        !Number.isFinite(result.units) || result.units < 0 || result.units > rules.cap * 20 ||
+        result.totalScore !== result.units / 20 || !Number.isFinite(result.excessUnits) || result.excessUnits < 0 ||
+        ![plan.x, plan.y, plan.z].every(n => Number.isInteger(n)) ||
+        (plan.manualCall !== undefined && typeof plan.manualCall !== 'boolean') ||
+        (plan.deliveryAttempts !== undefined && (!Number.isInteger(plan.deliveryAttempts) || plan.deliveryAttempts < 0)) ||
+        (plan.rewardScanIndex !== undefined && (!Number.isInteger(plan.rewardScanIndex) || plan.rewardScanIndex < 0 || plan.rewardScanIndex >= 1089)) ||
+        (plan.effectsDone !== undefined && typeof plan.effectsDone !== 'boolean') ||
+        (plan.deliveryFailed !== undefined && typeof plan.deliveryFailed !== 'boolean') ||
+        (plan.deliveryFailed && !(plan.deliveryAttempts >= UDSD_TRADE_DELIVERY_ATTEMPTS)) ||
+        (plan.unconfirmed !== undefined && (!Number.isInteger(plan.unconfirmed) || plan.unconfirmed < 0 || plan.unconfirmed > plan.outputIndex))) {
+        throw new Error('结算计分或状态参数异常');
+    }
+    let capped = 0, excess = 0;
+    Object.keys(result.rawUnits).forEach(id => {
+        let raw = result.rawUnits[id];
+        if (!Number.isFinite(raw) || raw < 0) throw new Error('供货明细分数异常');
+        capped += Math.min(1000, raw);
+        excess += Math.max(0, raw - 1000);
+    });
+    if (result.units !== Math.min(capped, rules.cap * 20) || result.excessUnits !== excess)
+        throw new Error('供货明细与总分不一致');
+    let expected = udsdTradeOutcome(result);
+    if (expected.success !== outcome.success || expected.rolls !== outcome.rolls || expected.remainderUnits !== outcome.remainderUnits ||
+        expected.xp !== result.xp || expected.xp !== outcome.xp ||
+        (!plan.deliveryFailed && (plan.outputs.length > 0) !== (expected.rolls > 0 || expected.xp > 0))) {
+        throw new Error('结算成绩与奖励不一致，已停止发放');
+    }
+    let positions = {}, stacks = 0;
+    for (let i = 0; i < plan.outputs.length; i++) {
+        let out = plan.outputs[i];
+        if (!out || (i < plan.outputIndex && !out.pos) || !Array.isArray(out.items) || !out.items.length || out.items.length > 27 ||
+            out.items.some(item => typeof item !== 'string' || !item) ||
+            (out.pos && ![out.pos.x, out.pos.y, out.pos.z].every(n => Number.isInteger(n)))) {
+            throw new Error('奖励桶内容或坐标异常');
+        }
+        stacks += out.items.length;
+        if (out.pos) {
+            let pos = out.pos, key = [pos.x, pos.y, pos.z].join(',');
+            if (positions[key] || Math.abs(pos.x - plan.x) > 5 || Math.abs(pos.z - plan.z) > 5 ||
+                pos.y < plan.y || pos.y > plan.y + 8) throw new Error('奖励位置重复或超出投放范围');
+            positions[key] = true;
+        }
+    }
+    if (!plan.deliveryFailed && stacks < expected.rolls + Math.ceil(expected.xp / 64))
+        throw new Error('奖励物品堆数不足');
+}
+
+// 仅作管理员核查，不是补发队列。保留最近 16 条，限制每条大小，重试时按车和桶去重。
+function udsdTradeRecordReview(player, plan, reason) {
+    let data = player.persistentData, output = plan.outputs[plan.outputIndex];
+    let key = plan.id + ':' + plan.outputIndex;
+    try {
+        let list = [];
+        try { list = JSON.parse(data.getString('udsdTradeReviewJson') || '[]'); } catch (ignored) {}
+        if (!Array.isArray(list)) list = [];
+        list = list.filter(entry => entry && entry.key !== key).slice(-15);
+        list.push({key:key, time:Date.now(), reason:reason, pos:output && output.pos ? {x:output.pos.x, y:output.pos.y, z:output.pos.z} : null,
+            remaining:plan.outputs.length - plan.outputIndex,
+            items:output ? output.items.map(item => item.slice(0, 192)) : []});
+        // NBT 字符串有字节数上限，按每 UTF-16 单元最多 3 字节保守计。
+        let encoded = JSON.stringify(list);
+        while (encoded.length > 16000 && list.length > 1) {
+            list.shift();
+            encoded = JSON.stringify(list);
+        }
+        if (encoded.length > 16000) {
+            list[0].items = [];
+            encoded = JSON.stringify(list);
+        }
+        data.putString('udsdTradeReviewJson', encoded);
+    } catch (error) { console.error('[UDSD] 无法保存核查记录 ' + key + ' ' + error); }
+    console.warn('[UDSD] 回收车核查 player=' + player.uuid + ' output=' + key +
+        ' reason=' + reason + ' pos=' + JSON.stringify(output && output.pos));
+}
+
+// 一次只写一个桶。上次写入开始后若无法确认结果，记录位置供核查，其他桶照常处理。
+function udsdTradeResumeOutput(player, plan) {
+    let data = player.persistentData;
+    let marker = data.getString('udsdTradeOutputStarted');
+    if (!marker) return;
+    if (!plan || !plan.cargoTaken) throw new Error('存在未核实的奖励记录，禁止重新扣货');
+    if (marker === plan.id + ':' + plan.outputIndex && plan.outputIndex < plan.outputs.length) {
+        udsdTradeRecordReview(player, plan, 'uncertain');
+        plan.unconfirmed = (Number(plan.unconfirmed) || 0) + 1;
+        plan.outputIndex++;
+    } else if (!plan.deliveryFailed && marker !== plan.id + ':' + (plan.outputIndex - 1)) {
+        throw new Error('奖励写入凭据与进度不符');
+    }
+    // 上一次写清单本身也可能报错。无论内存下标有没有推进，都先写清单再清凭据。
+    data.tradeSettlementJson = JSON.stringify(plan);
+    data.remove('udsdTradeOutputStarted');
+}
+
 function udsdFinishTrade(player) {
     let data = player.persistentData, server = player.server;
     let plan = data.tradeSettlementJson ? JSON.parse(String(data.tradeSettlementJson)) : null;
+    if (data.tradeSettlementJson) udsdTradeValidatePlan(plan, data);
     let level = server.getLevel('minecraft:overworld');
-    if (!level) return false;
-    let truck = udsdGetEntityByUuidSafe(level, data.activeTruckUUID);
-    let villager = udsdGetEntityByUuidSafe(level, data.activeVillagerUUID);
+    if (!level) throw new Error('主世界暂不可用');
+    udsdTradeResumeOutput(player, plan);
+    let truck = data.activeTruckUUID ? level.getEntity(String(data.activeTruckUUID)) : null;
+    let villager = data.activeVillagerUUID ? level.getEntity(String(data.activeVillagerUUID)) : null;
+    if (truck && !udsdOwnTradeUnit(truck, player.uuid, 'superbwarfare:truck')) {
+        if (!plan || !plan.cargoTaken) throw new Error('回收车归属不符，停止扣货');
+        console.warn('[UDSD] 跳过非本单车辆 ' + truck.uuid);
+        truck = null;
+    }
+    if (villager && !udsdOwnTradeUnit(villager, player.uuid, 'minecraft:villager')) {
+        if (!plan || !plan.cargoTaken) throw new Error('回收专员归属不符，停止扣货');
+        console.warn('[UDSD] 跳过非本单专员 ' + villager.uuid);
+        villager = null;
+    }
     if (!plan || !plan.cargoTaken) {
         let hasReceipt = plan && truck && truck.persistentData.getString('udsdTradeCargoReceipt') === plan.id;
         if (!hasReceipt) {
             if (udsdTradeTruckDestroyed(truck) || (villager && !villager.isAlive())) {
-                return udsdTradeAbortBeforeDebit(player, '回收车已损毁或专员已死亡。');
+                return udsdAbortTrade(player, '回收车已损毁或专员已死亡。');
             }
-            if (!truck || !villager) return plan ? udsdTradeWaitForVehicle(player, plan) : false;
+            if (!truck || !villager) {
+                if (plan) return udsdTradeWaitForVehicle(player, plan);
+                if (data.tradeTimer > 0) return false;
+                throw new Error('回收车或专员未加载，无法建立结算清单');
+            }
         }
         if (plan && plan.missingChecks) {
             plan.missingChecks = 0;
@@ -1664,13 +1915,14 @@ function udsdFinishTrade(player) {
             let result = calculateTradeValue(truck, server, inventory), outcome = udsdTradeOutcome(result);
             let rewardItems = udsdTradeRewardItems(outcome.rolls, result.xp, String(truck.persistentData.tradeDifficulty));
             plan = {
-                id: String(truck.uuid), x: truck.blockX, y: truck.blockY, z: truck.blockZ,
+                version: 3, id: String(truck.uuid), x: truck.blockX, y: truck.blockY, z: truck.blockZ,
                 result: result, outcome: outcome, outputs: [], outputIndex: 0, cargoTaken: false, effectsDone: false,
                 manualCall: data.getBoolean('udsdTradeManualCall')
             };
             for (let i = 0; i < rewardItems.length; i += 27) {
                 plan.outputs.push({ name: '[联合基地] 特级供货员奖励与经验颗粒', items: rewardItems.slice(i, i + 27), pos: null });
             }
+            udsdTradeValidatePlan(plan, data);
             data.tradeSettlementJson = JSON.stringify(plan);
         }
         if (!hasReceipt || currentTags.length) {
@@ -1703,30 +1955,35 @@ function udsdFinishTrade(player) {
     if (plan.outputIndex < plan.outputs.length) {
         let deliveryError = null;
         // Allow about two minutes of online retries, including several full searches of the area.
-        plan.deliveryAttempts = (plan.deliveryAttempts || 0) + 1;
+        plan.deliveryAttempts = Math.max(0, Number(plan.deliveryAttempts) || 0) + 1;
         try {
             let blocks = udsdTradePrepareRewardBlocks(level, plan);
             if (blocks) {
                 // Same server callback: the prepared chunks cannot unload between barrels.
                 data.tradeSettlementJson = JSON.stringify(plan);
                 while (plan.outputIndex < plan.outputs.length) {
-                    udsdTradePlaceReward(level, plan, blocks[plan.outputIndex]);
+                    udsdTradePlaceReward(level, plan, blocks[plan.outputIndex], data);
                     plan.outputIndex++;
                     data.tradeSettlementJson = JSON.stringify(plan);
+                    data.remove('udsdTradeOutputStarted');
                 }
             }
         } catch (error) {
             deliveryError = error;
+            udsdTradeResumeOutput(player, plan);
+            if (plan.unconfirmed) console.warn('[UDSD] 回收车投放异常 ' + error);
         }
         if (plan.outputIndex < plan.outputs.length) {
             if (plan.deliveryAttempts >= UDSD_TRADE_DELIVERY_ATTEMPTS) {
+                udsdTradeRecordReview(player, plan, 'delivery_limit');
                 plan.deliveryFailed = true;
                 plan.outputs = [];
                 delete plan.rewardScanIndex;
             }
             data.tradeSettlementJson = JSON.stringify(plan);
             if (!plan.deliveryFailed) {
-                if (deliveryError) throw deliveryError;
+                // 投放阶段沿用独立的 24 次上限，不能被通用异常计数提前截断。
+                if (deliveryError) udsdTradeWarn(player, false, String(deliveryError));
                 return false;
             }
         }
@@ -1764,34 +2021,57 @@ function udsdFinishTrade(player) {
         plan.effectsDone = true;
         data.tradeSettlementJson = JSON.stringify(plan);
     }
+    // 发奖及账务已完成。即使格式化物品名称或发送提示失败，也不能再次进入结算。
+    udsdTradeClearState(player);
+    server.persistentData.getCompound('udsdTradePriceReceipts').remove(plan.id);
     let label = (manualCall ? '回收车结算' : '任务') + (plan.outcome.success ? '成功' : '失败');
     let rewardSummary = plan.deliveryFailed ? '奖励投放失败，未投放的奖励已取消。' :
         '特级奖励 ' + plan.outcome.rolls + ' 份，溢分经验颗粒 ' + plan.result.xp + ' 个。';
-    if (plan.deliveryFailed && plan.outputIndex > 0) rewardSummary += '此前已发放 ' + plan.outputIndex + ' 个木桶。';
+    if (plan.unconfirmed) rewardSummary = '已确认投放 ' + (plan.outputIndex - plan.unconfirmed) + ' 桶，另有 ' +
+        plan.unconfirmed + ' 桶写入结果待核实，未自动补发，请联系管理员。' + (plan.deliveryFailed ? '其余未投放奖励已取消。' : '');
+    else if (plan.deliveryFailed && plan.outputIndex > 0) rewardSummary += '此前已发放 ' + plan.outputIndex + ' 个木桶。';
     player.tell(Text.of(`[${label}] 供货 ${plan.result.totalScore.toFixed(2)}/${plan.result.rules.cap} 分（成功需 >${plan.result.rules.success}）；${rewardSummary}`).color(plan.outcome.success ? 'green' : 'red'));
     if (plan.outcome.success) {
         let change = Number.isFinite(plan.threatBefore) ? `（${plan.threatBefore} → ${plan.threatBefore - plan.actualReduction}）` : '';
         player.tell(Text.green(`本次供货使你的个人威胁度减少 ${plan.actualReduction} 点${change}。`));
     }
     Object.keys(plan.marketTargets).forEach(id => player.tell(getDisplayName(id).append(Text.yellow(` 全服价格回落至 ×${plan.marketTargets[id].toFixed(1)}`))));
-    if (truck && truck.isAlive()) udsdDiscardMissionEntity(truck);
-    if (villager && villager.isAlive()) udsdDiscardMissionEntity(villager);
-    udsdTradeClearState(player);
-    server.persistentData.getCompound('udsdTradePriceReceipts').remove(plan.id);
     return true;
 }
 
+function udsdTradeWarn(player, immediate, message) {
+    let data = player.persistentData, now = player.server.tickCount;
+    let last = data.tradeSettlementLastWarning;
+    if (immediate || !Number.isFinite(last) || now < last || now - last >= 300) {
+        data.tradeSettlementLastWarning = now;
+        player.tell(Text.red('[物资车结算等待] ' + message));
+    }
+}
+
 function udsdTryTradeSettlement(player, immediate) {
+    let state = player.persistentData, now = player.server.tickCount;
+    let last = state.tradeSettlementFailureTick;
+    if (Number.isFinite(last) && now >= last && now - last < UDSD_TRADE_RETRY_TICKS) {
+        if (immediate) player.tell(Text.yellow('回收车刚刚结算失败，请稍后重试。'));
+        return false;
+    }
     try {
         return udsdFinishTrade(player);
     } catch (error) {
         let data = player.persistentData;
-        let now = player.server.tickCount;
-        let last = data.tradeSettlementLastWarning;
-        if (immediate || !Number.isFinite(last) || now < last || now - last >= 300) {
-            data.tradeSettlementLastWarning = now;
-            player.tell(Text.red('[物资车结算等待] ' + error));
+        if (!data.tradeSettlementJson && data.activeMissionId !== 'coalition_trade') {
+            console.error('[UDSD] 回收车已结束，收尾提示异常 ' + error);
+            return true;
         }
+        // 独立于 JSON 保存，清单解析失败、尚未生成清单和重登都不会重置次数。
+        let failures = Math.max(0, data.getInt('tradeSettlementFailures')) + 1;
+        data.tradeSettlementFailureTick = now;
+        data.putInt('tradeSettlementFailures', failures);
+        if (failures >= UDSD_TRADE_ERROR_LIMIT) {
+            console.error('[UDSD] 回收车结算终止 player=' + player.uuid + ' truck=' + data.activeTruckUUID + ' error=' + error);
+            return udsdAbortTrade(player, '结算异常达到上限，任务已解除。车内货物不返还，已投放奖励保留，未投放部分取消。');
+        }
+        udsdTradeWarn(player, immediate, failures + '/' + UDSD_TRADE_ERROR_LIMIT + '，达到上限将终止并移除车辆。' + error);
         return false;
     }
 }
@@ -1973,6 +2253,21 @@ function udsdCompleteEliminationMission(player, entity, type) {
 // ==========================================
 //           3. 任务注册表
 // ==========================================
+
+// 保留原版 /summon 的装备初始化，只登记本次召出的援兵。管理员撤销任务时按归属清理。
+function udsdSummonMissionGuard(player, level, id, x, y, z, fireproof) {
+    let tag = 'udsd_guard_' + String(player.uuid) + '_' + String(player.server.tickCount);
+    let summoned = player.server.runCommandSilent(`execute in ${level.dimension} positioned ${x} ${y} ${z} summon ${id} run tag @s add ${tag}`);
+    if (!summoned) return;
+    let Box = Java.loadClass('net.minecraft.world.phys.AABB');
+    let box = new Box(x - 2, y - 2, z - 2, x + 2, y + 2, z + 2);
+    level.getEntitiesWithin(box).forEach(mob => {
+        if (String(mob.type) !== id || !mob.tags.contains(tag)) return;
+        mob.removeTag(tag);
+        markMissionEntity(mob, player, 'mission_guard');
+        if (fireproof) mob.potionEffects.add('minecraft:fire_resistance', 2400, 0, true, false);
+    });
+}
 
 const MISSION_REGISTRY = {
     'supply_truck': {
@@ -2180,15 +2475,6 @@ const MISSION_REGISTRY = {
             markMissionEntity(entity, player, 'eliminate_wendigo'); entity.spawn();
             player.persistentData.activeFugitiveUUID = entity.uuid.toString();
             
-            try {
-                let tumor = level.createEntity('spore:tumor');
-                if (tumor) { 
-                    tumor.setPosition(pos.x + 2.5, pos.y + 1, pos.z + 0.5); 
-                    markMissionEntity(tumor, player, 'scenery_tumor'); 
-                    tumor.spawn(); 
-                } 
-            } catch (e) { console.error("生成肉囊失败: " + e); }
-            
             player.tell(Text.darkRed(`[致命威胁] 警告！在附近发现超进化体感染生物！`));
             player.tell(Text.red(`   坐标: `).append(Text.aqua(`[x:${Math.floor(pos.x)}, y:${Math.floor(pos.y)}, z:${Math.floor(pos.z)}]`)));
             player.tell(Text.yellow(`   指挥部命令：在它造成更大破坏前立刻将其歼灭！`));
@@ -2210,16 +2496,18 @@ const MISSION_REGISTRY = {
             
             let spawnGuard = (id, dx, dz) => {
                 let mx = (pos.x + 0.5 + dx).toFixed(2); let mz = (pos.z + 0.5 + dz).toFixed(2);
-                player.server.runCommandSilent(`execute in ${dim} positioned ${mx} ${sy} ${mz} run summon ${id} ~ ~ ~`);
+                udsdSummonMissionGuard(player, level, id, Number(mx), sy, Number(mz), false);
             };
             
             spawnGuard('spore:umarmed', 2, 2); spawnGuard('spore:usurper', -2, 2); spawnGuard('spore:usurper', 2, -2); spawnGuard('spore:delusioner', -2, -2); 
 
             player.server.scheduleInTicks(1, event => {
+                let stillActive = player.persistentData.activeMissionId === 'eliminate_vigil';
                 let AABB = Java.loadClass('net.minecraft.world.phys.AABB');
                 let box = new AABB(pos.x - 10, pos.y - 10, pos.z - 10, pos.x + 10, pos.y + 10, pos.z + 10);
                 level.getEntitiesWithin(box).forEach(ent => {
                     if (ent.tags && ent.tags.contains(tempTag)) {
+                        if (!stillActive) { ent.discard(); return; }
                         ent.setCustomName(Text.of("[高危目标] 观测体").darkRed().bold()); ent.setCustomNameVisible(true);
                         markMissionEntity(ent, player, 'eliminate_vigil');
                         player.persistentData.activeFugitiveUUID = ent.uuid.toString();
@@ -2251,8 +2539,7 @@ const MISSION_REGISTRY = {
                     let dirX = Math.random() < 0.5 ? -1 : 1; let dirZ = Math.random() < 0.5 ? -1 : 1;
                     let dx = dirX * (32 + Math.random() * 16); let dz = dirZ * (32 + Math.random() * 16);
                     let sx = (pos.x + dx).toFixed(2); let sy = Math.floor(pos.y + 1); let sz = (pos.z + dz).toFixed(2);
-                    player.server.runCommandSilent(`summon ${id} ${sx} ${sy} ${sz}`);
-                    player.server.runCommandSilent(`execute positioned ${sx} ${sy} ${sz} run effect give @e[type=${id},distance=..3] minecraft:fire_resistance 120 0 true`);
+                    udsdSummonMissionGuard(player, level, id, Number(sx), sy, Number(sz), true);
                 }
             };
             
@@ -2311,6 +2598,7 @@ const MISSION_REGISTRY = {
                     let m = level.createEntity(id);
                     if(m) {
                         m.setPosition(posA.x + Math.random() * 4 - 2, posA.y + 1, posA.z + Math.random() * 4 - 2);
+                        markMissionEntity(m, player, 'mission_guard');
                         m.spawn();
                     }
                 }
@@ -2507,14 +2795,11 @@ function udsdFailTransportMission(player, reason) {
     let message = reason || '关键任务单位失去信号。';
     player.tell(Text.red((manualCall ? '[回收车失败] ' : '[任务失败] ') + message +
         (manualCall ? '' : ' 在你完成下个任务前，联合基地会拒绝你的每日物资请求。')));
-    udsdCleanupTransportMissionEntities(player, false);
     if (missionId === 'coalition_trade') {
-        data.remove('tradePricesJson');
-        data.remove('tradeSettlementLastWarning');
-        data.remove('udsdTradeManualCall');
-        data.remove('udsdTradeDailyCancelled');
+        udsdAbortPlayerMission(player, false);
+        return true;
     }
-
+    udsdCleanupTransportMissionEntities(player, false);
     if (!manualCall) data.lastMissionSuccess = false;
     data.missionCheckTimer = MISSION_CONFIG.checkInterval;
     data.remove('activeMissionId');
@@ -2733,9 +3018,14 @@ EntityEvents.spawned(event => {
     if (e.persistentData && e.persistentData.isMissionEntity) {
         let trade = String(e.persistentData.missionType) === 'coalition_trade';
         // Trade entities belong to a player task, so wall time cannot expire them.
-        if (trade && udsdLoadMissionEntityRegistry(event.server).some(entry => entry && entry.uuid === String(e.uuid))) return;
+        let record = udsdLoadMissionEntityRegistry(event.server).find(entry => entry && entry.uuid === String(e.uuid));
+        if (trade && record && !record.cancelled) return;
         let expireTime = e.persistentData.expireTime;
-        if (trade || !expireTime || Date.now() > expireTime) {
+        if (record && record.cancelled) {
+            event.server.scheduleInTicks(1, () => {
+                if (udsdDiscardCancelledUnit(e, record)) udsdUnregisterMissionEntity(event.server, record.uuid);
+            });
+        } else if (trade || !expireTime || Date.now() > expireTime) {
             event.server.scheduleInTicks(1, () => {
                 if (e && e.isAlive()) udsdDiscardMissionEntity(e);
             });
@@ -2773,6 +3063,7 @@ ServerEvents.loaded(event => {
         if (!e || !e.persistentData || !e.persistentData.isMissionEntity || !e.uuid) return;
         if (String(e.persistentData.missionType) === 'coalition_trade') return;
         let uuid = e.uuid.toString();
+        if (byUuid[uuid] && byUuid[uuid].cancelled) return;
         byUuid[uuid] = {
             uuid: uuid,
             dim: String(e.level.dimension),
@@ -2806,6 +3097,17 @@ ServerEvents.tick(event => {
             }
             seen[uuid] = true;
 
+            if (entry.cancelled) {
+                let unit;
+                try { unit = udsdLookupCancelledUnit(server, entry); }
+                catch (error) { next.push(entry); continue; }
+                // 无法核实归属时保留登记交给管理员复查，避免每轮误删或刷屏。
+                if (unit ? (!unit.persistentData || !unit.persistentData.isMissionEntity ||
+                    String(unit.persistentData.ownerUUID) !== String(entry.ownerUUID) ||
+                    !udsdDiscardCancelledUnit(unit, entry)) : Number(entry.expireTime) > now) next.push(entry);
+                else changed = true;
+                continue;
+            }
             if (entry.missionType === 'coalition_trade') {
                 if (!tradeOwners) {
                     tradeOwners = {};
@@ -2816,9 +3118,12 @@ ServerEvents.tick(event => {
                     (String(owner.activeTruckUUID) === uuid || String(owner.activeVillagerUUID) === uuid))) {
                     next.push(entry);
                 } else {
-                    let orphan = udsdGetEntityByUuidSafe(server.getLevel(entry.dim), uuid);
-                    if (orphan && orphan.isAlive()) orphan.discard();
+                    entry.cancelled = true;
                     changed = true;
+                    try {
+                        let orphan = udsdLookupCancelledUnit(server, entry);
+                        if (orphan && !udsdDiscardCancelledUnit(orphan, entry)) next.push(entry);
+                    } catch (error) { next.push(entry); }
                 }
                 continue;
             }
@@ -2873,9 +3178,20 @@ ServerEvents.tick(event => {
         }
     }
 
+    } catch (error) {
+        console.error('[UDSD] 每日任务实体登记清理异常 ' + error);
+    }
     if (event.server.tickCount % 20 != 0) return;
-
     event.server.players.forEach(player => {
+        try { udsdTickPlayerMission(event, player); }
+        catch (error) {
+            try { global.udsdLogTickError('events/dailyjob.js ' + player.username, error); }
+            catch (ignored) { console.error('[UDSD] 每日任务异常 ' + player.username + ' ' + error); }
+        }
+    });
+});
+
+function udsdTickPlayerMission(event, player) {
         let data = player.persistentData;
         // 兼容脚本热重载时仍在线的旧存档玩家。手动车和待结算事务照常处理。
         if (udsdDailyJobsDisabled(data) && data.getBoolean('lastMissionSuccess')) udsdRevokeDailyCompletion(data);
@@ -2909,16 +3225,19 @@ ServerEvents.tick(event => {
 
         if (data.activeMissionId === 'coalition_trade') {
             let truck = udsdGetEntityByUuidSafe(player.level, data.activeTruckUUID);
-            // SBW车辆不是LivingEntity；损毁残骸仍可能isAlive，不能留下可取回的货箱。
-            if (udsdTradeTruckDestroyed(truck)) {
-                udsdFailTransportMission(player, '物资车已损毁，车内货物全部损失。');
-                return;
-            }
             if (!Number.isFinite(data.tradeTimer)) data.tradeTimer = 6000;
             let expiresNow = data.tradeTimer > 0 && data.tradeTimer <= 20;
             if (data.tradeTimer > 0 && !isDailyJobPaused) data.tradeTimer = Math.max(0, data.tradeTimer - 20);
             if (data.tradeTimer <= 0 && !isDailyJobPaused) {
                 if (expiresNow || retryDue) udsdTryTradeSettlement(player);
+                return;
+            }
+            // 倒计时先推进。载具接口异常不能阻止到期后进入有重试上限的结算。
+            let destroyed = false;
+            try { destroyed = udsdTradeTruckDestroyed(truck); }
+            catch (error) { return; }
+            if (destroyed) {
+                udsdFailTransportMission(player, '物资车已损毁，车内货物全部损失。');
                 return;
             }
             if (truck && player.distanceToSqr(truck) <= 100) {
@@ -3004,13 +3323,7 @@ ServerEvents.tick(event => {
                 }
             }
         }
-    });
-
-    } catch (udsdTickErr) {
-        try { global.udsdLogTickError('events/dailyjob.js', udsdTickErr); } catch (ignored) {}
-        throw udsdTickErr;
-    }
-});
+}
 
 // 替换原有的 triggerMission 函数
 function triggerMission(player, settlement, source) {
@@ -3061,6 +3374,11 @@ function udsdStartDailyMission(player, key, pos, source) {
     let manualCall = key === 'coalition_trade' && source === 'manual';
     if (!manualCall && udsdDailyJobsDisabled(data)) return false;
     try {
+        if (key === 'coalition_trade') {
+            data.remove('tradeSettlementFailures');
+            data.remove('tradeSettlementFailureTick');
+            data.remove('udsdTradeOutputStarted');
+        }
         if (manualCall) data.putBoolean('udsdTradeManualCall', true);
         MISSION_REGISTRY[key].onStart(player, player.level, pos, source);
         data.activeMissionId = key;

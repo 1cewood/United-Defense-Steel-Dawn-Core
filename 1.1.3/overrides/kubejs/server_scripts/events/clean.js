@@ -256,7 +256,7 @@ function executeCleanup(server, isEmergency) {
     let cleanedPollution = 0;
     
     // 获取生物清理开关状态 (默认为false，即不清理实体)
-    let cleanBio = server.persistentData.cleanerCleanBio === true;
+    let cleanBio = !isEmergency && server.persistentData.getBoolean('cleanerCleanBio');
     
     // 合并怪物和氛围生物名单用于遍历清理
     let allTargetMobs = vanillaMonsters.concat(ambientMobs);
@@ -322,11 +322,11 @@ ServerEvents.loaded(event => {
             server.persistentData.cleanerIntervalMin = 30; // 默认30分钟
         }
         if (server.persistentData.cleanerCleanBio === undefined) {
-            server.persistentData.cleanerCleanBio = false; // 默认关闭实体清理，保护沉浸感
+            server.persistentData.putBoolean('cleanerCleanBio', false); // 默认关闭实体清理，保护沉浸感
         }
         
         let interval = server.persistentData.cleanerIntervalMin;
-        let cleanBio = server.persistentData.cleanerCleanBio;
+        let cleanBio = server.persistentData.getBoolean('cleanerCleanBio');
         
         // 重置倒计时以防时间轴错乱
         server.persistentData.cleanerNextRunTick = server.tickCount + interval * 60 * 20;
@@ -453,12 +453,13 @@ ServerEvents.tick(event => {
 
         let remainingTicks = nextRun - currentTick;
 
-        if (remainingTicks === 1200) { // 倒数 1 分钟 (60 * 20)
-            let cleanBio = server.persistentData.cleanerCleanBio === true;
+        // delay 和管理员修复可在任意 tick 重置计时，按每秒一次的采样窗口提醒。
+        if (remainingTicks > 1180 && remainingTicks <= 1200) { // 倒数 1 分钟
+            let cleanBio = server.persistentData.getBoolean('cleanerCleanBio');
             let targetContent = cleanBio ? " (掉落物/经验/未命名实体)" : " (掉落物/经验)";
             server.tell([Text.lightPurple('[扫地机器人]'), `⚠ 注意：1分钟后将执行例行清理${targetContent}`]);
         } 
-        else if (remainingTicks === 200) { // 倒数 10 秒 (10 * 20)
+        else if (remainingTicks > 180 && remainingTicks <= 200) { // 倒数 10 秒
             server.tell([Text.lightPurple('[扫地机器人]'), Text.yellow("⚠ 警告：10秒后开始清理！请尽快拾取地上的重要物品！")]);
         } 
         else if (remainingTicks <= 0) { // 执行清理
@@ -546,11 +547,11 @@ ServerEvents.commandRegistry(event => {
                        let player = ctx.source.getPlayer();
                        if (player && (player.isCreative() || player.hasPermissions(4))) {
                            let server = ctx.source.getServer();
-                           let enableBio = Arguments.BOOLEAN.getResult(ctx, "state");
+                           let enableBio = String(Arguments.BOOLEAN.getResult(ctx, "state")) === "true";
                            
-                           server.persistentData.cleanerCleanBio = enableBio;
+                           server.persistentData.putBoolean('cleanerCleanBio', enableBio);
                            
-                           ctx.source.sendSuccess([Text.lightPurple('[扫地机器人]'), `未命名生物清理已: ${enableBio ? Text.green("开启") : Text.red("关闭")} (注: 仅影响定时清场，不影响袭击生成拦截)`], true);
+                           ctx.source.sendSuccess([Text.lightPurple('[扫地机器人]'), `未命名生物清理已: ${enableBio ? "开启" : "关闭"} (注: 仅影响定时清场，不影响袭击生成拦截)`], true);
                            return 1;
                        }
                        return 0;

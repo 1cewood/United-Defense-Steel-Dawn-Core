@@ -24,6 +24,11 @@ function vivIsVehicle(entity) {
     return id.startsWith('superbwarfare:') || id.startsWith('dragonrise_reforge:');
 }
 
+// 临时单位由任务或终局统一回收。复制它们的身份会导致索赔车辆生成后被清场。
+function vivIsTemporaryVehicle(tags) {
+    return !!(tags && (tags.getBoolean('isMissionEntity') || String(tags.getString('udsdEndgameBattle')).length > 0));
+}
+
 function vivAmmoForVehicle(vehicle, stack) {
     if (stack == null || stack.isEmpty()) return false;
     let id = String(VivItems.ITEM.getKey(stack.getItem()));
@@ -130,6 +135,7 @@ function vivNearestVehicle(player, level, voucherId) {
     let nearest = null;
     let nearestDistance = range * range;
     let hasOverLimitVehicle = false;
+    let hasTemporaryVehicle = false;
     level.getEntitiesWithin(box).forEach(entity => {
         let raw = vivRaw(entity);
         if (!vivIsVehicle(raw)) return;
@@ -138,6 +144,10 @@ function vivNearestVehicle(player, level, voucherId) {
         let dz = player.getZ() - raw.getZ();
         let distance = dx * dx + dy * dy + dz * dz;
         if (distance >= range * range) return;
+        if (vivIsTemporaryVehicle(raw.persistentData)) {
+            hasTemporaryVehicle = true;
+            return;
+        }
         if (voucherId === VIV_BASIC_ID && raw.getMaxHealth() > VIV_BASIC_MAX_HEALTH) {
             hasOverLimitVehicle = true;
             return;
@@ -146,7 +156,7 @@ function vivNearestVehicle(player, level, voucherId) {
         nearestDistance = distance;
         nearest = raw;
     });
-    return { vehicle: nearest, hasOverLimitVehicle: hasOverLimitVehicle };
+    return { vehicle: nearest, hasOverLimitVehicle: hasOverLimitVehicle, hasTemporaryVehicle: hasTemporaryVehicle };
 }
 
 function vivSummon(event, voucherId) {
@@ -177,6 +187,10 @@ function vivSummon(event, voucherId) {
         let entity;
         if (isPro) {
             let data = record.getCompound('Entity').copy();
+            if (vivIsTemporaryVehicle(data.getCompound('KubeJSPersistentData'))) {
+                player.tell('§e[载具投保] 任务和终局载具无法索赔，凭证未消耗，请重新绑定。');
+                return true;
+            }
             // 兼容修复前已经绑定的凭证：旧记录可能仍保存 Pos/Motion/UUID。
             // 必须在 loadEntityRecursive 之前清理，不能依赖加载后的二次移动纠正区块追踪。
             ['UUID', 'Pos', 'Motion', 'Rotation', 'Passengers', 'PortalCooldown']
@@ -239,6 +253,10 @@ function vivRightClicked(event, voucherId) {
         let nearby = vivNearestVehicle(event.player, event.level, voucherId);
         if (nearby.vehicle != null) {
             handled = vivBindVehicle(event.player, nearby.vehicle, event.item, voucherId);
+        } else if (nearby.hasTemporaryVehicle) {
+            event.player.tell('§e[载具投保] 任务和终局载具不能投保，附近没有可绑定的载具，凭证未变更。');
+            event.player.addItemCooldown(voucherId, 10);
+            handled = true;
         } else if (nearby.hasOverLimitVehicle) {
             event.player.tell('§e[载具投保] 附近载具的最大生命值均超过 ' + VIV_BASIC_MAX_HEALTH + '，无法绑定。');
             event.player.addItemCooldown(voucherId, 10);

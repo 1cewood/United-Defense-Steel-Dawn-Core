@@ -272,8 +272,26 @@ function endgameLockAllOnlineThreat(server, data) {
     if (!server || !data || !data.active) return;
     server.players.forEach(player => endgameLockPlayerThreat(server, player, data));
 }
-function endgameReleaseAllOnlineThreat(server, data) {
-    if (server) server.players.forEach(player => { player.persistentData.udsdThreat = 0; });
+function endgameReleaseAllOnlineThreat(server, retryOnly, failed) {
+    let state = server.persistentData, retry = state.getCompound('udsdEndgameThreatRetry');
+    if (retryOnly && !(Number(state.udsdEndgameThreatCooldownUntilGameTime) > global.udsdThreatNow(server))) {
+        state.remove('udsdEndgameThreatRetry');
+        return;
+    }
+    server.players.forEach(player => {
+        let id = String(player.uuid);
+        if (retryOnly && !retry.contains(id)) return;
+        try {
+            player.persistentData.udsdThreat = 0;
+            retry.remove(id);
+        } catch (error) {
+            retry.putBoolean(id, true);
+            failed.push('threat:' + id);
+            console.error('[终局] 玩家威胁重置失败 ' + id + ' ' + error);
+        }
+    });
+    if (retry.isEmpty()) state.remove('udsdEndgameThreatRetry');
+    else state.put('udsdEndgameThreatRetry', retry);
 }
 function getSurfaceY(level, x, z) {
     let BlockPos = Java.loadClass('net.minecraft.core.BlockPos');
@@ -457,6 +475,7 @@ function spawnNormalEndgameReinforcement(server, level, data) {
 
             if (mob) {
                 mob.setPosition(sx, sy, sz);
+                mob.persistentData.udsdEndgameBattle = String(data.a1UUID);
                 mob.spawn();
                 spawnedThisGroup++;
                 spawnedTotal++;
@@ -498,6 +517,7 @@ function spawnEndgameAmbientInfected(server, level, data) {
         mob.setPosition(sx, sy, sz);
         mob.mergeNbt({ NoAI: 1 });
         mob.persistentData.udsdEndgameAmbient = true;
+        mob.persistentData.udsdEndgameBattle = String(data.a1UUID);
         mob.spawn();
         spawned++;
 
@@ -555,6 +575,7 @@ function ensureKillTaskTargets(server, level, data) {
         if (mob) {
             mob.setPosition(pos.x + 0.5, spawnY, pos.z + 0.5);
             mob.potionEffects.add('minecraft:glowing', 1200, 0, false, false);
+            mob.persistentData.udsdEndgameBattle = String(data.a1UUID);
             mob.spawn();
         }
     }
@@ -576,7 +597,7 @@ function checkA1Status(server, level, data) {
         let isChunkLoaded = level.isLoaded(new BlockPos(cx, cy, cz));
         
         if (isChunkLoaded) {
-            failEndgame(server, "指挥中枢 (A1) 失去生命体征（可能已被感染突变或被虚空抹除）！");
+            failEndgame(server, "指挥中枢 (A1) 失去生命体征（可能已被感染突变或被虚空抹除）！", false, true);
             return false;
         } else {
             if (server.tickCount % 200 === 0) { 
@@ -667,7 +688,7 @@ function endgameStartAirstrike(server, data) {
         }
     }
 
-    let eventEpoch = String(data.threatLockEpoch || '');
+    let centerId = String(data.a1UUID);
     let currentDelay = 0;
     for (let i = 0; i < totalProjectiles; i++) {
         currentDelay += Math.floor(Math.random() * 5) + 2;
@@ -681,7 +702,7 @@ function endgameStartAirstrike(server, data) {
         server.scheduleInTicks(dropDelay, () => {
             let liveData = server.persistentData.endgame;
             if (!liveData || !liveData.active) return;
-            if (eventEpoch && String(liveData.threatLockEpoch || '') !== eventEpoch) return;
+            if (String(liveData.a1UUID) !== centerId) return;
 
             // 偶数发追踪启动者当前位置，奇数发轰炸启动时锁定的定居点。
             // 启动者离线或离开主世界时，全部自动回落到定居点目标。
@@ -707,9 +728,11 @@ function endgameStartAirstrike(server, data) {
 }
 
 function endgameSchedulePhaseAction(server, phase, delayTicks, action) {
+    let centerId = String(server.persistentData.endgame.a1UUID);
     server.scheduleInTicks(delayTicks, () => {
         let liveData = server.persistentData.endgame;
         if (!liveData || !liveData.active || liveData.intermission) return;
+        if (String(liveData.a1UUID) !== centerId) return;
         if (getSafeInt(liveData.phase) !== getSafeInt(phase)) return;
         action(liveData);
     });
@@ -868,6 +891,7 @@ function endgameStartGroberAirdrop(server, level, data) {
                     base.z + (Math.random() * 10 - 5)
                 );
                 grober.potionEffects.add('minecraft:slow_falling', 80, 0, false, false);
+                grober.persistentData.udsdEndgameBattle = String(data.a1UUID);
                 grober.spawn();
             }
         });
@@ -917,6 +941,7 @@ function startNextPhase(server) {
                     mob.setPosition(pos.x + 0.5, -48, pos.z + 0.5); 
                     mob.potionEffects.add('minecraft:glowing', 999999, 0, false, false); 
                     mob.potionEffects.add('minecraft:resistance', 999999, 1, false, false); 
+                    mob.persistentData.udsdEndgameBattle = String(data.a1UUID);
                     mob.spawn();
                 }
             }
@@ -940,6 +965,7 @@ function startNextPhase(server) {
                     let ry = 128 + Math.random() * 32; 
                     mob.setPosition(pos.x + 0.5, ry, pos.z + 0.5);
                     mob.potionEffects.add('minecraft:glowing', 999999, 0, false, false); 
+                    mob.persistentData.udsdEndgameBattle = String(data.a1UUID);
                     mob.spawn();
                 }
             });
@@ -957,6 +983,7 @@ function startNextPhase(server) {
             playEndgameSound(server, 'minecraft:entity.wither.shoot', 1.0);
             
             let tbgRatio = 0.20;
+            let centerId = String(data.a1UUID);
             let currentTime = 0;
             
             while (currentTime <= 3600) {
@@ -968,7 +995,8 @@ function startNextPhase(server) {
                     let waveShots = Math.floor(Math.random() * 4) + 1;
                     
                     server.scheduleInTicks(dropTime, () => {
-                        if (!server.persistentData.endgame || !server.persistentData.endgame.active) return;
+                        let live = server.persistentData.endgame;
+                        if (!live || !live.active || String(live.a1UUID) !== centerId) return;
                         
                         for (let i = 0; i < waveShots; i++) {
                             let pos = getRandomHollowSquarePos(cx, cz, 12, 48);
@@ -1013,6 +1041,7 @@ function startNextPhase(server) {
                     mind.setCustomName(Text.darkPurple("【联合心智】"));
                     mind.setCustomNameVisible(true);
                     mind.potionEffects.add('minecraft:resistance', 999999, 2, false, true); 
+                    mind.persistentData.udsdEndgameBattle = String(data.a1UUID);
                     mind.spawn();
                     configureEndgameMind(mind);
                     
@@ -1095,6 +1124,7 @@ function startNextPhase(server) {
             truck.setPosition(tx + 0.5, ty + 1, tz + 0.5);
             truck.setCustomName(Text.gold("【终局】战时物资收集车"));
             truck.setCustomNameVisible(true);
+            truck.persistentData.udsdEndgameBattle = String(data.a1UUID);
             truck.spawn();
             
             data.task.truckUUID = truck.uuid.toString();
@@ -1162,7 +1192,16 @@ function startNextPhase(server) {
             let by = getSurfaceY(level, bx, bz);
 
             let block = level.getBlock(new BlockPos(bx, by, bz));
+            let wasAir = block.id === 'minecraft:air';
             block.set(blockId);
+            if (server.persistentData.contains('udsdPendingEndgameNodes')) {
+                server.persistentData.getCompound('udsdPendingEndgameNodes').remove([bx, by, bz].join(','));
+            }
+            if (wasAir) {
+                let nodes = data.getCompound('udsdPlacedNodes');
+                nodes.putString([bx, by, bz].join(','), blockId);
+                data.put('udsdPlacedNodes', nodes);
+            }
 
             locations.push({ x: bx, y: by, z: bz });
             level.spawnParticles('minecraft:flame', false, bx + 0.5, by + 1, bz + 0.5, 0, 0.5, 0, 50, 0.1);
@@ -1205,6 +1244,7 @@ function completeTask(server) {
     level.getEntities().forEach(e => {
         let typeStr = e.type.toString(); 
         if (typeStr.startsWith('spore:')) {
+            if (e.persistentData && (e.persistentData.udsdDifficultyTrialCore || e.persistentData.isMissionEntity)) return;
             for (let i = 0; i < players.length; i++) {
                 let p = players[i];
                 let dx = e.x - p.x;
@@ -1259,6 +1299,7 @@ function completeTask(server) {
     if (data.task.type === 0 && data.task.truckUUID) {
         let truck = level.getEntity(data.task.truckUUID);
         if (truck && truck.isAlive()) truck.discard();
+        if (truck && !truck.isAlive()) data.task.truckUUID = '';
     }
 
     server.tell(Text.gold(`【战场休整】 敌军攻势已被延缓！你们有 2 分钟的休整时间，请抓紧打扫战场和补充状态！`).bold());
@@ -1268,59 +1309,182 @@ function completeTask(server) {
     data.intermissionTimer = 2400; 
 }
 
-function failEndgame(server, reason) {
-    let data = server.persistentData.endgame;
-    let cx = getSafeInt(data.centerX);
-    let cz = getSafeInt(data.centerZ);
-    
-    server.tell(Text.darkRed(`【终局之战 结束】 防线状态已变更。结束原因：${reason}`).bold());
-    playEndgameSound(server, 'minecraft:entity.wither.death', 0.5);
-    
+function failEndgame(server, reason, forced, a1MissingInLoadedChunk) {
+    let state = server.persistentData, data = state.endgame;
+    let wasActive = !!(data && data.active);
+    if (!wasActive && !(forced && (state.contains('udsdEndgameCleanup') || state.contains('udsdEndgameSweep') ||
+        state.contains('udsdPendingEndgameNodes') || state.contains('udsdEndgameThreatRetry') || (data && data.udsdPlacedNodes)))) return false;
+    let pending = state.getCompound('udsdEndgameCleanup');
+    let sweep = state.getCompound('udsdEndgameSweep');
+    let failed = [], removed = 0;
+    if (wasActive) {
+        data.active = false;
+        data.coalitionSupportPending = false;
+        state.globalDailyJobPaused = false;
+        // 先保存本场清理信息，再处理冷却、在线玩家和广播。复查只扫描已结束的场次。
+        if (data.a1UUID) {
+            sweep.putBoolean(String(data.a1UUID), true);
+            state.put('udsdEndgameSweep', sweep);
+            if (!a1MissingInLoadedChunk) pending.putString(String(data.a1UUID), 'minecraft:villager');
+        }
+        if (data.task && data.task.truckUUID) pending.putString(String(data.task.truckUUID), 'superbwarfare:truck');
+        if (data.mindsUUIDs && typeof data.mindsUUIDs.forEach === 'function') {
+            data.mindsUUIDs.forEach(id => { if (id) pending.putString(String(id), 'spore:proto'); });
+        }
+        state.put('udsdEndgameCleanup', pending);
+        endgameSetGlobalRaidCooldown(server, 72000);
+        state.udsdEndgameThreatCooldownUntilGameTime = global.udsdThreatNow(server) + 72000;
+    }
+    if (wasActive || state.contains('udsdEndgameThreatRetry')) endgameReleaseAllOnlineThreat(server, !wasActive, failed);
+    if (forced && data) {
+        data.task = { active: false };
+        if (data.udsdPlacedNodes) {
+            let nodes = state.getCompound('udsdPendingEndgameNodes');
+            nodes.merge(data.getCompound('udsdPlacedNodes'));
+            if (!nodes.isEmpty()) state.put('udsdPendingEndgameNodes', nodes);
+            data.remove('udsdPlacedNodes');
+        }
+    }
     let level = server.getLevel('minecraft:overworld');
-    endgameReleaseAllOnlineThreat(server, data);
-    server.persistentData.endgame.active = false;
-
-    if (data.mindsUUIDs) {
-        data.mindsUUIDs.forEach(uuidStr => {
-            let mind = level.getEntity(uuidStr);
-            if (mind) {
-                level.spawnParticles('minecraft:large_smoke', false, mind.x, mind.y + 0.5, mind.z, 0, 0.1, 0, 20, 0.1);
-                // 直接移除联合心智，避免死亡逻辑生成额外怪物和脑块。
-                mind.discard();
+    if (!level) throw new Error('主世界暂不可用，请再次清理');
+    function discardTracked(e, id) {
+        try {
+            if (String(e.type) !== pending.getString(id) || (e.persistentData &&
+                (e.persistentData.udsdDifficultyTrialCore || e.persistentData.isMissionEntity))) {
+                failed.push(id);
+                return;
             }
+            e.discard();
+            if (e.isAlive() && level.getEntity(id)) { failed.push(id); return; }
+            pending.remove(id);
+            removed++;
+        } catch (error) {
+            failed.push(id);
+            console.error('[终局] 移除失败 ' + id + ' ' + error);
+        }
+    }
+    let ids = [];
+    pending.getAllKeys().forEach(id => ids.push(String(id)));
+    ids.forEach(id => {
+        try {
+            let e = level && level.getEntity(id);
+            if (e) discardTracked(e, id);
+        } catch (error) { failed.push(id); }
+    });
+    if (wasActive || !sweep.isEmpty()) {
+        let cx = getSafeInt(data && data.centerX);
+        let cz = getSafeInt(data && data.centerZ);
+        level.getEntities().forEach(e => {
+            let type = String(e.type);
+            if ((!type.startsWith('spore:') && type !== 'superbwarfare:truck') || !e.isAlive()) return;
+            let id = String(e.uuid), tags = e.persistentData;
+            if (pending.contains(id) || !tags || tags.isMissionEntity || tags.udsdDifficultyTrialCore) return;
+            let own = tags.udsdEndgameBattle && sweep.contains(String(tags.udsdEndgameBattle));
+            // 强制停止只处理本场单位。旧版没有归属标记的自然实体不按距离猜测。
+            if (!own && (forced || !type.startsWith('spore:') || data.centerX == null || data.centerZ == null ||
+                Math.abs(e.x - cx) > 160 || Math.abs(e.z - cz) > 160)) return;
+            pending.putString(id, type);
+            discardTracked(e, id);
         });
+        state.remove('udsdEndgameSweep');
     }
+    if (pending.isEmpty()) state.remove('udsdEndgameCleanup');
+    else state.put('udsdEndgameCleanup', pending);
+    if (forced && !udsdClearEndgameNodes(server)) failed.push('nodes');
+    try {
+        if (wasActive) {
+            server.tell(Text.darkRed(`【终局之战 结束】 防线状态已变更。结束原因：${reason}`).bold());
+            playEndgameSound(server, 'minecraft:entity.wither.death', 0.5);
+        }
+        server.tell(Text.darkGray('【终局清理】已移除 ' + removed + ' 个单位。' +
+            (pending.isEmpty() && !state.contains('udsdPendingEndgameNodes') ? '' : '未加载单位或节点将在重载时清理。')));
+    } catch (error) { console.warn('[终局] 收尾广播失败 ' + error); }
+    if (failed.length) throw new Error('有 ' + failed.length + ' 项清理异常，请检查日志并复查。');
+    return true;
+}
 
-    let a1 = level.getEntity(data.a1UUID);
-    if (a1 && a1.isAlive()) a1.discard();
-    if (data.task && data.task.truckUUID) {
-        let truck = level.getEntity(data.task.truckUUID);
-        if (truck) truck.discard();
-    }
-
-    let wipeSporeCount = 0;
-    let wipeItemCount = 0;
-    level.getEntities().forEach(e => {
-        let typeStr = e.type.toString(); 
-        if (typeStr.startsWith('spore:')) {
-            let dx = Math.abs(e.x - cx);
-            let dz = Math.abs(e.z - cz);
-            
-            if (dx <= 160 && dz <= 160) {
-                level.spawnParticles('minecraft:smoke', false, e.x, e.y + 0.5, e.z, 0, 0.1, 0, 5, 0.1);
-                // 清场必须直接移除，避免灾厄/联合心智的死亡逻辑继续生成怪物和脑块。
-                e.discard();
-                wipeSporeCount++;
+// 按世界运行时间计龄，已加载或查询异常的单位不靠过期撤销。
+// 本版终局单位另带场次标记，即使过期后才加载也会由 spawned 回收。
+global.udsdPruneCleanupIds = function(server, key) {
+    let state = server.persistentData, ageKey = key + 'Since';
+    if (!state.contains(key)) { if (state.contains(ageKey)) state.remove(ageKey); return; }
+    let pending = state.getCompound(key), since = state.getCompound(ageKey);
+    let now = global.udsdThreatNow(server), ids = [], stale = [];
+    pending.getAllKeys().forEach(id => ids.push(String(id)));
+    since.getAllKeys().forEach(id => { if (!pending.contains(String(id))) stale.push(String(id)); });
+    stale.forEach(id => since.remove(id));
+    ids.forEach(id => {
+        if (!since.contains(id) || Number(since.getString(id)) > now) since.putString(id, String(now));
+        if (now - Number(since.getString(id)) < 7 * 24 * 60 * 60 * 20) return;
+        try {
+            let level = server.getLevel('minecraft:overworld');
+            if (level && !level.getEntity(id)) {
+                pending.remove(id);
+                since.remove(id);
             }
+        } catch (ignored) {}
+    });
+    if (pending.isEmpty()) state.remove(key);
+    if (since.isEmpty()) state.remove(ageKey);
+    else state.put(ageKey, since);
+};
+
+// 只清除本版在空气位置生成、未被玩家改建且仍为原方块的破袭节点。
+function udsdClearEndgameNodes(server) {
+    let state = server.persistentData;
+    if (!state.contains('udsdPendingEndgameNodes')) return true;
+    let nodes = state.getCompound('udsdPendingEndgameNodes'), keys = [], clean = true;
+    let level = server.getLevel('minecraft:overworld');
+    let BlockPos = Java.loadClass('net.minecraft.core.BlockPos');
+    nodes.getAllKeys().forEach(key => keys.push(String(key)));
+    keys.forEach(key => {
+        try {
+            let xyz = key.split(',').map(s => Number(s)), id = nodes.getString(key);
+            if (xyz.length !== 3 || !xyz.every(n => Number.isInteger(n)) || !ENDGAME_DESTRUCT_BLOCKS.includes(id)) {
+                nodes.remove(key);
+                return;
+            }
+            let pos = new BlockPos(xyz[0], xyz[1], xyz[2]);
+            if (!level.isLoaded(pos)) return;
+            let block = level.getBlock(pos);
+            if (block.id === id) {
+                block.set('minecraft:air');
+                // KubeJS 会缓存 set 的目标状态，必须取新的 BlockContainer 复核。
+                if (level.getBlock(pos).id === id) throw new Error('方块未移除');
+            }
+            nodes.remove(key);
+        } catch (err) {
+            clean = false;
+            console.error('[终局] 节点清理失败 ' + key + ' ' + err);
         }
     });
-    
-    server.tell(Text.darkGray(`【协议执行】 终极清理完成，移除 ${wipeSporeCount} 个残余寄生体；普通掉落物已保护。`));
-
-    server.persistentData.globalDailyJobPaused = false; 
-    endgameSetGlobalRaidCooldown(server, 72000);
-    server.persistentData.udsdEndgameThreatCooldownUntilGameTime = global.udsdThreatNow(server) + 72000; 
+    if (nodes.isEmpty()) state.remove('udsdPendingEndgameNodes');
+    return clean;
 }
+
+global.udsdStopEndgameForAdmin = server => failEndgame(server, '管理员强制结束。', true);
+
+ServerEvents.commandRegistry(event => {
+    const { commands: Commands } = event;
+    event.register(Commands.literal('UDSD')
+        .then(Commands.literal('endgame_stop')
+            .requires(src => src.hasPermission(2))
+            .executes(ctx => {
+                try {
+                    let prior = ctx.source.server.persistentData.endgame;
+                    let wasActive = !!(prior && prior.active);
+                    if (!global.udsdStopEndgameForAdmin(ctx.source.server)) {
+                        ctx.source.sendFailure(Text.red('当前没有进行中的终局之战。'));
+                        return 0;
+                    }
+                    ctx.source.sendSuccess(Text.green(wasActive ? '终局之战已强制结束，恢复每日派单，保留 60 分钟战后冷却。' : '已复查终局残留，未重置冷却。'), true);
+                    return 1;
+                } catch (error) {
+                    ctx.source.sendFailure(Text.red('终局清理未完整执行：' + error));
+                    return 0;
+                }
+            })));
+});
 
 // ==========================================
 //           4. 事件触发与主循环
@@ -1354,6 +1518,7 @@ ItemEvents.rightClicked('kubejs:endgame_activator', event => {
     a1.potionEffects.add('minecraft:glowing', 999999, 0, false, false);
     a1.potionEffects.add('minecraft:resistance', 3000, 5, false, false);
     a1.spawn();
+    a1.persistentData.udsdEndgameBattle = String(a1.uuid);
 
     let mindsUUIDs = [];
     for (let i = 0; i < 4; i++) {
@@ -1366,6 +1531,7 @@ ItemEvents.rightClicked('kubejs:endgame_activator', event => {
             mind.setCustomName(Text.darkPurple("【联合心智】")); mind.setCustomNameVisible(true);
             mind.potionEffects.add('minecraft:resistance', 999999, 2, false, true);
             mind.spawn();
+            mind.persistentData.udsdEndgameBattle = String(a1.uuid);
             configureEndgameMind(mind);
             mindsUUIDs.push(mind.uuid.toString());
         }
@@ -1400,6 +1566,14 @@ ItemEvents.rightClicked('kubejs:endgame_activator', event => {
 ServerEvents.tick(event => {
     try {
     let server = event.server;
+    if (server.tickCount % 1200 === 0) {
+        global.udsdPruneCleanupIds(server, 'udsdEndgameCleanup');
+        if (server.persistentData.contains('udsdEndgameThreatRetry') &&
+            !(Number(server.persistentData.udsdEndgameThreatCooldownUntilGameTime) > global.udsdThreatNow(server))) {
+            server.persistentData.remove('udsdEndgameThreatRetry');
+        }
+    }
+    if (server.tickCount % 200 === 0 && server.persistentData.contains('udsdPendingEndgameNodes')) udsdClearEndgameNodes(server);
     let data = server.persistentData.endgame;
     
     if (!data || !data.active) return;
@@ -1596,6 +1770,7 @@ ServerEvents.tick(event => {
                         mind.setCustomName(Text.darkPurple("【联合心智】"));
                         mind.setCustomNameVisible(true);
                         mind.potionEffects.add('minecraft:resistance', 999999, 2, false, true); 
+                        mind.persistentData.udsdEndgameBattle = String(data.a1UUID);
                         mind.spawn();
                         configureEndgameMind(mind);
                         aliveMinds.push(mind.uuid.toString());
@@ -1715,6 +1890,18 @@ EntityEvents.hurt('minecraft:villager', event => {
     notifyEndgameCommandCenterHurt(server, data);
 });
 
+function udsdForgetChangedEndgameNode(event) {
+    if (!event.server || String(event.level.dimension) !== 'minecraft:overworld') return;
+    let state = event.server.persistentData;
+    let battle = state.endgame;
+    if ((!battle || !battle.udsdPlacedNodes) && !state.contains('udsdPendingEndgameNodes')) return;
+    let key = [event.block.x, event.block.y, event.block.z].join(',');
+    if (battle && battle.udsdPlacedNodes) battle.getCompound('udsdPlacedNodes').remove(key);
+    if (state.contains('udsdPendingEndgameNodes')) state.getCompound('udsdPendingEndgameNodes').remove(key);
+}
+
+BlockEvents.placed(udsdForgetChangedEndgameNode);
+BlockEvents.broken(udsdForgetChangedEndgameNode);
 BlockEvents.broken(event => {
     let server = event.server;
     if (!server || !server.persistentData.endgame || !server.persistentData.endgame.active) return;
@@ -1834,7 +2021,30 @@ function isEndgameSpawnSuppressed(type) {
 }
 EntityEvents.spawned(event => {
     let server = event.server;
-    if (!server || !server.persistentData.endgame || !server.persistentData.endgame.active) return;
+    if (!server) return;
+    let joined = event.entity, tags = joined.persistentData;
+    let live = server.persistentData.endgame;
+    let stale = tags && tags.udsdEndgameBattle &&
+        (!live || !live.active || String(live.a1UUID) !== String(tags.udsdEndgameBattle));
+    if (stale || server.persistentData.contains('udsdEndgameCleanup')) {
+        let pending = server.persistentData.getCompound('udsdEndgameCleanup');
+        let id = String(joined.uuid);
+        if ((stale || (pending.contains(id) && pending.getString(id) === String(joined.type))) &&
+            !(tags && (tags.isMissionEntity || tags.udsdDifficultyTrialCore))) {
+            try {
+                joined.discard();
+                event.cancel();
+                pending.remove(id);
+                if (pending.isEmpty()) server.persistentData.remove('udsdEndgameCleanup');
+            } catch (error) {
+                pending.putString(id, String(joined.type));
+                server.persistentData.put('udsdEndgameCleanup', pending);
+                console.error('[终局] 重载清理失败 ' + id + ' ' + error);
+            }
+            return;
+        }
+    }
+    if (!server.persistentData.endgame || !server.persistentData.endgame.active) return;
     
     let entity = event.entity;
     if (!entity || !entity.isLiving() || entity.isPlayer()) return;

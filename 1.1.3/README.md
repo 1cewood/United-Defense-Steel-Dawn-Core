@@ -1,10 +1,16 @@
 # 1.1.3 開發及組裝指南
 
-**12 月 23 日正式版** · Minecraft 1.20.1 · Forge 47.4.10 · [English](#english)
+**12 月 26 日正式版** · Minecraft 1.20.1 · Forge 47.4.10 · [English](#english)
+
+## 12 月 26 日更新
+
+今次更新涵蓋每日任務、定居點判定、襲擊及終局之戰，並修訂機械動力、通用機械和管理員指令的任務書內容。[指令速查](overrides/config/ftbquests/quests/chapters/udsd_command_reference.snbt)補充了 `/UDSD endgame_stop` 和 `/UDSD admin_data_repair` 的用法。
+
+新增[守護者索敵相容性修正](overrides/kubejs/startup_scripts/spore_protector_sbw_seek_guard.js)，避免 Spore 守護者在客戶端觸發 SBW 的目標搜尋。更新後請完整重啟客戶端。
 
 ## 版本及目錄
 
-- [overrides/kubejs](overrides/kubejs/) 包含 166 份伺服器腳本、84 份啟動腳本、6 份客戶端腳本，以及配套的資源和資料。
+- [overrides/kubejs](overrides/kubejs/) 包含 166 份伺服器腳本、85 份啟動腳本、6 份客戶端腳本，以及配套的資源和資料。
 - [任務書](overrides/config/ftbquests/quests/chapters/) 有 31 章。[建築及鳴謝](BUILDINGS.md)列出藍圖、遺跡和預覽設定的位置。
 - [Paxi](overrides/config/paxi/) 有 9 個 ZIP 資料包、1 個目錄資料包和 4 個資源包。檔名含 `1.1.2` 的 SBW 及龍之崛起資料包仍然有效。
 - 本版採用**淪陷區 1.3.0**。真菌地表植被由 [udsd_spore_ground_foliage_1.1.3.zip](overrides/config/paxi/datapacks/udsd_spore_ground_foliage_1.1.3.zip) 控制。
@@ -22,7 +28,7 @@
 
 ## 組裝
 
-先用 Git 複製本倉庫，進入 `1.1.3` 目錄。使用 Python 3.11 或以上版本，把下列輸入檔名換成你持有的 12 月 23 日正式版 ZIP 路徑。每次只需準備相應一端的 ZIP。
+先用 Git 複製本倉庫，進入 `1.1.3` 目錄。使用 Python 3.11 或以上版本，把下列輸入檔名換成你持有的 12 月 26 日正式版 ZIP 路徑。每次只需準備相應一端的 ZIP。
 
 ```sh
 python assemble.py client client-release.zip Steel-Dawn-1.1.3.mrpack
@@ -49,6 +55,8 @@ node --test patches/building_claims/offline.test.cjs patches/evac_fulton/offline
 
 ## English
 
-Clone the repository with Git and run the commands above from `1.1.3` using Python 3.11 or later. Supply the original 23 December release ZIP for the selected side. The client build includes 23 bundled mods. Its launcher resolves the remaining 172 mods and two resource packs from the index. The server overlay includes all 158 server mods and requires a separate Forge 47.4.10 installation. Review the EULA and configure authentication before starting the server. The sample properties retain offline mode and are never applied automatically.
+The 26 December build updates daily missions, settlement checks, raids, the endgame and quest guidance. Restart the client to load the new Spore Protector targeting fix for SBW.
+
+Clone the repository with Git and run the commands above from `1.1.3` using Python 3.11 or later. Supply the original 26 December release ZIP for the selected side. The client build includes 23 bundled mods. Its launcher resolves the remaining 172 mods and two resource packs from the index. The server overlay includes all 158 server mods and requires a separate Forge 47.4.10 installation. Review the EULA and configure authentication before starting the server. The sample properties retain offline mode and are never applied automatically.
 
 The public snapshot removes machine-specific data and replaces ownership identifiers in Ruins templates. Rebuilt archives will differ from the originals. The Node.js tests cover claims, extraction and Fulton recovery with simulated game objects.

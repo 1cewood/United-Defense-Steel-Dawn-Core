@@ -1216,7 +1216,7 @@ function udsdIsAirLikeBlock(blockId) {
 // /UDSD raidtrace on|off|status
 function udsdRaidTraceEnabled(server) {
     if (!server || !server.persistentData) return false;
-    return server.persistentData.udsdRaidTraceEnabled === true;
+    return server.persistentData.getBoolean('udsdRaidTraceEnabled');
 }
 
 // 使用玩家自己的 CommandSourceStack 判定 permission level 2；
@@ -1225,11 +1225,10 @@ function udsdRaidTraceCanReceive(player) {
     if (!player) return false;
     try {
         let source = player.createCommandSourceStack();
-        if (source && source.hasPermission(2)) return true;
+        if (source) return source.hasPermission(2);
     } catch (e) {}
     try {
-        let server = player.server;
-        if (server && server.getPlayerList().isOp(player.getGameProfile())) return true;
+        return player.hasPermissions(2);
     } catch (e) {}
     return false;
 }
@@ -1621,7 +1620,6 @@ const UDSD_TRIAL_MASTER_HYPER_POOL = [
     'spore:grober',
     'spore:wendigo',
     'spore:ogre',
-    'spore:berserker',
     'spore:hvindicator',  // Axtwerfer
     'spore:hevoker'       // Hexenmeister
 ];
@@ -2396,7 +2394,7 @@ EntityEvents.hurt('spore:hivetumor', event => {
     try { artilleryDirect = event.source.getDirectEntity(); } catch (e) {}
     if (artilleryDirect) {
         let isFriendlyArtilleryProjectile = false;
-        try { isFriendlyArtilleryProjectile = artilleryDirect.persistentData.udsdSporeArtilleryProjectile === true; } catch (e) {}
+        try { isFriendlyArtilleryProjectile = artilleryDirect.persistentData.getBoolean('udsdSporeArtilleryProjectile'); } catch (e) {}
         if (isFriendlyArtilleryProjectile) return;
     }
 
@@ -2772,7 +2770,7 @@ function udsdEnsureGlobalRaidCooldownV2(server) {
     let nowGameTime = udsdRaidGameTime(server);
     let nowTick = udsdRaidSafeTickCount(server);
 
-    if (sData.udsdGlobalRaidCooldownV2Migrated !== true) {
+    if (!sData.getBoolean('udsdGlobalRaidCooldownV2Migrated')) {
         let legacyUntil = Number(sData.globalRaidCooldown || 0);
         let legacyRemaining = isFinite(legacyUntil) ? legacyUntil - nowTick : 0;
 
@@ -2843,7 +2841,7 @@ function udsdEnsurePlayerRaidCooldownV2(server, player) {
     let nowGameTime = udsdRaidGameTime(server);
     let nowTick = udsdRaidSafeTickCount(server);
 
-    if (pData.udsdPersonalRaidCooldownV2Migrated !== true) {
+    if (!pData.getBoolean('udsdPersonalRaidCooldownV2Migrated')) {
         let legacyUntil = Number(pData.raidCooldownUntil || 0);
         let legacyRemaining = isFinite(legacyUntil) ? legacyUntil - nowTick : 0;
 
@@ -3105,80 +3103,150 @@ function udsdClearRaidTracking(pData) {
     pData.raidRewardsBlocked = false;
 }
 
+function udsdRetryRaidGuards(server, player) {
+    let pending = server.persistentData.getCompound('udsdRaidGuardCleanup');
+    let ids = [], clean = true;
+    pending.getAllKeys().forEach(key => {
+        if (pending.getString(key) === String(player.uuid)) ids.push(String(key));
+    });
+    ids.forEach(id => {
+        try {
+            let guard = server.getLevel('minecraft:overworld').getEntity(id);
+            if (!guard) return;
+            if (String(guard.type) !== 'minecraft:iron_golem' || !guard.persistentData.udsdFormalRaidObserverGuard ||
+                String(guard.persistentData.udsdFormalRaidObserverOwner) !== String(player.uuid)) {
+                pending.remove(id);
+                console.warn('[UDSD袭击] 卫队身份不符，已保留实体 ' + id);
+                clean = false;
+                return;
+            }
+            guard.discard();
+            if (!guard.isAlive()) pending.remove(id);
+            else clean = false;
+        } catch (error) { clean = false; console.error('[UDSD袭击] 卫队待重试 ' + id + ' ' + error); }
+    });
+    if (pending.isEmpty()) server.persistentData.remove('udsdRaidGuardCleanup');
+    return clean;
+}
+
+EntityEvents.spawned('minecraft:iron_golem', event => {
+    let server = event.server, guard = event.entity;
+    if (!server || !guard.persistentData.udsdFormalRaidObserverGuard) return;
+    let owner = String(guard.persistentData.udsdFormalRaidObserverOwner || '');
+    if (!owner) return;
+    let pending = server.persistentData.getCompound('udsdRaidGuardCleanup'), id = String(guard.uuid);
+    // 新卫队按玩家和袭击序号识别，长时间卸载后也不依赖逐个 UUID 的队列。
+    let wave = guard.persistentData.getInt('udsdRaidGuardWave');
+    let closed = server.persistentData.getCompound('udsdRaidGuardClosed').getInt(owner);
+    if (!(wave > 0 && wave <= closed) && pending.getString(id) !== owner) return;
+    try {
+        guard.discard();
+        event.cancel();
+        pending.remove(id);
+        if (pending.isEmpty()) server.persistentData.remove('udsdRaidGuardCleanup');
+    } catch (error) { console.error('[UDSD袭击] 卫队回收异常 ' + id + ' ' + error); }
+});
+
+function udsdRaidObserverQueue(server) {
+    let raw = String(server.persistentData.udsdRaidObserverCleanupJson || '[]');
+    let entries = JSON.parse(raw);
+    if (!Array.isArray(entries)) throw new Error('观察员清理队列格式错误');
+    return entries;
+}
+
+// 独立保存待清理观察员。玩家的袭击字段可以立即清空，下一场袭击不会覆盖旧坐标。
+function udsdRetryRaidObservers(server, player) {
+    let state = server.persistentData;
+    if (!state.udsdRaidObserverCleanupJson || state.udsdRaidObserverCleanupJson === '[]') return true;
+    let pending = udsdRaidObserverQueue(server), clean = true;
+    let remaining = pending.filter(entry => {
+        if (!entry || !entry.uuid) return false;
+        if (player && entry.owner && String(player.uuid) !== entry.owner) return true;
+        try {
+            let level = server.getLevel(String(entry.dim || 'minecraft:overworld'));
+            if (!level) throw new Error('观察员维度不可用');
+            let observer = level.getEntity(String(entry.uuid));
+            if (observer) {
+                let tags = observer.persistentData;
+                if (String(observer.type) !== 'minecraft:villager' || !tags.udsdFormalRaidObserver ||
+                    (entry.owner && entry.owner !== String(tags.udsdFormalRaidObserverOwner))) {
+                    console.warn('[UDSD袭击] 观察员身份不符，已保留实体 ' + entry.uuid);
+                    clean = false;
+                    return false;
+                }
+                observer.discard();
+                if (observer.isAlive()) throw new Error('观察员未移除');
+                return false;
+            }
+            let BlockPos = Java.loadClass('net.minecraft.core.BlockPos');
+            return !level.isLoaded(new BlockPos(Math.floor(entry.x), Math.floor(entry.y), Math.floor(entry.z)));
+        } catch (error) {
+            clean = false;
+            if (player || server.tickCount % 1200 === 0) console.error('[UDSD袭击] 观察员清理待重试 ' + entry.uuid + ' ' + error);
+            return true;
+        }
+    });
+    if (remaining.length !== pending.length) state.udsdRaidObserverCleanupJson = JSON.stringify(remaining);
+    return clean;
+}
+
 function udsdCleanupFormalRaidObserver(player) {
     if (!player || !player.persistentData) return;
     let pData = player.persistentData;
     let uuid = String(pData.raidObserverUuid || '');
     let dim = String(pData.raidObserverDim || 'minecraft:overworld');
-    // 卫队只尝试清理一次；未加载或查找失败时不建立重试队列。
-    try {
-        let guardLevel = player.server.getLevel(dim);
-        let guardUuids = JSON.parse(String(pData.raidObserverGuardUuidsJson || '[]'));
-        if (Array.isArray(guardUuids) && guardLevel) {
-            guardUuids.forEach(guardUuid => {
-                let guard = guardLevel.getEntity(String(guardUuid));
-                if (guard) guard.discard();
-            });
-        }
-    } catch (e) {
-        console.warn('[UDSD袭击] 清理观察员卫队傀儡失败: ' + e);
+    // 卫队和观察员使用独立队列。卫队可离开原区块，因此按 UUID 在重载时清理。
+    let server = player.server;
+    let wave = pData.getInt('raidObserverGuardWave');
+    if (wave > 0) {
+        let closed = server.persistentData.getCompound('udsdRaidGuardClosed'), owner = String(player.uuid);
+        closed.putInt(owner, Math.max(wave, closed.getInt(owner)));
+        server.persistentData.put('udsdRaidGuardClosed', closed);
+        pData.remove('raidObserverGuardWave');
     }
-    if (!uuid) return;
-    try {
-        let level = player.server.getLevel(dim);
-        let observer = level ? level.getEntity(uuid) : null;
-        if (observer) {
-            observer.discard();
-        } else {
-            let BlockPos = Java.loadClass('net.minecraft.core.BlockPos');
-            let lastX = Number(pData.raidObserverLastX || pData.raidObserverSettlementX);
-            let lastY = Number(pData.raidObserverLastY || pData.raidObserverSettlementY);
-            let lastZ = Number(pData.raidObserverLastZ || pData.raidObserverSettlementZ);
-            let shouldQueue = level && !level.isLoaded(new BlockPos(Math.floor(lastX), Math.floor(lastY), Math.floor(lastZ)));
-            if (!shouldQueue) return;
-            let raw = String(player.server.persistentData.udsdRaidObserverCleanupJson || '[]');
-            let pending = [];
-            try { pending = JSON.parse(raw); } catch (ignored) {}
-            if (!Array.isArray(pending)) pending = [];
-            let exists = pending.some(entry => entry && String(entry.uuid) === uuid);
-            if (!exists) pending.push({ uuid: uuid, dim: dim, x: lastX, y: lastY, z: lastZ });
-            player.server.persistentData.udsdRaidObserverCleanupJson = JSON.stringify(pending);
-        }
-    } catch (e) {
-        console.warn('[UDSD袭击] 清理前线观察员失败: ' + e);
+    let pending = server.persistentData.getCompound('udsdRaidGuardCleanup');
+    let guards = [], clean = true;
+    try { guards = JSON.parse(String(pData.raidObserverGuardUuidsJson || '[]')); }
+    catch (error) { clean = false; console.error('[UDSD袭击] 卫队登记损坏 ' + error); }
+    if (Array.isArray(guards)) guards.forEach(id => {
+        if (id) pending.putString(String(id), String(player.uuid));
+    });
+    if (!pending.isEmpty()) {
+        server.persistentData.put('udsdRaidGuardCleanup', pending);
+        if (!udsdRetryRaidGuards(server, player)) clean = false;
     }
+    try {
+        if (uuid) {
+            let queue = udsdRaidObserverQueue(server);
+            if (!queue.some(entry => entry && entry.uuid === uuid)) {
+                let coord = axis => {
+                    let v = pData['raidObserverLast' + axis];
+                    return Number(v == null ? pData['raidObserverSettlement' + axis] || 0 : v);
+                };
+                queue.push({uuid:uuid, dim:dim, owner:String(player.uuid), x:coord('X'), y:coord('Y'), z:coord('Z')});
+                server.persistentData.udsdRaidObserverCleanupJson = JSON.stringify(queue);
+            }
+            // 只有队列落入服务器数据后才移交指针，避免自动复查完成后仍残留玩家字段。
+            pData.raidObserverUuid = '';
+        }
+        if (!udsdRetryRaidObservers(server, player)) clean = false;
+    } catch (error) {
+        console.error('[UDSD袭击] 观察员登记异常 ' + error);
+        return false;
+    }
+    return clean;
 }
 
-// 观察员可能恰好因区块卸载而无法在结算时直接 discard；保存 UUID，待区块再次加载后清除。
 ServerEvents.tick(event => {
     let server = event.server;
     if (server.tickCount % 20 !== 0) return;
-    let raw = String(server.persistentData.udsdRaidObserverCleanupJson || '[]');
-    if (!raw || raw === '[]') return;
-    let pending = [];
-    try { pending = JSON.parse(raw); } catch (e) {
-        server.persistentData.udsdRaidObserverCleanupJson = '[]';
-        return;
+    try { udsdRetryRaidObservers(server, null); }
+    catch (error) {
+        if (server.tickCount % 1200 === 0) console.error('[UDSD袭击] 观察员队列不可读 ' + error);
     }
-    if (!Array.isArray(pending) || pending.length === 0) return;
-    let remaining = [];
-    pending.forEach(entry => {
-        if (!entry || !entry.uuid) return;
-        let level = server.getLevel(String(entry.dim || 'minecraft:overworld'));
-        let observer = level ? level.getEntity(String(entry.uuid)) : null;
-        if (observer) {
-            observer.discard();
-            return;
-        }
-        let BlockPos = Java.loadClass('net.minecraft.core.BlockPos');
-        let loaded = level && level.isLoaded(new BlockPos(
-            Math.floor(Number(entry.x || 0)),
-            Math.floor(Number(entry.y || 0)),
-            Math.floor(Number(entry.z || 0))
-        ));
-        if (!loaded) remaining.push(entry);
-    });
-    server.persistentData.udsdRaidObserverCleanupJson = JSON.stringify(remaining);
+    if (server.tickCount % 1200 === 0) {
+        if (typeof global.udsdPruneCleanupIds === 'function') global.udsdPruneCleanupIds(server, 'udsdRaidGuardCleanup');
+    }
 });
 
 function udsdRegisterRaidSettlementAtPlayer(player) {
@@ -3205,6 +3273,8 @@ function udsdSpawnFormalRaidObserverGuards(player, observer, defenseTime) {
     let uuids = [];
     if (!player || !observer || defenseTime < 7) return uuids;
     let level = observer.level;
+    let wave = player.server.persistentData.getCompound('udsdRaidGuardClosed').getInt(String(player.uuid)) + 1;
+    player.persistentData.putInt('raidObserverGuardWave', wave);
     let offsets = [[2, 0], [-2, 0], [0, 2], [0, -2]];
     offsets.forEach(offset => {
         try {
@@ -3214,6 +3284,7 @@ function udsdSpawnFormalRaidObserverGuards(player, observer, defenseTime) {
             guard.setCustomName(Text.white('观察员卫队傀儡'));
             guard.setCustomNameVisible(true);
             guard.persistentData.udsdFormalRaidObserverGuard = true;
+            guard.persistentData.putInt('udsdRaidGuardWave', wave);
             guard.persistentData.udsdFormalRaidObserverOwner = String(player.uuid);
             let maxHealth = guard.getAttribute('minecraft:generic.max_health');
             if (maxHealth) maxHealth.setBaseValue(200.0);
@@ -3371,7 +3442,14 @@ global.udsdResetFormalRaidForAdmin = function(player) {
         let army = udsdFindBoundRaidArmy(player, api.Helper.getUndeadArmies());
         if (army && !udsdFinishBoundRaidArmy(player, army)) return false;
     }
-    udsdCleanupFormalRaidObserver(player);
+    let observersClean = udsdCleanupFormalRaidObserver(player);
+    let retry = {};
+    if (!observersClean && data.raidObserverUuid) {
+        ['Uuid','Dim','LastX','LastY','LastZ','SettlementX','SettlementY','SettlementZ'].forEach(field => {
+            let key = 'raidObserver' + field;
+            if (data[key] != null) retry[key] = data[key];
+        });
+    }
     data.activeRaid = false;
     data.dailyJobPaused = false;
     data.raidPhaseEnd = 0;
@@ -3379,6 +3457,10 @@ global.udsdResetFormalRaidForAdmin = function(player) {
     data.raidDropProgress = 0;
     data.tokenReceived = false;
     udsdClearRaidTracking(data);
+    if (!observersClean) {
+        Object.keys(retry).forEach(key => { data[key] = retry[key]; });
+        return 'cleanup_pending';
+    }
     return true;
 };
 
@@ -3503,8 +3585,8 @@ function udsdMilestoneExtraNote(index) {
 // 返回 true 表示当前所有“已经达到”的里程碑都已完成投递/跳过；false 表示仍有待重试的事务。
 function udsdProcessRaidMilestones(player) {
     let pData = player.persistentData;
-    if (pData.raidRewardsBlocked === true) return false;
-    if (pData.raidTokenUsed === true) return true;
+    if (pData.getBoolean('raidRewardsBlocked')) return false;
+    if (pData.getBoolean('raidTokenUsed')) return true;
     if (pData.raidDropProgress === undefined) pData.raidDropProgress = 0;
 
     while (Number(pData.raidDropProgress) < RAID_MILESTONES.length) {
@@ -4066,7 +4148,7 @@ function udsdPlaceRaidBuildingBarrel(level, x, y, z, pending) {
 
 function udsdIssueRaidBuildings(player) {
     let data = player.persistentData;
-    if (!data.activeRaid || !data.raidArmyVictoryConfirmed || data.raidRewardsBlocked === true || data.raidTokenUsed === true) return;
+    if (!data.activeRaid || !data.raidArmyVictoryConfirmed || data.getBoolean('raidRewardsBlocked') || data.getBoolean('raidTokenUsed')) return;
     // 复用一次结算的抽签结果。[] 表示凭证已经发放，结算其余步骤重试时不补抽。
     let saved = String(data.raidBuildingRewardJson || '');
     let pending;
@@ -4421,6 +4503,7 @@ function triggerSporeRaid(server, player, currentTick) {
 
     let schedulePositionCheck = (delayTicks, timeStr) => {
         server.scheduleInTicks(delayTicks, () => {
+            if (Number(server.persistentData.udsdRaidCountdownEpoch || 0) !== countdownEpoch) return;
             let targetPlayer = server.getPlayer(playerName);
             if (!targetPlayer || !targetPlayer.isAlive()) return;
             let tData = targetPlayer.persistentData;
@@ -4749,7 +4832,7 @@ ServerEvents.tick(event => {
         }
 
         // 停战凭证由 tactical_items_logic.js 先写 raidTokenUsed=true；这里将它作为最高优先级结束条件。
-        if (pData.raidTokenUsed === true) {
+        if (pData.getBoolean('raidTokenUsed')) {
             let army = udsdFindBoundRaidArmy(player, armies);
             udsdFinishBoundRaidArmy(player, army);
             udsdFinalizeFormalRaid(server, player, 'ceasefire');
@@ -4827,7 +4910,23 @@ EntityEvents.hurt('minecraft:villager', event => {
 
 EntityEvents.death(event => {
     let entity = event.entity;
-    if (!entity || !entity.persistentData.udsdFormalRaidObserver) return;
+    if (!entity) return;
+    if (entity.persistentData.udsdFormalRaidObserverGuard) {
+        let id = String(entity.uuid), state = event.server.persistentData;
+        let pending = state.getCompound('udsdRaidGuardCleanup');
+        pending.remove(id);
+        if (pending.isEmpty()) state.remove('udsdRaidGuardCleanup');
+        event.server.players.forEach(player => {
+            if (String(player.uuid) !== String(entity.persistentData.udsdFormalRaidObserverOwner)) return;
+            let data = player.persistentData;
+            try {
+                let ids = JSON.parse(String(data.raidObserverGuardUuidsJson || '[]'));
+                if (Array.isArray(ids)) data.raidObserverGuardUuidsJson = JSON.stringify(ids.filter(v => v !== id));
+            } catch (error) { console.warn('[UDSD袭击] 卫队登记损坏 ' + error); }
+        });
+        return;
+    }
+    if (!entity.persistentData.udsdFormalRaidObserver) return;
     let ownerUuid = String(entity.persistentData.udsdFormalRaidObserverOwner || '');
     event.server.players.forEach(player => {
         if (String(player.uuid) !== ownerUuid) return;
@@ -5158,13 +5257,13 @@ ServerEvents.commandRegistry(event => {
                 .executes(ctx => sendRaidTraceStatus(ctx.source))
                 .then(Commands.literal('on').executes(ctx => {
                     let source = ctx.source, server = source.server;
-                    server.persistentData.udsdRaidTraceEnabled = true;
+                    server.persistentData.putBoolean('udsdRaidTraceEnabled', true);
                     source.sendSuccess(Text.green('✔ UDSD RaidTrace 已开启。正式袭击关键状态将广播给权限等级 2 及以上的在线管理员。'), false);
                     udsdRaidTrace(server, source.player || 'console', 'TRACE', 'enabled');
                     return 1;
                 }))
                 .then(Commands.literal('off').executes(ctx => {
-                    ctx.source.server.persistentData.udsdRaidTraceEnabled = false;
+                    ctx.source.server.persistentData.putBoolean('udsdRaidTraceEnabled', false);
                     ctx.source.sendSuccess(Text.gray('✔ UDSD RaidTrace 已关闭。'), false);
                     return 1;
                 }))

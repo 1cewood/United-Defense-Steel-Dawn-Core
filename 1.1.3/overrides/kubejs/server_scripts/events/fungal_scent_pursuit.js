@@ -163,7 +163,7 @@ function udsdScentInsideOnlineSettlement(player, server) {
         let ownerData = owner.persistentData;
         let registered = false;
         try { registered = ownerData.getBoolean('hasSettlement'); }
-        catch (e) { registered = ownerData.hasSettlement === true; }
+        catch (e) { registered = Number(ownerData.hasSettlement) === 1; }
         if (!registered) return;
 
         let x = Number(ownerData.settlementX);
@@ -552,7 +552,7 @@ function udsdScentTickPursuit(player, server, now) {
     let lastX = Number(data.udsdPursuitLastX || player.x);
     let lastZ = Number(data.udsdPursuitLastZ || player.z);
     let far = udsdScentHorizontalSq(player.x, player.z, lastX, lastZ) > UDSD_SCENT.FOLLOW_RADIUS_SQ;
-    let shadowUsed = data.udsdPursuitShadowUsed === true;
+    let shadowUsed = data.getBoolean('udsdPursuitShadowUsed');
     let mode = far && !shadowUsed ? 'shadow' : 'end';
     let previousMode = String(data.udsdPursuitMissingMode || '');
     let since = Number(data.udsdPursuitMissingSince || 0);

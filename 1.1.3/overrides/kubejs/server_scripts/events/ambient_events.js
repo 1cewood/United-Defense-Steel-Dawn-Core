@@ -1237,8 +1237,8 @@ function triggerVillagerInteractionRaid(level, player, villagerCount, anchorVill
             add(Math.random() < 0.5 ? 'spore:gargoyle' : 'spore:inf_evoker', 1);
         }
 
-        // 每五个村民：额外 1 感染铁傀儡（当前 Spore 配置中的 inf_construct）。
-        add('spore:inf_construct', Math.floor(villagerCount / 5));
+        // 每五个村民：额外 1 感染铁傀儡（当前 Spore 配置中的 inf_contruct）。
+        add('spore:inf_contruct', Math.floor(villagerCount / 5));
     }
 
     // 复用 news.js 已在实服验证的地表搜索规则。
@@ -1711,7 +1711,7 @@ function udsdApplyHighLowContamination(player, entities) {
             e.potionEffects.add('spore:mycelium_ef', 3600, 2);
             affected = true;
         } else if (type === 'minecraft:iron_golem') {
-            e.potionEffects.add('spore:corrosin', 2400, 2);
+            e.potionEffects.add('spore:corrosion', 2400, 2);
             affected = true;
         }
     });
@@ -2831,7 +2831,7 @@ EntityEvents.hurt(event => {
     try { artilleryDirect = event.source.getDirectEntity(); } catch (e) {}
     if (artilleryDirect) {
         let isFriendlyArtilleryProjectile = false;
-        try { isFriendlyArtilleryProjectile = artilleryDirect.persistentData.udsdSporeArtilleryProjectile === true; } catch (e) {}
+        try { isFriendlyArtilleryProjectile = artilleryDirect.persistentData.getBoolean('udsdSporeArtilleryProjectile'); } catch (e) {}
         if (isFriendlyArtilleryProjectile) return;
     }
 
